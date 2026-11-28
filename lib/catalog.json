@@ -29,7 +29,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 1530,
+    "stars": 1540,
     "description": "Native PC port layer for an Xbox Series X|S title: the game's x64 code runs on your CPU and its RDNA2 GPU code is recompiled for your graphics card. Bring your own files.",
     "version": "v0.5.7",
     "releasedAt": "2026-11-28",
@@ -67,12 +67,12 @@
     "console": "PlayStation 3",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 91,
+    "stars": 92,
     "description": "Unofficial PC port of Gran Turismo 5 on ps3recomp. Needs your own GT5 disc, EBOOT v1.00, no update: Europe BCES00569 (tested) or US BCUS98114 (untested). Code and tools only: no game files, keys or firmware.",
-    "version": "v0.1.127",
+    "version": "v0.1.128",
     "releasedAt": "2026-11-28",
     "sizeBytes": 109773,
-    "releaseUrl": "https://github.com/MormonFTP-hub/gt5-recomp/releases/tag/v0.1.127",
+    "releaseUrl": "https://github.com/MormonFTP-hub/gt5-recomp/releases/tag/v0.1.128",
     "licenseId": "MIT",
     "licenseUrl": "https://api.github.com/licenses/mit",
     "curated": true
@@ -90,7 +90,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 692,
+    "stars": 693,
     "description": "A native Windows PC port of Super Mario Odyssey by static recompilation. Bring your own game: no game files included.",
     "version": "v1.0.5",
     "releasedAt": "2026-11-28",
@@ -128,7 +128,7 @@
     "console": "PlayStation 2",
     "mechanism": "native",
     "platforms": [],
-    "stars": 179,
+    "stars": 180,
     "description": "In-progress matching decompilation of Silent Hill 3",
     "version": null,
     "releasedAt": "2026-11-28",
@@ -385,12 +385,12 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 574,
+    "stars": 576,
     "description": "Continuation of Project Leonida, aiming to bring GTA VI from Xbox to PC through static recompilation.",
-    "version": "build-688",
+    "version": "build-710",
     "releasedAt": "2026-11-28",
-    "sizeBytes": 4802222,
-    "releaseUrl": "https://github.com/ProjectLeonidaL/leonida/releases/tag/build-688",
+    "sizeBytes": 4808795,
+    "releaseUrl": "https://github.com/ProjectLeonidaL/leonida/releases/tag/build-710",
     "licenseId": "GPL-3.0",
     "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
     "curated": true
@@ -537,7 +537,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 390,
+    "stars": 391,
     "description": "WipEout Omega Collection (PS4) native PC port for Windows and Linux: the game's own x86-64 code on the CPU, a PS4 runtime and the shadPS4 Vulkan video core. Playable, in active development. No game files included. ⭐ Star it if you like it! 💙 Donate: PayPal a.deghbouche@esi-sba.dz or ko-fi.com/abd_dbh",
     "version": "windows-v0.2.77",
     "releasedAt": "2026-11-28",
@@ -580,10 +580,10 @@
     ],
     "stars": 183,
     "description": "Battlefield 1943 Reborn: the Xbox 360 game running natively on PC, with its online multiplayer restored. Releases and server packages.",
-    "version": "v0.4.8.3",
+    "version": "v0.4.8.4",
     "releasedAt": "2026-11-28",
-    "sizeBytes": 59207962,
-    "releaseUrl": "https://github.com/TekRantGaming/Battlefield-1943-Reborn/releases/tag/v0.4.8.3",
+    "sizeBytes": 59209729,
+    "releaseUrl": "https://github.com/TekRantGaming/Battlefield-1943-Reborn/releases/tag/v0.4.8.4",
     "licenseId": "GPL-3.0",
     "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
     "curated": true
@@ -790,13 +790,58 @@
       "Android"
     ],
     "stars": 161,
-    "description": "Recomp of Asura's Wrath using RexGlue for PC (playable, wip)",
+    "description": "Recomp of Asura's Wrath using RexGlue for PC (playable, dlc support, wip)",
     "version": "v0.4.4",
     "releasedAt": "2026-11-28",
     "sizeBytes": 483978936,
     "releaseUrl": "https://github.com/PauloUbirajara/asuras-wrath-recomp/releases/tag/v0.4.4",
     "licenseId": null,
     "licenseUrl": null,
+    "curated": true
+  },
+  {
+    "id": "santiquiroz-gears-of-war-2-pc-port",
+    "repo": "santiquiroz/gears-of-war-2-pc-port",
+    "title": "Gears of War 2",
+    "game": "gears-of-war-2",
+    "author": "santiquiroz",
+    "console": "Xbox 360",
+    "mechanism": "recompiled",
+    "platforms": [
+      "Windows",
+      "Linux",
+      "Android"
+    ],
+    "stars": 197,
+    "description": "Gears of War 2 native PC port: the Xbox 360 game statically recompiled to x64 (not an emulator). 1440p/4K, FSR, 4K texture packs, keyboard & mouse, Android in progress. Bring your own copy.",
+    "version": "v0.4.11",
+    "releasedAt": "2026-11-28",
+    "sizeBytes": 113733179,
+    "releaseUrl": "https://github.com/santiquiroz/gears-of-war-2-pc-port/releases/tag/v0.4.11",
+    "licenseId": "BSD-3-Clause",
+    "licenseUrl": "https://api.github.com/licenses/bsd-3-clause",
+    "curated": true
+  },
+  {
+    "id": "norain211-doa3-re",
+    "repo": "NoRain211/doa3-re",
+    "title": "Dead or Alive 3",
+    "game": "doa3",
+    "author": "NoRain211",
+    "console": "Xbox",
+    "mechanism": "recompiled",
+    "platforms": [
+      "Linux",
+      "macOS"
+    ],
+    "stars": 69,
+    "description": "Native Windows port of Dead or Alive 3 (Xbox), built by static recompilation with a hand-written runtime. Requires your own copy of the game.",
+    "version": "v0.8.2",
+    "releasedAt": "2026-11-28",
+    "sizeBytes": 28004141,
+    "releaseUrl": "https://github.com/NoRain211/doa3-re/releases/tag/v0.8.2",
+    "licenseId": "GPL-3.0",
+    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
     "curated": true
   },
   {
@@ -1151,7 +1196,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 8432,
+    "stars": 8437,
     "description": "Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64, with a Vulkan renderer. Game files not included.",
     "version": "v0.5.1",
     "releasedAt": "2026-11-27",
@@ -1338,7 +1383,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 72,
+    "stars": 73,
     "description": "Native Windows port of Shinobi (PS2, USA). Bring your own disc image. Launcher included.",
     "version": "v0.7.4",
     "releasedAt": "2026-11-26",
@@ -1573,7 +1618,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 225,
+    "stars": 227,
     "description": "Call of Duty: Modern Warfare 2 (2009) for Xbox 360 recompiled for Windows & Linux",
     "version": "v0.9.1",
     "releasedAt": "2026-11-26",
@@ -1600,29 +1645,6 @@
     "releaseUrl": "https://github.com/MaryNCRT/Ultimate-Mortal-Kombat-3-iOS-Decompiled/releases",
     "licenseId": "NOASSERTION",
     "licenseUrl": null,
-    "curated": true
-  },
-  {
-    "id": "santiquiroz-gears-of-war-2-pc-port",
-    "repo": "santiquiroz/gears-of-war-2-pc-port",
-    "title": "Gears of War 2",
-    "game": "gears-of-war-2",
-    "author": "santiquiroz",
-    "console": "Xbox 360",
-    "mechanism": "recompiled",
-    "platforms": [
-      "Windows",
-      "Linux",
-      "Android"
-    ],
-    "stars": 197,
-    "description": "Gears of War 2 native PC port: the Xbox 360 game statically recompiled to x64 (not an emulator). 1440p/4K, FSR, 4K texture packs, keyboard & mouse, Android in progress. Bring your own copy.",
-    "version": "v0.4.10",
-    "releasedAt": "2026-11-26",
-    "sizeBytes": 115000797,
-    "releaseUrl": "https://github.com/santiquiroz/gears-of-war-2-pc-port/releases/tag/v0.4.10",
-    "licenseId": "BSD-3-Clause",
-    "licenseUrl": "https://api.github.com/licenses/bsd-3-clause",
     "curated": true
   },
   {
@@ -1764,7 +1786,7 @@
       "Android",
       "iOS"
     ],
-    "stars": 256,
+    "stars": 257,
     "description": "A PC port of Downhill Domination (PS2), built on a matching decompilation. Bring your own disc.",
     "version": "v0.8.13",
     "releasedAt": "2026-11-25",
@@ -1870,7 +1892,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 207,
+    "stars": 208,
     "description": "God of War: Ascension PC port: an unofficial, native Windows port of the PS3 game by static recompilation, no emulator. No game files included: you build it from your own copy.",
     "version": "v0.4.1",
     "releasedAt": "2026-11-25",
@@ -1977,7 +1999,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 1060,
+    "stars": 1061,
     "description": "Experimental native PC port of Lost Odyssey using static recompilation. No game assets included.",
     "version": "v1.2.0",
     "releasedAt": "2026-11-25",
@@ -2022,7 +2044,7 @@
       "macOS",
       "iOS"
     ],
-    "stars": 728,
+    "stars": 729,
     "description": "Unofficial static recompilation of the Xbox 360 version of Need for Speed: Most Wanted (2005): a native port for Steam Deck, Steam Machine, Steam Frame, Linux and Mac (iPhone/iPad: sideload the experimental IPA or build it yourself). Bring your own disc: no game files included. Not affiliated with EA or Valve.",
     "version": "v0.2.7",
     "releasedAt": "2026-11-25",
@@ -2127,7 +2149,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 99,
+    "stars": 100,
     "description": "A native Windows port of Rayman 3 HD (Xbox 360) using static recompilation, with HD+ enhancements and Turkish localization.",
     "version": "v1.4.0",
     "releasedAt": "2026-11-25",
@@ -2174,7 +2196,7 @@
       "Android",
       "iOS"
     ],
-    "stars": 591,
+    "stars": 592,
     "description": "PC, Android, iOS and macOS port of the ICO (PS2) decompilation (nathanialf/ico): Windows, Linux, Steam Deck, Android, iPhone via LiveContainer and Apple-silicon Mac (contributed). Contains no game data.",
     "version": "v0.11.16",
     "releasedAt": "2026-11-25",
@@ -2342,7 +2364,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 117,
+    "stars": 118,
     "description": "Call of Duty 2: Big Red One - Custom Engine: our own engine implementation of the Xbox game, built from source for Linux and Windows (bring your own game).",
     "version": "v1.0.11",
     "releasedAt": "2026-11-24",
@@ -2524,28 +2546,6 @@
     "curated": true
   },
   {
-    "id": "norain211-doa3-re",
-    "repo": "NoRain211/doa3-re",
-    "title": "Dead or Alive 3",
-    "game": "doa3",
-    "author": "NoRain211",
-    "console": "Xbox",
-    "mechanism": "recompiled",
-    "platforms": [
-      "Linux",
-      "macOS"
-    ],
-    "stars": 69,
-    "description": "Native Windows port of Dead or Alive 3 (Xbox), built by static recompilation with a hand-written runtime. Requires your own copy of the game.",
-    "version": "v0.8.1",
-    "releasedAt": "2026-11-24",
-    "sizeBytes": 27981584,
-    "releaseUrl": "https://github.com/NoRain211/doa3-re/releases/tag/v0.8.1",
-    "licenseId": "GPL-3.0",
-    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
-    "curated": true
-  },
-  {
     "id": "jessetbh-wwfnomercyrecomp",
     "repo": "jessetbh/WWFNoMercyRecomp",
     "title": "WWF No Mercy",
@@ -2596,7 +2596,7 @@
     "console": "PlayStation 2",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 3917,
+    "stars": 3918,
     "description": "Playstation 2 Static Recompiler & Runtime Tool to make native PC ports",
     "version": null,
     "releasedAt": "2026-11-24",
@@ -2827,7 +2827,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 307,
+    "stars": 309,
     "description": "Experimental static recompilation of Mario Kart 8 Deluxe 4.0.1 for Windows x64 and Linux amd64. Native Vulkan runtime, Mii creator, online play via Nextendo and Steam rooms. Bring your own game files and keys: no ROMs, assets or keys included.",
     "version": "v0.6.3",
     "releasedAt": "2026-11-23",
@@ -3069,7 +3069,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 268,
+    "stars": 269,
     "description": "Native Windows port of Demon's Souls (PS3, BLUS-30443) via ps3recomp static recompilation. Bring your own disc image; no game files included.",
     "version": "v2026.11.22",
     "releasedAt": "2026-11-22",
@@ -3367,7 +3367,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 1107,
+    "stars": 1108,
     "description": "A playable preview of Forza Horizon static recompilation",
     "version": "v0.9.5",
     "releasedAt": "2026-11-20",
@@ -4272,7 +4272,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 2391,
+    "stars": 2392,
     "description": "Uncharted: The Nathan Drake Collection running natively on Windows - by SuperMedo",
     "version": "v0.3.15",
     "releasedAt": "2026-11-15",
@@ -4337,7 +4337,7 @@
       "Linux",
       "iOS"
     ],
-    "stars": 688,
+    "stars": 689,
     "description": "The Legend of Zelda: The Wind Waker Recompiled. Native for MacOS, iOS, Windows, Linux, and Android.",
     "version": "v0.12.0",
     "releasedAt": "2026-11-15",
@@ -4491,7 +4491,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 290,
+    "stars": 291,
     "description": "Native Windows PC port of God of War (PS2), built by statically recompiling MIPS R5900 code to C++ with PS2Recomp. Includes an installer launcher, one-click build, fan-translation support and a 60 fps target. No game files included: you need your own copy.",
     "version": "v0.6.1",
     "releasedAt": "2026-11-14",
@@ -4640,7 +4640,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 612,
+    "stars": 613,
     "description": "Native PC port (Linux/Windows) of The Last Guardian (PS4, CUSA03627) — runs your own game dump; no game or firmware files included. Mouse/keyboard, optional 60 FPS, SMAA/CAS filters. | Port nativo para PC de The Last Guardian — usa o seu próprio dump.",
     "version": "v2026.11.14-ee3327d",
     "releasedAt": "2026-11-14",
@@ -4685,7 +4685,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 5736,
+    "stars": 5737,
     "description": "Bloodborne running natively on Windows 10/11: launcher in 13 languages, DLSS, FSR 3.1/4, unlocked FPS, cheats, mods, one-click updates.",
     "version": "windows-v1.9.8.6",
     "releasedAt": "2026-11-13",
@@ -4768,7 +4768,7 @@
     "console": "PSP",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 231,
+    "stars": 232,
     "description": "Unofficial native PC ports of God of War: Chains of Olympus and Ghost of Sparta (PSP) by static recompilation. Bring your own disc.",
     "version": "v1.6.0",
     "releasedAt": "2026-11-13",
@@ -6426,7 +6426,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 4232,
+    "stars": 4233,
     "description": "Bloodborne (v1.09) running natively on Linux and Windows: the game's x86-64 code runs as is, GPU side translated to Vulkan; FSR 4 / DLSS, co-op (BBSC). Bring your own dump.",
     "version": "0.7",
     "releasedAt": "2026-10-28",
@@ -6670,7 +6670,7 @@
     "console": "Nintendo Switch",
     "mechanism": "native",
     "platforms": [],
-    "stars": 8391,
+    "stars": 8392,
     "description": "Play your own Tears of the Kingdom and Breath of the Wild natively on Apple silicon Mac, iPhone and iPad. Not an emulator: the game's ARM64 code runs directly, NVN rebuilt on Metal. Bring your own game.",
     "version": "v2026.10.25",
     "releasedAt": "2026-10-25",
@@ -7020,7 +7020,7 @@
     "console": "Nintendo Switch",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 652,
+    "stars": 653,
     "description": "Unofficial static recompilation of Bayonetta 2 (Switch) for Windows. Builds the game on your PC from your own legally dumped copy. No game files, keys or SDK code included.",
     "version": "v0.3.3",
     "releasedAt": "2026-10-22",
@@ -8129,7 +8129,7 @@
       "Android",
       "iOS"
     ],
-    "stars": 6575,
+    "stars": 6576,
     "description": "Dusklight brings a classic adventure to PC and mobile platforms with a variety of fixes and improvements.",
     "version": "v2.0.3",
     "releasedAt": "2026-09-30",
@@ -8871,7 +8871,7 @@
     "console": "Xbox 360",
     "mechanism": "native",
     "platforms": [],
-    "stars": 52,
+    "stars": 51,
     "description": "",
     "version": null,
     "releasedAt": "2026-08-08",
