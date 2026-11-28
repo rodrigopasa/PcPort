@@ -29,7 +29,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 1549,
+    "stars": 1562,
     "description": "Native PC port layer for an Xbox Series X|S title: the game's x64 code runs on your CPU and its RDNA2 GPU code is recompiled for your graphics card. Bring your own files.",
     "version": "v0.5.7",
     "releasedAt": "2026-11-28",
@@ -90,7 +90,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 694,
+    "stars": 697,
     "description": "A native Windows PC port of Super Mario Odyssey by static recompilation. Bring your own game: no game files included.",
     "version": "v1.0.5",
     "releasedAt": "2026-11-28",
@@ -175,10 +175,10 @@
     ],
     "stars": 64,
     "description": "A PC port of Twisted Metal 2 (PlayStation, 1996)",
-    "version": "v1.0.23",
+    "version": "v1.0.24",
     "releasedAt": "2026-11-28",
-    "sizeBytes": 18004280,
-    "releaseUrl": "https://github.com/Tokatta007/OpenTM2/releases/tag/v1.0.23",
+    "sizeBytes": 18008530,
+    "releaseUrl": "https://github.com/Tokatta007/OpenTM2/releases/tag/v1.0.24",
     "licenseId": "NOASSERTION",
     "licenseUrl": null,
     "curated": true
@@ -318,7 +318,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 1077,
+    "stars": 1078,
     "description": "A cozy life-simulation and sandbox builder with fantastical creatures (Switch 2), recompiled to run natively on Windows, Linux and macOS. Multiplayer, all events, modding, enhancements and more.",
     "version": "v0.18.1",
     "releasedAt": "2026-11-28",
@@ -385,12 +385,12 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 577,
+    "stars": 578,
     "description": "Continuation of Project Leonida, aiming to bring GTA VI from Xbox to PC through static recompilation.",
-    "version": "build-729",
+    "version": "build-744",
     "releasedAt": "2026-11-28",
-    "sizeBytes": 4855396,
-    "releaseUrl": "https://github.com/ProjectLeonidaL/leonida/releases/tag/build-729",
+    "sizeBytes": 4860388,
+    "releaseUrl": "https://github.com/ProjectLeonidaL/leonida/releases/tag/build-744",
     "licenseId": "GPL-3.0",
     "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
     "curated": true
@@ -408,7 +408,7 @@
       "Linux",
       "Android"
     ],
-    "stars": 74,
+    "stars": 75,
     "description": "AI Driven Project to Port Monster Hunter Freedom Unite Natively on Windows and Android, Multiplayer Supports across Platform and Regions.",
     "version": "v0.5.1",
     "releasedAt": "2026-11-28",
@@ -453,7 +453,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 1467,
+    "stars": 1468,
     "description": "Static recompilation of Donkey Kong Bananza (Switch 2) to native Windows and Linux with Vulkan. 0.5.3 out: amiibo, button prompt styles and a Player 2 pad, DLSS Frame Generation, Chinese, shader precompile, low-spec preset; one-file Windows launcher. Requirements: docs/requirements.md. Roadmap: #10. No game files included.",
     "version": "v0.5.4",
     "releasedAt": "2026-11-28",
@@ -812,7 +812,7 @@
       "Linux",
       "Android"
     ],
-    "stars": 197,
+    "stars": 198,
     "description": "Gears of War 2 native PC port: the Xbox 360 game statically recompiled to x64 (not an emulator). 1440p/4K, FSR, 4K texture packs, keyboard & mouse, Android in progress. Bring your own copy.",
     "version": "v0.4.11",
     "releasedAt": "2026-11-28",
@@ -906,6 +906,48 @@
     "curated": true
   },
   {
+    "id": "victor-takai-rogue-galaxy-recomp",
+    "repo": "victor-takai/rogue-galaxy-recomp",
+    "title": "Rogue Galaxy",
+    "game": "rogue-galaxy",
+    "author": "victor-takai",
+    "console": "PlayStation 2",
+    "mechanism": "recompiled",
+    "platforms": [],
+    "stars": 100,
+    "description": "Rogue Galaxy (PS2) as a native Windows game: a static recompilation on PS2Recomp, built from your own disc.",
+    "version": null,
+    "releasedAt": "2026-11-28",
+    "sizeBytes": null,
+    "releaseUrl": "https://github.com/victor-takai/rogue-galaxy-recomp/releases",
+    "licenseId": "GPL-3.0",
+    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
+    "curated": true
+  },
+  {
+    "id": "jkdansereau-goldeneye-pc-port",
+    "repo": "jkdansereau/goldeneye-pc-port",
+    "title": "GoldenEye 007",
+    "game": "goldeneye-007",
+    "author": "jkdansereau",
+    "console": "Nintendo 64",
+    "mechanism": "native",
+    "platforms": [
+      "Windows",
+      "Linux",
+      "macOS"
+    ],
+    "stars": 347,
+    "description": "GoldenEye 007 (N64, 1997) as a native PC game for Windows, Linux, Steam Deck and macOS. Built from the open decompilation, with widescreen, mouse and keyboard or controller, and split-screen. Not an emulator.",
+    "version": "v0.7.0",
+    "releasedAt": "2026-11-28",
+    "sizeBytes": 33435363,
+    "releaseUrl": "https://github.com/jkdansereau/goldeneye-pc-port/releases/tag/v0.7.0",
+    "licenseId": "MIT",
+    "licenseUrl": "https://api.github.com/licenses/mit",
+    "curated": true
+  },
+  {
     "id": "teclilla18-sonic-riders-recomp",
     "repo": "teclilla18/sonic-riders-recomp",
     "title": "Sonic Riders",
@@ -954,7 +996,7 @@
     "console": "Game Boy Advance",
     "mechanism": "native",
     "platforms": [],
-    "stars": 148,
+    "stars": 149,
     "description": "The 🌋 Alchemy project reconstructs the source code of both Golden Sun games on Game Boy Advance for video game preservation. It is a 100% matching decompilation.",
     "version": null,
     "releasedAt": "2026-11-27",
@@ -1008,25 +1050,6 @@
     "releaseUrl": "https://github.com/bryantmh/rush2recompiled/releases/tag/v1.0.62",
     "licenseId": null,
     "licenseUrl": null,
-    "curated": true
-  },
-  {
-    "id": "victor-takai-rogue-galaxy-recomp",
-    "repo": "victor-takai/rogue-galaxy-recomp",
-    "title": "Rogue Galaxy",
-    "game": "rogue-galaxy",
-    "author": "victor-takai",
-    "console": "PlayStation 2",
-    "mechanism": "recompiled",
-    "platforms": [],
-    "stars": 100,
-    "description": "Rogue Galaxy (PS2) as a native Windows game: a static recompilation on PS2Recomp, built from your own disc.",
-    "version": null,
-    "releasedAt": "2026-11-27",
-    "sizeBytes": null,
-    "releaseUrl": "https://github.com/victor-takai/rogue-galaxy-recomp/releases",
-    "licenseId": "GPL-3.0",
-    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
     "curated": true
   },
   {
@@ -1238,7 +1261,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 8440,
+    "stars": 8443,
     "description": "Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64, with a Vulkan renderer. Game files not included.",
     "version": "v0.5.1",
     "releasedAt": "2026-11-27",
@@ -1803,7 +1826,7 @@
     "console": "Xbox Series X|S",
     "mechanism": "in-progress",
     "platforms": [],
-    "stars": 158,
+    "stars": 159,
     "description": "Project ReCity: GTA VI (Xbox Series) static recompilation for Windows, built on your PC from your own copy. No game files included.",
     "version": null,
     "releasedAt": "2026-11-26",
@@ -1847,7 +1870,7 @@
     "console": "PlayStation 3",
     "mechanism": "in-progress",
     "platforms": [],
-    "stars": 184,
+    "stars": 185,
     "description": "Killzone 3 // Unofficial PC Port (static recompilation). Work in progress, partly playable. Builds on your PC from your own game.",
     "version": null,
     "releasedAt": "2026-11-25",
@@ -1953,7 +1976,7 @@
     "console": "Xbox 360",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 627,
+    "stars": 628,
     "description": "This is an open source, all-in-one, static recompilation project that I built from the ground up for the Xbox 360 Gears of War series. All 4 games have been personally recompiled for use with a fully native renderer by me.",
     "version": "0.6.9",
     "releasedAt": "2026-11-25",
@@ -2086,7 +2109,7 @@
       "macOS",
       "iOS"
     ],
-    "stars": 729,
+    "stars": 730,
     "description": "Unofficial static recompilation of the Xbox 360 version of Need for Speed: Most Wanted (2005): a native port for Steam Deck, Steam Machine, Steam Frame, Linux and Mac (iPhone/iPad: sideload the experimental IPA or build it yourself). Bring your own disc: no game files included. Not affiliated with EA or Valve.",
     "version": "v0.2.7",
     "releasedAt": "2026-11-25",
@@ -2128,7 +2151,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 143,
+    "stars": 144,
     "description": "Recompilation of Dragon Quest VIII (PS2) to run natively on PC and Mac.",
     "version": "469d3cf",
     "releasedAt": "2026-11-25",
@@ -2848,7 +2871,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 309,
+    "stars": 310,
     "description": "Experimental static recompilation of Mario Kart 8 Deluxe 4.0.1 for Windows x64 and Linux amd64. Native Vulkan runtime, Mii creator, online play via Nextendo and Steam rooms. Bring your own game files and keys: no ROMs, assets or keys included.",
     "version": "v0.6.3",
     "releasedAt": "2026-11-23",
@@ -3240,7 +3263,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 307,
+    "stars": 309,
     "description": "StarFox Remake [recompiled]: static recompilation of Star Fox (Nintendo Switch 2) into a native Windows app, built on your PC from your own copy. No game files included.",
     "version": "v1.2.0",
     "releasedAt": "2026-11-21",
@@ -3282,7 +3305,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 100,
+    "stars": 99,
     "description": "Project Gotham Racing recompilation for a native PC port.",
     "version": "v1.8",
     "releasedAt": "2026-11-21",
@@ -3303,7 +3326,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 329,
+    "stars": 330,
     "description": "Native Windows port of Pokémon: Let's Go, Eevee! (Switch v1.0.0) by static recompilation, built on LAS Recomp. No game files included.",
     "version": "v0.7.8",
     "releasedAt": "2026-11-21",
@@ -3835,7 +3858,7 @@
     "console": "Nintendo Switch",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 474,
+    "stars": 473,
     "description": "Experimental Windows x64 native porting toolkit for Super Smash Bros. Ultimate: static AArch64 recompilation, a D3D11 runtime, and Local Wireless relay netplay.",
     "version": null,
     "releasedAt": "2026-11-17",
@@ -4640,7 +4663,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 613,
+    "stars": 614,
     "description": "Native PC port (Linux/Windows) of The Last Guardian (PS4, CUSA03627) — runs your own game dump; no game or firmware files included. Mouse/keyboard, optional 60 FPS, SMAA/CAS filters. | Port nativo para PC de The Last Guardian — usa o seu próprio dump.",
     "version": "v2026.11.14-ee3327d",
     "releasedAt": "2026-11-14",
@@ -5177,7 +5200,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 224,
+    "stars": 225,
     "description": "Eternal Sonata, recompiled for PC.",
     "version": "v1.3.9",
     "releasedAt": "2026-11-09",
@@ -5221,7 +5244,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 975,
+    "stars": 976,
     "description": "Xbox 360 to PC port of Dante's Inferno using ReXGlue (static recompilation)",
     "version": "v0.8.6-beta-hotfix",
     "releasedAt": "2026-11-08",
@@ -6281,7 +6304,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 76,
+    "stars": 75,
     "description": "Native Direct3D 12 renderer for the Project Gotham Racing 4 static recompilation",
     "version": "v0.3.0",
     "releasedAt": "2026-10-29",
@@ -6757,7 +6780,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 126,
+    "stars": 127,
     "description": "Dead or Alive 3 PC Port ",
     "version": "v1.0.7",
     "releasedAt": "2026-10-24",
@@ -6982,7 +7005,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 1280,
+    "stars": 1281,
     "description": "Native PC port (Linux/Windows) of inFAMOUS Second Son (PS4, CUSA00223) — in development, playable; runs your own game dump; no game or firmware files included. Motion sensor emulation. | Port nativo para PC de inFAMOUS Second Son (em desenvolvimento) — usa o seu próprio dump.",
     "version": "v1.0",
     "releasedAt": "2026-10-22",
@@ -7042,7 +7065,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 408,
+    "stars": 409,
     "description": "A playable PC port of Sly Cooper and the Thievius Raccoonus, rebuilt through reverse engineering.",
     "version": "decompilation",
     "releasedAt": "2026-10-21",
@@ -7781,28 +7804,6 @@
     "curated": true
   },
   {
-    "id": "jkdansereau-goldeneye-pc-port",
-    "repo": "jkdansereau/goldeneye-pc-port",
-    "title": "GoldenEye 007",
-    "game": "goldeneye-007",
-    "author": "jkdansereau",
-    "console": "Nintendo 64",
-    "mechanism": "native",
-    "platforms": [
-      "Windows",
-      "Linux"
-    ],
-    "stars": 347,
-    "description": "GoldenEye 007 (N64, 1997) as a native PC game for Windows, Linux, Steam Deck and macOS. Built from the open decompilation, with widescreen, mouse and keyboard or controller, and split-screen. Not an emulator.",
-    "version": "v0.5.0",
-    "releasedAt": "2026-10-07",
-    "sizeBytes": 17178242,
-    "releaseUrl": "https://github.com/jkdansereau/goldeneye-pc-port/releases/tag/v0.5.0",
-    "licenseId": "MIT",
-    "licenseUrl": "https://api.github.com/licenses/mit",
-    "curated": true
-  },
-  {
     "id": "whompay-fncreborn",
     "repo": "whompay/FNCReborn",
     "title": "Fight Night Champion",
@@ -8129,7 +8130,7 @@
       "Android",
       "iOS"
     ],
-    "stars": 6577,
+    "stars": 6578,
     "description": "Dusklight brings a classic adventure to PC and mobile platforms with a variety of fixes and improvements.",
     "version": "v2.0.3",
     "releasedAt": "2026-09-30",
@@ -9506,7 +9507,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 5435,
+    "stars": 5436,
     "description": "An unofficial PC port of the Xbox 360 version of Sonic Unleashed created through the process of static recompilation.",
     "version": "v1.0.3",
     "releasedAt": "2025-04-03",
