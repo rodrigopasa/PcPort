@@ -29,7 +29,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 1515,
+    "stars": 1520,
     "description": "Native PC port layer for an Xbox Series X|S title: the game's x64 code runs on your CPU and its RDNA2 GPU code is recompiled for your graphics card. Bring your own files.",
     "version": "v0.5.7",
     "releasedAt": "2026-11-28",
@@ -90,7 +90,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 689,
+    "stars": 690,
     "description": "A native Windows PC port of Super Mario Odyssey by static recompilation. Bring your own game: no game files included.",
     "version": "v1.0.5",
     "releasedAt": "2026-11-28",
@@ -192,7 +192,7 @@
     "console": "Xbox 360",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 373,
+    "stars": 374,
     "description": "A static recompilation of Midnight Club: Los Angeles (Complete Edition) for Windows and Linux (x86-64), built on the ReXGlue SDK.",
     "version": null,
     "releasedAt": "2026-11-28",
@@ -318,7 +318,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 1076,
+    "stars": 1077,
     "description": "A cozy life-simulation and sandbox builder with fantastical creatures (Switch 2), recompiled to run natively on Windows, Linux and macOS. Multiplayer, all events, modding, enhancements and more.",
     "version": "v0.18.1",
     "releasedAt": "2026-11-28",
@@ -453,7 +453,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 1464,
+    "stars": 1467,
     "description": "Static recompilation of Donkey Kong Bananza (Switch 2) to native Windows and Linux with Vulkan. 0.5.3 out: amiibo, button prompt styles and a Player 2 pad, DLSS Frame Generation, Chinese, shader precompile, low-spec preset; one-file Windows launcher. Requirements: docs/requirements.md. Roadmap: #10. No game files included.",
     "version": "v0.5.4",
     "releasedAt": "2026-11-28",
@@ -537,7 +537,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 385,
+    "stars": 389,
     "description": "WipEout Omega Collection (PS4) native PC port for Windows and Linux: the game's own x86-64 code on the CPU, a PS4 runtime and the shadPS4 Vulkan video core. Playable, in active development. No game files included. ⭐ Star it if you like it! 💙 Donate: PayPal a.deghbouche@esi-sba.dz or ko-fi.com/abd_dbh",
     "version": "windows-v0.2.77",
     "releasedAt": "2026-11-28",
@@ -731,6 +731,52 @@
     "curated": true
   },
   {
+    "id": "gamboozino-ngbrecomp",
+    "repo": "gamboozino/ngbrecomp",
+    "title": "Ninja Gaiden Black",
+    "game": "ninja-gaiden-black",
+    "author": "gamboozino",
+    "console": "Xbox",
+    "mechanism": "recompiled",
+    "platforms": [
+      "Windows",
+      "Linux",
+      "Android"
+    ],
+    "stars": 408,
+    "description": "Ninja Gaiden Black (Xbox, 2005) statically recompiled into native Linux, Windows and Android, drawn by its own Vulkan renderer. A steady 60 fps, widescreen and ultrawide, keyboard and mouse, touch controls on Android, Steam Deck ready. Bring your own copy of the game.",
+    "version": "v1.0.5",
+    "releasedAt": "2026-11-28",
+    "sizeBytes": 41208312,
+    "releaseUrl": "https://github.com/gamboozino/ngbrecomp/releases/tag/v1.0.5",
+    "licenseId": "GPL-3.0",
+    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
+    "curated": true
+  },
+  {
+    "id": "rerevvedrecomp-rerevved",
+    "repo": "ReRevvedRecomp/rerevved",
+    "title": "Civilization Revolution",
+    "game": "civilization-revolution",
+    "author": "ReRevvedRecomp",
+    "console": "Xbox 360",
+    "mechanism": "recompiled",
+    "platforms": [
+      "Windows",
+      "Linux",
+      "macOS"
+    ],
+    "stars": 41,
+    "description": "A static recomp of Civilization Revolution.",
+    "version": "v0.8.1",
+    "releasedAt": "2026-11-28",
+    "sizeBytes": 195890903,
+    "releaseUrl": "https://github.com/ReRevvedRecomp/rerevved/releases/tag/v0.8.1",
+    "licenseId": "GPL-3.0",
+    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
+    "curated": true
+  },
+  {
     "id": "therealestnwah-sotc-decomp",
     "repo": "TheRealestNwah/sotc-decomp",
     "title": "Shadow of the Colossus",
@@ -760,7 +806,7 @@
     "platforms": [
       "PC"
     ],
-    "stars": 90,
+    "stars": 91,
     "description": "Native port of Sonic Riders (GameCube) for Windows, Linux / Steam Deck, Nintendo Switch, Switch 2 (experimental alpha), Android and iPhone / iPad. Built from your own disc image; no game data included.",
     "version": "v0.10.2",
     "releasedAt": "2026-11-27",
@@ -822,7 +868,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 1782,
+    "stars": 1783,
     "description": "Zelda Wind Waker HD Recomp",
     "version": "v0.5.3",
     "releasedAt": "2026-11-27",
@@ -1028,29 +1074,6 @@
     "curated": true
   },
   {
-    "id": "gamboozino-ngbrecomp",
-    "repo": "gamboozino/ngbrecomp",
-    "title": "Ninja Gaiden Black",
-    "game": "ninja-gaiden-black",
-    "author": "gamboozino",
-    "console": "Xbox",
-    "mechanism": "recompiled",
-    "platforms": [
-      "Windows",
-      "Linux",
-      "Android"
-    ],
-    "stars": 408,
-    "description": "Ninja Gaiden Black (Xbox, 2005) statically recompiled into native Linux, Windows and Android, drawn by its own Vulkan renderer. A steady 60 fps, widescreen and ultrawide, keyboard and mouse, touch controls on Android, Steam Deck ready. Bring your own copy of the game.",
-    "version": "v1.0.4",
-    "releasedAt": "2026-11-27",
-    "sizeBytes": 41208312,
-    "releaseUrl": "https://github.com/gamboozino/ngbrecomp/releases/tag/v1.0.4",
-    "licenseId": "GPL-3.0",
-    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
-    "curated": true
-  },
-  {
     "id": "giacomozama-live-and-recompiled",
     "repo": "giacomozama/live-and-recompiled",
     "title": "Conker: Live & Reloaded",
@@ -1105,7 +1128,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 8428,
+    "stars": 8431,
     "description": "Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64, with a Vulkan renderer. Game files not included.",
     "version": "v0.5.1",
     "releasedAt": "2026-11-27",
@@ -1124,7 +1147,7 @@
     "console": "Xbox 360",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 78,
+    "stars": 79,
     "description": "An unofficial PC port of Far Cry Instincts: Predator via static recompilation.",
     "version": "V2",
     "releasedAt": "2026-11-27",
@@ -1233,7 +1256,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 104,
+    "stars": 105,
     "description": "Unofficial native PC ports of the classic Monster Hunter games via static recompilation, starting with Freedom Unite. No emulator. Bring your own copy",
     "version": "v0.13.1",
     "releasedAt": "2026-11-27",
@@ -1313,7 +1336,7 @@
     "platforms": [
       "Linux"
     ],
-    "stars": 2096,
+    "stars": 2099,
     "description": "Native Windows port of Shadow of the Colossus (PS4, CUSA08809) - bring your own game dump. Port nativo para PC.",
     "version": "v0.78",
     "releasedAt": "2026-11-26",
@@ -1321,29 +1344,6 @@
     "releaseUrl": "https://github.com/AjncSystem/ShadowOfTheColossus-PC/releases/tag/v0.78",
     "licenseId": "GPL-2.0",
     "licenseUrl": "https://api.github.com/licenses/gpl-2.0",
-    "curated": true
-  },
-  {
-    "id": "rerevvedrecomp-rerevved",
-    "repo": "ReRevvedRecomp/rerevved",
-    "title": "Civilization Revolution",
-    "game": "civilization-revolution",
-    "author": "ReRevvedRecomp",
-    "console": "Xbox 360",
-    "mechanism": "recompiled",
-    "platforms": [
-      "Windows",
-      "Linux",
-      "macOS"
-    ],
-    "stars": 41,
-    "description": "A static recomp of Civilization Revolution.",
-    "version": "v0.8.0",
-    "releasedAt": "2026-11-26",
-    "sizeBytes": 195861018,
-    "releaseUrl": "https://github.com/ReRevvedRecomp/rerevved/releases/tag/v0.8.0",
-    "licenseId": "GPL-3.0",
-    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
     "curated": true
   },
   {
@@ -1716,7 +1716,7 @@
     "console": "Xbox Series X|S",
     "mechanism": "in-progress",
     "platforms": [],
-    "stars": 156,
+    "stars": 158,
     "description": "Project ReCity: GTA VI (Xbox Series) static recompilation for Windows, built on your PC from your own copy. No game files included.",
     "version": null,
     "releasedAt": "2026-11-26",
@@ -1741,7 +1741,7 @@
       "Android",
       "iOS"
     ],
-    "stars": 254,
+    "stars": 255,
     "description": "A PC port of Downhill Domination (PS2), built on a matching decompilation. Bring your own disc.",
     "version": "v0.8.13",
     "releasedAt": "2026-11-25",
@@ -1999,7 +1999,7 @@
       "macOS",
       "iOS"
     ],
-    "stars": 730,
+    "stars": 728,
     "description": "Unofficial static recompilation of the Xbox 360 version of Need for Speed: Most Wanted (2005): a native port for Steam Deck, Steam Machine, Steam Frame, Linux and Mac (iPhone/iPad: sideload the experimental IPA or build it yourself). Bring your own disc: no game files included. Not affiliated with EA or Valve.",
     "version": "v0.2.7",
     "releasedAt": "2026-11-25",
@@ -2278,7 +2278,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 510,
+    "stars": 512,
     "description": "The 2012 Forza Horizon, native on Windows and Linux, and online again: Horizon World, leaderboards and Rivals on a public server you can also self-host. Bring your own copy.",
     "version": "v0.4.2",
     "releasedAt": "2026-11-24",
@@ -2554,7 +2554,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 70,
+    "stars": 71,
     "description": "Runtime for ports or recompilations of 3DS games.",
     "version": "v0.2.33",
     "releasedAt": "2026-11-24",
@@ -2871,7 +2871,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 100,
+    "stars": 101,
     "description": "Native PC port of Crash Bandicoot: The Wrath of Cortex, built on its decompilation",
     "version": "v0.10.1",
     "releasedAt": "2026-11-23",
@@ -3196,7 +3196,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 305,
+    "stars": 307,
     "description": "StarFox Remake [recompiled]: static recompilation of Star Fox (Nintendo Switch 2) into a native Windows app, built on your PC from your own copy. No game files included.",
     "version": "v1.2.0",
     "releasedAt": "2026-11-21",
@@ -4117,7 +4117,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 880,
+    "stars": 881,
     "description": "Definitive Bloodborne PC Experience",
     "version": "v0.2.35",
     "releasedAt": "2026-11-15",
@@ -4293,7 +4293,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 736,
+    "stars": 738,
     "description": "",
     "version": "1.6.1",
     "releasedAt": "2026-11-15",
@@ -4337,7 +4337,7 @@
       "Linux",
       "iOS"
     ],
-    "stars": 686,
+    "stars": 689,
     "description": "The Legend of Zelda: The Wind Waker Recompiled. Native for MacOS, iOS, Windows, Linux, and Android.",
     "version": "v0.12.0",
     "releasedAt": "2026-11-15",
@@ -4685,7 +4685,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 5731,
+    "stars": 5735,
     "description": "Bloodborne running natively on Windows 10/11: launcher in 13 languages, DLSS, FSR 3.1/4, unlocked FPS, cheats, mods, one-click updates.",
     "version": "windows-v1.9.8.6",
     "releasedAt": "2026-11-13",
@@ -4939,7 +4939,7 @@
     "console": "Xbox",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 184,
+    "stars": 185,
     "description": "An unofficial original Xbox version PC port of Red Dead Revolver via static recompilation.",
     "version": "V2",
     "releasedAt": "2026-11-11",
@@ -5598,7 +5598,7 @@
     "console": "Xbox",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 173,
+    "stars": 174,
     "description": "An unofficial original Xbox version PC port of 007: Nightfire via static recompilation.",
     "version": "V2",
     "releasedAt": "2026-11-05",
@@ -5796,7 +5796,7 @@
       "Android",
       "iOS"
     ],
-    "stars": 1608,
+    "stars": 1609,
     "description": "Unofficial Windows/Linux/macOS/Android/iOS Port of Animal Crossing Gamecube",
     "version": "v1.0.0",
     "releasedAt": "2026-11-02",
@@ -6141,7 +6141,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 123,
+    "stars": 124,
     "description": "Marvel Ultimate Alliance 1, Gold Edition and 2 native PC ports via static recompilation, in one bundle with high frame rates, 4K rendering, ultrawide, HD Text, TRG launcher, and experimental Linux/Steam Deck support",
     "version": "v0.2.0",
     "releasedAt": "2026-10-29",
@@ -6181,7 +6181,7 @@
     "console": "Xbox",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 512,
+    "stars": 513,
     "description": "An unofficial original Xbox version PC port of Splinter Cell: Double Agent via static recompilation.",
     "version": "V3",
     "releasedAt": "2026-10-29",
@@ -6200,7 +6200,7 @@
     "console": "Xbox",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 998,
+    "stars": 999,
     "description": "An unofficial original Xbox version PC port of BLACK (2006) via static recompilation.",
     "version": "V3",
     "releasedAt": "2026-10-29",
@@ -6238,7 +6238,7 @@
     "console": "Xbox",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 194,
+    "stars": 195,
     "description": "An unofficial original Xbox version PC port of 007: From Russia With Love via static recompilation.",
     "version": "V2",
     "releasedAt": "2026-10-29",
@@ -6426,7 +6426,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 4229,
+    "stars": 4230,
     "description": "Bloodborne (v1.09) running natively on Linux and Windows: the game's x86-64 code runs as is, GPU side translated to Vulkan; FSR 4 / DLSS, co-op (BBSC). Bring your own dump.",
     "version": "0.7",
     "releasedAt": "2026-10-28",
@@ -6526,7 +6526,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 76,
+    "stars": 77,
     "description": "Recompilation Project for Timesplitters 2",
     "version": "v0.5.2",
     "releasedAt": "2026-10-27",
@@ -6670,7 +6670,7 @@
     "console": "Nintendo Switch",
     "mechanism": "native",
     "platforms": [],
-    "stars": 8387,
+    "stars": 8388,
     "description": "Play your own Tears of the Kingdom and Breath of the Wild natively on Apple silicon Mac, iPhone and iPad. Not an emulator: the game's ARM64 code runs directly, NVN rebuilt on Metal. Bring your own game.",
     "version": "v2026.10.25",
     "releasedAt": "2026-10-25",
@@ -8448,7 +8448,7 @@
     "console": "PlayStation 2",
     "mechanism": "native",
     "platforms": [],
-    "stars": 58,
+    "stars": 59,
     "description": "",
     "version": null,
     "releasedAt": "2026-09-14",
