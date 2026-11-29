@@ -29,7 +29,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 1599,
+    "stars": 1608,
     "description": "Native PC port layer for an Xbox Series X|S title: the game's x64 code runs on your CPU and its RDNA2 GPU code is recompiled for your graphics card. Bring your own files.",
     "version": "v0.5.8",
     "releasedAt": "2026-11-29",
@@ -283,7 +283,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 581,
+    "stars": 583,
     "description": "Continuation of Project Leonida, aiming to bring GTA VI from Xbox to PC through static recompilation.",
     "version": "build-751",
     "releasedAt": "2026-11-29",
@@ -291,6 +291,28 @@
     "releaseUrl": "https://github.com/ProjectLeonidaL/leonida/releases/tag/build-751",
     "licenseId": "GPL-3.0",
     "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
+    "curated": true
+  },
+  {
+    "id": "mstan-megamanxsnesrecomp",
+    "repo": "mstan/MegaManXSNESRecomp",
+    "title": "Mega Man X",
+    "game": "mega-man-x",
+    "author": "mstan",
+    "console": "SNES",
+    "mechanism": "recompiled",
+    "platforms": [
+      "Windows",
+      "Linux"
+    ],
+    "stars": 245,
+    "description": "Mega Man X recompiled for the Super Nintendo using snesrecomp · Part of the R.A.I.D. community",
+    "version": "v2.4.13",
+    "releasedAt": "2026-11-29",
+    "sizeBytes": 17556519,
+    "releaseUrl": "https://github.com/mstan/MegaManXSNESRecomp/releases/tag/v2.4.13",
+    "licenseId": "NOASSERTION",
+    "licenseUrl": null,
     "curated": true
   },
   {
@@ -325,7 +347,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 703,
+    "stars": 704,
     "description": "A native Windows PC port of Super Mario Odyssey by static recompilation. Bring your own game: no game files included.",
     "version": "v1.0.6",
     "releasedAt": "2026-11-28",
@@ -368,7 +390,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 50,
+    "stars": 51,
     "description": "A fully playable (AI assisted) static recompilation of Star Wars: Rogue Squadron on N64 for Windows 10, Linux, MacOS & Android",
     "version": "v1.0.0",
     "releasedAt": "2026-11-28",
@@ -559,7 +581,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 199,
+    "stars": 200,
     "description": "Super Mario World recompiled for the Super Nintendo using snesrecomp · Part of the R.A.I.D. community",
     "version": "v0.15.14",
     "releasedAt": "2026-11-28",
@@ -627,7 +649,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 1476,
+    "stars": 1477,
     "description": "Static recompilation of Donkey Kong Bananza (Switch 2) to native Windows and Linux with Vulkan. 0.5.3 out: amiibo, button prompt styles and a Player 2 pad, DLSS Frame Generation, Chinese, shader precompile, low-spec preset; one-file Windows launcher. Requirements: docs/requirements.md. Roadmap: #10. No game files included.",
     "version": "v0.5.4",
     "releasedAt": "2026-11-28",
@@ -692,7 +714,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 392,
+    "stars": 393,
     "description": "WipEout Omega Collection (PS4) native PC port for Windows and Linux: the game's own x86-64 code on the CPU, a PS4 runtime and the shadPS4 Vulkan video core. Playable, in active development. No game files included. ⭐ Star it if you like it! 💙 Donate: PayPal a.deghbouche@esi-sba.dz or ko-fi.com/abd_dbh",
     "version": "windows-v0.2.77",
     "releasedAt": "2026-11-28",
@@ -1061,7 +1083,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 1787,
+    "stars": 1789,
     "description": "Zelda Wind Waker HD Recomp",
     "version": "v0.5.3",
     "releasedAt": "2026-11-27",
@@ -1302,7 +1324,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 8461,
+    "stars": 8464,
     "description": "Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64, with a Vulkan renderer. Game files not included.",
     "version": "v0.5.1",
     "releasedAt": "2026-11-27",
@@ -1518,28 +1540,6 @@
     "releasedAt": "2026-11-26",
     "sizeBytes": 13675226,
     "releaseUrl": "https://github.com/mstan/ZeldaAlttPSNESRecomp/releases/tag/v0.6.7",
-    "licenseId": "NOASSERTION",
-    "licenseUrl": null,
-    "curated": true
-  },
-  {
-    "id": "mstan-megamanxsnesrecomp",
-    "repo": "mstan/MegaManXSNESRecomp",
-    "title": "Mega Man X",
-    "game": "mega-man-x",
-    "author": "mstan",
-    "console": "SNES",
-    "mechanism": "recompiled",
-    "platforms": [
-      "Windows",
-      "Linux"
-    ],
-    "stars": 245,
-    "description": "Mega Man X recompiled for the Super Nintendo using snesrecomp · Part of the R.A.I.D. community",
-    "version": "v2.4.12",
-    "releasedAt": "2026-11-26",
-    "sizeBytes": 17646033,
-    "releaseUrl": "https://github.com/mstan/MegaManXSNESRecomp/releases/tag/v2.4.12",
     "licenseId": "NOASSERTION",
     "licenseUrl": null,
     "curated": true
@@ -1917,7 +1917,7 @@
       "Android",
       "iOS"
     ],
-    "stars": 77,
+    "stars": 78,
     "description": "Static recompilation of the Sega 32X game Knuckles' Chaotix into native C++ (Windows/Linux/macOS/Android), with true widescreen. Bring your own ROM; no game data included.",
     "version": "v0.15.26",
     "releasedAt": "2026-11-25",
@@ -2662,7 +2662,7 @@
     "console": "PlayStation 2",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 3920,
+    "stars": 3921,
     "description": "Playstation 2 Static Recompiler & Runtime Tool to make native PC ports",
     "version": null,
     "releasedAt": "2026-11-24",
@@ -2831,7 +2831,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 2640,
+    "stars": 2638,
     "description": "Static recompilation of Link's Awakening (Switch) to native macOS, Windows, Linux, iOS and Android.",
     "version": "v0.6.1",
     "releasedAt": "2026-11-23",
@@ -3068,7 +3068,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 115,
+    "stars": 116,
     "description": "A native PC port of SSX (2012), decoded from the Xbox 360 disc and rebuilt in Rust on Bevy.",
     "version": "v0.4.2",
     "releasedAt": "2026-11-22",
@@ -3113,7 +3113,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 271,
+    "stars": 272,
     "description": "Native Windows port of Demon's Souls (PS3, BLUS-30443) via ps3recomp static recompilation. Bring your own disc image; no game files included.",
     "version": "v2026.11.22",
     "releasedAt": "2026-11-22",
@@ -5621,7 +5621,7 @@
     "console": "Xbox",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 174,
+    "stars": 175,
     "description": "An unofficial original Xbox version PC port of 007: Nightfire via static recompilation.",
     "version": "V2",
     "releasedAt": "2026-11-05",
@@ -6034,7 +6034,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 34410,
+    "stars": 34409,
     "description": "PlayStation 4 emulator for Windows, Linux, macOS and FreeBSD written in C++",
     "version": "v.0.21.0",
     "releasedAt": "2026-10-30",
@@ -6142,7 +6142,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 47,
+    "stars": 48,
     "description": "Jet Force Gemini on the N64 ported to PC & Steam Deck. Supports Mouse & Keyboard, 60+ FPS and HD texture support. 100% Playable.",
     "version": "v1.3.2",
     "releasedAt": "2026-10-30",
@@ -6449,7 +6449,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 4233,
+    "stars": 4234,
     "description": "Bloodborne (v1.09) running natively on Linux and Windows: the game's x86-64 code runs as is, GPU side translated to Vulkan; FSR 4 / DLSS, co-op (BBSC). Bring your own dump.",
     "version": "0.7",
     "releasedAt": "2026-10-28",
@@ -6693,7 +6693,7 @@
     "console": "Nintendo Switch",
     "mechanism": "native",
     "platforms": [],
-    "stars": 8396,
+    "stars": 8397,
     "description": "Play your own Tears of the Kingdom and Breath of the Wild natively on Apple silicon Mac, iPhone and iPad. Not an emulator: the game's ARM64 code runs directly, NVN rebuilt on Metal. Bring your own game.",
     "version": "v2026.10.25",
     "releasedAt": "2026-10-25",
@@ -7084,7 +7084,7 @@
     "console": "Xbox 360",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 455,
+    "stars": 456,
     "description": "Call of Duty 3 (Xbox 360) static recompilation: host runtime, tools and notes",
     "version": null,
     "releasedAt": "2026-10-21",
@@ -7814,7 +7814,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 132,
+    "stars": 133,
     "description": "",
     "version": "v1.0",
     "releasedAt": "2026-10-07",
