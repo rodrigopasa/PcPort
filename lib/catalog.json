@@ -50,7 +50,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 733,
+    "stars": 736,
     "description": "A native Windows PC port of Super Mario Odyssey by static recompilation. Bring your own game: no game files included.",
     "version": "v1.0.11",
     "releasedAt": "2026-11-30",
@@ -132,7 +132,9 @@
     "author": "novapowers0",
     "console": "Xbox 360",
     "mechanism": "recompiled",
-    "platforms": [],
+    "platforms": [
+      "macOS"
+    ],
     "stars": 255,
     "description": "Recompilacion estatica (ReXGlue) de Dragon Ball Z: Budokai 3 HD Collection (Xbox 360) para Windows con launcher, sistema de mods y herramientas. No incluye datos del juego.",
     "version": "v1.5.7.2",
@@ -141,6 +143,110 @@
     "releaseUrl": "https://github.com/novapowers0/DBZ-Budokai-3-HD-Collection/releases/tag/v1.5.7.2",
     "licenseId": "MIT",
     "licenseUrl": "https://api.github.com/licenses/mit",
+    "curated": true
+  },
+  {
+    "id": "tokatta007-opentm2",
+    "repo": "Tokatta007/OpenTM2",
+    "title": "Twisted Metal 2",
+    "game": "twisted-metal-2",
+    "author": "Tokatta007",
+    "console": "PlayStation",
+    "mechanism": "recompiled",
+    "platforms": [
+      "Windows"
+    ],
+    "stars": 65,
+    "description": "A PC port of Twisted Metal 2 (PlayStation, 1996)",
+    "version": "v1.1.2",
+    "releasedAt": "2026-11-30",
+    "sizeBytes": 18442917,
+    "releaseUrl": "https://github.com/Tokatta007/OpenTM2/releases/tag/v1.1.2",
+    "licenseId": "NOASSERTION",
+    "licenseUrl": null,
+    "curated": true
+  },
+  {
+    "id": "kirklandsig-halo2-decompiled",
+    "repo": "kirklandsig/halo2-decompiled",
+    "title": "Halo 2",
+    "game": "halo-2",
+    "author": "kirklandsig",
+    "console": "Xbox",
+    "mechanism": "native",
+    "platforms": [],
+    "stars": 163,
+    "description": "Halo 2 decompilation (decomp) for the original Xbox: a matching decompilation of the retail game into C/C++ source, rebuilt byte for byte, toward native PC, Linux and handheld ports. Contributors welcome. Source only; bring your own disc.",
+    "version": null,
+    "releasedAt": "2026-11-30",
+    "sizeBytes": null,
+    "releaseUrl": "https://github.com/kirklandsig/halo2-decompiled/releases",
+    "licenseId": "GPL-3.0",
+    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
+    "curated": true
+  },
+  {
+    "id": "mormonftp-hub-gt5-recomp",
+    "repo": "MormonFTP-hub/gt5-recomp",
+    "title": "Gran Turismo 5",
+    "game": "gran-turismo-5",
+    "author": "MormonFTP-hub",
+    "console": "PlayStation 3",
+    "mechanism": "recompiled",
+    "platforms": [
+      "Windows"
+    ],
+    "stars": 94,
+    "description": "Unofficial PC port of Gran Turismo 5 on ps3recomp. Needs your own GT5 disc, EBOOT v1.00, no update: Europe BCES00569 (tested) or US BCUS98114 (untested). Code and tools only: no game files, keys or firmware.",
+    "version": "v0.1.137",
+    "releasedAt": "2026-11-30",
+    "sizeBytes": 4046776,
+    "releaseUrl": "https://github.com/MormonFTP-hub/gt5-recomp/releases/tag/v0.1.137",
+    "licenseId": "MIT",
+    "licenseUrl": "https://api.github.com/licenses/mit",
+    "curated": true
+  },
+  {
+    "id": "roz1077-true-crime-new-york-city-recomp",
+    "repo": "roz1077/true-crime-new-york-city-recomp",
+    "title": "True Crime: New York City",
+    "game": "true-crime-nyc",
+    "author": "roz1077",
+    "console": "Xbox",
+    "mechanism": "recompiled",
+    "platforms": [
+      "Linux"
+    ],
+    "stars": 85,
+    "description": "Beta Windows/Linux recompilation port of True Crime: New York City (Xbox US & PAL)",
+    "version": "v0.9.2-beta.5.21",
+    "releasedAt": "2026-11-30",
+    "sizeBytes": 193299770,
+    "releaseUrl": "https://github.com/roz1077/true-crime-new-york-city-recomp/releases/tag/v0.9.2-beta.5.21",
+    "licenseId": "NOASSERTION",
+    "licenseUrl": null,
+    "curated": true
+  },
+  {
+    "id": "ivanbarbosafilho-yakuza-kenzan-recomp",
+    "repo": "IvanBarbosaFilho/Yakuza-Kenzan-Recomp",
+    "title": "Ryu ga Gotoku Kenzan!",
+    "game": "ryu-ga-gotoku-kenzan",
+    "author": "IvanBarbosaFilho",
+    "console": "PlayStation 3",
+    "mechanism": "recompiled",
+    "platforms": [
+      "Windows",
+      "Linux"
+    ],
+    "stars": 70,
+    "description": "Unofficial native PC port of Ryu ga Gotoku Kenzan! (PS3, BLJM60064) for Linux and Windows. Statically recompiled with ps3recomp and rendered with Vulkan, with the English fan translation, 30/60/120 FPS options and a launcher that installs from your own copy of the game. No game files included.",
+    "version": "V1.1.0",
+    "releasedAt": "2026-11-30",
+    "sizeBytes": 764754424,
+    "releaseUrl": "https://github.com/IvanBarbosaFilho/Yakuza-Kenzan-Recomp/releases/tag/V1.1.0",
+    "licenseId": "NOASSERTION",
+    "licenseUrl": null,
     "curated": true
   },
   {
@@ -173,7 +279,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 1728,
+    "stars": 1732,
     "description": "Native PC port layer for an Xbox Series X|S title: the game's x64 code runs on your CPU and its RDNA2 GPU code is recompiled for your graphics card. Bring your own files.",
     "version": "v0.5.9",
     "releasedAt": "2026-11-29",
@@ -238,27 +344,6 @@
     "releaseUrl": "https://github.com/victor-takai/rogue-galaxy-recomp/releases",
     "licenseId": "GPL-3.0",
     "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
-    "curated": true
-  },
-  {
-    "id": "tokatta007-opentm2",
-    "repo": "Tokatta007/OpenTM2",
-    "title": "Twisted Metal 2",
-    "game": "twisted-metal-2",
-    "author": "Tokatta007",
-    "console": "PlayStation",
-    "mechanism": "recompiled",
-    "platforms": [
-      "Windows"
-    ],
-    "stars": 65,
-    "description": "A PC port of Twisted Metal 2 (PlayStation, 1996)",
-    "version": "v1.1.1",
-    "releasedAt": "2026-11-29",
-    "sizeBytes": 18436667,
-    "releaseUrl": "https://github.com/Tokatta007/OpenTM2/releases/tag/v1.1.1",
-    "licenseId": "NOASSERTION",
-    "licenseUrl": null,
     "curated": true
   },
   {
@@ -370,7 +455,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 602,
+    "stars": 604,
     "description": "Continuation of Project Leonida, aiming to bring GTA VI from Xbox to PC through static recompilation.",
     "version": "build-800",
     "releasedAt": "2026-11-29",
@@ -413,7 +498,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 59,
+    "stars": 60,
     "description": "EarthBound Companion 1.0: native Windows port with Original and MaternalBound Redux, widescreen/4K, MSU music, controllers, Story Shuffle and 46 offline achievements. Linux, macOS and Android community previews. Bring your own clean USA ROM.",
     "version": "v1.0.32",
     "releasedAt": "2026-11-29",
@@ -635,25 +720,6 @@
     "curated": true
   },
   {
-    "id": "kirklandsig-halo2-decompiled",
-    "repo": "kirklandsig/halo2-decompiled",
-    "title": "Halo 2",
-    "game": "halo-2",
-    "author": "kirklandsig",
-    "console": "Xbox",
-    "mechanism": "native",
-    "platforms": [],
-    "stars": 163,
-    "description": "Halo 2 decompilation (decomp) for the original Xbox: a matching decompilation of the retail game into C/C++ source, rebuilt byte for byte, toward native PC, Linux and handheld ports. Contributors welcome. Source only; bring your own disc.",
-    "version": null,
-    "releasedAt": "2026-11-29",
-    "sizeBytes": null,
-    "releaseUrl": "https://github.com/kirklandsig/halo2-decompiled/releases",
-    "licenseId": "GPL-3.0",
-    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
-    "curated": true
-  },
-  {
     "id": "yharnam-hunters-paleblood",
     "repo": "Yharnam-Hunters/Paleblood",
     "title": "Bloodborne",
@@ -716,27 +782,6 @@
     "curated": true
   },
   {
-    "id": "mormonftp-hub-gt5-recomp",
-    "repo": "MormonFTP-hub/gt5-recomp",
-    "title": "Gran Turismo 5",
-    "game": "gran-turismo-5",
-    "author": "MormonFTP-hub",
-    "console": "PlayStation 3",
-    "mechanism": "recompiled",
-    "platforms": [
-      "Windows"
-    ],
-    "stars": 94,
-    "description": "Unofficial PC port of Gran Turismo 5 on ps3recomp. Needs your own GT5 disc, EBOOT v1.00, no update: Europe BCES00569 (tested) or US BCUS98114 (untested). Code and tools only: no game files, keys or firmware.",
-    "version": "v0.1.136",
-    "releasedAt": "2026-11-29",
-    "sizeBytes": 4045122,
-    "releaseUrl": "https://github.com/MormonFTP-hub/gt5-recomp/releases/tag/v0.1.136",
-    "licenseId": "MIT",
-    "licenseUrl": "https://api.github.com/licenses/mit",
-    "curated": true
-  },
-  {
     "id": "thiagofraga761-infamous2-pc",
     "repo": "ThiagoFraga761/infamous2-pc",
     "title": "inFAMOUS 2",
@@ -794,7 +839,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 106,
+    "stars": 107,
     "description": "Unofficial native PC ports of the classic Monster Hunter games via static recompilation, starting with Freedom Unite. No emulator. Bring your own copy",
     "version": "v0.13.2",
     "releasedAt": "2026-11-29",
@@ -857,7 +902,7 @@
     "console": "Xbox Series X|S",
     "mechanism": "in-progress",
     "platforms": [],
-    "stars": 169,
+    "stars": 170,
     "description": "Project ReCity: GTA VI (Xbox Series) static recompilation for Windows, built on your PC from your own copy. No game files included.",
     "version": null,
     "releasedAt": "2026-11-29",
@@ -876,7 +921,7 @@
     "console": "Game Boy Advance",
     "mechanism": "native",
     "platforms": [],
-    "stars": 3723,
+    "stars": 3724,
     "description": "Decompilation of Pokémon Emerald",
     "version": null,
     "releasedAt": "2026-11-29",
@@ -1032,7 +1077,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 118,
+    "stars": 135,
     "description": "Free Windows gamepad emulator to map controllers, steering wheels and joysticks to Xbox 360 XInput.",
     "version": "v4.1.2",
     "releasedAt": "2026-11-29",
@@ -1040,27 +1085,6 @@
     "releaseUrl": "https://github.com/elkar116/windows-gamepad-xinput-emulator/releases/tag/v4.1.2",
     "licenseId": "MIT",
     "licenseUrl": "https://api.github.com/licenses/mit"
-  },
-  {
-    "id": "roz1077-true-crime-new-york-city-recomp",
-    "repo": "roz1077/true-crime-new-york-city-recomp",
-    "title": "True Crime: New York City",
-    "game": "true-crime-nyc",
-    "author": "roz1077",
-    "console": "Xbox",
-    "mechanism": "recompiled",
-    "platforms": [
-      "Linux"
-    ],
-    "stars": 85,
-    "description": "Beta Windows/Linux recompilation port of True Crime: New York City (Xbox US & PAL)",
-    "version": "v0.9.2-beta.5.2",
-    "releasedAt": "2026-11-29",
-    "sizeBytes": 193293790,
-    "releaseUrl": "https://github.com/roz1077/true-crime-new-york-city-recomp/releases/tag/v0.9.2-beta.5.2",
-    "licenseId": "NOASSERTION",
-    "licenseUrl": null,
-    "curated": true
   },
   {
     "id": "genissonemilio-shadowofthecolossuspc",
@@ -1199,7 +1223,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 155,
+    "stars": 156,
     "description": "Halo CE: Ported for Everyone. Windows, Mac, Linux, Steam Deck, Android and FreeBSD, with online play and stats. Bring your own copy of the game.",
     "version": "v0.9.2b",
     "releasedAt": "2026-11-28",
@@ -1221,7 +1245,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 53,
+    "stars": 54,
     "description": "Native Windows/Linux build of your own Hyrule Warriors: Age of Imprisonment (Switch 2): static recompilation, step-by-step setup, full settings, native controllers, RecompLauncher-ready. No game files included.",
     "version": "v0.3.6",
     "releasedAt": "2026-11-28",
@@ -1526,7 +1550,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 2395,
+    "stars": 2394,
     "description": "Uncharted: The Nathan Drake Collection running natively on Windows - by SuperMedo",
     "version": "v0.3.16",
     "releasedAt": "2026-11-28",
@@ -1590,7 +1614,7 @@
     "console": "PC",
     "mechanism": "native",
     "platforms": [],
-    "stars": 88,
+    "stars": 92,
     "description": "Native Instruments Traktor Pro 4: DJ performance and mixing software for Windows 10/11, with four-deck mixing, stem separation, tempo sync and FX chain routing for club and live DJ sets.",
     "version": null,
     "releasedAt": "2026-11-28",
@@ -1608,7 +1632,7 @@
     "console": "PC",
     "mechanism": "native",
     "platforms": [],
-    "stars": 93,
+    "stars": 97,
     "description": "Native Instruments Absynth 5 for Windows 10/11. Designs evolving pads, textures and rhythmic soundscapes with hybrid synthesis, drawing custom envelopes and morphing presets for film scoring and electronic music.",
     "version": null,
     "releasedAt": "2026-11-28",
@@ -1644,7 +1668,7 @@
     "console": "PC",
     "mechanism": "native",
     "platforms": [],
-    "stars": 90,
+    "stars": 93,
     "description": "Native Instruments Form: software synthesizer plugin for Windows 10/11, with sample-based sound generation, harmonic oscillator editing, motion sequencing and morphable preset layers for electronic music production and sound design.",
     "version": null,
     "releasedAt": "2026-11-28",
@@ -1662,7 +1686,7 @@
     "console": "PC",
     "mechanism": "native",
     "platforms": [],
-    "stars": 86,
+    "stars": 90,
     "description": "Native Instruments Kontakt 8 for Windows 10/11. Loads sampled instruments into multi-timbral racks, maps keyswitches and MIDI controllers, and layers custom sample libraries for scoring, beatmaking and live performance.",
     "version": null,
     "releasedAt": "2026-11-28",
@@ -1680,7 +1704,7 @@
     "console": "PC",
     "mechanism": "native",
     "platforms": [],
-    "stars": 86,
+    "stars": 90,
     "description": "Native Instruments Flesh: performance sample-based instrument for Windows 10/11, with six sound layers, real-time audio blending, 48 presets and drag-and-drop sample import for electronic music production.",
     "version": null,
     "releasedAt": "2026-11-28",
@@ -1698,7 +1722,7 @@
     "console": "PC",
     "mechanism": "native",
     "platforms": [],
-    "stars": 91,
+    "stars": 94,
     "description": "Native Instruments Battery 4: drum sampler and beat production plugin for Windows 10/11, with 143 drum kits, cell-based sample layering, per-cell effects and MIDI drag-and-drop for electronic music producers.",
     "version": null,
     "releasedAt": "2026-11-28",
@@ -1716,7 +1740,7 @@
     "console": "PC",
     "mechanism": "native",
     "platforms": [],
-    "stars": 91,
+    "stars": 92,
     "description": "Native Instruments Reaktor 6 Blocks: modular synthesis rack environment for Windows 10/11, with drag-and-drop Blocks patching, built-in oscillators and filters, modular routing and snapshot morphing for sound designers and electronic music producers.",
     "version": null,
     "releasedAt": "2026-11-28",
@@ -1734,7 +1758,7 @@
     "console": "PC",
     "mechanism": "native",
     "platforms": [],
-    "stars": 86,
+    "stars": 88,
     "description": "Native Instruments Maschine 3: beat production and sampling workstation for Windows 10/11, with drum synth engines, step sequencer, sample slicing and pattern-based arrangement for hip-hop and electronic producers.",
     "version": null,
     "releasedAt": "2026-11-28",
@@ -1818,7 +1842,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 1800,
+    "stars": 1801,
     "description": "Zelda Wind Waker HD Recomp",
     "version": "v0.5.3",
     "releasedAt": "2026-11-27",
@@ -2037,7 +2061,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 8523,
+    "stars": 8525,
     "description": "Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64, with a Vulkan renderer. Game files not included.",
     "version": "v0.5.1",
     "releasedAt": "2026-11-27",
@@ -2086,28 +2110,6 @@
     "curated": true
   },
   {
-    "id": "ivanbarbosafilho-yakuza-kenzan-recomp",
-    "repo": "IvanBarbosaFilho/Yakuza-Kenzan-Recomp",
-    "title": "Ryu ga Gotoku Kenzan!",
-    "game": "ryu-ga-gotoku-kenzan",
-    "author": "IvanBarbosaFilho",
-    "console": "PlayStation 3",
-    "mechanism": "recompiled",
-    "platforms": [
-      "Windows",
-      "Linux"
-    ],
-    "stars": 69,
-    "description": "Unofficial native PC port of Ryu ga Gotoku Kenzan! (PS3, BLJM60064) for Linux and Windows. Statically recompiled with ps3recomp and rendered with Vulkan, with the English fan translation, 30/60/120 FPS options and a launcher that installs from your own copy of the game. No game files included.",
-    "version": "V1.0.3",
-    "releasedAt": "2026-11-27",
-    "sizeBytes": 763337208,
-    "releaseUrl": "https://github.com/IvanBarbosaFilho/Yakuza-Kenzan-Recomp/releases/tag/V1.0.3",
-    "licenseId": "NOASSERTION",
-    "licenseUrl": null,
-    "curated": true
-  },
-  {
     "id": "matteo842-crashbandicoot-launcher",
     "repo": "Matteo842/CrashBandicoot-Launcher",
     "title": "Crash Bandicoot",
@@ -2140,7 +2142,7 @@
     "console": "Nintendo 64",
     "mechanism": "native",
     "platforms": [],
-    "stars": 1803,
+    "stars": 1804,
     "description": "Decompilation of The Legend of Zelda: Majora's Mask",
     "version": null,
     "releasedAt": "2026-11-27",
@@ -2182,7 +2184,7 @@
     "platforms": [
       "Linux"
     ],
-    "stars": 2110,
+    "stars": 2112,
     "description": "Native Windows port of Shadow of the Colossus (PS4, CUSA08809) - bring your own game dump. Port nativo para PC.",
     "version": "v0.78",
     "releasedAt": "2026-11-26",
@@ -2543,7 +2545,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 212,
+    "stars": 213,
     "description": "God of War: Ascension PC port: an unofficial, native Windows port of the PS3 game by static recompilation, no emulator. No game files included: you build it from your own copy.",
     "version": "v0.4.1",
     "releasedAt": "2026-11-25",
@@ -2847,7 +2849,7 @@
       "Android",
       "iOS"
     ],
-    "stars": 594,
+    "stars": 593,
     "description": "PC, Android, iOS and macOS port of the ICO (PS2) decompilation (nathanialf/ico): Windows, Linux, Steam Deck, Android, iPhone via LiveContainer and Apple-silicon Mac (contributed). Contains no game data.",
     "version": "v0.11.16",
     "releasedAt": "2026-11-25",
@@ -2887,7 +2889,7 @@
     "console": "Nintendo Switch 2",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 119,
+    "stars": 120,
     "description": "Experimental Hyrule Warriors: Age of Imprisonment recompilation for Windows, with a local NUP compiler. Non-60 FPS modes accelerate gameplay; higher resolutions are unstable.",
     "version": null,
     "releasedAt": "2026-11-25",
@@ -3018,7 +3020,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 123,
+    "stars": 124,
     "description": "Burnout 3: Takedown, native on every platform",
     "version": "v1.4.0",
     "releasedAt": "2026-11-24",
@@ -3182,7 +3184,7 @@
     "console": "PlayStation 2",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 3928,
+    "stars": 3929,
     "description": "Playstation 2 Static Recompiler & Runtime Tool to make native PC ports",
     "version": null,
     "releasedAt": "2026-11-24",
@@ -3738,7 +3740,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 313,
+    "stars": 314,
     "description": "StarFox Remake [recompiled]: static recompilation of Star Fox (Nintendo Switch 2) into a native Windows app, built on your PC from your own copy. No game files included.",
     "version": "v1.2.0",
     "releasedAt": "2026-11-21",
@@ -4188,7 +4190,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 310,
+    "stars": 311,
     "description": "inFAMOUS 2 (PS3) as a native PC program for Windows and Linux: Setup recompiles YOUR copy on your PC (static recompilation, Vulkan). No game files included.",
     "version": "v0.6.3",
     "releasedAt": "2026-11-18",
@@ -4294,7 +4296,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 106,
+    "stars": 107,
     "description": "A native PC port of Mario Kart Arcade GP and GP 2 by static recompilation. Builds the games from your own disc images.",
     "version": "v1.0.6",
     "releasedAt": "2026-11-17",
@@ -4839,7 +4841,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 291,
+    "stars": 290,
     "description": "Native Windows PC port of God of War (PS2), built by statically recompiling MIPS R5900 code to C++ with PS2Recomp. Includes an installer launcher, one-click build, fan-translation support and a 60 fps target. No game files included: you need your own copy.",
     "version": "v0.6.1",
     "releasedAt": "2026-11-14",
@@ -5033,7 +5035,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 5761,
+    "stars": 5766,
     "description": "Bloodborne running natively on Windows 10/11: launcher in 13 languages, DLSS, FSR 3.1/4, unlocked FPS, cheats, mods, one-click updates.",
     "version": "windows-v1.9.8.6",
     "releasedAt": "2026-11-13",
@@ -5501,7 +5503,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 299,
+    "stars": 300,
     "description": "Native Windows port of Tekken Tag Tournament 2 (Xbox 360) by static recompilation. Not an emulator. Ships no game data - the installer builds the game from your own disc image and Title Update 3.",
     "version": "v0.2.0",
     "releasedAt": "2026-11-09",
@@ -5612,7 +5614,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 353,
+    "stars": 352,
     "description": "Zelda: Tears of the Kingdom (TotK) 1.0.0 recompiled to native Windows and Vulkan. Frame cap up to 240, DLSS option, mouse and keyboard. Open source, mostly written by AI agents. You build it from your own dump; no game files included. Measured on one PC so far.",
     "version": "v0.1.10.1",
     "releasedAt": "2026-11-08",
@@ -6254,7 +6256,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 408,
+    "stars": 409,
     "description": "Breath of the Wild (Wii U, v1.5.0) statically recompiled to a native Windows program with a Vulkan renderer. ",
     "version": "v0.1.2",
     "releasedAt": "2026-10-31",
@@ -6359,7 +6361,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 34417,
+    "stars": 34419,
     "description": "PlayStation 4 emulator for Windows, Linux, macOS and FreeBSD written in C++",
     "version": "v.0.21.0",
     "releasedAt": "2026-10-30",
@@ -6529,7 +6531,7 @@
     "console": "Xbox",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 516,
+    "stars": 517,
     "description": "An unofficial original Xbox version PC port of Splinter Cell: Double Agent via static recompilation.",
     "version": "V3",
     "releasedAt": "2026-10-29",
@@ -6980,7 +6982,7 @@
     "console": "Nintendo Switch",
     "mechanism": "native",
     "platforms": [],
-    "stars": 8411,
+    "stars": 8413,
     "description": "Play your own Tears of the Kingdom and Breath of the Wild natively on Apple silicon Mac, iPhone and iPad. Not an emulator: the game's ARM64 code runs directly, NVN rebuilt on Metal. Bring your own game.",
     "version": "v2026.10.25",
     "releasedAt": "2026-10-25",
@@ -7292,7 +7294,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 1288,
+    "stars": 1290,
     "description": "Native PC port (Linux/Windows) of inFAMOUS Second Son (PS4, CUSA00223) — in development, playable; runs your own game dump; no game or firmware files included. Motion sensor emulation. | Port nativo para PC de inFAMOUS Second Son (em desenvolvimento) — usa o seu próprio dump.",
     "version": "v1.0",
     "releasedAt": "2026-10-22",
@@ -9039,7 +9041,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 61,
+    "stars": 62,
     "description": "Native PC port of Tony Hawk's Project 8 (Xbox 360) by static recompilation.",
     "version": "v0.3.0",
     "releasedAt": "2026-08-24",
@@ -9079,7 +9081,7 @@
     "console": "Xbox 360",
     "mechanism": "native",
     "platforms": [],
-    "stars": 612,
+    "stars": 613,
     "description": "static Recomp of AC6 with Rexglue",
     "version": null,
     "releasedAt": "2026-08-22",
@@ -9264,7 +9266,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 1848,
+    "stars": 1849,
     "description": "A native recompilation of Skate 3 for Windows, Linux, and macOS.",
     "version": "v2.0.2",
     "releasedAt": "2026-07-24",
@@ -9505,7 +9507,7 @@
     "console": "PlayStation 2",
     "mechanism": "native",
     "platforms": [],
-    "stars": 159,
+    "stars": 160,
     "description": "An  in-progress decompilation of the preview version of Shadow of the Colossus on the PlayStation 2",
     "version": null,
     "releasedAt": "2026-03-02",
@@ -9528,7 +9530,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 2515,
+    "stars": 2516,
     "description": "I have spaghetti, now i just need a kart",
     "version": "1.0.0",
     "releasedAt": "2026-02-25",
