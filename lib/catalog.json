@@ -27,7 +27,7 @@
     "console": "Nintendo DS",
     "mechanism": "native",
     "platforms": [],
-    "stars": 277,
+    "stars": 278,
     "description": "From-scratch, byte-matching decompilation of Super Mario 64 DS into C/C++, with a live progress atlas and matching tools.",
     "version": null,
     "releasedAt": "2026-11-30",
@@ -50,7 +50,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 745,
+    "stars": 748,
     "description": "A native Windows PC port of Super Mario Odyssey by static recompilation. Bring your own game: no game files included.",
     "version": "v1.1.0",
     "releasedAt": "2026-11-30",
@@ -95,7 +95,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 1103,
+    "stars": 1104,
     "description": "A cozy life-simulation and sandbox builder with fantastical creatures (Switch 2), recompiled to run natively on Windows, Linux and macOS. Multiplayer, all events, modding, enhancements and more.",
     "version": "v0.19.0",
     "releasedAt": "2026-11-30",
@@ -430,6 +430,27 @@
     "curated": true
   },
   {
+    "id": "projectleonidal-leonida",
+    "repo": "ProjectLeonidaL/leonida",
+    "title": "Grand Theft Auto VI",
+    "game": "gta-vi",
+    "author": "ProjectLeonidaL",
+    "console": "Xbox Series X|S",
+    "mechanism": "in-progress",
+    "platforms": [
+      "Windows"
+    ],
+    "stars": 607,
+    "description": "Continuation of Project Leonida, aiming to bring GTA VI from Xbox to PC through static recompilation.",
+    "version": "build-802",
+    "releasedAt": "2026-11-30",
+    "sizeBytes": 4872259,
+    "releaseUrl": "https://github.com/ProjectLeonidaL/leonida/releases/tag/build-802",
+    "licenseId": "GPL-3.0",
+    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
+    "curated": true
+  },
+  {
     "id": "zigzagboi1-scarlettport",
     "repo": "ZigZagBoi1/ScarlettPort",
     "title": "ScarlettPort",
@@ -440,7 +461,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 1756,
+    "stars": 1764,
     "description": "Native PC port layer for an Xbox Series X|S title: the game's x64 code runs on your CPU and its RDNA2 GPU code is recompiled for your graphics card. Bring your own files.",
     "version": "v0.5.9",
     "releasedAt": "2026-11-29",
@@ -525,27 +546,6 @@
     "releasedAt": "2026-11-29",
     "sizeBytes": 162734089,
     "releaseUrl": "https://github.com/gamboozino/ng2recomp/releases/tag/v0.9.3",
-    "licenseId": "GPL-3.0",
-    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
-    "curated": true
-  },
-  {
-    "id": "projectleonidal-leonida",
-    "repo": "ProjectLeonidaL/leonida",
-    "title": "Grand Theft Auto VI",
-    "game": "gta-vi",
-    "author": "ProjectLeonidaL",
-    "console": "Xbox Series X|S",
-    "mechanism": "in-progress",
-    "platforms": [
-      "Windows"
-    ],
-    "stars": 608,
-    "description": "Continuation of Project Leonida, aiming to bring GTA VI from Xbox to PC through static recompilation.",
-    "version": "build-800",
-    "releasedAt": "2026-11-29",
-    "sizeBytes": 4872255,
-    "releaseUrl": "https://github.com/ProjectLeonidaL/leonida/releases/tag/build-800",
     "licenseId": "GPL-3.0",
     "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
     "curated": true
@@ -1121,7 +1121,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 222,
+    "stars": 237,
     "description": "Free Windows gamepad emulator to map controllers, steering wheels and joysticks to Xbox 360 XInput.",
     "version": "v4.1.2",
     "releasedAt": "2026-11-29",
@@ -1357,7 +1357,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 1514,
+    "stars": 1515,
     "description": "Static recompilation of Donkey Kong Bananza (Switch 2) to native Windows and Linux with Vulkan. 0.5.3 out: amiibo, button prompt styles and a Player 2 pad, DLSS Frame Generation, Chinese, shader precompile, low-spec preset; one-file Windows launcher. Requirements: docs/requirements.md. Roadmap: #10. No game files included.",
     "version": "v0.5.4",
     "releasedAt": "2026-11-28",
@@ -1634,7 +1634,7 @@
     "console": "PC",
     "mechanism": "native",
     "platforms": [],
-    "stars": 111,
+    "stars": 114,
     "description": "Native Instruments Traktor Pro 4: DJ performance and mixing software for Windows 10/11, with four-deck mixing, stem separation, tempo sync and FX chain routing for club and live DJ sets.",
     "version": null,
     "releasedAt": "2026-11-28",
@@ -1652,7 +1652,7 @@
     "console": "PC",
     "mechanism": "native",
     "platforms": [],
-    "stars": 113,
+    "stars": 120,
     "description": "Native Instruments Absynth 5 for Windows 10/11. Designs evolving pads, textures and rhythmic soundscapes with hybrid synthesis, drawing custom envelopes and morphing presets for film scoring and electronic music.",
     "version": null,
     "releasedAt": "2026-11-28",
@@ -1670,7 +1670,7 @@
     "console": "PlayStation",
     "mechanism": "native",
     "platforms": [],
-    "stars": 66,
+    "stars": 67,
     "description": "Matching decompilation of every PlayStation (PS1) BIOS: 25 images built byte-exact from one source tree with Sony's own compiler",
     "version": "v0.9.0",
     "releasedAt": "2026-11-28",
@@ -1688,7 +1688,7 @@
     "console": "PC",
     "mechanism": "native",
     "platforms": [],
-    "stars": 109,
+    "stars": 110,
     "description": "Native Instruments Form: software synthesizer plugin for Windows 10/11, with sample-based sound generation, harmonic oscillator editing, motion sequencing and morphable preset layers for electronic music production and sound design.",
     "version": null,
     "releasedAt": "2026-11-28",
@@ -1706,7 +1706,7 @@
     "console": "PC",
     "mechanism": "native",
     "platforms": [],
-    "stars": 111,
+    "stars": 114,
     "description": "Native Instruments Kontakt 8 for Windows 10/11. Loads sampled instruments into multi-timbral racks, maps keyswitches and MIDI controllers, and layers custom sample libraries for scoring, beatmaking and live performance.",
     "version": null,
     "releasedAt": "2026-11-28",
@@ -1724,7 +1724,7 @@
     "console": "PC",
     "mechanism": "native",
     "platforms": [],
-    "stars": 101,
+    "stars": 106,
     "description": "Native Instruments Flesh: performance sample-based instrument for Windows 10/11, with six sound layers, real-time audio blending, 48 presets and drag-and-drop sample import for electronic music production.",
     "version": null,
     "releasedAt": "2026-11-28",
@@ -1742,7 +1742,7 @@
     "console": "PC",
     "mechanism": "native",
     "platforms": [],
-    "stars": 111,
+    "stars": 114,
     "description": "Native Instruments Battery 4: drum sampler and beat production plugin for Windows 10/11, with 143 drum kits, cell-based sample layering, per-cell effects and MIDI drag-and-drop for electronic music producers.",
     "version": null,
     "releasedAt": "2026-11-28",
@@ -1760,7 +1760,7 @@
     "console": "PC",
     "mechanism": "native",
     "platforms": [],
-    "stars": 112,
+    "stars": 115,
     "description": "Native Instruments Reaktor 6 Blocks: modular synthesis rack environment for Windows 10/11, with drag-and-drop Blocks patching, built-in oscillators and filters, modular routing and snapshot morphing for sound designers and electronic music producers.",
     "version": null,
     "releasedAt": "2026-11-28",
@@ -1778,7 +1778,7 @@
     "console": "PC",
     "mechanism": "native",
     "platforms": [],
-    "stars": 107,
+    "stars": 112,
     "description": "Native Instruments Maschine 3: beat production and sampling workstation for Windows 10/11, with drum synth engines, step sequencer, sample slicing and pattern-based arrangement for hip-hop and electronic producers.",
     "version": null,
     "releasedAt": "2026-11-28",
@@ -1862,7 +1862,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 1804,
+    "stars": 1806,
     "description": "Zelda Wind Waker HD Recomp",
     "version": "v0.5.3",
     "releasedAt": "2026-11-27",
@@ -2081,7 +2081,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 8539,
+    "stars": 8542,
     "description": "Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64, with a Vulkan renderer. Game files not included.",
     "version": "v0.5.1",
     "releasedAt": "2026-11-27",
@@ -2626,7 +2626,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 2580,
+    "stars": 2581,
     "description": "Native PC port of P.T. (runs from your own PS4 game files)",
     "version": "v1.1.2",
     "releasedAt": "2026-11-25",
@@ -3021,7 +3021,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 127,
+    "stars": 129,
     "description": "Burnout 3: Takedown, native on every platform",
     "version": "v1.4.0",
     "releasedAt": "2026-11-24",
@@ -3185,7 +3185,7 @@
     "console": "PlayStation 2",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 3929,
+    "stars": 3930,
     "description": "Playstation 2 Static Recompiler & Runtime Tool to make native PC ports",
     "version": null,
     "releasedAt": "2026-11-24",
@@ -3416,7 +3416,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 318,
+    "stars": 319,
     "description": "Experimental static recompilation of Mario Kart 8 Deluxe 4.0.1 for Windows x64 and Linux amd64. Native Vulkan runtime, Mii creator, online play via Nextendo and Steam rooms. Bring your own game files and keys: no ROMs, assets or keys included.",
     "version": "v0.6.3",
     "releasedAt": "2026-11-23",
@@ -3614,7 +3614,7 @@
     "console": "Xbox 360",
     "mechanism": "native",
     "platforms": [],
-    "stars": 94,
+    "stars": 95,
     "description": "This project is a PC port of the game Battlefield: Bad Company, which was released for the Xbox 360.",
     "version": "v1.4.0",
     "releasedAt": "2026-11-22",
@@ -4820,7 +4820,7 @@
       "Windows",
       "macOS"
     ],
-    "stars": 1015,
+    "stars": 1016,
     "description": "An unofficial PC port of the Xbox 360 version of Sonic the Hedgehog (2006) created through the process of static recompilation",
     "version": "v1.0.0",
     "releasedAt": "2026-11-14",
@@ -5036,7 +5036,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 5772,
+    "stars": 5773,
     "description": "Bloodborne running natively on Windows 10/11: launcher in 13 languages, DLSS, FSR 3.1/4, unlocked FPS, cheats, mods, one-click updates.",
     "version": "windows-v1.9.8.6",
     "releasedAt": "2026-11-13",
@@ -6170,7 +6170,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 361,
+    "stars": 362,
     "description": "GTA V (Xbox 360, TU27) static recompilation with ReXGlue",
     "version": "v0.3.0",
     "releasedAt": "2026-11-02",
@@ -6362,7 +6362,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 34420,
+    "stars": 34421,
     "description": "PlayStation 4 emulator for Windows, Linux, macOS and FreeBSD written in C++",
     "version": "v.0.21.0",
     "releasedAt": "2026-10-30",
@@ -6758,7 +6758,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 4240,
+    "stars": 4239,
     "description": "Bloodborne (v1.09) running natively on Linux and Windows: the game's x86-64 code runs as is, GPU side translated to Vulkan; FSR 4 / DLSS, co-op (BBSC). Bring your own dump.",
     "version": "0.7",
     "releasedAt": "2026-10-28",
@@ -7295,7 +7295,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 1292,
+    "stars": 1294,
     "description": "Native PC port (Linux/Windows) of inFAMOUS Second Son (PS4, CUSA00223) — in development, playable; runs your own game dump; no game or firmware files included. Motion sensor emulation. | Port nativo para PC de inFAMOUS Second Son (em desenvolvimento) — usa o seu próprio dump.",
     "version": "v1.0",
     "releasedAt": "2026-10-22",
@@ -7355,7 +7355,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 410,
+    "stars": 411,
     "description": "A playable PC port of Sly Cooper and the Thievius Raccoonus, rebuilt through reverse engineering.",
     "version": "decompilation",
     "releasedAt": "2026-10-21",
@@ -8332,7 +8332,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 44,
+    "stars": 45,
     "description": "Made with PSXrecomp, a Sony PlayStation game static recompiler ecosystem · Part of the R.A.I.D. community",
     "version": "v0.1.4",
     "releasedAt": "2026-10-01",
@@ -8378,7 +8378,7 @@
       "Android",
       "iOS"
     ],
-    "stars": 6582,
+    "stars": 6584,
     "description": "Dusklight brings a classic adventure to PC and mobile platforms with a variety of fixes and improvements.",
     "version": "v2.0.3",
     "releasedAt": "2026-09-30",
@@ -9019,7 +9019,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 2538,
+    "stars": 2539,
     "description": "2 Ship 2 Harkinian: a PC port of Majora's Mask built from the decompilation, with widescreen, high resolution and mod support.",
     "version": "5.0.1",
     "releasedAt": "2026-08-25",
