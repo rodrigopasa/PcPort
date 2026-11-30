@@ -50,7 +50,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 739,
+    "stars": 741,
     "description": "A native Windows PC port of Super Mario Odyssey by static recompilation. Bring your own game: no game files included.",
     "version": "v1.1.0",
     "releasedAt": "2026-11-30",
@@ -157,7 +157,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 65,
+    "stars": 66,
     "description": "A PC port of Twisted Metal 2 (PlayStation, 1996)",
     "version": "v1.1.2",
     "releasedAt": "2026-11-30",
@@ -176,7 +176,7 @@
     "console": "Xbox",
     "mechanism": "native",
     "platforms": [],
-    "stars": 163,
+    "stars": 164,
     "description": "Halo 2 decompilation (decomp) for the original Xbox: a matching decompilation of the retail game into C/C++ source, rebuilt byte for byte, toward native PC, Linux and handheld ports. Contributors welcome. Source only; bring your own disc.",
     "version": null,
     "releasedAt": "2026-11-30",
@@ -308,6 +308,47 @@
     "curated": true
   },
   {
+    "id": "dreamingmoths-memory-of-alessa",
+    "repo": "dreamingmoths/memory-of-alessa",
+    "title": "Silent Hill 3",
+    "game": "silent-hill-3",
+    "author": "dreamingmoths",
+    "console": "PlayStation 2",
+    "mechanism": "native",
+    "platforms": [],
+    "stars": 180,
+    "description": "In-progress matching decompilation of Silent Hill 3",
+    "version": null,
+    "releasedAt": "2026-11-30",
+    "sizeBytes": null,
+    "releaseUrl": "https://github.com/dreamingmoths/memory-of-alessa/releases",
+    "licenseId": "MIT",
+    "licenseUrl": "https://api.github.com/licenses/mit",
+    "curated": true
+  },
+  {
+    "id": "n64hub-mario-party-recomp",
+    "repo": "n64hub/mario-party-recomp",
+    "title": "Mario Party",
+    "game": "mario-party",
+    "author": "n64hub",
+    "console": "Nintendo 64",
+    "mechanism": "recompiled",
+    "platforms": [
+      "Windows",
+      "Linux"
+    ],
+    "stars": 52,
+    "description": "AI-written static recompilation of Mario Party (N64, USA) for PC and the web. Bring your own ROM.",
+    "version": "v0.2.39",
+    "releasedAt": "2026-11-30",
+    "sizeBytes": 24819427,
+    "releaseUrl": "https://github.com/n64hub/mario-party-recomp/releases/tag/v0.2.39",
+    "licenseId": "GPL-3.0",
+    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
+    "curated": true
+  },
+  {
     "id": "scarletnx-scarletnx",
     "repo": "scarletnx/ScarletNX",
     "title": "ScarletNX",
@@ -337,7 +378,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 1735,
+    "stars": 1739,
     "description": "Native PC port layer for an Xbox Series X|S title: the game's x64 code runs on your CPU and its RDNA2 GPU code is recompiled for your graphics card. Bring your own files.",
     "version": "v0.5.9",
     "releasedAt": "2026-11-29",
@@ -394,7 +435,7 @@
     "console": "Nintendo Switch",
     "mechanism": "native",
     "platforms": [],
-    "stars": 2510,
+    "stars": 2511,
     "description": "Decompilation of The Legend of Zelda: Breath of the Wild (Switch 1.5.0)",
     "version": null,
     "releasedAt": "2026-11-29",
@@ -421,25 +462,6 @@
     "releaseUrl": "https://github.com/GensokyoClub/th06/releases",
     "licenseId": "CC0-1.0",
     "licenseUrl": "https://api.github.com/licenses/cc0-1.0",
-    "curated": true
-  },
-  {
-    "id": "dreamingmoths-memory-of-alessa",
-    "repo": "dreamingmoths/memory-of-alessa",
-    "title": "Silent Hill 3",
-    "game": "silent-hill-3",
-    "author": "dreamingmoths",
-    "console": "PlayStation 2",
-    "mechanism": "native",
-    "platforms": [],
-    "stars": 180,
-    "description": "In-progress matching decompilation of Silent Hill 3",
-    "version": null,
-    "releasedAt": "2026-11-29",
-    "sizeBytes": null,
-    "releaseUrl": "https://github.com/dreamingmoths/memory-of-alessa/releases",
-    "licenseId": "MIT",
-    "licenseUrl": "https://api.github.com/licenses/mit",
     "curated": true
   },
   {
@@ -475,7 +497,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 604,
+    "stars": 605,
     "description": "Continuation of Project Leonida, aiming to bring GTA VI from Xbox to PC through static recompilation.",
     "version": "build-800",
     "releasedAt": "2026-11-29",
@@ -589,28 +611,6 @@
     "releaseUrl": "https://github.com/jiangzhengwenjz/katam/releases",
     "licenseId": null,
     "licenseUrl": null,
-    "curated": true
-  },
-  {
-    "id": "n64hub-mario-party-recomp",
-    "repo": "n64hub/mario-party-recomp",
-    "title": "Mario Party",
-    "game": "mario-party",
-    "author": "n64hub",
-    "console": "Nintendo 64",
-    "mechanism": "recompiled",
-    "platforms": [
-      "Windows",
-      "Linux"
-    ],
-    "stars": 52,
-    "description": "AI-written static recompilation of Mario Party (N64, USA) for PC and the web. Bring your own ROM.",
-    "version": "v0.2.38",
-    "releasedAt": "2026-11-29",
-    "sizeBytes": 24816426,
-    "releaseUrl": "https://github.com/n64hub/mario-party-recomp/releases/tag/v0.2.38",
-    "licenseId": "GPL-3.0",
-    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
     "curated": true
   },
   {
@@ -1012,7 +1012,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 186,
+    "stars": 187,
     "description": "Battlefield 1943 Reborn: the Xbox 360 game running natively on PC, with its online multiplayer restored. Releases and server packages.",
     "version": "v0.4.8.5",
     "releasedAt": "2026-11-29",
@@ -1078,7 +1078,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 153,
+    "stars": 171,
     "description": "Free Windows gamepad emulator to map controllers, steering wheels and joysticks to Xbox 360 XInput.",
     "version": "v4.1.2",
     "releasedAt": "2026-11-29",
@@ -1201,7 +1201,7 @@
     "console": "PlayStation 3",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 376,
+    "stars": 377,
     "description": "Drakengard 3 (PS3) static recompilation using ps3recomp",
     "version": null,
     "releasedAt": "2026-11-28",
@@ -1338,7 +1338,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 1510,
+    "stars": 1513,
     "description": "Static recompilation of Donkey Kong Bananza (Switch 2) to native Windows and Linux with Vulkan. 0.5.3 out: amiibo, button prompt styles and a Player 2 pad, DLSS Frame Generation, Chinese, shader precompile, low-spec preset; one-file Windows launcher. Requirements: docs/requirements.md. Roadmap: #10. No game files included.",
     "version": "v0.5.4",
     "releasedAt": "2026-11-28",
@@ -1615,7 +1615,7 @@
     "console": "PC",
     "mechanism": "native",
     "platforms": [],
-    "stars": 97,
+    "stars": 102,
     "description": "Native Instruments Traktor Pro 4: DJ performance and mixing software for Windows 10/11, with four-deck mixing, stem separation, tempo sync and FX chain routing for club and live DJ sets.",
     "version": null,
     "releasedAt": "2026-11-28",
@@ -1669,7 +1669,7 @@
     "console": "PC",
     "mechanism": "native",
     "platforms": [],
-    "stars": 98,
+    "stars": 101,
     "description": "Native Instruments Form: software synthesizer plugin for Windows 10/11, with sample-based sound generation, harmonic oscillator editing, motion sequencing and morphable preset layers for electronic music production and sound design.",
     "version": null,
     "releasedAt": "2026-11-28",
@@ -1687,7 +1687,7 @@
     "console": "PC",
     "mechanism": "native",
     "platforms": [],
-    "stars": 94,
+    "stars": 101,
     "description": "Native Instruments Kontakt 8 for Windows 10/11. Loads sampled instruments into multi-timbral racks, maps keyswitches and MIDI controllers, and layers custom sample libraries for scoring, beatmaking and live performance.",
     "version": null,
     "releasedAt": "2026-11-28",
@@ -1723,7 +1723,7 @@
     "console": "PC",
     "mechanism": "native",
     "platforms": [],
-    "stars": 97,
+    "stars": 102,
     "description": "Native Instruments Battery 4: drum sampler and beat production plugin for Windows 10/11, with 143 drum kits, cell-based sample layering, per-cell effects and MIDI drag-and-drop for electronic music producers.",
     "version": null,
     "releasedAt": "2026-11-28",
@@ -1741,7 +1741,7 @@
     "console": "PC",
     "mechanism": "native",
     "platforms": [],
-    "stars": 98,
+    "stars": 101,
     "description": "Native Instruments Reaktor 6 Blocks: modular synthesis rack environment for Windows 10/11, with drag-and-drop Blocks patching, built-in oscillators and filters, modular routing and snapshot morphing for sound designers and electronic music producers.",
     "version": null,
     "releasedAt": "2026-11-28",
@@ -1759,7 +1759,7 @@
     "console": "PC",
     "mechanism": "native",
     "platforms": [],
-    "stars": 94,
+    "stars": 95,
     "description": "Native Instruments Maschine 3: beat production and sampling workstation for Windows 10/11, with drum synth engines, step sequencer, sample slicing and pattern-based arrangement for hip-hop and electronic producers.",
     "version": null,
     "releasedAt": "2026-11-28",
@@ -1819,7 +1819,7 @@
     "console": "PlayStation 3",
     "mechanism": "in-progress",
     "platforms": [],
-    "stars": 178,
+    "stars": 179,
     "description": "Killzone 2 // Unofficial PC Port (static recompilation). Work in progress, partly playable. Builds on your PC from your own game.",
     "version": null,
     "releasedAt": "2026-11-27",
@@ -1843,7 +1843,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 1802,
+    "stars": 1803,
     "description": "Zelda Wind Waker HD Recomp",
     "version": "v0.5.3",
     "releasedAt": "2026-11-27",
@@ -1862,7 +1862,7 @@
     "console": "PlayStation 2",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 51,
+    "stars": 52,
     "description": "Twisted Metal: Black (USA, SCUS-97101) as a native PC port: static recompilation with PS2Recomp (no game data)",
     "version": "v0.7.0",
     "releasedAt": "2026-11-27",
@@ -2062,7 +2062,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 8527,
+    "stars": 8532,
     "description": "Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64, with a Vulkan renderer. Game files not included.",
     "version": "v0.5.1",
     "releasedAt": "2026-11-27",
@@ -2185,7 +2185,7 @@
     "platforms": [
       "Linux"
     ],
-    "stars": 2112,
+    "stars": 2114,
     "description": "Native Windows port of Shadow of the Colossus (PS4, CUSA08809) - bring your own game dump. Port nativo para PC.",
     "version": "v0.78",
     "releasedAt": "2026-11-26",
@@ -2525,7 +2525,7 @@
     "console": "PlayStation 3",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 116,
+    "stars": 115,
     "description": "God of War: Ascension native PC port (static recompilation, bring your own disc)",
     "version": "v2026.11.25",
     "releasedAt": "2026-11-25",
@@ -2740,7 +2740,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 144,
+    "stars": 145,
     "description": "Recompilation of Dragon Quest VIII (PS2) to run natively on PC and Mac.",
     "version": "469d3cf",
     "releasedAt": "2026-11-25",
@@ -3614,7 +3614,7 @@
     "console": "Xbox 360",
     "mechanism": "native",
     "platforms": [],
-    "stars": 93,
+    "stars": 94,
     "description": "This project is a PC port of the game Battlefield: Bad Company, which was released for the Xbox 360.",
     "version": "v1.4.0",
     "releasedAt": "2026-11-22",
@@ -3844,7 +3844,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 48,
+    "stars": 49,
     "description": "",
     "version": "v1.3.2",
     "releasedAt": "2026-11-21",
@@ -4191,7 +4191,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 311,
+    "stars": 312,
     "description": "inFAMOUS 2 (PS3) as a native PC program for Windows and Linux: Setup recompiles YOUR copy on your PC (static recompilation, Vulkan). No game files included.",
     "version": "v0.6.3",
     "releasedAt": "2026-11-18",
@@ -4274,7 +4274,7 @@
     "console": "Nintendo Switch",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 473,
+    "stars": 474,
     "description": "Experimental Windows x64 native porting toolkit for Super Smash Bros. Ultimate: static AArch64 recompilation, a D3D11 runtime, and Local Wireless relay netplay.",
     "version": null,
     "releasedAt": "2026-11-17",
@@ -4448,7 +4448,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 88,
+    "stars": 89,
     "description": "Windows x64 recompilation with up to 4K output, graphics filters, gamepad intro skip and offline menu fixes. Builds locally from your own Xbox 360 ISO. 60 FPS recommended; higher-FPS motion is not unlocked.",
     "version": "v1.6.0",
     "releasedAt": "2026-11-16",
@@ -4665,7 +4665,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 102,
+    "stars": 103,
     "description": "007 Nightfire recompilation for a native PC port.",
     "version": "v1.2.0",
     "releasedAt": "2026-11-15",
@@ -5418,7 +5418,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 301,
+    "stars": 303,
     "description": "Native PC port of Peter Jackson's King Kong (Xbox 360) via static recompilation",
     "version": "v2.1.3",
     "releasedAt": "2026-11-09",
@@ -5528,7 +5528,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 227,
+    "stars": 228,
     "description": "Eternal Sonata, recompiled for PC.",
     "version": "v1.3.9",
     "releasedAt": "2026-11-09",
@@ -5799,7 +5799,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 255,
+    "stars": 256,
     "description": "Experimental native PC runtime for Kingdom Hearts 358/2 Days, developed alongside the matching Nintendo DS decompilation. No copyrighted game data included.",
     "version": "v0.1.5",
     "releasedAt": "2026-11-06",
@@ -5993,7 +5993,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 799,
+    "stars": 800,
     "description": "PC port of Dragon Ball Z: Budokai Tenkaichi 3, built on the BT3-Decompiled project.",
     "version": "v0.1.39.6",
     "releasedAt": "2026-11-03",
@@ -6362,7 +6362,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 34419,
+    "stars": 34420,
     "description": "PlayStation 4 emulator for Windows, Linux, macOS and FreeBSD written in C++",
     "version": "v.0.21.0",
     "releasedAt": "2026-10-30",
@@ -6551,7 +6551,7 @@
     "console": "Xbox",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 1002,
+    "stars": 1003,
     "description": "An unofficial original Xbox version PC port of BLACK (2006) via static recompilation.",
     "version": "V3",
     "releasedAt": "2026-10-29",
@@ -6922,7 +6922,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 58,
+    "stars": 59,
     "description": "Soulcalibur II HD native recompilation",
     "version": "v0.3.0",
     "releasedAt": "2026-10-26",
@@ -7295,7 +7295,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 1291,
+    "stars": 1292,
     "description": "Native PC port (Linux/Windows) of inFAMOUS Second Son (PS4, CUSA00223) — in development, playable; runs your own game dump; no game or firmware files included. Motion sensor emulation. | Port nativo para PC de inFAMOUS Second Son (em desenvolvimento) — usa o seu próprio dump.",
     "version": "v1.0",
     "releasedAt": "2026-10-22",
@@ -8165,7 +8165,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 128,
+    "stars": 129,
     "description": "Fan PC port of WET (Xbox 360) using ReXGlue. Does not include game files.",
     "version": "v0.6.0",
     "releasedAt": "2026-10-05",
@@ -8846,7 +8846,7 @@
       "Android",
       "iOS"
     ],
-    "stars": 927,
+    "stars": 928,
     "description": "Multiplatform and Feature-rich Port based on PSX decompilation of Silent Hill 1 made with Claude and Psycross. Still in beta and is in active development.",
     "version": "crossplatform-beta",
     "releasedAt": "2026-09-04",
@@ -9755,7 +9755,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 5440,
+    "stars": 5441,
     "description": "An unofficial PC port of the Xbox 360 version of Sonic Unleashed created through the process of static recompilation.",
     "version": "v1.0.3",
     "releasedAt": "2025-04-03",
