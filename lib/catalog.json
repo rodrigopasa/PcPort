@@ -240,7 +240,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 72,
+    "stars": 74,
     "description": "Unofficial native PC port of Ryu ga Gotoku Kenzan! (PS3, BLJM60064) for Linux and Windows. Statically recompiled with ps3recomp and rendered with Vulkan, with the English fan translation, 30/60/120 FPS options and a launcher that installs from your own copy of the game. No game files included.",
     "version": "V1.1.0",
     "releasedAt": "2026-11-30",
@@ -297,7 +297,7 @@
     "console": "Xbox 360",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 375,
+    "stars": 376,
     "description": "A static recompilation of Midnight Club: Los Angeles (Complete Edition) for Windows and Linux (x86-64), built on the ReXGlue SDK.",
     "version": null,
     "releasedAt": "2026-11-30",
@@ -376,7 +376,7 @@
     "console": "Nintendo Switch",
     "mechanism": "emulator",
     "platforms": [],
-    "stars": 368,
+    "stars": 369,
     "description": "Static ARM64 to x86 recompiler (GPLv3)",
     "version": null,
     "releasedAt": "2026-11-30",
@@ -397,7 +397,8 @@
     "platforms": [
       "Windows",
       "Linux",
-      "macOS"
+      "macOS",
+      "Android"
     ],
     "stars": 224,
     "description": "CPS-2 Recomp: unofficial native PC ports of Capcom CPS-2 arcade games (Street Fighter Alpha 2, Super Puzzle Fighter II Turbo, Vampire Savior) via static recompilation, with training modes, in one launcher: macOS, Linux, Steam Deck, Windows. Requires your own ROM sets. Beta.",
@@ -407,6 +408,25 @@
     "releaseUrl": "https://github.com/tmcleroy/cps2recomp/releases/tag/v2.0.0",
     "licenseId": "GPL-3.0",
     "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
+    "curated": true
+  },
+  {
+    "id": "tyle-beep-haiku",
+    "repo": "tyle-beep/Haiku",
+    "title": "Fire Emblem Fates",
+    "game": "fire-emblem-fates",
+    "author": "tyle-beep",
+    "console": "Nintendo 3DS",
+    "mechanism": "recompiled",
+    "platforms": [],
+    "stars": 100,
+    "description": "Fire Emblem Fates, statically recompiled to a native Windows program. Contains no game files: you build it from your own dump.",
+    "version": "v1.4.3",
+    "releasedAt": "2026-11-30",
+    "sizeBytes": 152193966,
+    "releaseUrl": "https://github.com/tyle-beep/Haiku/releases/tag/v1.4.3",
+    "licenseId": "NOASSERTION",
+    "licenseUrl": null,
     "curated": true
   },
   {
@@ -420,7 +440,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 1749,
+    "stars": 1756,
     "description": "Native PC port layer for an Xbox Series X|S title: the game's x64 code runs on your CPU and its RDNA2 GPU code is recompiled for your graphics card. Bring your own files.",
     "version": "v0.5.9",
     "releasedAt": "2026-11-29",
@@ -477,7 +497,7 @@
     "console": "PC",
     "mechanism": "native",
     "platforms": [],
-    "stars": 638,
+    "stars": 639,
     "description": "Decompilation of 東方紅魔郷　～ the Embodiment of Scarlet Devil (1.02h)",
     "version": null,
     "releasedAt": "2026-11-29",
@@ -520,7 +540,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 607,
+    "stars": 608,
     "description": "Continuation of Project Leonida, aiming to bring GTA VI from Xbox to PC through static recompilation.",
     "version": "build-800",
     "releasedAt": "2026-11-29",
@@ -989,7 +1009,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 515,
+    "stars": 514,
     "description": "The 2012 Forza Horizon, native on Windows and Linux, and online again: Horizon World, leaderboards and Rivals on a public server you can also self-host. Bring your own copy.",
     "version": "v0.4.3",
     "releasedAt": "2026-11-29",
@@ -1058,7 +1078,7 @@
       "Linux",
       "Android"
     ],
-    "stars": 166,
+    "stars": 167,
     "description": "Recomp of Asura's Wrath using RexGlue for PC (playable, dlc support, wip)",
     "version": "v0.4.5",
     "releasedAt": "2026-11-29",
@@ -1101,7 +1121,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 209,
+    "stars": 222,
     "description": "Free Windows gamepad emulator to map controllers, steering wheels and joysticks to Xbox 360 XInput.",
     "version": "v4.1.2",
     "releasedAt": "2026-11-29",
@@ -1550,7 +1570,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 2398,
+    "stars": 2399,
     "description": "Uncharted: The Nathan Drake Collection running natively on Windows - by SuperMedo",
     "version": "v0.3.16",
     "releasedAt": "2026-11-28",
@@ -1614,7 +1634,7 @@
     "console": "PC",
     "mechanism": "native",
     "platforms": [],
-    "stars": 109,
+    "stars": 111,
     "description": "Native Instruments Traktor Pro 4: DJ performance and mixing software for Windows 10/11, with four-deck mixing, stem separation, tempo sync and FX chain routing for club and live DJ sets.",
     "version": null,
     "releasedAt": "2026-11-28",
@@ -1632,7 +1652,7 @@
     "console": "PC",
     "mechanism": "native",
     "platforms": [],
-    "stars": 107,
+    "stars": 113,
     "description": "Native Instruments Absynth 5 for Windows 10/11. Designs evolving pads, textures and rhythmic soundscapes with hybrid synthesis, drawing custom envelopes and morphing presets for film scoring and electronic music.",
     "version": null,
     "releasedAt": "2026-11-28",
@@ -1668,7 +1688,7 @@
     "console": "PC",
     "mechanism": "native",
     "platforms": [],
-    "stars": 107,
+    "stars": 109,
     "description": "Native Instruments Form: software synthesizer plugin for Windows 10/11, with sample-based sound generation, harmonic oscillator editing, motion sequencing and morphable preset layers for electronic music production and sound design.",
     "version": null,
     "releasedAt": "2026-11-28",
@@ -1686,7 +1706,7 @@
     "console": "PC",
     "mechanism": "native",
     "platforms": [],
-    "stars": 108,
+    "stars": 111,
     "description": "Native Instruments Kontakt 8 for Windows 10/11. Loads sampled instruments into multi-timbral racks, maps keyswitches and MIDI controllers, and layers custom sample libraries for scoring, beatmaking and live performance.",
     "version": null,
     "releasedAt": "2026-11-28",
@@ -1704,7 +1724,7 @@
     "console": "PC",
     "mechanism": "native",
     "platforms": [],
-    "stars": 100,
+    "stars": 101,
     "description": "Native Instruments Flesh: performance sample-based instrument for Windows 10/11, with six sound layers, real-time audio blending, 48 presets and drag-and-drop sample import for electronic music production.",
     "version": null,
     "releasedAt": "2026-11-28",
@@ -1722,7 +1742,7 @@
     "console": "PC",
     "mechanism": "native",
     "platforms": [],
-    "stars": 110,
+    "stars": 111,
     "description": "Native Instruments Battery 4: drum sampler and beat production plugin for Windows 10/11, with 143 drum kits, cell-based sample layering, per-cell effects and MIDI drag-and-drop for electronic music producers.",
     "version": null,
     "releasedAt": "2026-11-28",
@@ -1740,7 +1760,7 @@
     "console": "PC",
     "mechanism": "native",
     "platforms": [],
-    "stars": 110,
+    "stars": 112,
     "description": "Native Instruments Reaktor 6 Blocks: modular synthesis rack environment for Windows 10/11, with drag-and-drop Blocks patching, built-in oscillators and filters, modular routing and snapshot morphing for sound designers and electronic music producers.",
     "version": null,
     "releasedAt": "2026-11-28",
@@ -2061,7 +2081,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 8536,
+    "stars": 8539,
     "description": "Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64, with a Vulkan renderer. Game files not included.",
     "version": "v0.5.1",
     "releasedAt": "2026-11-27",
@@ -2439,7 +2459,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 409,
+    "stars": 410,
     "description": "Unoficial Native Windows PC port of The Last of Us Remastered (PS4, CUSA00552). Runs the game’s own x86-64 code on a custom runtime, with PS4 system libraries reimplemented and a Vulkan renderer based on shadPS4. Includes a launcher. No game files included: you need your own copy.",
     "version": "v0.6.0",
     "releasedAt": "2026-11-26",
@@ -2606,7 +2626,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 2579,
+    "stars": 2580,
     "description": "Native PC port of P.T. (runs from your own PS4 game files)",
     "version": "v1.1.2",
     "releasedAt": "2026-11-25",
@@ -2943,25 +2963,6 @@
     "curated": true
   },
   {
-    "id": "tyle-beep-haiku",
-    "repo": "tyle-beep/Haiku",
-    "title": "Fire Emblem Fates",
-    "game": "fire-emblem-fates",
-    "author": "tyle-beep",
-    "console": "Nintendo 3DS",
-    "mechanism": "recompiled",
-    "platforms": [],
-    "stars": 100,
-    "description": "Fire Emblem Fates, statically recompiled to a native Windows program. Contains no game files: you build it from your own dump.",
-    "version": "v1.4.2",
-    "releasedAt": "2026-11-24",
-    "sizeBytes": 152193966,
-    "releaseUrl": "https://github.com/tyle-beep/Haiku/releases/tag/v1.4.2",
-    "licenseId": "NOASSERTION",
-    "licenseUrl": null,
-    "curated": true
-  },
-  {
     "id": "smokedoggy044-cod2-bro-native-loader",
     "repo": "SmokeDoggy044/CoD2-BRO-Native-Loader",
     "title": "Call of Duty 2: Big Red One",
@@ -3020,7 +3021,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 126,
+    "stars": 127,
     "description": "Burnout 3: Takedown, native on every platform",
     "version": "v1.4.0",
     "releasedAt": "2026-11-24",
@@ -5204,7 +5205,7 @@
     "platforms": [
       "Linux"
     ],
-    "stars": 66,
+    "stars": 67,
     "description": "Playable static recompilation of Star Wars: Shadows of the Empire for Nintendo 64",
     "version": "0.9.8",
     "releasedAt": "2026-11-12",
@@ -5353,7 +5354,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 229,
+    "stars": 228,
     "description": "Forza Motorsport 4 native on PC",
     "version": "v0.3.11",
     "releasedAt": "2026-11-10",
@@ -6361,7 +6362,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 34419,
+    "stars": 34420,
     "description": "PlayStation 4 emulator for Windows, Linux, macOS and FreeBSD written in C++",
     "version": "v.0.21.0",
     "releasedAt": "2026-10-30",
@@ -6426,7 +6427,7 @@
     "platforms": [
       "PC"
     ],
-    "stars": 72,
+    "stars": 71,
     "description": "Unofficial PC port of Naruto: The Broken Bond (Xbox 360) - static recompilation with a full PC options menu. Bring your own game ISO.",
     "version": "v2.7",
     "releasedAt": "2026-10-30",
@@ -6695,7 +6696,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 202,
+    "stars": 203,
     "description": "Conker's Bad Fur Day running natively on PC: an N64 recompilation with a Classic mode true to the N64 and a Modern mode (widescreen, smooth frame rate, free camera).",
     "version": "v1.4.7",
     "releasedAt": "2026-10-28",
@@ -6982,7 +6983,7 @@
     "console": "Nintendo Switch",
     "mechanism": "native",
     "platforms": [],
-    "stars": 8416,
+    "stars": 8417,
     "description": "Play your own Tears of the Kingdom and Breath of the Wild natively on Apple silicon Mac, iPhone and iPad. Not an emulator: the game's ARM64 code runs directly, NVN rebuilt on Metal. Bring your own game.",
     "version": "v2026.10.25",
     "releasedAt": "2026-10-25",
@@ -7573,7 +7574,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 6188,
+    "stars": 6189,
     "description": "Ship of Harkinian: a PC port of Ocarina of Time built from the decompilation, with widescreen, high framerate and mod support.",
     "version": "9.3.1",
     "releasedAt": "2026-10-18",
