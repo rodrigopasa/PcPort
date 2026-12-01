@@ -132,7 +132,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 91,
+    "stars": 92,
     "description": "Kid Icarus: Uprising Recompiled — Native self-bootstrapping AOT & Vulkan port for Windows, macOS (Apple Silicon), Linux/Steam Deck & Nintendo Switch. Compiles from your own decrypted USA ROM.",
     "version": "v0.3.3",
     "releasedAt": "2026-12-01",
@@ -349,7 +349,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 58,
+    "stars": 60,
     "description": "Native Windows/Linux build of your own Hyrule Warriors: Age of Imprisonment (Switch 2): static recompilation, step-by-step setup, full settings, native controllers, RecompLauncher-ready. No game files included.",
     "version": "v0.3.8",
     "releasedAt": "2026-12-01",
@@ -493,7 +493,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 640,
+    "stars": 645,
     "description": "Continuation of Project Leonida, aiming to bring GTA VI from Xbox to PC through static recompilation.",
     "version": "build-835",
     "releasedAt": "2026-12-01",
@@ -539,7 +539,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 54,
+    "stars": 55,
     "description": "Open-source engine port of Harry Potter and the Philosopher's Stone / Sorcerer's Stone (PC, 2001), checked against the original. Native on macOS, Windows and Linux. Requires your own game files.",
     "version": "v1.1.0",
     "releasedAt": "2026-12-01",
@@ -589,6 +589,47 @@
     "releaseUrl": "https://github.com/GTTeancum/SotE-Recomp/releases/tag/0.9.9",
     "licenseId": "MIT",
     "licenseUrl": "https://api.github.com/licenses/mit",
+    "curated": true
+  },
+  {
+    "id": "n64hub-mario-party-recomp",
+    "repo": "n64hub/mario-party-recomp",
+    "title": "Mario Party",
+    "game": "mario-party",
+    "author": "n64hub",
+    "console": "Nintendo 64",
+    "mechanism": "recompiled",
+    "platforms": [
+      "Windows",
+      "Linux"
+    ],
+    "stars": 52,
+    "description": "AI-written static recompilation of Mario Party (N64, USA) for PC and the web. Bring your own ROM.",
+    "version": "v0.2.41",
+    "releasedAt": "2026-12-01",
+    "sizeBytes": 24824873,
+    "releaseUrl": "https://github.com/n64hub/mario-party-recomp/releases/tag/v0.2.41",
+    "licenseId": "GPL-3.0",
+    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
+    "curated": true
+  },
+  {
+    "id": "portingpete-the-darkness-recomp",
+    "repo": "portingpete/The-Darkness-Recomp",
+    "title": "The Darkness",
+    "game": "the-darkness",
+    "author": "portingpete",
+    "console": "Xbox 360",
+    "mechanism": "native",
+    "platforms": [],
+    "stars": 439,
+    "description": "A native PC port of The Darkness (Xbox 360) for Windows, featuring DirectX 11 graphics, mouse and keyboard controls, and customizable settings.",
+    "version": null,
+    "releasedAt": "2026-12-01",
+    "sizeBytes": null,
+    "releaseUrl": "https://github.com/portingpete/The-Darkness-Recomp/releases",
+    "licenseId": "GPL-3.0",
+    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
     "curated": true
   },
   {
@@ -760,28 +801,6 @@
     "curated": true
   },
   {
-    "id": "n64hub-mario-party-recomp",
-    "repo": "n64hub/mario-party-recomp",
-    "title": "Mario Party",
-    "game": "mario-party",
-    "author": "n64hub",
-    "console": "Nintendo 64",
-    "mechanism": "recompiled",
-    "platforms": [
-      "Windows",
-      "Linux"
-    ],
-    "stars": 52,
-    "description": "AI-written static recompilation of Mario Party (N64, USA) for PC and the web. Bring your own ROM.",
-    "version": "v0.2.40",
-    "releasedAt": "2026-11-30",
-    "sizeBytes": 24824696,
-    "releaseUrl": "https://github.com/n64hub/mario-party-recomp/releases/tag/v0.2.40",
-    "licenseId": "GPL-3.0",
-    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
-    "curated": true
-  },
-  {
     "id": "zeldaret-botw",
     "repo": "zeldaret/botw",
     "title": "The Legend of Zelda: Breath of the Wild",
@@ -850,7 +869,7 @@
     "console": "Xbox 360",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 640,
+    "stars": 641,
     "description": "This is an open source, all-in-one, static recompilation project that I built from the ground up for the Xbox 360 Gears of War series. All 4 games have been personally recompiled for use with a fully native renderer by me.",
     "version": "0.7.1",
     "releasedAt": "2026-11-30",
@@ -872,7 +891,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 88,
+    "stars": 89,
     "description": "Native PC port of Forza Motorsport 2: static recompilation of the CPU code and a native D3D12 renderer",
     "version": "v0.14.3",
     "releasedAt": "2026-11-30",
@@ -1056,7 +1075,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 99,
+    "stars": 100,
     "description": "Unofficial static recompilation of Splatoon Raiders (Switch 2) to native Linux/Windows x86-64 with a Vulkan renderer. No game data included: bring your own dump.",
     "version": "v0.2.4",
     "releasedAt": "2026-11-30",
@@ -1114,7 +1133,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 2022,
+    "stars": 2035,
     "description": "Native PC port layer for an Xbox Series X|S title: the game's x64 code runs on your CPU and its RDNA2 GPU code is recompiled for your graphics card. Bring your own files.",
     "version": "v0.6.0",
     "releasedAt": "2026-11-30",
@@ -1823,7 +1842,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 1200,
+    "stars": 1238,
     "description": "Free Windows gamepad emulator to map controllers, steering wheels and joysticks to Xbox 360 XInput.",
     "version": "v4.1.2",
     "releasedAt": "2026-11-29",
@@ -1926,7 +1945,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 101,
+    "stars": 102,
     "description": "God of War: Sons of Sparta native PC port for Windows and Linux, with direct PS4 PKG installation, TRG launcher and modern graphics options",
     "version": "v0.1.2",
     "releasedAt": "2026-11-29",
@@ -2035,7 +2054,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 1537,
+    "stars": 1539,
     "description": "Static recompilation of Donkey Kong Bananza (Switch 2) to native Windows and Linux with Vulkan. 0.5.3 out: amiibo, button prompt styles and a Player 2 pad, DLSS Frame Generation, Chinese, shader precompile, low-spec preset; one-file Windows launcher. Requirements: docs/requirements.md. Roadmap: #10. No game files included.",
     "version": "v0.5.4",
     "releasedAt": "2026-11-28",
@@ -2248,7 +2267,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 2397,
+    "stars": 2398,
     "description": "Uncharted: The Nathan Drake Collection running natively on Windows - by SuperMedo",
     "version": "v0.3.16",
     "releasedAt": "2026-11-28",
@@ -2312,7 +2331,7 @@
     "console": "PC",
     "mechanism": "native",
     "platforms": [],
-    "stars": 216,
+    "stars": 220,
     "description": "Native Instruments Absynth 5 for Windows 10/11. Designs evolving pads, textures and rhythmic soundscapes with hybrid synthesis, drawing custom envelopes and morphing presets for film scoring and electronic music.",
     "version": null,
     "releasedAt": "2026-11-28",
@@ -2330,7 +2349,7 @@
     "console": "PC",
     "mechanism": "native",
     "platforms": [],
-    "stars": 213,
+    "stars": 215,
     "description": "Native Instruments Kontakt 8 for Windows 10/11. Loads sampled instruments into multi-timbral racks, maps keyswitches and MIDI controllers, and layers custom sample libraries for scoring, beatmaking and live performance.",
     "version": null,
     "releasedAt": "2026-11-28",
@@ -2348,7 +2367,7 @@
     "console": "PC",
     "mechanism": "native",
     "platforms": [],
-    "stars": 207,
+    "stars": 213,
     "description": "Native Instruments Flesh: performance sample-based instrument for Windows 10/11, with six sound layers, real-time audio blending, 48 presets and drag-and-drop sample import for electronic music production.",
     "version": null,
     "releasedAt": "2026-11-28",
@@ -2366,7 +2385,7 @@
     "console": "PC",
     "mechanism": "native",
     "platforms": [],
-    "stars": 211,
+    "stars": 217,
     "description": "Native Instruments Reaktor 6 Blocks: modular synthesis rack environment for Windows 10/11, with drag-and-drop Blocks patching, built-in oscillators and filters, modular routing and snapshot morphing for sound designers and electronic music producers.",
     "version": null,
     "releasedAt": "2026-11-28",
@@ -2451,7 +2470,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 1824,
+    "stars": 1825,
     "description": "Zelda Wind Waker HD Recomp",
     "version": "v0.5.3",
     "releasedAt": "2026-11-27",
@@ -2584,7 +2603,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 8610,
+    "stars": 8613,
     "description": "Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64, with a Vulkan renderer. Game files not included.",
     "version": "v0.5.1",
     "releasedAt": "2026-11-27",
@@ -2960,7 +2979,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 217,
+    "stars": 218,
     "description": "God of War: Ascension PC port: an unofficial, native Windows port of the PS3 game by static recompilation, no emulator. No game files included: you build it from your own copy.",
     "version": "v0.4.1",
     "releasedAt": "2026-11-25",
@@ -3666,7 +3685,7 @@
     "console": "Xbox 360",
     "mechanism": "native",
     "platforms": [],
-    "stars": 135,
+    "stars": 136,
     "description": "",
     "version": "v1.7.0",
     "releasedAt": "2026-11-23",
@@ -4386,25 +4405,6 @@
     "licenseUrl": null
   },
   {
-    "id": "portingpete-the-darkness-recomp",
-    "repo": "portingpete/The-Darkness-Recomp",
-    "title": "The Darkness",
-    "game": "the-darkness",
-    "author": "portingpete",
-    "console": "Xbox 360",
-    "mechanism": "native",
-    "platforms": [],
-    "stars": 439,
-    "description": "A native PC port of The Darkness (Xbox 360) for Windows, featuring DirectX 11 graphics, mouse and keyboard controls, and customizable settings.",
-    "version": null,
-    "releasedAt": "2026-11-18",
-    "sizeBytes": null,
-    "releaseUrl": "https://github.com/portingpete/The-Darkness-Recomp/releases",
-    "licenseId": "GPL-3.0",
-    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
-    "curated": true
-  },
-  {
     "id": "guimaraf-plusalpha-recomp",
     "repo": "guimaraf/plusalpha-recomp",
     "title": "Street Fighter EX Plus Alpha",
@@ -4756,7 +4756,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 894,
+    "stars": 895,
     "description": "Definitive Bloodborne PC Experience",
     "version": "v0.2.35",
     "releasedAt": "2026-11-15",
@@ -5298,7 +5298,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 5788,
+    "stars": 5791,
     "description": "Bloodborne running natively on Windows 10/11: launcher in 13 languages, DLSS, FSR 3.1/4, unlocked FPS, cheats, mods, one-click updates.",
     "version": "windows-v1.9.8.6",
     "releasedAt": "2026-11-13",
@@ -5791,7 +5791,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 979,
+    "stars": 980,
     "description": "Xbox 360 to PC port of Dante's Inferno using ReXGlue (static recompilation)",
     "version": "v0.8.6-beta-hotfix",
     "releasedAt": "2026-11-08",
@@ -5834,7 +5834,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 353,
+    "stars": 352,
     "description": "Zelda: Tears of the Kingdom (TotK) 1.0.0 recompiled to native Windows and Vulkan. Frame cap up to 240, DLSS option, mouse and keyboard. Open source, mostly written by AI agents. You build it from your own dump; no game files included. Measured on one PC so far.",
     "version": "v0.1.10.1",
     "releasedAt": "2026-11-08",
@@ -6583,7 +6583,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 89,
+    "stars": 90,
     "description": "Gears of War 3 (Xbox 360) statically recompiled to native Windows x64 with the ReXGlue SDK. Bring your own copy of the game; no game files are included.",
     "version": "v0.3.1",
     "releasedAt": "2026-10-30",
@@ -7164,7 +7164,7 @@
     "console": "Nintendo Switch",
     "mechanism": "native",
     "platforms": [],
-    "stars": 8436,
+    "stars": 8439,
     "description": "Play your own Tears of the Kingdom and Breath of the Wild natively on Apple silicon Mac, iPhone and iPad. Not an emulator: the game's ARM64 code runs directly, NVN rebuilt on Metal. Bring your own game.",
     "version": "v2026.10.25",
     "releasedAt": "2026-10-25",
@@ -7904,7 +7904,7 @@
     "platforms": [
       "PC"
     ],
-    "stars": 48,
+    "stars": 49,
     "description": "Shadow of the Colossus (PS4) native PC port with DLSS-G / FSR 3 frame generation: 30 FPS locked, 60 shown. F7 uncaps live. Bring your own game files.",
     "version": "v0.57-fg2",
     "releasedAt": "2026-10-17",
@@ -7969,7 +7969,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 156,
+    "stars": 157,
     "description": "Experimental static recompilation of Forza Motorsport 4 using ReXGlue. No game files included.",
     "version": "v0.1.0-alpha.2",
     "releasedAt": "2026-10-15",
@@ -8981,7 +8981,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 946,
+    "stars": 947,
     "description": "A PC port of Super Mario 64 with DirectX 11, OpenGL and Vulkan backends, fullscreen and controller support.",
     "version": "3.0.0",
     "releasedAt": "2026-09-07",
@@ -9732,7 +9732,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 2518,
+    "stars": 2519,
     "description": "I have spaghetti, now i just need a kart",
     "version": "1.0.0",
     "releasedAt": "2026-02-25",
@@ -10142,7 +10142,7 @@
     "console": "SNES",
     "mechanism": "native",
     "platforms": [],
-    "stars": 5042,
+    "stars": 5043,
     "description": "",
     "version": "v0.3",
     "releasedAt": "2023-08-17",
