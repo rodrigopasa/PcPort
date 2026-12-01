@@ -132,7 +132,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 95,
+    "stars": 97,
     "description": "Kid Icarus: Uprising Recompiled — Native self-bootstrapping AOT & Vulkan port for Windows, macOS (Apple Silicon), Linux/Steam Deck & Nintendo Switch. Compiles from your own decrypted USA ROM.",
     "version": "v0.3.3",
     "releasedAt": "2026-12-01",
@@ -168,7 +168,7 @@
     "console": "PlayStation 3",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 118,
+    "stars": 119,
     "description": "Unofficial native PC port of Killzone HD (PS3) by static recompilation. Builds on your PC from your own game.",
     "version": null,
     "releasedAt": "2026-12-01",
@@ -186,7 +186,7 @@
     "console": "PC",
     "mechanism": "native",
     "platforms": [],
-    "stars": 40,
+    "stars": 41,
     "description": "Harvest Moon (SNES) decompiled to readable C, verified byte by byte — and playable natively from that C: launcher, widescreen 16:9, HM64-style pause menu, endless game, cheats, save states. ROM not included.",
     "version": null,
     "releasedAt": "2026-12-01",
@@ -268,7 +268,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 229,
+    "stars": 230,
     "description": "CPS-2 Recomp: unofficial native PC ports of Capcom CPS-2 arcade games (Street Fighter Alpha 2, Super Puzzle Fighter II Turbo, Vampire Savior) via static recompilation, with training modes, in one launcher: macOS, Linux, Steam Deck, Windows. Requires your own ROM sets. Beta.",
     "version": "v2.1.0",
     "releasedAt": "2026-12-01",
@@ -430,7 +430,8 @@
     "platforms": [
       "Windows",
       "Linux",
-      "macOS"
+      "macOS",
+      "Android"
     ],
     "stars": 1131,
     "description": "A cozy life-simulation and sandbox builder with fantastical creatures (Switch 2), recompiled to run natively on Windows, Linux and macOS. Multiplayer, all events, modding, enhancements and more.",
@@ -494,10 +495,10 @@
     ],
     "stars": 658,
     "description": "Continuation of Project Leonida, aiming to bring GTA VI from Xbox to PC through static recompilation.",
-    "version": "build-848",
+    "version": "build-858",
     "releasedAt": "2026-12-01",
-    "sizeBytes": 4891551,
-    "releaseUrl": "https://github.com/ProjectLeonidaL/leonida/releases/tag/build-848",
+    "sizeBytes": 4891041,
+    "releaseUrl": "https://github.com/ProjectLeonidaL/leonida/releases/tag/build-858",
     "licenseId": "GPL-3.0",
     "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
     "curated": true
@@ -561,10 +562,10 @@
     ],
     "stars": 44,
     "description": "Native PC port of SSX (2012) via Xbox 360 static recompilation. Bring your own ISO.",
-    "version": "v2.0.3",
+    "version": "v2.0.4",
     "releasedAt": "2026-12-01",
-    "sizeBytes": 379138,
-    "releaseUrl": "https://github.com/AmarilloNL/ssx-recomp/releases/tag/v2.0.3",
+    "sizeBytes": 380085,
+    "releaseUrl": "https://github.com/AmarilloNL/ssx-recomp/releases/tag/v2.0.4",
     "licenseId": "NOASSERTION",
     "licenseUrl": null,
     "curated": true
@@ -726,7 +727,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 96,
+    "stars": 97,
     "description": "DOAX 2 Recompilation with RexGlue",
     "version": "v1.2.4",
     "releasedAt": "2026-12-01",
@@ -768,7 +769,7 @@
     "console": "Game Boy Advance",
     "mechanism": "native",
     "platforms": [],
-    "stars": 3731,
+    "stars": 3732,
     "description": "Decompilation of Pokémon Emerald",
     "version": null,
     "releasedAt": "2026-12-01",
@@ -852,6 +853,75 @@
     "releasedAt": "2026-12-01",
     "sizeBytes": null,
     "releaseUrl": "https://github.com/BlackLabelHQ/RecompOne/releases",
+    "licenseId": "MIT",
+    "licenseUrl": "https://api.github.com/licenses/mit",
+    "curated": true
+  },
+  {
+    "id": "tekrantgaming-battlefield-1943-reborn",
+    "repo": "TekRantGaming/Battlefield-1943-Reborn",
+    "title": "Battlefield 1943",
+    "game": "battlefield-1943",
+    "author": "TekRantGaming",
+    "console": "Xbox 360",
+    "mechanism": "native",
+    "platforms": [
+      "Windows",
+      "Linux"
+    ],
+    "stars": 192,
+    "description": "Battlefield 1943 Reborn: the Xbox 360 game running natively on PC, with its online multiplayer restored. Releases and server packages.",
+    "version": "v0.4.8.6",
+    "releasedAt": "2026-12-01",
+    "sizeBytes": 95588262,
+    "releaseUrl": "https://github.com/TekRantGaming/Battlefield-1943-Reborn/releases/tag/v0.4.8.6",
+    "licenseId": "GPL-3.0",
+    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
+    "curated": true
+  },
+  {
+    "id": "vnnc1-mk8-online",
+    "repo": "Vnnc1/MK8-online",
+    "title": "Mario Kart 8 Deluxe",
+    "game": "mario-kart-8-deluxe",
+    "author": "Vnnc1",
+    "console": "Nintendo Switch",
+    "mechanism": "recompiled",
+    "platforms": [
+      "Windows",
+      "Linux"
+    ],
+    "stars": 327,
+    "description": "Experimental static recompilation of Mario Kart 8 Deluxe 4.0.1 for Windows x64 and Linux amd64. Native Vulkan runtime, Mii creator, online play via Nextendo and Steam rooms. Bring your own game files and keys: no ROMs, assets or keys included.",
+    "version": "v0.6.4",
+    "releasedAt": "2026-12-01",
+    "sizeBytes": 62736896,
+    "releaseUrl": "https://github.com/Vnnc1/MK8-online/releases/tag/v0.6.4",
+    "licenseId": "GPL-3.0",
+    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
+    "curated": true
+  },
+  {
+    "id": "decryptu-pokerecomp",
+    "repo": "Decryptu/pokerecomp",
+    "title": "Pokémon Red, Blue, Gold e Silver",
+    "game": null,
+    "author": "Decryptu",
+    "console": "Game Boy Color",
+    "mechanism": "recompiled",
+    "platforms": [
+      "Windows",
+      "Linux",
+      "macOS",
+      "Android",
+      "iOS"
+    ],
+    "stars": 48,
+    "description": "A native Godot 4 reimplementation of the Gen 1 and 2 Game Boy Color games. Not an emulator, bring your own ROM.",
+    "version": "v0.1.88",
+    "releasedAt": "2026-12-01",
+    "sizeBytes": 86717199,
+    "releaseUrl": "https://github.com/Decryptu/pokerecomp/releases/tag/v0.1.88",
     "licenseId": "MIT",
     "licenseUrl": "https://api.github.com/licenses/mit",
     "curated": true
@@ -949,7 +1019,7 @@
     "console": "Xbox 360",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 79,
+    "stars": 80,
     "description": "Native PC, Mac and Steam Deck port of 50 Cent: Blood on the Sand (Xbox 360), statically recompiled with ReXGlue. Download: https://skullburglar.stz.sh",
     "version": null,
     "releasedAt": "2026-11-30",
@@ -1337,7 +1407,7 @@
     "platforms": [
       "Linux"
     ],
-    "stars": 2123,
+    "stars": 2124,
     "description": "Native Windows port of Shadow of the Colossus (PS4, CUSA08809) - bring your own game dump. Port nativo para PC.",
     "version": "v0.79",
     "releasedAt": "2026-11-30",
@@ -1404,7 +1474,7 @@
     "console": "PlayStation",
     "mechanism": "native",
     "platforms": [],
-    "stars": 48,
+    "stars": 49,
     "description": "Alien Trilogy: Remastered - a native Windows port of Alien Trilogy (1996) with new modes. Bring your own PS1 disc; no game files included.",
     "version": null,
     "releasedAt": "2026-11-30",
@@ -1800,28 +1870,6 @@
     "curated": true
   },
   {
-    "id": "tekrantgaming-battlefield-1943-reborn",
-    "repo": "TekRantGaming/Battlefield-1943-Reborn",
-    "title": "Battlefield 1943",
-    "game": "battlefield-1943",
-    "author": "TekRantGaming",
-    "console": "Xbox 360",
-    "mechanism": "native",
-    "platforms": [
-      "Windows",
-      "Linux"
-    ],
-    "stars": 192,
-    "description": "Battlefield 1943 Reborn: the Xbox 360 game running natively on PC, with its online multiplayer restored. Releases and server packages.",
-    "version": "v0.4.8.5",
-    "releasedAt": "2026-11-29",
-    "sizeBytes": 59504918,
-    "releaseUrl": "https://github.com/TekRantGaming/Battlefield-1943-Reborn/releases/tag/v0.4.8.5",
-    "licenseId": "GPL-3.0",
-    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
-    "curated": true
-  },
-  {
     "id": "pauloubirajara-asuras-wrath-recomp",
     "repo": "PauloUbirajara/asuras-wrath-recomp",
     "title": "Asura's Wrath",
@@ -1834,7 +1882,7 @@
       "Linux",
       "Android"
     ],
-    "stars": 167,
+    "stars": 168,
     "description": "Recomp of Asura's Wrath using RexGlue for PC (playable, dlc support, wip)",
     "version": "v0.4.5",
     "releasedAt": "2026-11-29",
@@ -1919,7 +1967,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 285,
+    "stars": 286,
     "description": "Native Windows port of Demon's Souls (PS3, BLUS-30443) via ps3recomp static recompilation. Bring your own disc image; no game files included.",
     "version": "v2026.11.29",
     "releasedAt": "2026-11-29",
@@ -1938,7 +1986,7 @@
     "console": "Nintendo 64",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 114,
+    "stars": 115,
     "description": "Banjo-Tooie Scurvy Dog Port: a static PC recompilation of Banjo-Tooie. **Not affiliated with the Banjo: Recompiled team**",
     "version": null,
     "releasedAt": "2026-11-29",
@@ -2195,7 +2243,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 45,
+    "stars": 44,
     "description": "A static recomp of Civilization Revolution.",
     "version": "v0.8.1",
     "releasedAt": "2026-11-28",
@@ -2346,7 +2394,7 @@
     "console": "PC",
     "mechanism": "native",
     "platforms": [],
-    "stars": 241,
+    "stars": 245,
     "description": "Native Instruments Absynth 5 for Windows 10/11. Designs evolving pads, textures and rhythmic soundscapes with hybrid synthesis, drawing custom envelopes and morphing presets for film scoring and electronic music.",
     "version": null,
     "releasedAt": "2026-11-28",
@@ -2364,7 +2412,7 @@
     "console": "PC",
     "mechanism": "native",
     "platforms": [],
-    "stars": 238,
+    "stars": 239,
     "description": "Native Instruments Kontakt 8 for Windows 10/11. Loads sampled instruments into multi-timbral racks, maps keyswitches and MIDI controllers, and layers custom sample libraries for scoring, beatmaking and live performance.",
     "version": null,
     "releasedAt": "2026-11-28",
@@ -2382,7 +2430,7 @@
     "console": "PC",
     "mechanism": "native",
     "platforms": [],
-    "stars": 234,
+    "stars": 239,
     "description": "Native Instruments Flesh: performance sample-based instrument for Windows 10/11, with six sound layers, real-time audio blending, 48 presets and drag-and-drop sample import for electronic music production.",
     "version": null,
     "releasedAt": "2026-11-28",
@@ -2400,7 +2448,7 @@
     "console": "PC",
     "mechanism": "native",
     "platforms": [],
-    "stars": 238,
+    "stars": 240,
     "description": "Native Instruments Reaktor 6 Blocks: modular synthesis rack environment for Windows 10/11, with drag-and-drop Blocks patching, built-in oscillators and filters, modular routing and snapshot morphing for sound designers and electronic music producers.",
     "version": null,
     "releasedAt": "2026-11-28",
@@ -2532,7 +2580,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 216,
+    "stars": 217,
     "description": "Native PC port of Diablo III: Reaper of Souls – Ultimate Evil Edition (PS4). Local co-op for 4.",
     "version": "v0.7.7",
     "releasedAt": "2026-11-27",
@@ -2596,7 +2644,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 97,
+    "stars": 98,
     "description": "inFamous 2 (PS3) statically recompiled to a native Windows PC port, with a launcher that builds it from your own game files. No game files included.",
     "version": "v0.1.48",
     "releasedAt": "2026-11-27",
@@ -2975,7 +3023,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 218,
+    "stars": 219,
     "description": "God of War: Ascension PC port: an unofficial, native Windows port of the PS3 game by static recompilation, no emulator. No game files included: you build it from your own copy.",
     "version": "v0.4.1",
     "releasedAt": "2026-11-25",
@@ -3131,7 +3179,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 145,
+    "stars": 146,
     "description": "Recompilation of Dragon Quest VIII (PS2) to run natively on PC and Mac.",
     "version": "469d3cf",
     "releasedAt": "2026-11-25",
@@ -3536,7 +3584,7 @@
     "console": "PlayStation 2",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 3934,
+    "stars": 3935,
     "description": "Playstation 2 Static Recompiler & Runtime Tool to make native PC ports",
     "version": null,
     "releasedAt": "2026-11-24",
@@ -3756,28 +3804,6 @@
     "curated": true
   },
   {
-    "id": "vnnc1-mk8-online",
-    "repo": "Vnnc1/MK8-online",
-    "title": "Mario Kart 8 Deluxe",
-    "game": "mario-kart-8-deluxe",
-    "author": "Vnnc1",
-    "console": "Nintendo Switch",
-    "mechanism": "recompiled",
-    "platforms": [
-      "Windows",
-      "Linux"
-    ],
-    "stars": 327,
-    "description": "Experimental static recompilation of Mario Kart 8 Deluxe 4.0.1 for Windows x64 and Linux amd64. Native Vulkan runtime, Mii creator, online play via Nextendo and Steam rooms. Bring your own game files and keys: no ROMs, assets or keys included.",
-    "version": "v0.6.3",
-    "releasedAt": "2026-11-23",
-    "sizeBytes": 62932480,
-    "releaseUrl": "https://github.com/Vnnc1/MK8-online/releases/tag/v0.6.3",
-    "licenseId": "GPL-3.0",
-    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
-    "curated": true
-  },
-  {
     "id": "shipa-2-xerenge",
     "repo": "shipa-2/Xerenge",
     "title": "Burnout Revenge",
@@ -3963,7 +3989,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 73,
+    "stars": 74,
     "description": "WWE SmackDown! Here Comes the Pain (PS2) static recompilation for PC - work in progress. Bring your own disc; no game code or files included.",
     "version": "v0.3.7",
     "releasedAt": "2026-11-21",
@@ -4133,7 +4159,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 49,
+    "stars": 50,
     "description": "",
     "version": "v1.3.2",
     "releasedAt": "2026-11-21",
@@ -4606,7 +4632,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 200,
+    "stars": 201,
     "description": "Conker: Live & Reloaded (Xbox) on Windows & Linux: a native recompilation with a launcher that builds it from your own disc, widescreen up to 240 FPS, enhancements, and online play with room codes.",
     "version": "v1.4.3",
     "releasedAt": "2026-11-16",
@@ -4692,7 +4718,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 88,
+    "stars": 89,
     "description": "Windows x64 recompilation with up to 4K output, graphics filters, gamepad intro skip and offline menu fixes. Builds locally from your own Xbox 360 ISO. 60 FPS recommended; higher-FPS motion is not unlocked.",
     "version": "v1.6.0",
     "releasedAt": "2026-11-16",
@@ -4796,7 +4822,7 @@
       "Linux",
       "Android"
     ],
-    "stars": 459,
+    "stars": 460,
     "description": "A work in progress recomp of the The Simpsons Game 2007 from the Xbox 360 using the RexXGlue recomping tool to get the game running",
     "version": "v0.0.7.1",
     "releasedAt": "2026-11-15",
@@ -5142,7 +5168,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 811,
+    "stars": 812,
     "description": "A native Windows and Linux port of Grand Theft Auto: Vice City Stories (PS2, USA, SLUS-21590), made by recompiling the game's PS2 executable into C++",
     "version": "v0.3.0",
     "releasedAt": "2026-11-14",
@@ -5230,7 +5256,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 619,
+    "stars": 620,
     "description": "Native PC port (Linux/Windows) of The Last Guardian (PS4, CUSA03627) — runs your own game dump; no game or firmware files included. Mouse/keyboard, optional 60 FPS, SMAA/CAS filters. | Port nativo para PC de The Last Guardian — usa o seu próprio dump.",
     "version": "v2026.11.14-ee3327d",
     "releasedAt": "2026-11-14",
@@ -5275,7 +5301,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 5793,
+    "stars": 5795,
     "description": "Bloodborne running natively on Windows 10/11: launcher in 13 languages, DLSS, FSR 3.1/4, unlocked FPS, cheats, mods, one-click updates.",
     "version": "windows-v1.9.8.6",
     "releasedAt": "2026-11-13",
@@ -5659,7 +5685,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 440,
+    "stars": 441,
     "description": "Super Mario Strikers for PC, Mac, Linux & Nintendo Switch. Ported from decompiled code. Not a recompilation.",
     "version": "v2.0.0",
     "releasedAt": "2026-11-09",
@@ -5724,7 +5750,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 230,
+    "stars": 231,
     "description": "Eternal Sonata, recompiled for PC.",
     "version": "v1.3.9",
     "releasedAt": "2026-11-09",
@@ -6025,31 +6051,6 @@
     "curated": true
   },
   {
-    "id": "decryptu-pokerecomp",
-    "repo": "Decryptu/pokerecomp",
-    "title": "Pokémon Red, Blue, Gold e Silver",
-    "game": null,
-    "author": "Decryptu",
-    "console": "Game Boy Color",
-    "mechanism": "recompiled",
-    "platforms": [
-      "Windows",
-      "Linux",
-      "macOS",
-      "Android",
-      "iOS"
-    ],
-    "stars": 48,
-    "description": "A native Godot 4 reimplementation of the Gen 1 and 2 Game Boy Color games. Not an emulator, bring your own ROM.",
-    "version": "v0.1.87",
-    "releasedAt": "2026-11-06",
-    "sizeBytes": 86563209,
-    "releaseUrl": "https://github.com/Decryptu/pokerecomp/releases/tag/v0.1.87",
-    "licenseId": "MIT",
-    "licenseUrl": "https://api.github.com/licenses/mit",
-    "curated": true
-  },
-  {
     "id": "juansolo457-fear360-recomp",
     "repo": "Juansolo457/fear360-recomp",
     "title": "F.E.A.R. & F.E.A.R. Files",
@@ -6324,7 +6325,7 @@
       "Android",
       "iOS"
     ],
-    "stars": 1615,
+    "stars": 1617,
     "description": "Unofficial Windows/Linux/macOS/Android/iOS Port of Animal Crossing Gamecube",
     "version": "v1.0.0",
     "releasedAt": "2026-11-02",
@@ -6539,7 +6540,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 34431,
+    "stars": 34432,
     "description": "PlayStation 4 emulator for Windows, Linux, macOS and FreeBSD written in C++",
     "version": "v.0.21.0",
     "releasedAt": "2026-10-30",
@@ -6583,7 +6584,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 537,
+    "stars": 538,
     "description": "An unofficial PC port of the Xbox 360 version of Spider-Man: Edge of Time created through the process of static recompilation.",
     "version": "v1.1",
     "releasedAt": "2026-10-30",
@@ -6728,7 +6729,7 @@
     "console": "Xbox 360",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 250,
+    "stars": 251,
     "description": "Static recompilation of Midnight Club: Los Angeles (Xbox 360) for PC and PS5. No game data included.",
     "version": "v1.0.14",
     "releasedAt": "2026-10-29",
@@ -6916,7 +6917,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 4244,
+    "stars": 4245,
     "description": "Bloodborne (v1.09) running natively on Linux and Windows: the game's x86-64 code runs as is, GPU side translated to Vulkan; FSR 4 / DLSS, co-op (BBSC). Bring your own dump.",
     "version": "0.7",
     "releasedAt": "2026-10-28",
@@ -8556,7 +8557,7 @@
       "Android",
       "iOS"
     ],
-    "stars": 6597,
+    "stars": 6598,
     "description": "Dusklight brings a classic adventure to PC and mobile platforms with a variety of fixes and improvements.",
     "version": "v2.0.3",
     "releasedAt": "2026-09-30",
@@ -8958,7 +8959,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 948,
+    "stars": 949,
     "description": "A PC port of Super Mario 64 with DirectX 11, OpenGL and Vulkan backends, fullscreen and controller support.",
     "version": "3.0.0",
     "releasedAt": "2026-09-07",
@@ -9564,7 +9565,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 946,
+    "stars": 947,
     "description": "",
     "version": "Goldeneye1.2.4",
     "releasedAt": "2026-06-18",
