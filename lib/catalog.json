@@ -47,7 +47,7 @@
     "mechanism": "emulator",
     "platforms": [],
     "stars": 51,
-    "description": "Play PSP games you own as native Windows programs. A static recompiler: add your own disc, build, play. No game data included.",
+    "description": "Static Recomp for Hot Shots Tennis Get a Grip, LittleBigPlanet, Star Wars Battlefront Elite Squadron and countless other PSP games. Works on Windows with plans for more platforms. ",
     "version": null,
     "releasedAt": "2026-12-02",
     "sizeBytes": null,
@@ -65,7 +65,7 @@
     "console": "PlayStation",
     "mechanism": "native",
     "platforms": [],
-    "stars": 50,
+    "stars": 51,
     "description": "Alien Trilogy: Remastered - a native Windows port of Alien Trilogy (1996) with new modes. Bring your own PS1 disc; no game files included.",
     "version": null,
     "releasedAt": "2026-12-02",
@@ -105,7 +105,7 @@
       "Linux",
       "Android"
     ],
-    "stars": 1163,
+    "stars": 1164,
     "description": "A cozy life-simulation and sandbox builder with fantastical creatures (Switch 2), recompiled to run natively on Windows, Linux and macOS. Multiplayer, all events, modding, enhancements and more.",
     "version": "v0.22.4",
     "releasedAt": "2026-12-02",
@@ -316,7 +316,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 1562,
+    "stars": 1563,
     "description": "Static recompilation of Donkey Kong Bananza (Switch 2) to native Windows and Linux with Vulkan. 0.5.3 out: amiibo, button prompt styles and a Player 2 pad, DLSS Frame Generation, Chinese, shader precompile, low-spec preset; one-file Windows launcher. Requirements: docs/requirements.md. Roadmap: #10. No game files included.",
     "version": "v0.5.5",
     "releasedAt": "2026-12-02",
@@ -428,7 +428,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 108,
+    "stars": 109,
     "description": "Kid Icarus: Uprising Recompiled — Native self-bootstrapping AOT & Vulkan port for Windows, macOS (Apple Silicon), Linux/Steam Deck & Nintendo Switch. Compiles from your own decrypted USA/EU ROM.",
     "version": "v0.3.4",
     "releasedAt": "2026-12-02",
@@ -735,7 +735,7 @@
     "console": "Nintendo DS",
     "mechanism": "native",
     "platforms": [],
-    "stars": 282,
+    "stars": 281,
     "description": "From-scratch, byte-matching decompilation of Super Mario 64 DS into C/C++, with a live progress atlas and matching tools.",
     "version": null,
     "releasedAt": "2026-12-02",
@@ -776,7 +776,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 180,
+    "stars": 181,
     "description": "Native PC port of Ace Combat 6: Fires of Liberation using XenonRecomp",
     "version": "v1.1.4",
     "releasedAt": "2026-12-02",
@@ -989,7 +989,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 335,
+    "stars": 337,
     "description": "Experimental static recompilation of Mario Kart 8 Deluxe 4.0.1 for Windows x64 and Linux amd64. Native Vulkan runtime, Mii creator, online play via Nextendo and Steam rooms. Bring your own game files and keys: no ROMs, assets or keys included.",
     "version": "v0.6.5",
     "releasedAt": "2026-12-02",
@@ -1008,7 +1008,7 @@
     "console": "PlayStation 2",
     "mechanism": "in-progress",
     "platforms": [],
-    "stars": 62,
+    "stars": 63,
     "description": "Matching decompilation of Shadow of the Colossus (PS2, NTSC-U) aiming for a native PC port",
     "version": null,
     "releasedAt": "2026-12-02",
@@ -1031,7 +1031,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 59,
+    "stars": 60,
     "description": "Open-source engine port of Harry Potter and the Philosopher's Stone / Sorcerer's Stone (PC, 2001), checked against the original. Native on macOS, Windows and Linux. Requires your own game files.",
     "version": "v1.1.1",
     "releasedAt": "2026-12-02",
@@ -1052,7 +1052,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 136,
+    "stars": 137,
     "description": "Mario Kart 8 Deluxe recompiled to run natively on your PC: no JIT, FSR 3.1 + frame generation, experimental DLSS, 720p to 4K output, HDR10. Bring your own game files.",
     "version": "v0.2.5",
     "releasedAt": "2026-12-02",
@@ -1085,6 +1085,29 @@
     "licenseUrl": "https://api.github.com/licenses/gpl-3.0"
   },
   {
+    "id": "gamboozino-ngbrecomp",
+    "repo": "gamboozino/ngbrecomp",
+    "title": "Ninja Gaiden Black",
+    "game": "ninja-gaiden-black",
+    "author": "gamboozino",
+    "console": "Xbox",
+    "mechanism": "recompiled",
+    "platforms": [
+      "Windows",
+      "Linux",
+      "Android"
+    ],
+    "stars": 420,
+    "description": "Ninja Gaiden Black (Xbox, 2005) statically recompiled into native Linux, Windows and Android, drawn by its own Vulkan renderer. A steady 60 fps, widescreen and ultrawide, keyboard and mouse, touch controls on Android, Steam Deck ready. Bring your own copy of the game.",
+    "version": "v1.0.8",
+    "releasedAt": "2026-12-02",
+    "sizeBytes": 42248696,
+    "releaseUrl": "https://github.com/gamboozino/ngbrecomp/releases/tag/v1.0.8",
+    "licenseId": "GPL-3.0",
+    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
+    "curated": true
+  },
+  {
     "id": "genissonemilio-shadowofthecolossuspc",
     "repo": "GenissonEmilio/ShadowOfTheColossusPC",
     "title": "Shadow of the Colossus",
@@ -1097,7 +1120,7 @@
       "Linux",
       "Android"
     ],
-    "stars": 76,
+    "stars": 77,
     "description": "Native Linux, Windows and Android port of Shadow of the Colossus (PS2 USA), based on Celosia/PS2Recomp; requires your own ROM.",
     "version": "v1.2.23",
     "releasedAt": "2026-12-01",
@@ -1182,7 +1205,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 307,
+    "stars": 308,
     "description": "Native PC port of Peter Jackson's King Kong (Xbox 360) via static recompilation",
     "version": "v2.1.4",
     "releasedAt": "2026-12-01",
@@ -1222,7 +1245,7 @@
     "platforms": [
       "Android"
     ],
-    "stars": 45,
+    "stars": 46,
     "description": "Call of Duty: Modern Warfare 3 natively on Android (ARM64) and PC, statically recompiled from your own Xbox 360 disc. No game files included.",
     "version": "v0.1.19",
     "releasedAt": "2026-12-01",
@@ -1398,29 +1421,6 @@
     "releaseUrl": "https://github.com/hibikifukui22/Dead-or-Alive-Xtreme-2-Recompilation/releases/tag/v1.2.4",
     "licenseId": "NOASSERTION",
     "licenseUrl": null,
-    "curated": true
-  },
-  {
-    "id": "gamboozino-ngbrecomp",
-    "repo": "gamboozino/ngbrecomp",
-    "title": "Ninja Gaiden Black",
-    "game": "ninja-gaiden-black",
-    "author": "gamboozino",
-    "console": "Xbox",
-    "mechanism": "recompiled",
-    "platforms": [
-      "Windows",
-      "Linux",
-      "Android"
-    ],
-    "stars": 420,
-    "description": "Ninja Gaiden Black (Xbox, 2005) statically recompiled into native Linux, Windows and Android, drawn by its own Vulkan renderer. A steady 60 fps, widescreen and ultrawide, keyboard and mouse, touch controls on Android, Steam Deck ready. Bring your own copy of the game.",
-    "version": "v1.0.7",
-    "releasedAt": "2026-12-01",
-    "sizeBytes": 42240504,
-    "releaseUrl": "https://github.com/gamboozino/ngbrecomp/releases/tag/v1.0.7",
-    "licenseId": "GPL-3.0",
-    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
     "curated": true
   },
   {
@@ -1949,7 +1949,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 71,
+    "stars": 72,
     "description": "GoldenEye007: Reloaded 2011 [Xbox360] game static recompilation project based on RexGlue-SDK",
     "version": "1.7",
     "releasedAt": "2026-11-30",
@@ -1970,7 +1970,7 @@
     "platforms": [
       "Linux"
     ],
-    "stars": 2127,
+    "stars": 2128,
     "description": "Native Windows port of Shadow of the Colossus (PS4, CUSA08809) - bring your own game dump. Port nativo para PC.",
     "version": "v0.79",
     "releasedAt": "2026-11-30",
@@ -2771,7 +2771,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 2411,
+    "stars": 2412,
     "description": "Uncharted: The Nathan Drake Collection running natively on Windows - by SuperMedo",
     "version": "v0.3.16",
     "releasedAt": "2026-11-28",
@@ -2835,7 +2835,7 @@
     "console": "PC",
     "mechanism": "native",
     "platforms": [],
-    "stars": 318,
+    "stars": 321,
     "description": "Native Instruments Absynth 5 for Windows 10/11. Designs evolving pads, textures and rhythmic soundscapes with hybrid synthesis, drawing custom envelopes and morphing presets for film scoring and electronic music.",
     "version": null,
     "releasedAt": "2026-11-28",
@@ -2853,7 +2853,7 @@
     "console": "PC",
     "mechanism": "native",
     "platforms": [],
-    "stars": 318,
+    "stars": 320,
     "description": "Native Instruments Kontakt 8 for Windows 10/11. Loads sampled instruments into multi-timbral racks, maps keyswitches and MIDI controllers, and layers custom sample libraries for scoring, beatmaking and live performance.",
     "version": null,
     "releasedAt": "2026-11-28",
@@ -2871,7 +2871,7 @@
     "console": "PC",
     "mechanism": "native",
     "platforms": [],
-    "stars": 315,
+    "stars": 317,
     "description": "Native Instruments Flesh: performance sample-based instrument for Windows 10/11, with six sound layers, real-time audio blending, 48 presets and drag-and-drop sample import for electronic music production.",
     "version": null,
     "releasedAt": "2026-11-28",
@@ -2889,7 +2889,7 @@
     "console": "PC",
     "mechanism": "native",
     "platforms": [],
-    "stars": 311,
+    "stars": 312,
     "description": "Native Instruments Reaktor 6 Blocks: modular synthesis rack environment for Windows 10/11, with drag-and-drop Blocks patching, built-in oscillators and filters, modular routing and snapshot morphing for sound designers and electronic music producers.",
     "version": null,
     "releasedAt": "2026-11-28",
@@ -2953,7 +2953,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 1836,
+    "stars": 1837,
     "description": "Zelda Wind Waker HD Recomp",
     "version": "v0.5.3",
     "releasedAt": "2026-11-27",
@@ -3086,7 +3086,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 8690,
+    "stars": 8692,
     "description": "Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64, with a Vulkan renderer. Game files not included.",
     "version": "v0.5.1",
     "releasedAt": "2026-11-27",
@@ -3223,7 +3223,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 106,
+    "stars": 107,
     "description": "The Legend of Zelda: A Link to the Past recompiled for the Super Nintendo using snesrecomp · Part of the R.A.I.D. community",
     "version": "v0.6.7",
     "releasedAt": "2026-11-26",
@@ -3374,7 +3374,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 411,
+    "stars": 412,
     "description": "Unoficial Native Windows PC port of The Last of Us Remastered (PS4, CUSA00552). Runs the game’s own x86-64 code on a custom runtime, with PS4 system libraries reimplemented and a Vulkan renderer based on shadPS4. Includes a launcher. No game files included: you need your own copy.",
     "version": "v0.6.0",
     "releasedAt": "2026-11-26",
@@ -3662,7 +3662,7 @@
       "Android",
       "iOS"
     ],
-    "stars": 606,
+    "stars": 605,
     "description": "PC, Android, iOS and macOS port of the ICO (PS2) decompilation (nathanialf/ico): Windows, Linux, Steam Deck, Android, iPhone via LiveContainer and Apple-silicon Mac (contributed). Contains no game data.",
     "version": "v0.11.16",
     "releasedAt": "2026-11-25",
@@ -4900,6 +4900,27 @@
     "curated": true
   },
   {
+    "id": "yanm1103-war-of-the-monsters-recomp",
+    "repo": "yanm1103/War_of_the_Monsters_recomp",
+    "title": "War of the Monsters focused on QoL and new features",
+    "game": null,
+    "author": "yanm1103",
+    "console": "PlayStation",
+    "mechanism": "recompiled",
+    "platforms": [
+      "Windows",
+      "Linux"
+    ],
+    "stars": 40,
+    "description": "PC port of War of the Monsters focused on QoL and new features",
+    "version": "v0.3.0",
+    "releasedAt": "2026-11-17",
+    "sizeBytes": 92277366,
+    "releaseUrl": "https://github.com/yanm1103/War_of_the_Monsters_recomp/releases/tag/v0.3.0",
+    "licenseId": "GPL-3.0",
+    "licenseUrl": "https://api.github.com/licenses/gpl-3.0"
+  },
+  {
     "id": "mabec-games-conker-recomped-and-reloaded",
     "repo": "Mabec-games/Conker-Recomped-and-Reloaded",
     "title": "Conker: Live & Reloaded",
@@ -5491,7 +5512,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 315,
+    "stars": 314,
     "description": "Static Recomp of PSX USA MediEvil, By BlackLabelHQ",
     "version": "v1.0.4",
     "releasedAt": "2026-11-14",
@@ -5580,7 +5601,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 5806,
+    "stars": 5808,
     "description": "Bloodborne running natively on Windows 10/11: launcher in 13 languages, DLSS, FSR 3.1/4, unlocked FPS, cheats, mods, one-click updates.",
     "version": "windows-v1.9.8.6",
     "releasedAt": "2026-11-13",
@@ -5623,7 +5644,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 193,
+    "stars": 194,
     "description": "OpenTricky is an unofficial PC port of SSX Tricky, made by static recompilation. Bring your own disc.",
     "version": "v0.1.6",
     "releasedAt": "2026-11-13",
@@ -6029,7 +6050,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 985,
+    "stars": 986,
     "description": "Xbox 360 to PC port of Dante's Inferno using ReXGlue (static recompilation)",
     "version": "v0.8.6-beta-hotfix",
     "releasedAt": "2026-11-08",
@@ -6072,7 +6093,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 348,
+    "stars": 349,
     "description": "Zelda: Tears of the Kingdom (TotK) 1.0.0 recompiled to native Windows and Vulkan. Frame cap up to 240, DLSS option, mouse and keyboard. Open source, mostly written by AI agents. You build it from your own dump; no game files included. Measured on one PC so far.",
     "version": "v0.1.10.1",
     "releasedAt": "2026-11-08",
@@ -6338,7 +6359,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 100,
+    "stars": 101,
     "description": "Static recompilation of Kameo: Elements of Power (Xbox 360) for Windows and Linux, built on the ReXGlue SDK.",
     "version": "v0.3.4",
     "releasedAt": "2026-11-05",
@@ -6754,7 +6775,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 34439,
+    "stars": 34437,
     "description": "PlayStation 4 emulator for Windows, Linux, macOS and FreeBSD written in C++",
     "version": "v.0.21.0",
     "releasedAt": "2026-10-30",
@@ -7507,7 +7528,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 226,
+    "stars": 227,
     "description": "Eternal Darkness: Sanity's Requiem static recompilation (DolRecomp + GXRuntime) for Mac, Windows and Linux / Steam Deck. Bring your own disc.",
     "version": "v0.9.6",
     "releasedAt": "2026-10-24",
@@ -9090,7 +9111,7 @@
     "console": "PlayStation 2",
     "mechanism": "native",
     "platforms": [],
-    "stars": 59,
+    "stars": 60,
     "description": "",
     "version": null,
     "releasedAt": "2026-09-14",
