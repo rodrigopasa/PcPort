@@ -1,5 +1,43 @@
 [
   {
+    "id": "kirklandsig-halo2-decompiled",
+    "repo": "kirklandsig/halo2-decompiled",
+    "title": "Halo 2",
+    "game": "halo-2",
+    "author": "kirklandsig",
+    "console": "Xbox",
+    "mechanism": "native",
+    "platforms": [],
+    "stars": 166,
+    "description": "Halo 2 decompilation (decomp) for the original Xbox: a matching decompilation of the retail game into C/C++ source, rebuilt byte for byte, toward native PC, Linux and handheld ports. Contributors welcome. Source only; bring your own disc.",
+    "version": null,
+    "releasedAt": "2026-12-02",
+    "sizeBytes": null,
+    "releaseUrl": "https://github.com/kirklandsig/halo2-decompiled/releases",
+    "licenseId": "GPL-3.0",
+    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
+    "curated": true
+  },
+  {
+    "id": "scarletnx-scarletnx",
+    "repo": "scarletnx/ScarletNX",
+    "title": "ScarletNX",
+    "game": null,
+    "author": "scarletnx",
+    "console": "Nintendo Switch",
+    "mechanism": "emulator",
+    "platforms": [],
+    "stars": 372,
+    "description": "Static ARM64 to x86 recompiler (GPLv3)",
+    "version": null,
+    "releasedAt": "2026-12-02",
+    "sizeBytes": null,
+    "releaseUrl": "https://github.com/scarletnx/ScarletNX/releases",
+    "licenseId": "GPL-3.0",
+    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
+    "curated": true
+  },
+  {
     "id": "jstar269-nakagawa-recomp",
     "repo": "Jstar269/Nakagawa-Recomp",
     "title": "Nakagawa Recomp",
@@ -196,25 +234,6 @@
     "licenseUrl": null
   },
   {
-    "id": "kirklandsig-halo2-decompiled",
-    "repo": "kirklandsig/halo2-decompiled",
-    "title": "Halo 2",
-    "game": "halo-2",
-    "author": "kirklandsig",
-    "console": "Xbox",
-    "mechanism": "native",
-    "platforms": [],
-    "stars": 166,
-    "description": "Halo 2 decompilation (decomp) for the original Xbox: a matching decompilation of the retail game into C/C++ source, rebuilt byte for byte, toward native PC, Linux and handheld ports. Contributors welcome. Source only; bring your own disc.",
-    "version": null,
-    "releasedAt": "2026-12-01",
-    "sizeBytes": null,
-    "releaseUrl": "https://github.com/kirklandsig/halo2-decompiled/releases",
-    "licenseId": "GPL-3.0",
-    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
-    "curated": true
-  },
-  {
     "id": "mormonftp-hub-gt5-recomp",
     "repo": "MormonFTP-hub/gt5-recomp",
     "title": "Gran Turismo 5",
@@ -233,25 +252,6 @@
     "releaseUrl": "https://github.com/MormonFTP-hub/gt5-recomp/releases/tag/v0.1.148",
     "licenseId": "MIT",
     "licenseUrl": "https://api.github.com/licenses/mit",
-    "curated": true
-  },
-  {
-    "id": "scarletnx-scarletnx",
-    "repo": "scarletnx/ScarletNX",
-    "title": "ScarletNX",
-    "game": null,
-    "author": "scarletnx",
-    "console": "Nintendo Switch",
-    "mechanism": "emulator",
-    "platforms": [],
-    "stars": 372,
-    "description": "Static ARM64 to x86 recompiler (GPLv3)",
-    "version": null,
-    "releasedAt": "2026-12-01",
-    "sizeBytes": null,
-    "releaseUrl": "https://github.com/scarletnx/ScarletNX/releases",
-    "licenseId": "GPL-3.0",
-    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
     "curated": true
   },
   {
@@ -371,7 +371,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 305,
+    "stars": 306,
     "description": "Native PC port of Peter Jackson's King Kong (Xbox 360) via static recompilation",
     "version": "v2.1.4",
     "releasedAt": "2026-12-01",
@@ -433,7 +433,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 1132,
+    "stars": 1133,
     "description": "A cozy life-simulation and sandbox builder with fantastical creatures (Switch 2), recompiled to run natively on Windows, Linux and macOS. Multiplayer, all events, modding, enhancements and more.",
     "version": "v0.22.0",
     "releasedAt": "2026-12-01",
@@ -454,7 +454,7 @@
     "platforms": [
       "Android"
     ],
-    "stars": 42,
+    "stars": 43,
     "description": "Call of Duty: Modern Warfare 3 natively on Android (ARM64) and PC, statically recompiled from your own Xbox 360 disc. No game files included.",
     "version": "v0.1.19",
     "releasedAt": "2026-12-01",
@@ -516,7 +516,7 @@
       "Linux",
       "iOS"
     ],
-    "stars": 694,
+    "stars": 695,
     "description": "The Legend of Zelda: The Wind Waker Recompiled. Native for MacOS, iOS, Windows, Linux, and Android.",
     "version": "v0.13.0",
     "releasedAt": "2026-12-01",
@@ -560,7 +560,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 45,
+    "stars": 47,
     "description": "Native PC port of SSX (2012) via Xbox 360 static recompilation. Bring your own ISO.",
     "version": "v2.0.4",
     "releasedAt": "2026-12-01",
@@ -706,7 +706,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 775,
+    "stars": 776,
     "description": "A native Windows PC port of Super Mario Odyssey by static recompilation. Bring your own game: no game files included.",
     "version": "v1.2.1",
     "releasedAt": "2026-12-01",
@@ -750,7 +750,7 @@
       "Linux",
       "Android"
     ],
-    "stars": 417,
+    "stars": 418,
     "description": "Ninja Gaiden Black (Xbox, 2005) statically recompiled into native Linux, Windows and Android, drawn by its own Vulkan renderer. A steady 60 fps, widescreen and ultrawide, keyboard and mouse, touch controls on Android, Steam Deck ready. Bring your own copy of the game.",
     "version": "v1.0.7",
     "releasedAt": "2026-12-01",
@@ -1052,6 +1052,29 @@
     "curated": true
   },
   {
+    "id": "obaidr1-hercules-recompiled",
+    "repo": "obaidr1/hercules-recompiled",
+    "title": "Disney's Hercules",
+    "game": "hercules-ps1",
+    "author": "obaidr1",
+    "console": "PlayStation",
+    "mechanism": "native",
+    "platforms": [
+      "Windows",
+      "Linux",
+      "Android"
+    ],
+    "stars": 132,
+    "description": "Native PC port of the 1997 PlayStation game Disney's Hercules (SCES-00893) plus its decompilation. No game data included.",
+    "version": "v0.5.9",
+    "releasedAt": "2026-12-01",
+    "sizeBytes": 122069529,
+    "releaseUrl": "https://github.com/obaidr1/hercules-recompiled/releases/tag/v0.5.9",
+    "licenseId": null,
+    "licenseUrl": null,
+    "curated": true
+  },
+  {
     "id": "zer0ducksgiven-pgr4-regpu",
     "repo": "zer0ducksgiven/PGR4-ReGPU",
     "title": "Project Gotham Racing 4",
@@ -1327,7 +1350,7 @@
       "Linux",
       "Android"
     ],
-    "stars": 61,
+    "stars": 62,
     "description": "Bayonetta 3 PC, Steam Deck and Android native port: static ARM-to-C++ recompiler, Horizon/NVN runtime and Vulkan backend. No emulator; bring your own 1.2.0 game files.",
     "version": "v0.5.1",
     "releasedAt": "2026-11-30",
@@ -1510,7 +1533,7 @@
     "platforms": [
       "Linux"
     ],
-    "stars": 2124,
+    "stars": 2123,
     "description": "Native Windows port of Shadow of the Colossus (PS4, CUSA08809) - bring your own game dump. Port nativo para PC.",
     "version": "v0.79",
     "releasedAt": "2026-11-30",
@@ -2460,7 +2483,7 @@
     "console": "PC",
     "mechanism": "native",
     "platforms": [],
-    "stars": 246,
+    "stars": 247,
     "description": "Native Instruments Absynth 5 for Windows 10/11. Designs evolving pads, textures and rhythmic soundscapes with hybrid synthesis, drawing custom envelopes and morphing presets for film scoring and electronic music.",
     "version": null,
     "releasedAt": "2026-11-28",
@@ -2478,7 +2501,7 @@
     "console": "PC",
     "mechanism": "native",
     "platforms": [],
-    "stars": 244,
+    "stars": 252,
     "description": "Native Instruments Kontakt 8 for Windows 10/11. Loads sampled instruments into multi-timbral racks, maps keyswitches and MIDI controllers, and layers custom sample libraries for scoring, beatmaking and live performance.",
     "version": null,
     "releasedAt": "2026-11-28",
@@ -2496,7 +2519,7 @@
     "console": "PC",
     "mechanism": "native",
     "platforms": [],
-    "stars": 240,
+    "stars": 242,
     "description": "Native Instruments Flesh: performance sample-based instrument for Windows 10/11, with six sound layers, real-time audio blending, 48 presets and drag-and-drop sample import for electronic music production.",
     "version": null,
     "releasedAt": "2026-11-28",
@@ -2514,7 +2537,7 @@
     "console": "PC",
     "mechanism": "native",
     "platforms": [],
-    "stars": 242,
+    "stars": 245,
     "description": "Native Instruments Reaktor 6 Blocks: modular synthesis rack environment for Windows 10/11, with drag-and-drop Blocks patching, built-in oscillators and filters, modular routing and snapshot morphing for sound designers and electronic music producers.",
     "version": null,
     "releasedAt": "2026-11-28",
@@ -2646,7 +2669,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 102,
+    "stars": 103,
     "description": "Perfect Dark Zero [Xbox360] game static recompilation project based on RexGlue-SDK",
     "version": "2.2",
     "releasedAt": "2026-11-27",
@@ -2668,7 +2691,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 52,
+    "stars": 54,
     "description": "An unofficial Conker: Live & Reloaded native recompilation and enhancement project.",
     "version": "v6.0.1",
     "releasedAt": "2026-11-27",
@@ -2711,7 +2734,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 8629,
+    "stars": 8632,
     "description": "Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64, with a Vulkan renderer. Game files not included.",
     "version": "v0.5.1",
     "releasedAt": "2026-11-27",
@@ -3110,7 +3133,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 2585,
+    "stars": 2587,
     "description": "Native PC port of P.T. (runs from your own PS4 game files)",
     "version": "v1.1.2",
     "releasedAt": "2026-11-25",
@@ -3156,7 +3179,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 1072,
+    "stars": 1073,
     "description": "Experimental native PC port of Lost Odyssey using static recompilation. No game assets included.",
     "version": "v1.2.0",
     "releasedAt": "2026-11-25",
@@ -3443,7 +3466,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 135,
+    "stars": 136,
     "description": "Burnout 3: Takedown, native on every platform",
     "version": "v1.4.0",
     "releasedAt": "2026-11-24",
@@ -3607,7 +3630,7 @@
     "console": "PlayStation 2",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 3936,
+    "stars": 3938,
     "description": "Playstation 2 Static Recompiler & Runtime Tool to make native PC ports",
     "version": null,
     "releasedAt": "2026-11-24",
@@ -3776,7 +3799,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 2658,
+    "stars": 2661,
     "description": "Static recompilation of Link's Awakening (Switch) to native macOS, Windows, Linux, iOS and Android.",
     "version": "v0.6.1",
     "releasedAt": "2026-11-23",
@@ -3816,7 +3839,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 202,
+    "stars": 203,
     "description": "A native PC port of Call of Duty: Finest Hour (original Xbox) with a remastered renderer",
     "version": "update",
     "releasedAt": "2026-11-23",
@@ -4268,7 +4291,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 352,
+    "stars": 353,
     "description": "Conker's Bad Fur Day Recompiled",
     "version": "V0.1.7",
     "releasedAt": "2026-11-19",
@@ -4497,28 +4520,6 @@
     "curated": true
   },
   {
-    "id": "obaidr1-hercules-recompiled",
-    "repo": "obaidr1/hercules-recompiled",
-    "title": "Disney's Hercules",
-    "game": "hercules-ps1",
-    "author": "obaidr1",
-    "console": "PlayStation",
-    "mechanism": "native",
-    "platforms": [
-      "Windows",
-      "Linux"
-    ],
-    "stars": 132,
-    "description": "Native PC port of the 1997 PlayStation game Disney's Hercules (SCES-00893) plus its decompilation. No game data included.",
-    "version": "v0.5.8",
-    "releasedAt": "2026-11-18",
-    "sizeBytes": 121865371,
-    "releaseUrl": "https://github.com/obaidr1/hercules-recompiled/releases/tag/v0.5.8",
-    "licenseId": null,
-    "licenseUrl": null,
-    "curated": true
-  },
-  {
     "id": "alondero-aerogauge-recomp",
     "repo": "alondero/aerogauge-recomp",
     "title": "AeroGauge",
@@ -4592,7 +4593,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 112,
+    "stars": 113,
     "description": "A native PC port of Mario Kart Arcade GP and GP 2 by static recompilation. Builds the games from your own disc images.",
     "version": "v1.0.6",
     "releasedAt": "2026-11-17",
@@ -4633,7 +4634,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 202,
+    "stars": 201,
     "description": "Conker: Live & Reloaded (Xbox) on Windows & Linux: a native recompilation with a launcher that builds it from your own disc, widescreen up to 240 FPS, enhancements, and online play with room codes.",
     "version": "v1.4.3",
     "releasedAt": "2026-11-16",
@@ -4760,7 +4761,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 898,
+    "stars": 900,
     "description": "Definitive Bloodborne PC Experience",
     "version": "v0.2.35",
     "releasedAt": "2026-11-15",
@@ -4823,7 +4824,7 @@
       "Linux",
       "Android"
     ],
-    "stars": 460,
+    "stars": 462,
     "description": "A work in progress recomp of the The Simpsons Game 2007 from the Xbox 360 using the RexXGlue recomping tool to get the game running",
     "version": "v0.0.7.1",
     "releasedAt": "2026-11-15",
@@ -4915,7 +4916,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 741,
+    "stars": 742,
     "description": "",
     "version": "1.6.1",
     "releasedAt": "2026-11-15",
@@ -5086,7 +5087,7 @@
       "Windows",
       "macOS"
     ],
-    "stars": 1019,
+    "stars": 1020,
     "description": "An unofficial PC port of the Xbox 360 version of Sonic the Hedgehog (2006) created through the process of static recompilation",
     "version": "v1.0.0",
     "releasedAt": "2026-11-14",
@@ -5302,7 +5303,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 5795,
+    "stars": 5800,
     "description": "Bloodborne running natively on Windows 10/11: launcher in 13 languages, DLSS, FSR 3.1/4, unlocked FPS, cheats, mods, one-click updates.",
     "version": "windows-v1.9.8.6",
     "releasedAt": "2026-11-13",
@@ -5578,7 +5579,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 272,
+    "stars": 273,
     "description": "A Recompilation of Viva Pinata: Trouble In Paradise",
     "version": "1.15.0",
     "releasedAt": "2026-11-10",
@@ -6301,7 +6302,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 90,
+    "stars": 91,
     "description": "",
     "version": "v0.2.0-beta",
     "releasedAt": "2026-11-02",
@@ -6326,7 +6327,7 @@
       "Android",
       "iOS"
     ],
-    "stars": 1617,
+    "stars": 1618,
     "description": "Unofficial Windows/Linux/macOS/Android/iOS Port of Animal Crossing Gamecube",
     "version": "v1.0.0",
     "releasedAt": "2026-11-02",
@@ -6349,7 +6350,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 370,
+    "stars": 371,
     "description": "GTA V (Xbox 360, TU27) static recompilation with ReXGlue",
     "version": "v0.3.0",
     "releasedAt": "2026-11-02",
@@ -6371,7 +6372,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 265,
+    "stars": 266,
     "description": "",
     "version": "v0.4.2-beta",
     "releasedAt": "2026-11-01",
@@ -6541,7 +6542,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 34433,
+    "stars": 34432,
     "description": "PlayStation 4 emulator for Windows, Linux, macOS and FreeBSD written in C++",
     "version": "v.0.21.0",
     "releasedAt": "2026-10-30",
@@ -6730,7 +6731,7 @@
     "console": "Xbox 360",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 251,
+    "stars": 252,
     "description": "Static recompilation of Midnight Club: Los Angeles (Xbox 360) for PC and PS5. No game data included.",
     "version": "v1.0.14",
     "releasedAt": "2026-10-29",
@@ -6918,7 +6919,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 4246,
+    "stars": 4247,
     "description": "Bloodborne (v1.09) running natively on Linux and Windows: the game's x86-64 code runs as is, GPU side translated to Vulkan; FSR 4 / DLSS, co-op (BBSC). Bring your own dump.",
     "version": "0.7",
     "releasedAt": "2026-10-28",
@@ -7143,7 +7144,7 @@
     "console": "Nintendo Switch",
     "mechanism": "native",
     "platforms": [],
-    "stars": 8445,
+    "stars": 8446,
     "description": "Play your own Tears of the Kingdom and Breath of the Wild natively on Apple silicon Mac, iPhone and iPad. Not an emulator: the game's ARM64 code runs directly, NVN rebuilt on Metal. Bring your own game.",
     "version": "v2026.10.25",
     "releasedAt": "2026-10-25",
@@ -7734,7 +7735,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 6197,
+    "stars": 6196,
     "description": "Ship of Harkinian: a PC port of Ocarina of Time built from the decompilation, with widescreen, high framerate and mod support.",
     "version": "9.3.1",
     "releasedAt": "2026-10-18",
@@ -8447,7 +8448,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 282,
+    "stars": 283,
     "description": "",
     "version": "V1.2.2",
     "releasedAt": "2026-10-02",
@@ -8558,7 +8559,7 @@
       "Android",
       "iOS"
     ],
-    "stars": 6598,
+    "stars": 6599,
     "description": "Dusklight brings a classic adventure to PC and mobile platforms with a variety of fixes and improvements.",
     "version": "v2.0.3",
     "releasedAt": "2026-09-30",
@@ -9770,7 +9771,7 @@
     "console": "Xbox 360",
     "mechanism": "emulator",
     "platforms": [],
-    "stars": 9876,
+    "stars": 9877,
     "description": "Xbox 360 Emulator Research Project",
     "version": null,
     "releasedAt": "2026-02-18",
@@ -9935,7 +9936,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 5445,
+    "stars": 5446,
     "description": "An unofficial PC port of the Xbox 360 version of Sonic Unleashed created through the process of static recompilation.",
     "version": "v1.0.3",
     "releasedAt": "2025-04-03",
