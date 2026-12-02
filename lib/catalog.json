@@ -103,9 +103,10 @@
     "platforms": [
       "Windows",
       "Linux",
-      "macOS"
+      "macOS",
+      "Android"
     ],
-    "stars": 1139,
+    "stars": 1140,
     "description": "A cozy life-simulation and sandbox builder with fantastical creatures (Switch 2), recompiled to run natively on Windows, Linux and macOS. Multiplayer, all events, modding, enhancements and more.",
     "version": "v0.22.2",
     "releasedAt": "2026-12-02",
@@ -228,7 +229,7 @@
     "console": "PlayStation 3",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 121,
+    "stars": 122,
     "description": "Unofficial native PC port of Killzone HD (PS3) by static recompilation. Builds on your PC from your own game.",
     "version": null,
     "releasedAt": "2026-12-02",
@@ -293,7 +294,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 1852,
+    "stars": 1854,
     "description": "A native recompilation of Skate 3 for Windows, Linux, and macOS.",
     "version": "v2.1.0",
     "releasedAt": "2026-12-02",
@@ -301,6 +302,29 @@
     "releaseUrl": "https://github.com/mchughalex/skate3recomp/releases/tag/v2.1.0",
     "licenseId": "BSD-3-Clause",
     "licenseUrl": "https://api.github.com/licenses/bsd-3-clause",
+    "curated": true
+  },
+  {
+    "id": "lucas-blip-png-dkb-pc-recomp",
+    "repo": "Lucas-blip-png/dkb-pc-recomp",
+    "title": "Donkey Kong Bananza",
+    "game": "donkey-kong-bananza",
+    "author": "Lucas-blip-png",
+    "console": "Nintendo Switch 2",
+    "mechanism": "in-progress",
+    "platforms": [
+      "Windows",
+      "Linux",
+      "macOS"
+    ],
+    "stars": 1546,
+    "description": "Static recompilation of Donkey Kong Bananza (Switch 2) to native Windows and Linux with Vulkan. 0.5.3 out: amiibo, button prompt styles and a Player 2 pad, DLSS Frame Generation, Chinese, shader precompile, low-spec preset; one-file Windows launcher. Requirements: docs/requirements.md. Roadmap: #10. No game files included.",
+    "version": "v0.5.5",
+    "releasedAt": "2026-12-02",
+    "sizeBytes": 223324664,
+    "releaseUrl": "https://github.com/Lucas-blip-png/dkb-pc-recomp/releases/tag/v0.5.5",
+    "licenseId": "GPL-3.0",
+    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
     "curated": true
   },
   {
@@ -601,7 +625,7 @@
     "platforms": [
       "Android"
     ],
-    "stars": 43,
+    "stars": 44,
     "description": "Call of Duty: Modern Warfare 3 natively on Android (ARM64) and PC, statically recompiled from your own Xbox 360 disc. No game files included.",
     "version": "v0.1.19",
     "releasedAt": "2026-12-01",
@@ -640,7 +664,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 661,
+    "stars": 662,
     "description": "Continuation of Project Leonida, aiming to bring GTA VI from Xbox to PC through static recompilation.",
     "version": "build-858",
     "releasedAt": "2026-12-01",
@@ -663,7 +687,7 @@
       "Linux",
       "iOS"
     ],
-    "stars": 697,
+    "stars": 698,
     "description": "The Legend of Zelda: The Wind Waker Recompiled. Native for MacOS, iOS, Windows, Linux, and Android.",
     "version": "v0.13.0",
     "releasedAt": "2026-12-01",
@@ -686,7 +710,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 57,
+    "stars": 58,
     "description": "Open-source engine port of Harry Potter and the Philosopher's Stone / Sorcerer's Stone (PC, 2001), checked against the original. Native on macOS, Windows and Linux. Requires your own game files.",
     "version": "v1.1.0",
     "releasedAt": "2026-12-01",
@@ -998,7 +1022,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 329,
+    "stars": 331,
     "description": "Experimental static recompilation of Mario Kart 8 Deluxe 4.0.1 for Windows x64 and Linux amd64. Native Vulkan runtime, Mii creator, online play via Nextendo and Steam rooms. Bring your own game files and keys: no ROMs, assets or keys included.",
     "version": "v0.6.4",
     "releasedAt": "2026-12-01",
@@ -1107,7 +1131,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 165,
+    "stars": 166,
     "description": "Native PC port of Ace Combat 6: Fires of Liberation using XenonRecomp",
     "version": "v1.1.3",
     "releasedAt": "2026-12-01",
@@ -1417,7 +1441,7 @@
     "console": "PC",
     "mechanism": "in-progress",
     "platforms": [],
-    "stars": 47,
+    "stars": 46,
     "description": "GTA 6 Vice City PC Port project for Windows, covering Grand Theft Auto VI desktop port research, PC graphics, performance optimization, input configuration, and compatibility.",
     "version": null,
     "releasedAt": "2026-11-30",
@@ -1991,7 +2015,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 950,
+    "stars": 951,
     "description": "Recompilation of Blue Dragon",
     "version": "v1.4.0",
     "releasedAt": "2026-11-29",
@@ -2283,29 +2307,6 @@
     "curated": true
   },
   {
-    "id": "lucas-blip-png-dkb-pc-recomp",
-    "repo": "Lucas-blip-png/dkb-pc-recomp",
-    "title": "Donkey Kong Bananza",
-    "game": "donkey-kong-bananza",
-    "author": "Lucas-blip-png",
-    "console": "Nintendo Switch 2",
-    "mechanism": "in-progress",
-    "platforms": [
-      "Windows",
-      "Linux",
-      "macOS"
-    ],
-    "stars": 1544,
-    "description": "Static recompilation of Donkey Kong Bananza (Switch 2) to native Windows and Linux with Vulkan. 0.5.3 out: amiibo, button prompt styles and a Player 2 pad, DLSS Frame Generation, Chinese, shader precompile, low-spec preset; one-file Windows launcher. Requirements: docs/requirements.md. Roadmap: #10. No game files included.",
-    "version": "v0.5.4",
-    "releasedAt": "2026-11-28",
-    "sizeBytes": 223025656,
-    "releaseUrl": "https://github.com/Lucas-blip-png/dkb-pc-recomp/releases/tag/v0.5.4",
-    "licenseId": "GPL-3.0",
-    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
-    "curated": true
-  },
-  {
     "id": "norain211-doaxvb-re",
     "repo": "NoRain211/doaxvb-re",
     "title": "Dead or Alive Xtreme Beach Volleyball",
@@ -2572,7 +2573,7 @@
     "console": "PC",
     "mechanism": "native",
     "platforms": [],
-    "stars": 260,
+    "stars": 261,
     "description": "Native Instruments Absynth 5 for Windows 10/11. Designs evolving pads, textures and rhythmic soundscapes with hybrid synthesis, drawing custom envelopes and morphing presets for film scoring and electronic music.",
     "version": null,
     "releasedAt": "2026-11-28",
@@ -2590,7 +2591,7 @@
     "console": "PC",
     "mechanism": "native",
     "platforms": [],
-    "stars": 265,
+    "stars": 269,
     "description": "Native Instruments Kontakt 8 for Windows 10/11. Loads sampled instruments into multi-timbral racks, maps keyswitches and MIDI controllers, and layers custom sample libraries for scoring, beatmaking and live performance.",
     "version": null,
     "releasedAt": "2026-11-28",
@@ -2608,7 +2609,7 @@
     "console": "PC",
     "mechanism": "native",
     "platforms": [],
-    "stars": 253,
+    "stars": 255,
     "description": "Native Instruments Flesh: performance sample-based instrument for Windows 10/11, with six sound layers, real-time audio blending, 48 presets and drag-and-drop sample import for electronic music production.",
     "version": null,
     "releasedAt": "2026-11-28",
@@ -2626,7 +2627,7 @@
     "console": "PC",
     "mechanism": "native",
     "platforms": [],
-    "stars": 254,
+    "stars": 257,
     "description": "Native Instruments Reaktor 6 Blocks: modular synthesis rack environment for Windows 10/11, with drag-and-drop Blocks patching, built-in oscillators and filters, modular routing and snapshot morphing for sound designers and electronic music producers.",
     "version": null,
     "releasedAt": "2026-11-28",
@@ -2669,7 +2670,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 1829,
+    "stars": 1830,
     "description": "Zelda Wind Waker HD Recomp",
     "version": "v0.5.3",
     "releasedAt": "2026-11-27",
@@ -2759,7 +2760,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 55,
+    "stars": 56,
     "description": "An unofficial Conker: Live & Reloaded native recompilation and enhancement project.",
     "version": "v6.0.1",
     "releasedAt": "2026-11-27",
@@ -2802,7 +2803,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 8637,
+    "stars": 8643,
     "description": "Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64, with a Vulkan renderer. Game files not included.",
     "version": "v0.5.1",
     "releasedAt": "2026-11-27",
@@ -3119,7 +3120,7 @@
       "Android",
       "iOS"
     ],
-    "stars": 259,
+    "stars": 260,
     "description": "A PC port of Downhill Domination (PS2), built on a matching decompilation. Bring your own disc.",
     "version": "v0.8.13",
     "releasedAt": "2026-11-25",
@@ -3201,7 +3202,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 2588,
+    "stars": 2589,
     "description": "Native PC port of P.T. (runs from your own PS4 game files)",
     "version": "v1.1.2",
     "releasedAt": "2026-11-25",
@@ -3443,7 +3444,7 @@
     "platforms": [
       "Linux"
     ],
-    "stars": 252,
+    "stars": 253,
     "description": "Banjo-Kazooie: Nuts and Bolts Recompilation with Rexglue",
     "version": "its-its-beautiful",
     "releasedAt": "2026-11-25",
@@ -3845,7 +3846,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 2662,
+    "stars": 2664,
     "description": "Static recompilation of Link's Awakening (Switch) to native macOS, Windows, Linux, iOS and Android.",
     "version": "v0.6.1",
     "releasedAt": "2026-11-23",
@@ -3909,7 +3910,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 380,
+    "stars": 381,
     "description": "Burnout Revenge recompilation based on RexGlue + standalone Plume render",
     "version": "v0.4.19",
     "releasedAt": "2026-11-23",
@@ -4167,7 +4168,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 323,
+    "stars": 324,
     "description": "StarFox Remake [recompiled]: static recompilation of Star Fox (Nintendo Switch 2) into a native Windows app, built on your PC from your own copy. No game files included.",
     "version": "v1.2.0",
     "releasedAt": "2026-11-21",
@@ -4274,7 +4275,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 1108,
+    "stars": 1109,
     "description": "A playable preview of Forza Horizon static recompilation",
     "version": "v0.9.5",
     "releasedAt": "2026-11-20",
@@ -6374,7 +6375,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 371,
+    "stars": 372,
     "description": "GTA V (Xbox 360, TU27) static recompilation with ReXGlue",
     "version": "v0.3.0",
     "releasedAt": "2026-11-02",
@@ -6566,7 +6567,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 34435,
+    "stars": 34434,
     "description": "PlayStation 4 emulator for Windows, Linux, macOS and FreeBSD written in C++",
     "version": "v.0.21.0",
     "releasedAt": "2026-10-30",
@@ -7480,7 +7481,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 1302,
+    "stars": 1303,
     "description": "Native PC port (Linux/Windows) of inFAMOUS Second Son (PS4, CUSA00223) — in development, playable; runs your own game dump; no game or firmware files included. Motion sensor emulation. | Port nativo para PC de inFAMOUS Second Son (em desenvolvimento) — usa o seu próprio dump.",
     "version": "v1.0",
     "releasedAt": "2026-10-22",
@@ -7759,7 +7760,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 6197,
+    "stars": 6198,
     "description": "Ship of Harkinian: a PC port of Ocarina of Time built from the decompilation, with widescreen, high framerate and mod support.",
     "version": "9.3.1",
     "releasedAt": "2026-10-18",
@@ -8583,7 +8584,7 @@
       "Android",
       "iOS"
     ],
-    "stars": 6601,
+    "stars": 6602,
     "description": "Dusklight brings a classic adventure to PC and mobile platforms with a variety of fixes and improvements.",
     "version": "v2.0.3",
     "releasedAt": "2026-09-30",
@@ -9178,7 +9179,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 108,
+    "stars": 109,
     "description": "Simple Recomp of EINHANDER",
     "version": "v0.1.3",
     "releasedAt": "2026-08-29",
@@ -9937,7 +9938,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 5447,
+    "stars": 5449,
     "description": "An unofficial PC port of the Xbox 360 version of Sonic Unleashed created through the process of static recompilation.",
     "version": "v1.0.3",
     "releasedAt": "2025-04-03",
