@@ -191,7 +191,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 1166,
+    "stars": 1167,
     "description": "A cozy life-simulation and sandbox builder with fantastical creatures (Switch 2), recompiled to run natively on Windows, Linux and macOS. Multiplayer, all events, modding, enhancements and more.",
     "version": "v0.22.5",
     "releasedAt": "2026-12-03",
@@ -397,7 +397,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 112,
+    "stars": 114,
     "description": "Kid Icarus: Uprising Recompiled — Native self-bootstrapping AOT & Vulkan port for Windows, macOS (Apple Silicon), Linux/Steam Deck & Nintendo Switch. Compiles from your own decrypted USA/EU ROM.",
     "version": "v0.3.5",
     "releasedAt": "2026-12-03",
@@ -405,6 +405,69 @@
     "releaseUrl": "https://github.com/Angle-Brackets/UprisingRecompiled/releases/tag/v0.3.5",
     "licenseId": "NOASSERTION",
     "licenseUrl": null
+  },
+  {
+    "id": "yharnam-hunters-paleblood",
+    "repo": "Yharnam-Hunters/Paleblood",
+    "title": "Bloodborne",
+    "game": "bloodborne",
+    "author": "Yharnam-Hunters",
+    "console": "PlayStation 4",
+    "mechanism": "native",
+    "platforms": [],
+    "stars": 235,
+    "description": "A decompilation of Bloodborne (CUSA03173 v1.09) with its own runtime: the game's code rewritten as readable C++, one verified function at a time. The game doesn't run on it yet; 21 functions verified. No game files included.",
+    "version": null,
+    "releasedAt": "2026-12-03",
+    "sizeBytes": null,
+    "releaseUrl": "https://github.com/Yharnam-Hunters/Paleblood/releases",
+    "licenseId": "GPL-2.0",
+    "licenseUrl": "https://api.github.com/licenses/gpl-2.0",
+    "curated": true
+  },
+  {
+    "id": "amarillonl-ssx-recomp",
+    "repo": "AmarilloNL/ssx-recomp",
+    "title": "SSX",
+    "game": "ssx-2012",
+    "author": "AmarilloNL",
+    "console": "Xbox 360",
+    "mechanism": "recompiled",
+    "platforms": [
+      "Windows",
+      "Linux"
+    ],
+    "stars": 54,
+    "description": "Native PC port of SSX (2012) via Xbox 360 static recompilation. Bring your own ISO.",
+    "version": "v2.0.5",
+    "releasedAt": "2026-12-03",
+    "sizeBytes": 381222,
+    "releaseUrl": "https://github.com/AmarilloNL/ssx-recomp/releases/tag/v2.0.5",
+    "licenseId": "NOASSERTION",
+    "licenseUrl": null,
+    "curated": true
+  },
+  {
+    "id": "dahsidiabdallah-conkerbfdreloaded",
+    "repo": "DahSidiAbdallah/ConkerBFDReloaded",
+    "title": "Conker's Bad Fur Day",
+    "game": "conkers-bad-fur-day",
+    "author": "DahSidiAbdallah",
+    "console": "Nintendo 64",
+    "mechanism": "recompiled",
+    "platforms": [
+      "Windows",
+      "Linux"
+    ],
+    "stars": 208,
+    "description": "Conker's Bad Fur Day running natively on PC: an N64 recompilation with a Classic mode true to the N64 and a Modern mode (widescreen, smooth frame rate, free camera).",
+    "version": "v1.4.8",
+    "releasedAt": "2026-12-03",
+    "sizeBytes": 43674796,
+    "releaseUrl": "https://github.com/DahSidiAbdallah/ConkerBFDReloaded/releases/tag/v1.4.8",
+    "licenseId": "MIT",
+    "licenseUrl": "https://api.github.com/licenses/mit",
+    "curated": true
   },
   {
     "id": "atlantean98-alien-trilogy-remastered",
@@ -667,25 +730,6 @@
     "releaseUrl": "https://github.com/SamiEnazi/infamous2-port/releases/tag/v0.6.4",
     "licenseId": "MIT",
     "licenseUrl": "https://api.github.com/licenses/mit",
-    "curated": true
-  },
-  {
-    "id": "yharnam-hunters-paleblood",
-    "repo": "Yharnam-Hunters/Paleblood",
-    "title": "Bloodborne",
-    "game": "bloodborne",
-    "author": "Yharnam-Hunters",
-    "console": "PlayStation 4",
-    "mechanism": "native",
-    "platforms": [],
-    "stars": 235,
-    "description": "A decompilation of Bloodborne (CUSA03173 v1.09) with its own runtime: the game's code rewritten as readable C++, one verified function at a time. The game doesn't run on it yet; 21 functions verified. No game files included.",
-    "version": null,
-    "releasedAt": "2026-12-02",
-    "sizeBytes": null,
-    "releaseUrl": "https://github.com/Yharnam-Hunters/Paleblood/releases",
-    "licenseId": "GPL-2.0",
-    "licenseUrl": "https://api.github.com/licenses/gpl-2.0",
     "curated": true
   },
   {
@@ -1181,7 +1225,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 137,
+    "stars": 138,
     "description": "Mario Kart 8 Deluxe recompiled to run natively on your PC: no JIT, FSR 3.1 + frame generation, experimental DLSS, 720p to 4K output, HDR10. Bring your own game files.",
     "version": "v0.2.5",
     "releasedAt": "2026-12-02",
@@ -1316,7 +1360,7 @@
       "Linux",
       "Android"
     ],
-    "stars": 81,
+    "stars": 82,
     "description": "Native Linux, Windows and Android port of Shadow of the Colossus (PS2 USA), based on Celosia/PS2Recomp; requires your own ROM.",
     "version": "v1.2.23",
     "releasedAt": "2026-12-01",
@@ -1490,28 +1534,6 @@
     "releaseUrl": "https://github.com/chrissotraidis/bluewake/releases/tag/v0.13.0",
     "licenseId": "GPL-3.0",
     "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
-    "curated": true
-  },
-  {
-    "id": "amarillonl-ssx-recomp",
-    "repo": "AmarilloNL/ssx-recomp",
-    "title": "SSX",
-    "game": "ssx-2012",
-    "author": "AmarilloNL",
-    "console": "Xbox 360",
-    "mechanism": "recompiled",
-    "platforms": [
-      "Windows",
-      "Linux"
-    ],
-    "stars": 54,
-    "description": "Native PC port of SSX (2012) via Xbox 360 static recompilation. Bring your own ISO.",
-    "version": "v2.0.4",
-    "releasedAt": "2026-12-01",
-    "sizeBytes": 380085,
-    "releaseUrl": "https://github.com/AmarilloNL/ssx-recomp/releases/tag/v2.0.4",
-    "licenseId": "NOASSERTION",
-    "licenseUrl": null,
     "curated": true
   },
   {
@@ -2842,7 +2864,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 2416,
+    "stars": 2415,
     "description": "Uncharted: The Nathan Drake Collection running natively on Windows - by SuperMedo",
     "version": "v0.3.16",
     "releasedAt": "2026-11-28",
@@ -3135,7 +3157,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 96,
+    "stars": 97,
     "description": "inFamous 2 (PS3) statically recompiled to a native Windows PC port, with a launcher that builds it from your own game files. No game files included.",
     "version": "v0.1.48",
     "releasedAt": "2026-11-27",
@@ -3445,7 +3467,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 412,
+    "stars": 413,
     "description": "Unoficial Native Windows PC port of The Last of Us Remastered (PS4, CUSA00552). Runs the game’s own x86-64 code on a custom runtime, with PS4 system libraries reimplemented and a Vulkan renderer based on shadPS4. Includes a launcher. No game files included: you need your own copy.",
     "version": "v0.6.0",
     "releasedAt": "2026-11-26",
@@ -3733,7 +3755,7 @@
       "Android",
       "iOS"
     ],
-    "stars": 606,
+    "stars": 607,
     "description": "PC, Android, iOS and macOS port of the ICO (PS2) decompilation (nathanialf/ico): Windows, Linux, Steam Deck, Android, iPhone via LiveContainer and Apple-silicon Mac (contributed). Contains no game data.",
     "version": "v0.11.16",
     "releasedAt": "2026-11-25",
@@ -4006,7 +4028,7 @@
     "console": "PlayStation 2",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 3941,
+    "stars": 3942,
     "description": "Playstation 2 Static Recompiler & Runtime Tool to make native PC ports",
     "version": null,
     "releasedAt": "2026-11-24",
@@ -4322,7 +4344,7 @@
     "console": "Xbox 360",
     "mechanism": "native",
     "platforms": [],
-    "stars": 104,
+    "stars": 105,
     "description": "This project is a PC port of the game Battlefield: Bad Company, which was released for the Xbox 360.",
     "version": "v1.4.0",
     "releasedAt": "2026-11-22",
@@ -4342,7 +4364,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 77,
+    "stars": 78,
     "description": "WWE SmackDown! Here Comes the Pain (PS2) static recompilation for PC - work in progress. Bring your own disc; no game code or files included.",
     "version": "v0.3.7",
     "releasedAt": "2026-11-21",
@@ -4875,7 +4897,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 116,
+    "stars": 117,
     "description": "A native PC port of Mario Kart Arcade GP and GP 2 by static recompilation. Builds the games from your own disc images.",
     "version": "v1.0.6",
     "releasedAt": "2026-11-17",
@@ -5584,7 +5606,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 5815,
+    "stars": 5817,
     "description": "Bloodborne running natively on Windows 10/11: launcher in 13 languages, DLSS, FSR 3.1/4, unlocked FPS, cheats, mods, one-click updates.",
     "version": "windows-v1.9.8.6",
     "releasedAt": "2026-11-13",
@@ -5965,7 +5987,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 301,
+    "stars": 302,
     "description": "Native Windows port of Tekken Tag Tournament 2 (Xbox 360) by static recompilation. Not an emulator. Ships no game data - the installer builds the game from your own disc image and Title Update 3.",
     "version": "v0.2.0",
     "releasedAt": "2026-11-09",
@@ -6758,7 +6780,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 34439,
+    "stars": 34438,
     "description": "PlayStation 4 emulator for Windows, Linux, macOS and FreeBSD written in C++",
     "version": "v.0.21.0",
     "releasedAt": "2026-10-30",
@@ -6928,7 +6950,7 @@
     "console": "Xbox",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 1017,
+    "stars": 1018,
     "description": "An unofficial original Xbox version PC port of BLACK (2006) via static recompilation.",
     "version": "V3",
     "releasedAt": "2026-10-29",
@@ -7062,28 +7084,6 @@
     "curated": true
   },
   {
-    "id": "dahsidiabdallah-conkerbfdreloaded",
-    "repo": "DahSidiAbdallah/ConkerBFDReloaded",
-    "title": "Conker's Bad Fur Day",
-    "game": "conkers-bad-fur-day",
-    "author": "DahSidiAbdallah",
-    "console": "Nintendo 64",
-    "mechanism": "recompiled",
-    "platforms": [
-      "Windows",
-      "Linux"
-    ],
-    "stars": 208,
-    "description": "Conker's Bad Fur Day running natively on PC: an N64 recompilation with a Classic mode true to the N64 and a Modern mode (widescreen, smooth frame rate, free camera).",
-    "version": "v1.4.7",
-    "releasedAt": "2026-10-28",
-    "sizeBytes": 43672796,
-    "releaseUrl": "https://github.com/DahSidiAbdallah/ConkerBFDReloaded/releases/tag/v1.4.7",
-    "licenseId": "MIT",
-    "licenseUrl": "https://api.github.com/licenses/mit",
-    "curated": true
-  },
-  {
     "id": "rrika-cdcenginedxhr",
     "repo": "rrika/cdcEngineDXHR",
     "title": "Deus Ex: Human Revolution",
@@ -7135,7 +7135,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 4253,
+    "stars": 4252,
     "description": "Bloodborne (v1.09) running natively on Linux and Windows: the game's x86-64 code runs as is, GPU side translated to Vulkan; FSR 4 / DLSS, co-op (BBSC). Bring your own dump.",
     "version": "0.7",
     "releasedAt": "2026-10-28",
@@ -7360,7 +7360,7 @@
     "console": "Nintendo Switch",
     "mechanism": "native",
     "platforms": [],
-    "stars": 8471,
+    "stars": 8472,
     "description": "Play your own Tears of the Kingdom and Breath of the Wild natively on Apple silicon Mac, iPhone and iPad. Not an emulator: the game's ARM64 code runs directly, NVN rebuilt on Metal. Bring your own game.",
     "version": "v2026.10.25",
     "releasedAt": "2026-10-25",
@@ -7530,7 +7530,7 @@
     "console": "Xbox",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 65,
+    "stars": 64,
     "description": "An unofficial original Xbox version PC port of The Warriors via static recompilation.",
     "version": "v0.2.0-alpha",
     "releasedAt": "2026-10-24",
@@ -7672,7 +7672,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 1303,
+    "stars": 1304,
     "description": "Native PC port (Linux/Windows) of inFAMOUS Second Son (PS4, CUSA00223) — in development, playable; runs your own game dump; no game or firmware files included. Motion sensor emulation. | Port nativo para PC de inFAMOUS Second Son (em desenvolvimento) — usa o seu próprio dump.",
     "version": "v1.0",
     "releasedAt": "2026-10-22",
@@ -7899,6 +7899,26 @@
     "licenseId": "GPL-3.0",
     "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
     "curated": true
+  },
+  {
+    "id": "recomp-code-street-recomp-v3",
+    "repo": "recomp-code/street-recomp-v3",
+    "title": "Street V 3",
+    "game": null,
+    "author": "recomp-code",
+    "console": "PC",
+    "mechanism": "native",
+    "platforms": [
+      "macOS"
+    ],
+    "stars": 40,
+    "description": "",
+    "version": "v1.4.1",
+    "releasedAt": "2026-10-20",
+    "sizeBytes": 84687308,
+    "releaseUrl": "https://github.com/recomp-code/street-recomp-v3/releases/tag/v1.4.1",
+    "licenseId": "GPL-3.0",
+    "licenseUrl": "https://api.github.com/licenses/gpl-3.0"
   },
   {
     "id": "blacklineinteractive-driveclub-port",
@@ -8482,7 +8502,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 135,
+    "stars": 136,
     "description": "",
     "version": "v1.0",
     "releasedAt": "2026-10-07",
