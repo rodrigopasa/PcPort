@@ -27,7 +27,7 @@
     "console": "Nintendo Switch",
     "mechanism": "emulator",
     "platforms": [],
-    "stars": 378,
+    "stars": 380,
     "description": "Static ARM64 to x86 recompiler (GPLv3)",
     "version": null,
     "releasedAt": "2026-12-03",
@@ -105,7 +105,7 @@
     "console": "PlayStation 3",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 136,
+    "stars": 137,
     "description": "Unofficial native PC port of Killzone HD (PS3) by static recompilation. Builds on your PC from your own game.",
     "version": null,
     "releasedAt": "2026-12-03",
@@ -504,7 +504,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 104,
+    "stars": 105,
     "description": "Unofficial static recompilation of Splatoon Raiders (Switch 2) to native Linux/Windows x86-64 with a Vulkan renderer. No game data included: bring your own dump.",
     "version": "v0.2.6",
     "releasedAt": "2026-12-03",
@@ -523,7 +523,7 @@
     "console": "Xbox 360",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 381,
+    "stars": 380,
     "description": "A static recompilation of Midnight Club: Los Angeles (Complete Edition) for Windows and Linux (x86-64), built on the ReXGlue SDK.",
     "version": null,
     "releasedAt": "2026-12-03",
@@ -547,7 +547,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 261,
+    "stars": 262,
     "description": "CPS-2 Recomp: unofficial native PC ports of Capcom CPS-2 arcade games (Street Fighter Alpha 2, Super Puzzle Fighter II Turbo, Vampire Savior) via static recompilation, with training modes, in one launcher: macOS, Linux, Steam Deck, Windows. Requires your own ROM sets. Beta.",
     "version": "v2.2.0",
     "releasedAt": "2026-12-03",
@@ -611,11 +611,11 @@
       "Windows",
       "Linux"
     ],
-    "stars": 232,
+    "stars": 231,
     "description": "Call of Duty: Modern Warfare 2 (2009) for Xbox 360 recompiled for Windows & Linux",
     "version": "v0.9.3",
     "releasedAt": "2026-12-03",
-    "sizeBytes": 18200447,
+    "sizeBytes": 18200386,
     "releaseUrl": "https://github.com/PaulCombal/mw2-recompiled/releases/tag/v0.9.3",
     "licenseId": "GPL-3.0",
     "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
@@ -630,7 +630,7 @@
     "console": "PlayStation 2",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 94,
+    "stars": 95,
     "description": "Native port of Shadow of the Colossus (PS2) to macOS and PS Vita: static recompilation with PS2Recomp, a native Metal/OpenGL renderer, and a decompilation in progress",
     "version": null,
     "releasedAt": "2026-12-03",
@@ -649,7 +649,7 @@
     "console": "PlayStation 4",
     "mechanism": "native",
     "platforms": [
-      "PC"
+      "Linux"
     ],
     "stars": 2134,
     "description": "Native Windows port of Shadow of the Colossus (PS4, CUSA08809) - bring your own game dump. Port nativo para PC.",
@@ -659,6 +659,68 @@
     "releaseUrl": "https://github.com/AjncSystem/ShadowOfTheColossus-PC/releases/tag/v0.79.1",
     "licenseId": "GPL-2.0",
     "licenseUrl": "https://api.github.com/licenses/gpl-2.0",
+    "curated": true
+  },
+  {
+    "id": "thebozos-tmb-recomp",
+    "repo": "TheBozos/TMB_Recomp",
+    "title": "Twisted Metal: Black",
+    "game": "twisted-metal-black",
+    "author": "TheBozos",
+    "console": "PlayStation 2",
+    "mechanism": "recompiled",
+    "platforms": [
+      "Linux"
+    ],
+    "stars": 54,
+    "description": "Twisted Metal: Black (USA, SCUS-97101) as a native PC port: static recompilation with PS2Recomp (no game data)",
+    "version": "v0.8.1",
+    "releasedAt": "2026-12-03",
+    "sizeBytes": 452279667,
+    "releaseUrl": "https://github.com/TheBozos/TMB_Recomp/releases/tag/v0.8.1",
+    "licenseId": "NOASSERTION",
+    "licenseUrl": null,
+    "curated": true
+  },
+  {
+    "id": "russophone-tomodachi-ltd-recomp",
+    "repo": "RussoPhone/tomodachi-ltd-recomp",
+    "title": "Tomodachi Life: Living the Dream",
+    "game": "tomodachi-life-ltd",
+    "author": "RussoPhone",
+    "console": "Nintendo Switch",
+    "mechanism": "in-progress",
+    "platforms": [],
+    "stars": 72,
+    "description": "Unofficial native PC port (alpha) of Tomodachi Life: Living the Dream, built on your computer from your own copy. Linux first. NO game files, firmware or keys included.",
+    "version": null,
+    "releasedAt": "2026-12-03",
+    "sizeBytes": null,
+    "releaseUrl": "https://github.com/RussoPhone/tomodachi-ltd-recomp/releases",
+    "licenseId": "GPL-3.0",
+    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
+    "curated": true
+  },
+  {
+    "id": "tekrantgaming-earthworm-jim-hd-recompiled",
+    "repo": "TekRantGaming/earthworm-jim-hd-recompiled",
+    "title": "Earthworm Jim HD",
+    "game": "earthworm-jim-hd",
+    "author": "TekRantGaming",
+    "console": "Xbox 360",
+    "mechanism": "recompiled",
+    "platforms": [
+      "Windows",
+      "Linux"
+    ],
+    "stars": 133,
+    "description": "Native PC port of Earthworm Jim HD (Xbox Live Arcade) via static recompilation, with the TRG launcher",
+    "version": "v2.0.0",
+    "releasedAt": "2026-12-03",
+    "sizeBytes": 34204152,
+    "releaseUrl": "https://github.com/TekRantGaming/earthworm-jim-hd-recompiled/releases/tag/v2.0.0",
+    "licenseId": null,
+    "licenseUrl": null,
     "curated": true
   },
   {
@@ -868,7 +930,7 @@
       "Android",
       "iOS"
     ],
-    "stars": 102,
+    "stars": 103,
     "description": "Nightjar: native port of Resident Evil 4 (GameCube), built from the game's decompilation. Experimental, Android arm64. Bring your own disc.",
     "version": "nightly-20261202-1",
     "releasedAt": "2026-12-02",
@@ -892,7 +954,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 2673,
+    "stars": 2674,
     "description": "Static recompilation of Link's Awakening (Switch) to native macOS, Windows, Linux, iOS and Android.",
     "version": "v0.6.2",
     "releasedAt": "2026-12-02",
@@ -957,7 +1019,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 612,
+    "stars": 613,
     "description": "Dragon's Crown Pro native PC port for Windows, with direct PS4 PKG installation, TRG launcher and modern graphics options",
     "version": "v1.6.1",
     "releasedAt": "2026-12-02",
@@ -979,7 +1041,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 534,
+    "stars": 537,
     "description": "The 2012 Forza Horizon, native on Windows and Linux, and online again: Horizon World, leaderboards and Rivals on a public server you can also self-host. Bring your own copy.",
     "version": "v0.4.4",
     "releasedAt": "2026-12-02",
@@ -1241,27 +1303,6 @@
     "curated": true
   },
   {
-    "id": "thebozos-tmb-recomp",
-    "repo": "TheBozos/TMB_Recomp",
-    "title": "Twisted Metal: Black",
-    "game": "twisted-metal-black",
-    "author": "TheBozos",
-    "console": "PlayStation 2",
-    "mechanism": "recompiled",
-    "platforms": [
-      "Linux"
-    ],
-    "stars": 54,
-    "description": "Twisted Metal: Black (USA, SCUS-97101) as a native PC port: static recompilation with PS2Recomp (no game data)",
-    "version": "v0.8.0",
-    "releasedAt": "2026-12-02",
-    "sizeBytes": 452279667,
-    "releaseUrl": "https://github.com/TheBozos/TMB_Recomp/releases/tag/v0.8.0",
-    "licenseId": "NOASSERTION",
-    "licenseUrl": null,
-    "curated": true
-  },
-  {
     "id": "vnnc1-mk8-online",
     "repo": "Vnnc1/MK8-online",
     "title": "Mario Kart 8 Deluxe",
@@ -1315,7 +1356,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 60,
+    "stars": 61,
     "description": "Open-source engine port of Harry Potter and the Philosopher's Stone / Sorcerer's Stone (PC, 2001), checked against the original. Native on macOS, Windows and Linux. Requires your own game files.",
     "version": "v1.1.1",
     "releasedAt": "2026-12-02",
@@ -1359,7 +1400,7 @@
       "Linux",
       "Android"
     ],
-    "stars": 421,
+    "stars": 422,
     "description": "Ninja Gaiden Black (Xbox, 2005) statically recompiled into native Linux, Windows and Android, drawn by its own Vulkan renderer. A steady 60 fps, widescreen and ultrawide, keyboard and mouse, touch controls on Android, Steam Deck ready. Bring your own copy of the game.",
     "version": "v1.0.8",
     "releasedAt": "2026-12-02",
@@ -1404,7 +1445,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 191,
+    "stars": 192,
     "description": "Battlefield 1943 Reborn: the Xbox 360 game running natively on PC, with its online multiplayer restored. Releases and server packages.",
     "version": "v0.4.8.7",
     "releasedAt": "2026-12-02",
@@ -1525,7 +1566,7 @@
       "Linux",
       "Android"
     ],
-    "stars": 83,
+    "stars": 84,
     "description": "Native Linux, Windows and Android port of Shadow of the Colossus (PS2 USA), based on Celosia/PS2Recomp; requires your own ROM.",
     "version": "v1.2.23",
     "releasedAt": "2026-12-01",
@@ -2001,7 +2042,7 @@
     "console": "Xbox 360",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 648,
+    "stars": 649,
     "description": "This is an open source, all-in-one, static recompilation project that I built from the ground up for the Xbox 360 Gears of War series. All 4 games have been personally recompiled for use with a fully native renderer by me.",
     "version": "0.7.1",
     "releasedAt": "2026-11-30",
@@ -2205,7 +2246,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 73,
+    "stars": 74,
     "description": "GoldenEye007: Reloaded 2011 [Xbox360] game static recompilation project based on RexGlue-SDK",
     "version": "1.7",
     "releasedAt": "2026-11-30",
@@ -2468,7 +2509,7 @@
     "platforms": [
       "Linux"
     ],
-    "stars": 107,
+    "stars": 108,
     "description": "Native Windows PC recompilation of the unreleased GoldenEye 007 Xbox 360/XBLA remaster using ReXGlue. Requires your own copy.",
     "version": "v0.9.8",
     "releasedAt": "2026-11-29",
@@ -2513,7 +2554,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 110,
+    "stars": 111,
     "description": "Unofficial native PC ports of the classic Monster Hunter games via static recompilation, starting with Freedom Unite. No emulator. Bring your own copy",
     "version": "v0.13.2",
     "releasedAt": "2026-11-29",
@@ -3235,7 +3276,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 8727,
+    "stars": 8730,
     "description": "Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64, with a Vulkan renderer. Game files not included.",
     "version": "v0.5.1",
     "releasedAt": "2026-11-27",
@@ -3482,7 +3523,7 @@
       "macOS",
       "iOS"
     ],
-    "stars": 387,
+    "stars": 388,
     "description": "The iOS and MacOS port of Xenia, the Xbox 360 Emulator Research project.",
     "version": "release-v2.3.5-build-12326",
     "releasedAt": "2026-11-26",
@@ -3490,25 +3531,6 @@
     "releaseUrl": "https://github.com/xenios-jp/XeniOS/releases/tag/release-v2.3.5-build-12326",
     "licenseId": "BSD-3-Clause",
     "licenseUrl": "https://api.github.com/licenses/bsd-3-clause",
-    "curated": true
-  },
-  {
-    "id": "russophone-tomodachi-ltd-recomp",
-    "repo": "RussoPhone/tomodachi-ltd-recomp",
-    "title": "Tomodachi Life: Living the Dream",
-    "game": "tomodachi-life-ltd",
-    "author": "RussoPhone",
-    "console": "Nintendo Switch",
-    "mechanism": "in-progress",
-    "platforms": [],
-    "stars": 72,
-    "description": "Unofficial native PC port (alpha) of Tomodachi Life: Living the Dream, built on your computer from your own copy. Linux first. NO game files, firmware or keys included.",
-    "version": null,
-    "releasedAt": "2026-11-26",
-    "sizeBytes": null,
-    "releaseUrl": "https://github.com/RussoPhone/tomodachi-ltd-recomp/releases",
-    "licenseId": "GPL-3.0",
-    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
     "curated": true
   },
   {
@@ -4084,7 +4106,7 @@
     "console": "PlayStation 2",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 3945,
+    "stars": 3946,
     "description": "Playstation 2 Static Recompiler & Runtime Tool to make native PC ports",
     "version": null,
     "releasedAt": "2026-11-24",
@@ -4271,7 +4293,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 380,
+    "stars": 381,
     "description": "Burnout Revenge recompilation based on RexGlue + standalone Plume render",
     "version": "v0.4.19",
     "releasedAt": "2026-11-23",
@@ -4485,7 +4507,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 331,
+    "stars": 332,
     "description": "StarFox Remake [recompiled]: static recompilation of Star Fox (Nintendo Switch 2) into a native Windows app, built on your PC from your own copy. No game files included.",
     "version": "v1.2.0",
     "releasedAt": "2026-11-21",
@@ -5529,7 +5551,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 818,
+    "stars": 820,
     "description": "A native Windows and Linux port of Grand Theft Auto: Vice City Stories (PS2, USA, SLUS-21590), made by recompiling the game's PS2 executable into C++",
     "version": "v0.3.0",
     "releasedAt": "2026-11-14",
@@ -5662,7 +5684,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 5822,
+    "stars": 5823,
     "description": "Bloodborne running natively on Windows 10/11: launcher in 13 languages, DLSS, FSR 3.1/4, unlocked FPS, cheats, mods, one-click updates.",
     "version": "windows-v1.9.8.6",
     "releasedAt": "2026-11-13",
@@ -6621,7 +6643,7 @@
       "Android",
       "iOS"
     ],
-    "stars": 1621,
+    "stars": 1622,
     "description": "Unofficial Windows/Linux/macOS/Android/iOS Port of Animal Crossing Gamecube",
     "version": "v1.0.0",
     "releasedAt": "2026-11-02",
@@ -6836,7 +6858,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 34441,
+    "stars": 34442,
     "description": "PlayStation 4 emulator for Windows, Linux, macOS and FreeBSD written in C++",
     "version": "v.0.21.0",
     "releasedAt": "2026-10-30",
@@ -7006,7 +7028,7 @@
     "console": "Xbox",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 1020,
+    "stars": 1021,
     "description": "An unofficial original Xbox version PC port of BLACK (2006) via static recompilation.",
     "version": "V3",
     "releasedAt": "2026-10-29",
@@ -8081,28 +8103,6 @@
     "curated": true
   },
   {
-    "id": "tekrantgaming-earthworm-jim-hd-recompiled",
-    "repo": "TekRantGaming/earthworm-jim-hd-recompiled",
-    "title": "Earthworm Jim HD",
-    "game": "earthworm-jim-hd",
-    "author": "TekRantGaming",
-    "console": "Xbox 360",
-    "mechanism": "recompiled",
-    "platforms": [
-      "Windows",
-      "Linux"
-    ],
-    "stars": 131,
-    "description": "Native PC port of Earthworm Jim HD (Xbox Live Arcade) via static recompilation, with the TRG launcher",
-    "version": "v0.9.6",
-    "releasedAt": "2026-10-18",
-    "sizeBytes": 56211960,
-    "releaseUrl": "https://github.com/TekRantGaming/earthworm-jim-hd-recompiled/releases/tag/v0.9.6",
-    "licenseId": null,
-    "licenseUrl": null,
-    "curated": true
-  },
-  {
     "id": "mstan-starfoxsnesrecomp",
     "repo": "mstan/StarFoxSNESRecomp",
     "title": "Star Fox",
@@ -8740,7 +8740,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 283,
+    "stars": 284,
     "description": "",
     "version": "V1.2.2",
     "releasedAt": "2026-10-02",
