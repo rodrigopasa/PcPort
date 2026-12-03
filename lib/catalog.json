@@ -8,7 +8,7 @@
     "console": "Xbox",
     "mechanism": "native",
     "platforms": [],
-    "stars": 171,
+    "stars": 172,
     "description": "Halo 2 decompilation (decomp) for the original Xbox: a matching decompilation of the retail game into C/C++ source, rebuilt byte for byte, toward native PC, Linux and handheld ports. Contributors welcome. Source only; bring your own disc.",
     "version": null,
     "releasedAt": "2026-12-03",
@@ -167,7 +167,7 @@
       "Windows",
       "macOS"
     ],
-    "stars": 1027,
+    "stars": 1028,
     "description": "An unofficial PC port of the Xbox 360 version of Sonic the Hedgehog (2006) created through the process of static recompilation",
     "version": "v1.0.1",
     "releasedAt": "2026-12-03",
@@ -397,7 +397,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 115,
+    "stars": 116,
     "description": "Kid Icarus: Uprising Recompiled — Native self-bootstrapping AOT & Vulkan port for Windows, macOS (Apple Silicon), Linux/Steam Deck & Nintendo Switch. Compiles from your own decrypted USA/EU ROM.",
     "version": "v0.3.5",
     "releasedAt": "2026-12-03",
@@ -589,7 +589,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 79,
+    "stars": 80,
     "description": "Wet [Xbox360] game static recompilation project based on RexGlue-SDK",
     "version": "1.9",
     "releasedAt": "2026-12-03",
@@ -651,7 +651,7 @@
     "platforms": [
       "Linux"
     ],
-    "stars": 2134,
+    "stars": 2135,
     "description": "Native Windows port of Shadow of the Colossus (PS4, CUSA08809) - bring your own game dump. Port nativo para PC.",
     "version": "v0.79.1",
     "releasedAt": "2026-12-03",
@@ -713,7 +713,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 133,
+    "stars": 136,
     "description": "Native PC port of Earthworm Jim HD (Xbox Live Arcade) via static recompilation, with the TRG launcher",
     "version": "v2.0.0",
     "releasedAt": "2026-12-03",
@@ -735,11 +735,56 @@
     "stars": 54,
     "description": "Alien Trilogy: Remastered - a native Windows port of Alien Trilogy (1996) with new modes. Bring your own PS1 disc; no game files included.",
     "version": null,
-    "releasedAt": "2026-12-02",
+    "releasedAt": "2026-12-03",
     "sizeBytes": null,
     "releaseUrl": "https://github.com/Atlantean98/Alien-Trilogy-Remastered/releases",
     "licenseId": "MIT",
     "licenseUrl": "https://api.github.com/licenses/mit"
+  },
+  {
+    "id": "saulob-dragons-crown-pro-pc",
+    "repo": "saulob/dragons-crown-pro-pc",
+    "title": "Dragon's Crown Pro",
+    "game": "dragons-crown",
+    "author": "saulob",
+    "console": "PlayStation 4",
+    "mechanism": "native",
+    "platforms": [
+      "Windows",
+      "Linux"
+    ],
+    "stars": 613,
+    "description": "Dragon's Crown Pro native PC port for Windows, with direct PS4 PKG installation, TRG launcher and modern graphics options",
+    "version": "v1.7.0",
+    "releasedAt": "2026-12-03",
+    "sizeBytes": 42359195,
+    "releaseUrl": "https://github.com/saulob/dragons-crown-pro-pc/releases/tag/v1.7.0",
+    "licenseId": "GPL-2.0",
+    "licenseUrl": "https://api.github.com/licenses/gpl-2.0",
+    "curated": true
+  },
+  {
+    "id": "gamboozino-ngbrecomp",
+    "repo": "gamboozino/ngbrecomp",
+    "title": "Ninja Gaiden Black",
+    "game": "ninja-gaiden-black",
+    "author": "gamboozino",
+    "console": "Xbox",
+    "mechanism": "recompiled",
+    "platforms": [
+      "Windows",
+      "Linux",
+      "Android"
+    ],
+    "stars": 423,
+    "description": "Ninja Gaiden Black (Xbox, 2005) statically recompiled into native Linux, Windows and Android, drawn by its own Vulkan renderer. A steady 60 fps, widescreen and ultrawide, keyboard and mouse, touch controls on Android, Steam Deck ready. Bring your own copy of the game.",
+    "version": "v1.1.0",
+    "releasedAt": "2026-12-03",
+    "sizeBytes": 42252792,
+    "releaseUrl": "https://github.com/gamboozino/ngbrecomp/releases/tag/v1.1.0",
+    "licenseId": "GPL-3.0",
+    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
+    "curated": true
   },
   {
     "id": "roz1077-true-crime-new-york-city-recomp",
@@ -1008,28 +1053,6 @@
     "curated": true
   },
   {
-    "id": "saulob-dragons-crown-pro-pc",
-    "repo": "saulob/dragons-crown-pro-pc",
-    "title": "Dragon's Crown Pro",
-    "game": "dragons-crown",
-    "author": "saulob",
-    "console": "PlayStation 4",
-    "mechanism": "native",
-    "platforms": [
-      "Windows",
-      "Linux"
-    ],
-    "stars": 613,
-    "description": "Dragon's Crown Pro native PC port for Windows, with direct PS4 PKG installation, TRG launcher and modern graphics options",
-    "version": "v1.6.1",
-    "releasedAt": "2026-12-02",
-    "sizeBytes": 42227226,
-    "releaseUrl": "https://github.com/saulob/dragons-crown-pro-pc/releases/tag/v1.6.1",
-    "licenseId": "GPL-2.0",
-    "licenseUrl": "https://api.github.com/licenses/gpl-2.0",
-    "curated": true
-  },
-  {
     "id": "fh1-reimagined-forzahorizon1-reimagined",
     "repo": "FH1-ReImagined/ForzaHorizon1-ReImagined",
     "title": "Forza Horizon",
@@ -1041,7 +1064,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 537,
+    "stars": 538,
     "description": "The 2012 Forza Horizon, native on Windows and Linux, and online again: Horizon World, leaderboards and Rivals on a public server you can also self-host. Bring your own copy.",
     "version": "v0.4.4",
     "releasedAt": "2026-12-02",
@@ -1292,7 +1315,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 390,
+    "stars": 391,
     "description": "Ninja Gaiden II (Xbox 360, 2008) statically recompiled into native Linux and Windows builds, drawn by its own Vulkan renderer. A steady 60 fps, up to 8x render scale, widescreen and ultrawide, keyboard and mouse, mods, Steam Deck ready. Bring your own copy of the game.",
     "version": "v0.9.5",
     "releasedAt": "2026-12-02",
@@ -1383,29 +1406,6 @@
     "releasedAt": "2026-12-02",
     "sizeBytes": 213873799,
     "releaseUrl": "https://github.com/galarianpikachu2021-hue/Racing-8-DX-Recomp/releases/tag/v0.2.5",
-    "licenseId": "GPL-3.0",
-    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
-    "curated": true
-  },
-  {
-    "id": "gamboozino-ngbrecomp",
-    "repo": "gamboozino/ngbrecomp",
-    "title": "Ninja Gaiden Black",
-    "game": "ninja-gaiden-black",
-    "author": "gamboozino",
-    "console": "Xbox",
-    "mechanism": "recompiled",
-    "platforms": [
-      "Windows",
-      "Linux",
-      "Android"
-    ],
-    "stars": 422,
-    "description": "Ninja Gaiden Black (Xbox, 2005) statically recompiled into native Linux, Windows and Android, drawn by its own Vulkan renderer. A steady 60 fps, widescreen and ultrawide, keyboard and mouse, touch controls on Android, Steam Deck ready. Bring your own copy of the game.",
-    "version": "v1.0.8",
-    "releasedAt": "2026-12-02",
-    "sizeBytes": 42248696,
-    "releaseUrl": "https://github.com/gamboozino/ngbrecomp/releases/tag/v1.0.8",
     "licenseId": "GPL-3.0",
     "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
     "curated": true
@@ -1708,7 +1708,7 @@
       "Linux",
       "iOS"
     ],
-    "stars": 702,
+    "stars": 703,
     "description": "The Legend of Zelda: The Wind Waker Recompiled. Native for macOS, iOS, Windows, Linux, and Android.",
     "version": "v0.13.0",
     "releasedAt": "2026-12-01",
@@ -1771,7 +1771,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 805,
+    "stars": 806,
     "description": "A native Windows PC port of Super Mario Odyssey by static recompilation. Bring your own game: no game files included.",
     "version": "v1.2.1",
     "releasedAt": "2026-12-01",
@@ -1792,7 +1792,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 100,
+    "stars": 101,
     "description": "DOAX 2 Recompilation with RexGlue",
     "version": "v1.2.4",
     "releasedAt": "2026-12-01",
@@ -2509,7 +2509,7 @@
     "platforms": [
       "Linux"
     ],
-    "stars": 108,
+    "stars": 110,
     "description": "Native Windows PC recompilation of the unreleased GoldenEye 007 Xbox 360/XBLA remaster using ReXGlue. Requires your own copy.",
     "version": "v0.9.8",
     "releasedAt": "2026-11-29",
@@ -2728,7 +2728,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 290,
+    "stars": 291,
     "description": "Native Windows port of Demon's Souls (PS3, BLUS-30443) via ps3recomp static recompilation. Bring your own disc image; no game files included.",
     "version": "v2026.11.29",
     "releasedAt": "2026-11-29",
@@ -2858,7 +2858,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 281,
+    "stars": 282,
     "description": "Native Windows port of Dead or Alive Xtreme Beach Volleyball (Xbox), built by static recompilation with a hand-written runtime. Requires your own copy of the game.",
     "version": "v0.8.1",
     "releasedAt": "2026-11-28",
@@ -3164,7 +3164,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 1845,
+    "stars": 1847,
     "description": "Zelda Wind Waker HD Recomp",
     "version": "v0.5.3",
     "releasedAt": "2026-11-27",
@@ -3211,7 +3211,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 232,
+    "stars": 234,
     "description": "Native PC port of Diablo III: Reaper of Souls – Ultimate Evil Edition (PS4). Local co-op for 4.",
     "version": "v0.7.7",
     "releasedAt": "2026-11-27",
@@ -5164,7 +5164,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 908,
+    "stars": 909,
     "description": "Definitive Bloodborne PC Experience",
     "version": "v0.2.35",
     "releasedAt": "2026-11-15",
@@ -5684,7 +5684,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 5823,
+    "stars": 5824,
     "description": "Bloodborne running natively on Windows 10/11: launcher in 13 languages, DLSS, FSR 3.1/4, unlocked FPS, cheats, mods, one-click updates.",
     "version": "windows-v1.9.8.6",
     "releasedAt": "2026-11-13",
@@ -6133,7 +6133,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 986,
+    "stars": 987,
     "description": "Xbox 360 to PC port of Dante's Inferno using ReXGlue (static recompilation)",
     "version": "v0.8.6-beta-hotfix",
     "releasedAt": "2026-11-08",
@@ -6643,7 +6643,7 @@
       "Android",
       "iOS"
     ],
-    "stars": 1622,
+    "stars": 1623,
     "description": "Unofficial Windows/Linux/macOS/Android/iOS Port of Animal Crossing Gamecube",
     "version": "v1.0.0",
     "releasedAt": "2026-11-02",
@@ -7191,7 +7191,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 257,
+    "stars": 258,
     "description": "A static native recompilation of Need for Speed: Most Wanted (2005) Xbox 360",
     "version": "v1.0.2",
     "releasedAt": "2026-10-28",
@@ -8374,7 +8374,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 642,
+    "stars": 643,
     "description": "Static recompilation of a PSP game into a native executable. Vulkan and SDL3. Bring your own copy of the game.",
     "version": "v0.7.5",
     "releasedAt": "2026-10-13",
@@ -8851,7 +8851,7 @@
       "Android",
       "iOS"
     ],
-    "stars": 6614,
+    "stars": 6615,
     "description": "Dusklight brings a classic adventure to PC and mobile platforms with a variety of fixes and improvements.",
     "version": "v2.0.3",
     "releasedAt": "2026-09-30",
