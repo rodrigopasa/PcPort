@@ -396,12 +396,12 @@
       "Android",
       "iOS"
     ],
-    "stars": 104,
+    "stars": 103,
     "description": "Android · iOS · Windows · Linux — Nightjar, a native port of Resident Evil 4 (GameCube) built from the game's decompilation. No emulator. Touch, controller, keyboard and mouse. Bring your own disc. Linux build in progress.",
-    "version": "nightly-20261204-1",
+    "version": "nightly-20261204-2",
     "releasedAt": "2026-12-04",
     "sizeBytes": 28793436,
-    "releaseUrl": "https://github.com/st4rwhx/Resident-Evil-4-Native-Port/releases/tag/nightly-20261204-1",
+    "releaseUrl": "https://github.com/st4rwhx/Resident-Evil-4-Native-Port/releases/tag/nightly-20261204-2",
     "licenseId": "CC0-1.0",
     "licenseUrl": "https://api.github.com/licenses/cc0-1.0",
     "curated": true
@@ -624,7 +624,7 @@
     "console": "PC",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 112,
+    "stars": 114,
     "description": "Port of Longshot targeting 0400486024DEC000 rev 1.1.1 NS2 for Oberon APU optimized for RDNA2-class GPU (compute shaders) and a stable 30 (up to 60 with framegen) on PS5. Build on Linux/Windows(WSL) - No copyrighted files included ",
     "version": "v3.0.0-bugfix",
     "releasedAt": "2026-12-04",
@@ -632,6 +632,73 @@
     "releaseUrl": "https://github.com/rimidalv333/longshot-oberon/releases/tag/v3.0.0-bugfix",
     "licenseId": "GPL-3.0",
     "licenseUrl": "https://api.github.com/licenses/gpl-3.0"
+  },
+  {
+    "id": "bytesnrust-spirited-drive",
+    "repo": "BytesNRust/spirited-drive",
+    "title": "Spirited Drive",
+    "game": null,
+    "author": "BytesNRust",
+    "console": "PC",
+    "mechanism": "recompiled",
+    "platforms": [
+      "Windows",
+      "Linux",
+      "macOS"
+    ],
+    "stars": 60,
+    "description": "The Need for Speed SE (1996) on a new open-source engine, written from scratch in C: not an emulator, not a recompiled executable. Race it as it shipped, or with night, weather, new layouts and mods. macOS, Windows, Linux. Bring your own CD.",
+    "version": "v0.14.0",
+    "releasedAt": "2026-12-04",
+    "sizeBytes": 11876911,
+    "releaseUrl": "https://github.com/BytesNRust/spirited-drive/releases/tag/v0.14.0",
+    "licenseId": "GPL-3.0",
+    "licenseUrl": "https://api.github.com/licenses/gpl-3.0"
+  },
+  {
+    "id": "amarillonl-ssx-recomp",
+    "repo": "AmarilloNL/ssx-recomp",
+    "title": "SSX",
+    "game": "ssx-2012",
+    "author": "AmarilloNL",
+    "console": "Xbox 360",
+    "mechanism": "recompiled",
+    "platforms": [
+      "Windows",
+      "Linux"
+    ],
+    "stars": 54,
+    "description": "Native PC port of SSX (2012) via Xbox 360 static recompilation. Bring your own ISO.",
+    "version": "v2.0.6",
+    "releasedAt": "2026-12-04",
+    "sizeBytes": 382522,
+    "releaseUrl": "https://github.com/AmarilloNL/ssx-recomp/releases/tag/v2.0.6",
+    "licenseId": "NOASSERTION",
+    "licenseUrl": null,
+    "curated": true
+  },
+  {
+    "id": "genissonemilio-shadowofthecolossuspc",
+    "repo": "GenissonEmilio/ShadowOfTheColossusPC",
+    "title": "Shadow of the Colossus",
+    "game": "shadow-of-the-colossus",
+    "author": "GenissonEmilio",
+    "console": "PlayStation 2",
+    "mechanism": "recompiled",
+    "platforms": [
+      "Windows",
+      "Linux",
+      "Android"
+    ],
+    "stars": 85,
+    "description": "Native Linux, Windows and Android port of Shadow of the Colossus (PS2 USA), based on Celosia/PS2Recomp; requires your own ROM.",
+    "version": "v1.2.25",
+    "releasedAt": "2026-12-04",
+    "sizeBytes": 276336056,
+    "releaseUrl": "https://github.com/GenissonEmilio/ShadowOfTheColossusPC/releases/tag/v1.2.25",
+    "licenseId": "GPL-3.0",
+    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
+    "curated": true
   },
   {
     "id": "undecuple-project-helghast",
@@ -820,28 +887,6 @@
     "licenseUrl": null
   },
   {
-    "id": "bytesnrust-spirited-drive",
-    "repo": "BytesNRust/spirited-drive",
-    "title": "Spirited Drive",
-    "game": null,
-    "author": "BytesNRust",
-    "console": "PC",
-    "mechanism": "recompiled",
-    "platforms": [
-      "Windows",
-      "Linux",
-      "macOS"
-    ],
-    "stars": 59,
-    "description": "The Need for Speed SE (1996) on a new open-source engine, written from scratch in C: not an emulator, not a recompiled executable. Race it as it shipped, or with night, weather, new layouts and mods. macOS, Windows, Linux. Bring your own CD.",
-    "version": "v0.13.1",
-    "releasedAt": "2026-12-03",
-    "sizeBytes": 11555940,
-    "releaseUrl": "https://github.com/BytesNRust/spirited-drive/releases/tag/v0.13.1",
-    "licenseId": "GPL-3.0",
-    "licenseUrl": "https://api.github.com/licenses/gpl-3.0"
-  },
-  {
     "id": "xenosagaport-xenosaga-trilogy-port",
     "repo": "xenosagaport/xenosaga-trilogy-port",
     "title": "Xenosaga trilogy",
@@ -860,28 +905,6 @@
     "releaseUrl": "https://github.com/xenosagaport/xenosaga-trilogy-port/releases/tag/v0.1.7",
     "licenseId": "GPL-3.0",
     "licenseUrl": "https://api.github.com/licenses/gpl-3.0"
-  },
-  {
-    "id": "amarillonl-ssx-recomp",
-    "repo": "AmarilloNL/ssx-recomp",
-    "title": "SSX",
-    "game": "ssx-2012",
-    "author": "AmarilloNL",
-    "console": "Xbox 360",
-    "mechanism": "recompiled",
-    "platforms": [
-      "Windows",
-      "Linux"
-    ],
-    "stars": 54,
-    "description": "Native PC port of SSX (2012) via Xbox 360 static recompilation. Bring your own ISO.",
-    "version": "v2.0.5",
-    "releasedAt": "2026-12-03",
-    "sizeBytes": 381222,
-    "releaseUrl": "https://github.com/AmarilloNL/ssx-recomp/releases/tag/v2.0.5",
-    "licenseId": "NOASSERTION",
-    "licenseUrl": null,
-    "curated": true
   },
   {
     "id": "dahsidiabdallah-conkerbfdreloaded",
@@ -1028,7 +1051,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 235,
+    "stars": 234,
     "description": "Call of Duty: Modern Warfare 2 (2009) for Xbox 360 recompiled for Windows & Linux",
     "version": "v0.9.3",
     "releasedAt": "2026-12-03",
@@ -1049,7 +1072,7 @@
     "platforms": [
       "Linux"
     ],
-    "stars": 2141,
+    "stars": 2142,
     "description": "Native Windows port of Shadow of the Colossus (PS4, CUSA08809) - bring your own game dump. Port nativo para PC.",
     "version": "v0.79.1",
     "releasedAt": "2026-12-03",
@@ -1174,7 +1197,7 @@
       "Linux",
       "Android"
     ],
-    "stars": 425,
+    "stars": 426,
     "description": "Ninja Gaiden Black (Xbox, 2005) statically recompiled into native Linux, Windows and Android, drawn by its own Vulkan renderer. A steady 60 fps, widescreen and ultrawide, keyboard and mouse, touch controls on Android, Steam Deck ready. Bring your own copy of the game.",
     "version": "v1.1.0",
     "releasedAt": "2026-12-03",
@@ -1268,7 +1291,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 236,
+    "stars": 237,
     "description": "Eternal Sonata, recompiled for PC.",
     "version": "v1.4.0",
     "releasedAt": "2026-12-03",
@@ -1290,7 +1313,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 41,
+    "stars": 42,
     "description": "Native PC ports of Angry Birds Classic, Seasons, Rio and Star Wars (Xbox 360) via static recompilation, in one launcher",
     "version": "v2.0.0",
     "releasedAt": "2026-12-03",
@@ -1309,7 +1332,7 @@
     "console": "Xbox 360",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 193,
+    "stars": 194,
     "description": "Native PC port of Ace Combat 6: Fires of Liberation using XenonRecomp",
     "version": "v1.1.4",
     "releasedAt": "2026-12-03",
@@ -1610,7 +1633,7 @@
     "console": "Xbox 360",
     "mechanism": "native",
     "platforms": [],
-    "stars": 441,
+    "stars": 440,
     "description": "A native PC port of The Darkness (Xbox 360) for Windows, featuring DirectX 11 graphics, mouse and keyboard controls, and customizable settings.",
     "version": null,
     "releasedAt": "2026-12-02",
@@ -1898,29 +1921,6 @@
     "releaseUrl": "https://github.com/ColorsGateThrive/GTA6-Vice-City-Windows-Project/releases",
     "licenseId": null,
     "licenseUrl": null
-  },
-  {
-    "id": "genissonemilio-shadowofthecolossuspc",
-    "repo": "GenissonEmilio/ShadowOfTheColossusPC",
-    "title": "Shadow of the Colossus",
-    "game": "shadow-of-the-colossus",
-    "author": "GenissonEmilio",
-    "console": "PlayStation 2",
-    "mechanism": "recompiled",
-    "platforms": [
-      "Windows",
-      "Linux",
-      "Android"
-    ],
-    "stars": 85,
-    "description": "Native Linux, Windows and Android port of Shadow of the Colossus (PS2 USA), based on Celosia/PS2Recomp; requires your own ROM.",
-    "version": "v1.2.23",
-    "releasedAt": "2026-12-01",
-    "sizeBytes": 276330967,
-    "releaseUrl": "https://github.com/GenissonEmilio/ShadowOfTheColossusPC/releases/tag/v1.2.23",
-    "licenseId": "GPL-3.0",
-    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
-    "curated": true
   },
   {
     "id": "gage-marshall-psx-bios-decomp",
@@ -2326,7 +2326,7 @@
     "console": "Xbox 360",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 650,
+    "stars": 651,
     "description": "This is an open source, all-in-one, static recompilation project that I built from the ground up for the Xbox 360 Gears of War series. All 4 games have been personally recompiled for use with a fully native renderer by me.",
     "version": "0.7.1",
     "releasedAt": "2026-11-30",
@@ -2471,7 +2471,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 297,
+    "stars": 298,
     "description": "Def Jam: Fight for NY PC port — static recompilation of the original Xbox game for native Windows and macOS (Direct3D 11 / Vulkan). Bring your own game dump.",
     "version": "v1.3.0",
     "releasedAt": "2026-11-30",
@@ -2779,7 +2779,7 @@
     "console": "Xbox Series X|S",
     "mechanism": "in-progress",
     "platforms": [],
-    "stars": 181,
+    "stars": 182,
     "description": "Project ReCity: GTA VI (Xbox Series) static recompilation for Windows, built on your PC from your own copy. No game files included.",
     "version": null,
     "releasedAt": "2026-11-29",
@@ -2911,7 +2911,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 292,
+    "stars": 293,
     "description": "Native Windows port of Demon's Souls (PS3, BLUS-30443) via ps3recomp static recompilation. Bring your own disc image; no game files included.",
     "version": "v2026.11.29",
     "releasedAt": "2026-11-29",
@@ -3391,7 +3391,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 8770,
+    "stars": 8772,
     "description": "Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64, with a Vulkan renderer. Game files not included.",
     "version": "v0.5.1",
     "releasedAt": "2026-11-27",
@@ -3410,7 +3410,7 @@
     "console": "Xbox 360",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 96,
+    "stars": 97,
     "description": "An unofficial PC port of Far Cry Instincts: Predator via static recompilation.",
     "version": "V2",
     "releasedAt": "2026-11-27",
@@ -3429,7 +3429,7 @@
     "console": "Nintendo DS",
     "mechanism": "native",
     "platforms": [],
-    "stars": 773,
+    "stars": 774,
     "description": "Decompilation of Pokemon HeartGold/SoulSilver",
     "version": null,
     "releasedAt": "2026-11-27",
@@ -3616,7 +3616,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 56,
+    "stars": 55,
     "description": "Unofficial native recompilation of Super Robot Wars 64 for Windows, macOS, Linux/Steam Deck, Android and Switch: Japanese, English, Simplified and Traditional Chinese, Korean, widescreen, optional HD art, mods and bug fixes. Requires your own ROM.",
     "version": "v0.5.4.1",
     "releasedAt": "2026-11-26",
@@ -4032,7 +4032,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 140,
+    "stars": 139,
     "description": "Burnout 3: Takedown, native on every platform",
     "version": "v1.4.0",
     "releasedAt": "2026-11-24",
@@ -4364,7 +4364,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 383,
+    "stars": 382,
     "description": "Burnout Revenge recompilation based on RexGlue + standalone Plume render",
     "version": "v0.4.19",
     "releasedAt": "2026-11-23",
@@ -6883,7 +6883,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 34449,
+    "stars": 34450,
     "description": "PlayStation 4 emulator for Windows, Linux, macOS and FreeBSD written in C++",
     "version": "v.0.21.0",
     "releasedAt": "2026-10-30",
@@ -7442,7 +7442,7 @@
     "console": "Nintendo Switch",
     "mechanism": "native",
     "platforms": [],
-    "stars": 8489,
+    "stars": 8492,
     "description": "Play your own Tears of the Kingdom and Breath of the Wild natively on Apple silicon Mac, iPhone and iPad. Not an emulator: the game's ARM64 code runs directly, NVN rebuilt on Metal. Bring your own game.",
     "version": "v2026.10.25",
     "releasedAt": "2026-10-25",
@@ -7754,7 +7754,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 1310,
+    "stars": 1311,
     "description": "Native PC port (Linux/Windows) of inFAMOUS Second Son (PS4, CUSA00223) — in development, playable; runs your own game dump; no game or firmware files included. Motion sensor emulation. | Port nativo para PC de inFAMOUS Second Son (em desenvolvimento) — usa o seu próprio dump.",
     "version": "v1.0",
     "releasedAt": "2026-10-22",
@@ -7875,7 +7875,7 @@
     "console": "Game Boy Advance",
     "mechanism": "native",
     "platforms": [],
-    "stars": 1738,
+    "stars": 1739,
     "description": "Decompilation of Pokémon FireRed/LeafGreen",
     "version": null,
     "releasedAt": "2026-10-20",
@@ -8188,27 +8188,6 @@
     "releaseUrl": "https://github.com/nakaionyt/ShadowOfTheColossus-PC-FrameGen/releases/tag/v0.57-fg2",
     "licenseId": "GPL-2.0",
     "licenseUrl": "https://api.github.com/licenses/gpl-2.0",
-    "curated": true
-  },
-  {
-    "id": "mahmoud-mess-tekken6-recomp",
-    "repo": "mahmoud-mess/tekken6-recomp",
-    "title": "Tekken 6",
-    "game": "tekken-6",
-    "author": "mahmoud-mess",
-    "console": "Xbox 360",
-    "mechanism": "recompiled",
-    "platforms": [
-      "Windows"
-    ],
-    "stars": 104,
-    "description": "Original open-source static recompilation of Tekken 6 (Xbox 360) for native execution on PC. This project provides the recompilation foundation used by downstream projects including Tekken6 Native Online.",
-    "version": "Iterate",
-    "releasedAt": "2026-10-16",
-    "sizeBytes": 384863227,
-    "releaseUrl": "https://github.com/mahmoud-mess/tekken6-recomp/releases/tag/Iterate",
-    "licenseId": null,
-    "licenseUrl": null,
     "curated": true
   },
   {
