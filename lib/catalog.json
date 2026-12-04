@@ -88,7 +88,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 62,
+    "stars": 63,
     "description": "EarthBound Companion 1.0: native Windows port with Original and MaternalBound Redux, widescreen/4K, MSU music, controllers, Story Shuffle and 46 offline achievements. Linux, macOS and Android community previews. Bring your own clean USA ROM.",
     "version": "v1.0.41",
     "releasedAt": "2026-12-04",
@@ -232,7 +232,7 @@
     "platforms": [
       "Linux"
     ],
-    "stars": 94,
+    "stars": 95,
     "description": "Beta Windows/Linux recompilation port of True Crime: New York City (Xbox US & PAL)",
     "version": "v0.9.2-beta.6.5",
     "releasedAt": "2026-12-04",
@@ -354,7 +354,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 107,
+    "stars": 108,
     "description": "Unofficial PC port of Gran Turismo 5 on ps3recomp. Needs your own GT5 disc, EBOOT v1.00, no update: Europe BCES00569 (tested) or US BCUS98114 (untested). Code and tools only: no game files, keys or firmware.",
     "version": "v0.1.181",
     "releasedAt": "2026-12-04",
@@ -543,7 +543,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 121,
+    "stars": 122,
     "description": "Kid Icarus: Uprising Recompiled — Native self-bootstrapping AOT & Vulkan port for Windows, macOS (Apple Silicon), Linux/Steam Deck & Nintendo Switch. Compiles from your own decrypted USA/EU ROM.",
     "version": "v0.3.6",
     "releasedAt": "2026-12-04",
@@ -588,10 +588,10 @@
     ],
     "stars": 52,
     "description": "AI-written static recompilation of Mario Party (N64, USA) for PC and the web. Bring your own ROM.",
-    "version": "v0.2.50",
+    "version": "v0.2.51",
     "releasedAt": "2026-12-04",
-    "sizeBytes": 24870987,
-    "releaseUrl": "https://github.com/n64hub/mario-party-recomp/releases/tag/v0.2.50",
+    "sizeBytes": 24882481,
+    "releaseUrl": "https://github.com/n64hub/mario-party-recomp/releases/tag/v0.2.51",
     "licenseId": "GPL-3.0",
     "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
     "curated": true
@@ -967,7 +967,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 192,
+    "stars": 194,
     "description": "Battlefield 1943 Reborn: the Xbox 360 game running natively on PC, with its online multiplayer restored. Releases and server packages.",
     "version": "v0.4.8.8",
     "releasedAt": "2026-12-04",
@@ -1028,13 +1028,14 @@
     "console": "Nintendo Switch",
     "mechanism": "recompiled",
     "platforms": [
+      "Windows",
       "Linux"
     ],
     "stars": 138,
     "description": "Mario Kart 8 Deluxe recompiled to run natively on your PC: no JIT, FSR 3.1 + frame generation, experimental DLSS, 720p to 4K output, HDR10. Bring your own game files.",
     "version": "v0.2.5b",
     "releasedAt": "2026-12-04",
-    "sizeBytes": 204839416,
+    "sizeBytes": 213893040,
     "releaseUrl": "https://github.com/galarianpikachu2021-hue/Racing-8-DX-Recomp/releases/tag/v0.2.5b",
     "licenseId": "GPL-3.0",
     "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
@@ -1061,6 +1062,49 @@
     "releaseUrl": "https://github.com/SpeedBreakerProject/speedbreaker/releases/tag/v0.2.8",
     "licenseId": "GPL-3.0",
     "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
+    "curated": true
+  },
+  {
+    "id": "featurejosh-recompia",
+    "repo": "Dittobyte/Recompia",
+    "title": "Pokémon Pokopia",
+    "game": "pokemon-pokopia",
+    "author": "Dittobyte",
+    "console": "Nintendo Switch 2",
+    "mechanism": "recompiled",
+    "platforms": [
+      "Windows",
+      "Linux",
+      "macOS",
+      "Android"
+    ],
+    "stars": 1188,
+    "description": "A cozy life-simulation and sandbox builder with fantastical creatures (Switch 2), recompiled to run natively on Windows, Linux and macOS. Multiplayer, all events, modding, enhancements and more.",
+    "version": "v0.23.0",
+    "releasedAt": "2026-12-04",
+    "sizeBytes": 197097114,
+    "releaseUrl": "https://github.com/Dittobyte/Recompia/releases/tag/v0.23.0",
+    "licenseId": "GPL-3.0",
+    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
+    "curated": true
+  },
+  {
+    "id": "soyjxck-dod3-recomp",
+    "repo": "soyjxck/dod3-recomp",
+    "title": "Drakengard 3",
+    "game": "drakengard-3",
+    "author": "soyjxck",
+    "console": "PlayStation 3",
+    "mechanism": "recompiled",
+    "platforms": [],
+    "stars": 390,
+    "description": "Drakengard 3 (PS3) static recompilation using ps3recomp",
+    "version": null,
+    "releasedAt": "2026-12-04",
+    "sizeBytes": null,
+    "releaseUrl": "https://github.com/soyjxck/dod3-recomp/releases",
+    "licenseId": "NOASSERTION",
+    "licenseUrl": null,
     "curated": true
   },
   {
@@ -1093,7 +1137,7 @@
     "platforms": [
       "Linux"
     ],
-    "stars": 100,
+    "stars": 101,
     "description": "Native port of Sonic Riders (GameCube) for Windows, Linux / Steam Deck, Nintendo Switch, Switch 2 (experimental alpha), Android and iPhone / iPad. Built from your own disc image; no game data included.",
     "version": "v0.12.1",
     "releasedAt": "2026-12-03",
@@ -1161,30 +1205,6 @@
     "releasedAt": "2026-12-03",
     "sizeBytes": 43251675,
     "releaseUrl": "https://github.com/sonicnext-dev/MarathonRecomp/releases/tag/v1.0.1",
-    "licenseId": "GPL-3.0",
-    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
-    "curated": true
-  },
-  {
-    "id": "featurejosh-recompia",
-    "repo": "Dittobyte/Recompia",
-    "title": "Pokémon Pokopia",
-    "game": "pokemon-pokopia",
-    "author": "Dittobyte",
-    "console": "Nintendo Switch 2",
-    "mechanism": "recompiled",
-    "platforms": [
-      "Windows",
-      "Linux",
-      "macOS",
-      "Android"
-    ],
-    "stars": 1187,
-    "description": "A cozy life-simulation and sandbox builder with fantastical creatures (Switch 2), recompiled to run natively on Windows, Linux and macOS. Multiplayer, all events, modding, enhancements and more.",
-    "version": "v0.22.5",
-    "releasedAt": "2026-12-03",
-    "sizeBytes": 197061579,
-    "releaseUrl": "https://github.com/Dittobyte/Recompia/releases/tag/v0.22.5",
     "licenseId": "GPL-3.0",
     "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
     "curated": true
@@ -1394,7 +1414,7 @@
     "platforms": [
       "Linux"
     ],
-    "stars": 2146,
+    "stars": 2148,
     "description": "Native Windows port of Shadow of the Colossus (PS4, CUSA08809) - bring your own game dump. Port nativo para PC.",
     "version": "v0.79.1",
     "releasedAt": "2026-12-03",
@@ -1456,7 +1476,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 149,
+    "stars": 150,
     "description": "Native PC port of Earthworm Jim HD (Xbox Live Arcade) via static recompilation, with the TRG launcher",
     "version": "v2.0.0",
     "releasedAt": "2026-12-03",
@@ -1613,7 +1633,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 238,
+    "stars": 239,
     "description": "Eternal Sonata, recompiled for PC.",
     "version": "v1.4.0",
     "releasedAt": "2026-12-03",
@@ -1635,7 +1655,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 45,
+    "stars": 46,
     "description": "Native PC ports of Angry Birds Classic, Seasons, Rio and Star Wars (Xbox 360) via static recompilation, in one launcher",
     "version": "v2.0.0",
     "releasedAt": "2026-12-03",
@@ -1739,7 +1759,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 70,
+    "stars": 71,
     "description": "Native PC port of Knack (PS4): the game's own x86-64 code runs on the PC, with a PS4 runtime and the shadPS4 Vulkan video core. No emulator. 💙 Donate: PayPal a.deghbouche@esi-sba.dz or ko-fi.com/abd_dbh",
     "version": "v0.1.15",
     "releasedAt": "2026-12-02",
@@ -1805,7 +1825,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 1860,
+    "stars": 1861,
     "description": "A native recompilation of Skate 3 for Windows, Linux, and macOS.",
     "version": "v2.1.0",
     "releasedAt": "2026-12-02",
@@ -1999,25 +2019,6 @@
     "sizeBytes": null,
     "releaseUrl": "https://github.com/pret/pokeemerald/releases",
     "licenseId": null,
-    "licenseUrl": null,
-    "curated": true
-  },
-  {
-    "id": "soyjxck-dod3-recomp",
-    "repo": "soyjxck/dod3-recomp",
-    "title": "Drakengard 3",
-    "game": "drakengard-3",
-    "author": "soyjxck",
-    "console": "PlayStation 3",
-    "mechanism": "recompiled",
-    "platforms": [],
-    "stars": 390,
-    "description": "Drakengard 3 (PS3) static recompilation using ps3recomp",
-    "version": null,
-    "releasedAt": "2026-12-02",
-    "sizeBytes": null,
-    "releaseUrl": "https://github.com/soyjxck/dod3-recomp/releases",
-    "licenseId": "NOASSERTION",
     "licenseUrl": null,
     "curated": true
   },
@@ -2464,7 +2465,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 107,
+    "stars": 108,
     "description": "Static recompiler for 26 retro machines : your own dumps become standalone, native Windows & Linux executables, with a counted interpreter fallback. A gamepad-ready front-end for your collection, and online multiplayer for every game: rollback netplay, up to 4 players, handheld link cable.",
     "version": "v1.12.1",
     "releasedAt": "2026-12-01",
@@ -3359,7 +3360,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 2422,
+    "stars": 2423,
     "description": "Uncharted: The Nathan Drake Collection running natively on Windows - by SuperMedo",
     "version": "v0.3.16",
     "releasedAt": "2026-11-28",
@@ -3519,7 +3520,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 1851,
+    "stars": 1852,
     "description": "Zelda Wind Waker HD Recomp",
     "version": "v0.5.3",
     "releasedAt": "2026-11-27",
@@ -3588,7 +3589,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 67,
+    "stars": 68,
     "description": "An unofficial Conker: Live & Reloaded native recompilation and enhancement project.",
     "version": "v6.0.1",
     "releasedAt": "2026-11-27",
@@ -4007,7 +4008,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 2597,
+    "stars": 2598,
     "description": "Native PC port of P.T. (runs from your own PS4 game files)",
     "version": "v1.1.2",
     "releasedAt": "2026-11-25",
@@ -4286,7 +4287,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 115,
+    "stars": 116,
     "description": "SplatPC SPLATOON 1 PORT",
     "version": "v1.0.11",
     "releasedAt": "2026-11-24",
@@ -4388,7 +4389,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 80,
+    "stars": 81,
     "description": "Unofficial Knack II (Knack 2) PC port for Windows. Experimental Vulkan alpha, launcher and local co-op; requires your own PS4 game dump.",
     "version": "knack2-Version-0.18.7",
     "releasedAt": "2026-11-23",
@@ -4470,7 +4471,7 @@
     "console": "Xbox 360",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 291,
+    "stars": 292,
     "description": "A Recompilation of Project Gotham Racing 4",
     "version": "v2.0.2",
     "releasedAt": "2026-11-23",
@@ -4771,7 +4772,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 102,
+    "stars": 103,
     "description": "Project Gotham Racing recompilation for a native PC port.",
     "version": "v1.8",
     "releasedAt": "2026-11-21",
@@ -4962,7 +4963,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 242,
+    "stars": 243,
     "description": "Odin Sphere Leifthrasir native PC port for Windows, with direct PS4 PKG installation, TRG launcher and modern graphics options",
     "version": "v0.3.0",
     "releasedAt": "2026-11-19",
@@ -5301,7 +5302,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 190,
+    "stars": 191,
     "description": "Ratchet & Clank: Tools of Destruction native PC port (PS3 static recompilation) – 4K, 60 fps, DualSense, Windows",
     "version": "v1.3.0",
     "releasedAt": "2026-11-16",
@@ -5498,7 +5499,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 167,
+    "stars": 168,
     "description": "The Oracles Project - A faithful, moddable port of Oracle of Ages and Oracle of Seasons for Windows, macOS, Linux and Android: your own ROM runs unmodified in SameBoy or mGBA, with a widescreen Enhanced mode, European languages, item hotkeys, Lua mods and fan games.",
     "version": "v1.5.0",
     "releasedAt": "2026-11-15",
@@ -5949,7 +5950,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 197,
+    "stars": 198,
     "description": "OpenTricky is an unofficial PC port of SSX Tricky, made by static recompilation. Bring your own disc.",
     "version": "v0.1.6",
     "releasedAt": "2026-11-13",
@@ -6117,7 +6118,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 992,
+    "stars": 991,
     "description": "Unofficial native PC and Steam Deck port of Tears of the Kingdom 1.4.3 using static recompilation. Builds locally from the player's own extracted game dump; no game files included.",
     "version": "v0.4.0",
     "releasedAt": "2026-11-11",
@@ -6246,7 +6247,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 440,
+    "stars": 441,
     "description": "Super Mario Strikers for PC, Mac, Linux & Nintendo Switch. Ported from decompiled code. Not a recompilation.",
     "version": "v2.0.0",
     "releasedAt": "2026-11-09",
@@ -7056,7 +7057,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 34451,
+    "stars": 34452,
     "description": "PlayStation 4 emulator for Windows, Linux, macOS and FreeBSD written in C++",
     "version": "v.0.21.0",
     "releasedAt": "2026-10-30",
@@ -7226,7 +7227,7 @@
     "console": "Xbox",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 1027,
+    "stars": 1029,
     "description": "An unofficial original Xbox version PC port of BLACK (2006) via static recompilation.",
     "version": "V3",
     "releasedAt": "2026-10-29",
@@ -7390,7 +7391,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 4262,
+    "stars": 4263,
     "description": "Bloodborne (v1.09) running natively on Linux and Windows: the game's x86-64 code runs as is, GPU side translated to Vulkan; FSR 4 / DLSS, co-op (BBSC). Bring your own dump.",
     "version": "0.7",
     "releasedAt": "2026-10-28",
@@ -7471,7 +7472,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 81,
+    "stars": 82,
     "description": "Recompilation Project for Timesplitters 2",
     "version": "v0.5.2",
     "releasedAt": "2026-10-27",
@@ -7927,7 +7928,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 1313,
+    "stars": 1312,
     "description": "Native PC port (Linux/Windows) of inFAMOUS Second Son (PS4, CUSA00223) — in development, playable; runs your own game dump; no game or firmware files included. Motion sensor emulation. | Port nativo para PC de inFAMOUS Second Son (em desenvolvimento) — usa o seu próprio dump.",
     "version": "v1.0",
     "releasedAt": "2026-10-22",
@@ -7987,7 +7988,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 413,
+    "stars": 412,
     "description": "A playable PC port of Sly Cooper and the Thievius Raccoonus, rebuilt through reverse engineering.",
     "version": "decompilation",
     "releasedAt": "2026-10-21",
@@ -8725,6 +8726,27 @@
     "curated": true
   },
   {
+    "id": "tekrantgaming-simpsons-wrestling-recompiled",
+    "repo": "TekRantGaming/simpsons-wrestling-recompiled",
+    "title": "Simpsons Wrestling",
+    "game": null,
+    "author": "TekRantGaming",
+    "console": "PlayStation",
+    "mechanism": "recompiled",
+    "platforms": [
+      "Windows",
+      "Linux"
+    ],
+    "stars": 40,
+    "description": "The Simpsons Wrestling (PS1, USA) recompiled for Windows and Linux with psxrecomp and the TRG Launcher: 16:9, HD, 60 FPS, skip intro, everything unlocked. Bring your own disc.",
+    "version": "v1.0.0",
+    "releasedAt": "2026-10-07",
+    "sizeBytes": 15585082,
+    "releaseUrl": "https://github.com/TekRantGaming/simpsons-wrestling-recompiled/releases/tag/v1.0.0",
+    "licenseId": "GPL-3.0",
+    "licenseUrl": "https://api.github.com/licenses/gpl-3.0"
+  },
+  {
     "id": "projectpiki-pikmin",
     "repo": "projectPiki/pikmin",
     "title": "Pikmin",
@@ -8773,7 +8795,7 @@
     "console": "Nintendo 64",
     "mechanism": "native",
     "platforms": [],
-    "stars": 107,
+    "stars": 108,
     "description": "",
     "version": null,
     "releasedAt": "2026-10-05",
@@ -9498,7 +9520,7 @@
       "Android",
       "iOS"
     ],
-    "stars": 946,
+    "stars": 947,
     "description": "Multiplatform and Feature-rich Port based on PSX decompilation of Silent Hill 1 made with Claude and Psycross. Still in beta and is in active development.",
     "version": "crossplatform-beta",
     "releasedAt": "2026-09-04",
@@ -9648,7 +9670,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 2552,
+    "stars": 2553,
     "description": "2 Ship 2 Harkinian: a PC port of Majora's Mask built from the decompilation, with widescreen, high resolution and mod support.",
     "version": "5.0.1",
     "releasedAt": "2026-08-25",
@@ -9791,7 +9813,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 2162,
+    "stars": 2163,
     "description": "PC Port of Banjo-Kazooie made using N64: Recompiled (Windows/Linux/Mac) ",
     "version": "v1.0.2",
     "releasedAt": "2026-07-31",
@@ -10196,7 +10218,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 345,
+    "stars": 346,
     "description": "An unofficial PC port of Mystical Ninja Starring Goemon achieved via static recompilation.",
     "version": "v0.2.0-dev",
     "releasedAt": "2026-01-31",
@@ -10425,7 +10447,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 2128,
+    "stars": 2129,
     "description": "work in progress port of n64decomp/perfect_dark to modern platforms",
     "version": "ci-dev-build",
     "releasedAt": "2024-05-14",
