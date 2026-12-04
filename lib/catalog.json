@@ -211,7 +211,7 @@
     "console": "Nintendo Switch",
     "mechanism": "emulator",
     "platforms": [],
-    "stars": 397,
+    "stars": 398,
     "description": "Static ARM64 to x86 recompiler (GPLv3)",
     "version": null,
     "releasedAt": "2026-12-04",
@@ -255,10 +255,10 @@
     ],
     "stars": 67,
     "description": "A PC port of Twisted Metal 2 (PlayStation, 1996)",
-    "version": "v1.1.9",
+    "version": "v1.1.10",
     "releasedAt": "2026-12-04",
-    "sizeBytes": 18625150,
-    "releaseUrl": "https://github.com/Tokatta007/OpenTM2/releases/tag/v1.1.9",
+    "sizeBytes": 18661125,
+    "releaseUrl": "https://github.com/Tokatta007/OpenTM2/releases/tag/v1.1.10",
     "licenseId": "NOASSERTION",
     "licenseUrl": null,
     "curated": true
@@ -314,7 +314,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 817,
+    "stars": 818,
     "description": "A native Windows PC port of Super Mario Odyssey by static recompilation. Bring your own game: no game files included.",
     "version": "v1.2.2",
     "releasedAt": "2026-12-04",
@@ -624,7 +624,7 @@
     "console": "PC",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 115,
+    "stars": 116,
     "description": "Port of Longshot targeting 0400486024DEC000 rev 1.1.1 NS2 for Oberon APU optimized for RDNA2-class GPU (compute shaders) and a stable 30 (up to 60 with framegen) on PS5. Build on Linux/Windows(WSL) - No copyrighted files included ",
     "version": "v3.0.0-bugfix",
     "releasedAt": "2026-12-04",
@@ -667,7 +667,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 54,
+    "stars": 55,
     "description": "Native PC port of SSX (2012) via Xbox 360 static recompilation. Bring your own ISO.",
     "version": "v2.1.0",
     "releasedAt": "2026-12-04",
@@ -1108,6 +1108,88 @@
     "curated": true
   },
   {
+    "id": "zolaware-reblue",
+    "repo": "zolaware/reblue",
+    "title": "Blue Dragon",
+    "game": "blue-dragon",
+    "author": "zolaware",
+    "console": "Xbox 360",
+    "mechanism": "recompiled",
+    "platforms": [
+      "Windows",
+      "Linux"
+    ],
+    "stars": 953,
+    "description": "Recompilation of Blue Dragon",
+    "version": "v1.4.1",
+    "releasedAt": "2026-12-04",
+    "sizeBytes": 40302182,
+    "releaseUrl": "https://github.com/zolaware/reblue/releases/tag/v1.4.1",
+    "licenseId": "BSD-3-Clause",
+    "licenseUrl": "https://api.github.com/licenses/bsd-3-clause",
+    "curated": true
+  },
+  {
+    "id": "carlosexabyte-arceuszada",
+    "repo": "CarlosExabyte/Arceuszada",
+    "title": "Pokémon Legends: Arceus",
+    "game": "pokemon-legends-arceus",
+    "author": "CarlosExabyte",
+    "console": "Nintendo Switch",
+    "mechanism": "recompiled",
+    "platforms": [],
+    "stars": 145,
+    "description": "Amateur Pokémon Legends: Arceus recompilation project. Requires your own game files. More optimizations and size reductions are coming in future updates!",
+    "version": "v1.2.3",
+    "releasedAt": "2026-12-04",
+    "sizeBytes": 69901244,
+    "releaseUrl": "https://github.com/CarlosExabyte/Arceuszada/releases/tag/v1.2.3",
+    "licenseId": "NOASSERTION",
+    "licenseUrl": null,
+    "curated": true
+  },
+  {
+    "id": "whylurking-isaacrecomp",
+    "repo": "whylurking/IsaacRecomp",
+    "title": "The Binding of Isaac",
+    "game": "binding-of-isaac",
+    "author": "whylurking",
+    "console": "PC",
+    "mechanism": "recompiled",
+    "platforms": [
+      "Windows",
+      "Linux",
+      "Android"
+    ],
+    "stars": 105,
+    "description": "Native C++ recompilation of The Binding of Isaac (Flash) — 60 fps, 1080p, Windows/Linux/Switch. Requires the original game from Steam",
+    "version": "v1.8.0",
+    "releasedAt": "2026-12-04",
+    "sizeBytes": 16278763,
+    "releaseUrl": "https://github.com/whylurking/IsaacRecomp/releases/tag/v1.8.0",
+    "licenseId": "NOASSERTION",
+    "licenseUrl": null,
+    "curated": true
+  },
+  {
+    "id": "mr-finster-miyoo64",
+    "repo": "mr-finster/miyoo64",
+    "title": "Miyoo 64",
+    "game": null,
+    "author": "mr-finster",
+    "console": "Nintendo 64",
+    "mechanism": "native",
+    "platforms": [],
+    "stars": 59,
+    "description": "N64 games for the Miyoo Mini, built from the decomp projects. Bring your own ROM.",
+    "version": "1.6.0",
+    "releasedAt": "2026-12-04",
+    "sizeBytes": 21031069,
+    "releaseUrl": "https://github.com/mr-finster/miyoo64/releases/tag/1.6.0",
+    "licenseId": "NOASSERTION",
+    "licenseUrl": null
+  },
+  {
     "id": "undecuple-project-helghast",
     "repo": "undecuple/project-helghast",
     "title": "Killzone 3",
@@ -1351,7 +1433,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 278,
+    "stars": 279,
     "description": "CPS-2 Recomp: unofficial native PC ports of Capcom CPS-2 arcade games (Street Fighter Alpha 2, Super Puzzle Fighter II Turbo, Vampire Savior) via static recompilation, with training modes, in one launcher: macOS, Linux, Steam Deck, Windows. Requires your own ROM sets. Beta.",
     "version": "v2.2.0",
     "releasedAt": "2026-12-03",
@@ -1516,7 +1598,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 619,
+    "stars": 620,
     "description": "Dragon's Crown Pro native PC port for Windows, with direct PS4 PKG installation, TRG launcher and modern graphics options",
     "version": "v1.7.0",
     "releasedAt": "2026-12-03",
@@ -1937,7 +2019,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 556,
+    "stars": 557,
     "description": "The 2012 Forza Horizon, native on Windows and Linux, and online again: Horizon World, leaderboards and Rivals on a public server you can also self-host. Bring your own copy.",
     "version": "v0.4.4",
     "releasedAt": "2026-12-02",
@@ -2273,7 +2355,7 @@
     "platforms": [
       "Android"
     ],
-    "stars": 48,
+    "stars": 49,
     "description": "Call of Duty: Modern Warfare 3 natively on Android (ARM64) and PC, statically recompiled from your own Xbox 360 disc. No game files included.",
     "version": "v0.1.19",
     "releasedAt": "2026-12-01",
@@ -3031,29 +3113,6 @@
     "curated": true
   },
   {
-    "id": "zolaware-reblue",
-    "repo": "zolaware/reblue",
-    "title": "Blue Dragon",
-    "game": "blue-dragon",
-    "author": "zolaware",
-    "console": "Xbox 360",
-    "mechanism": "recompiled",
-    "platforms": [
-      "Windows",
-      "Linux",
-      "macOS"
-    ],
-    "stars": 953,
-    "description": "Recompilation of Blue Dragon",
-    "version": "v1.4.0",
-    "releasedAt": "2026-11-29",
-    "sizeBytes": 40257290,
-    "releaseUrl": "https://github.com/zolaware/reblue/releases/tag/v1.4.0",
-    "licenseId": "BSD-3-Clause",
-    "licenseUrl": "https://api.github.com/licenses/bsd-3-clause",
-    "curated": true
-  },
-  {
     "id": "mikesemicolond-roguesquadron64recomp",
     "repo": "MikeSemicolonD/RogueSquadron64Recomp",
     "title": "Star Wars: Rogue Squadron",
@@ -3269,25 +3328,6 @@
     "curated": true
   },
   {
-    "id": "carlosexabyte-arceuszada",
-    "repo": "CarlosExabyte/Arceuszada",
-    "title": "Pokémon Legends: Arceus",
-    "game": "pokemon-legends-arceus",
-    "author": "CarlosExabyte",
-    "console": "Nintendo Switch",
-    "mechanism": "recompiled",
-    "platforms": [],
-    "stars": 145,
-    "description": "Amateur Pokémon Legends: Arceus recompilation project. Requires your own game files. More optimizations and size reductions are coming in future updates!",
-    "version": "v1.2.2",
-    "releasedAt": "2026-11-28",
-    "sizeBytes": 69343290,
-    "releaseUrl": "https://github.com/CarlosExabyte/Arceuszada/releases/tag/v1.2.2",
-    "licenseId": "NOASSERTION",
-    "licenseUrl": null,
-    "curated": true
-  },
-  {
     "id": "raycarrot-rayman3readvanced",
     "repo": "RayCarrot/Rayman3Readvanced",
     "title": "Rayman 3: Hoodlum Havoc",
@@ -3360,7 +3400,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 2423,
+    "stars": 2424,
     "description": "Uncharted: The Nathan Drake Collection running natively on Windows - by SuperMedo",
     "version": "v0.3.16",
     "releasedAt": "2026-11-28",
@@ -3520,7 +3560,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 1852,
+    "stars": 1853,
     "description": "Zelda Wind Waker HD Recomp",
     "version": "v0.5.3",
     "releasedAt": "2026-11-27",
@@ -3567,7 +3607,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 240,
+    "stars": 241,
     "description": "Native PC port of Diablo III: Reaper of Souls – Ultimate Evil Edition (PS4). Local co-op for 4.",
     "version": "v0.7.7",
     "releasedAt": "2026-11-27",
@@ -3632,7 +3672,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 8789,
+    "stars": 8790,
     "description": "Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64, with a Vulkan renderer. Game files not included.",
     "version": "v0.5.1",
     "releasedAt": "2026-11-27",
@@ -3966,7 +4006,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 223,
+    "stars": 224,
     "description": "God of War: Ascension PC port: an unofficial, native Windows port of the PS3 game by static recompilation, no emulator. No game files included: you build it from your own copy.",
     "version": "v0.4.1",
     "releasedAt": "2026-11-25",
@@ -4008,7 +4048,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 2598,
+    "stars": 2599,
     "description": "Native PC port of P.T. (runs from your own PS4 game files)",
     "version": "v1.1.2",
     "releasedAt": "2026-11-25",
@@ -4032,7 +4072,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 1081,
+    "stars": 1083,
     "description": "Experimental native PC port of Lost Odyssey using static recompilation. No game assets included.",
     "version": "v1.2.0",
     "releasedAt": "2026-11-25",
@@ -4963,7 +5003,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 243,
+    "stars": 244,
     "description": "Odin Sphere Leifthrasir native PC port for Windows, with direct PS4 PKG installation, TRG launcher and modern graphics options",
     "version": "v0.3.0",
     "releasedAt": "2026-11-19",
@@ -5308,29 +5348,6 @@
     "releasedAt": "2026-11-16",
     "sizeBytes": 75464876,
     "releaseUrl": "https://github.com/Re-TeRo17/ratchet-tod-recomp/releases/tag/v1.3.0",
-    "licenseId": "NOASSERTION",
-    "licenseUrl": null,
-    "curated": true
-  },
-  {
-    "id": "whylurking-isaacrecomp",
-    "repo": "whylurking/IsaacRecomp",
-    "title": "The Binding of Isaac",
-    "game": "binding-of-isaac",
-    "author": "whylurking",
-    "console": "PC",
-    "mechanism": "recompiled",
-    "platforms": [
-      "Windows",
-      "Linux",
-      "Android"
-    ],
-    "stars": 105,
-    "description": "Native C++ recompilation of The Binding of Isaac (Flash) — 60 fps, 1080p, Windows/Linux/Switch. Requires the original game from Steam",
-    "version": "v1.7.0",
-    "releasedAt": "2026-11-16",
-    "sizeBytes": 14705447,
-    "releaseUrl": "https://github.com/whylurking/IsaacRecomp/releases/tag/v1.7.0",
     "licenseId": "NOASSERTION",
     "licenseUrl": null,
     "curated": true
@@ -6096,7 +6113,7 @@
     "console": "Xbox",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 199,
+    "stars": 200,
     "description": "An unofficial original Xbox version PC port of Red Dead Revolver via static recompilation.",
     "version": "V2",
     "releasedAt": "2026-11-11",
@@ -6375,7 +6392,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 352,
+    "stars": 353,
     "description": "Zelda: Tears of the Kingdom (TotK) 1.0.0 recompiled to native Windows and Vulkan. Frame cap up to 240, DLSS option, mouse and keyboard. Open source, mostly written by AI agents. You build it from your own dump; no game files included. Measured on one PC so far.",
     "version": "v0.1.10.1",
     "releasedAt": "2026-11-08",
@@ -6865,7 +6882,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 391,
+    "stars": 392,
     "description": "GTA V (Xbox 360, TU27) static recompilation with ReXGlue",
     "version": "v0.3.0",
     "releasedAt": "2026-11-02",
@@ -7057,7 +7074,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 34452,
+    "stars": 34454,
     "description": "PlayStation 4 emulator for Windows, Linux, macOS and FreeBSD written in C++",
     "version": "v.0.21.0",
     "releasedAt": "2026-10-30",
@@ -7616,7 +7633,7 @@
     "console": "Nintendo Switch",
     "mechanism": "native",
     "platforms": [],
-    "stars": 8499,
+    "stars": 8501,
     "description": "Play your own Tears of the Kingdom and Breath of the Wild natively on Apple silicon Mac, iPhone and iPad. Not an emulator: the game's ARM64 code runs directly, NVN rebuilt on Metal. Bring your own game.",
     "version": "v2026.10.25",
     "releasedAt": "2026-10-25",
@@ -9813,7 +9830,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 2163,
+    "stars": 2164,
     "description": "PC Port of Banjo-Kazooie made using N64: Recompiled (Windows/Linux/Mac) ",
     "version": "v1.0.2",
     "releasedAt": "2026-07-31",
