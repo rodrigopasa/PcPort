@@ -48,7 +48,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 120,
+    "stars": 122,
     "description": "Unofficial PC port of Gran Turismo 5 on ps3recomp. Needs your own GT5 disc, EBOOT v1.00, no update: Europe BCES00569 (tested) or US BCUS98114 (untested). Code and tools only: no game files, keys or firmware.",
     "version": "v0.1.189",
     "releasedAt": "2026-12-05",
@@ -153,7 +153,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 823,
+    "stars": 824,
     "description": "A native Windows PC port of Super Mario Odyssey by static recompilation. Bring your own game: no game files included.",
     "version": "v1.2.4",
     "releasedAt": "2026-12-05",
@@ -257,7 +257,7 @@
     "console": "PlayStation 3",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 392,
+    "stars": 393,
     "description": "Drakengard 3 (PS3) static recompilation using ps3recomp",
     "version": null,
     "releasedAt": "2026-12-05",
@@ -380,8 +380,7 @@
     "mechanism": "recompiled",
     "platforms": [
       "Windows",
-      "Linux",
-      "macOS"
+      "Linux"
     ],
     "stars": 125,
     "description": "Kid Icarus: Uprising Recompiled — Native self-bootstrapping AOT & Vulkan port for Windows, macOS (Apple Silicon), Linux/Steam Deck & Nintendo Switch. Compiles from your own decrypted USA/EU ROM.",
@@ -509,7 +508,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 8823,
+    "stars": 8827,
     "description": "Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64, with a Vulkan renderer. Game files not included.",
     "version": "v0.5.2",
     "releasedAt": "2026-12-05",
@@ -603,6 +602,27 @@
     "releaseUrl": "https://github.com/artemnikonov/hpengine/releases/tag/v1.1.2",
     "licenseId": "GPL-3.0",
     "licenseUrl": "https://api.github.com/licenses/gpl-3.0"
+  },
+  {
+    "id": "supermedo-bloodborne-pc",
+    "repo": "Supermedo/bloodborne_pc",
+    "title": "Bloodborne",
+    "game": "bloodborne",
+    "author": "Supermedo",
+    "console": "PlayStation 4",
+    "mechanism": "native",
+    "platforms": [
+      "Windows"
+    ],
+    "stars": 5850,
+    "description": "Bloodborne running natively on Windows 10/11: launcher in 13 languages, DLSS, FSR 3.1/4, unlocked FPS, cheats, mods, one-click updates.",
+    "version": "windows-v1.9.8.7",
+    "releasedAt": "2026-12-05",
+    "sizeBytes": 292971812,
+    "releaseUrl": "https://github.com/Supermedo/bloodborne_pc/releases/tag/windows-v1.9.8.7",
+    "licenseId": "GPL-2.0",
+    "licenseUrl": "https://api.github.com/licenses/gpl-2.0",
+    "curated": true
   },
   {
     "id": "henrykun55-celosia",
@@ -759,7 +779,7 @@
     "console": "Nintendo Switch",
     "mechanism": "emulator",
     "platforms": [],
-    "stars": 399,
+    "stars": 401,
     "description": "Static ARM64 to x86 recompiler (GPLv3)",
     "version": null,
     "releasedAt": "2026-12-04",
@@ -967,7 +987,7 @@
     "console": "PC",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 118,
+    "stars": 119,
     "description": "Port of Longshot targeting 0400486024DEC000 rev 1.1.1 NS2 for Oberon APU optimized for RDNA2-class GPU (compute shaders) and a stable 30 (up to 60 with framegen) on PS5. Build on Linux/Windows(WSL) - No copyrighted files included ",
     "version": "v3.0.0-bugfix",
     "releasedAt": "2026-12-04",
@@ -989,7 +1009,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 64,
+    "stars": 65,
     "description": "The Need for Speed SE (1996) on a new open-source engine, written from scratch in C: not an emulator, not a recompiled executable. Race it as it shipped, or with night, weather, new layouts and mods. macOS, Windows, Linux. Bring your own CD.",
     "version": "v0.14.0",
     "releasedAt": "2026-12-04",
@@ -1437,7 +1457,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 54,
+    "stars": 55,
     "description": "Ridge Racer V native PC version, high framerate, high screen res",
     "version": "v1.1.1",
     "releasedAt": "2026-12-04",
@@ -1455,14 +1475,32 @@
     "console": "Xbox",
     "mechanism": "native",
     "platforms": [],
-    "stars": 42,
+    "stars": 44,
     "description": "Unofficial native PC port of Tom Clancy's Ghost Recon 2 and Ghost Recon 2: Summit Strike (Xbox), made with Xbox XBE Recomp. No game assets included.",
     "version": "v1.1",
     "releasedAt": "2026-12-04",
-    "sizeBytes": 76089028,
+    "sizeBytes": 76145149,
     "releaseUrl": "https://github.com/PepperBelly01/GR2-XBERecomp/releases/tag/v1.1",
     "licenseId": "MIT",
     "licenseUrl": "https://api.github.com/licenses/mit"
+  },
+  {
+    "id": "imad-app2000-native-instruments-absynth-6",
+    "repo": "imad-app2000/native-instruments-absynth-6",
+    "title": "Instruments Absynth 6",
+    "game": null,
+    "author": "imad-app2000",
+    "console": "PC",
+    "mechanism": "native",
+    "platforms": [],
+    "stars": 40,
+    "description": "Native Instruments Absynth 6: semi-modular software synthesizer for Windows 10/11, with hybrid wavetable and granular synthesis, drawable envelope curves, multi-stage modulation routing and 2000+ preset library for soundtrack and sound design work.",
+    "version": null,
+    "releasedAt": "2026-12-04",
+    "sizeBytes": null,
+    "releaseUrl": "https://github.com/imad-app2000/native-instruments-absynth-6/releases",
+    "licenseId": "NOASSERTION",
+    "licenseUrl": null
   },
   {
     "id": "undecuple-project-helghast",
@@ -1473,7 +1511,7 @@
     "console": "PlayStation 3",
     "mechanism": "in-progress",
     "platforms": [],
-    "stars": 201,
+    "stars": 202,
     "description": "Killzone 3 // Unofficial PC Port (static recompilation). Work in progress, partly playable. Builds on your PC from your own game.",
     "version": null,
     "releasedAt": "2026-12-03",
@@ -1690,7 +1728,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 282,
+    "stars": 283,
     "description": "CPS-2 Recomp: unofficial native PC ports of Capcom CPS-2 arcade games (Street Fighter Alpha 2, Super Puzzle Fighter II Turbo, Vampire Savior) via static recompilation, with training modes, in one launcher: macOS, Linux, Steam Deck, Windows. Requires your own ROM sets. Beta.",
     "version": "v2.2.0",
     "releasedAt": "2026-12-03",
@@ -1993,7 +2031,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 392,
+    "stars": 393,
     "description": "Ninja Gaiden II (Xbox 360, 2008) statically recompiled into native Linux and Windows builds, drawn by its own Vulkan renderer. A steady 60 fps, up to 8x render scale, widescreen and ultrawide, keyboard and mouse, mods, Steam Deck ready. Bring your own copy of the game.",
     "version": "v0.9.6",
     "releasedAt": "2026-12-03",
@@ -2062,6 +2100,24 @@
     "licenseId": "NOASSERTION",
     "licenseUrl": null,
     "curated": true
+  },
+  {
+    "id": "sophia-tiwari86-native-instruments-fm-8",
+    "repo": "Sophia-tiwari86/native-instruments-fm-8",
+    "title": "Instruments Fm 8",
+    "game": null,
+    "author": "Sophia-tiwari86",
+    "console": "PC",
+    "mechanism": "native",
+    "platforms": [],
+    "stars": 40,
+    "description": "Native Instruments Fm 8: FM synthesis plugin for Windows 10/11, with four-operator FM engine, 8-voice polyphony, built-in effects and preset browser for sound design and electronic music production.",
+    "version": null,
+    "releasedAt": "2026-12-03",
+    "sizeBytes": null,
+    "releaseUrl": "https://github.com/Sophia-tiwari86/native-instruments-fm-8/releases",
+    "licenseId": "NOASSERTION",
+    "licenseUrl": null
   },
   {
     "id": "abdelmoumendeghbouche-knack-pc",
@@ -2464,7 +2520,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 194,
+    "stars": 195,
     "description": "Killzone 2 // Unofficial PC Port (static recompilation). Work in progress, partly playable. Builds on your PC from your own game.",
     "version": "v0.1.14",
     "releasedAt": "2026-12-01",
@@ -2567,7 +2623,7 @@
       "Linux",
       "iOS"
     ],
-    "stars": 707,
+    "stars": 708,
     "description": "The Legend of Zelda: The Wind Waker Recompiled. Native for macOS, iOS, Windows, Linux, and Android.",
     "version": "v0.13.0",
     "releasedAt": "2026-12-01",
@@ -2820,7 +2876,7 @@
     "console": "Nintendo 3DS",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 102,
+    "stars": 103,
     "description": "Fire Emblem Fates, statically recompiled to a native Windows program. Contains no game files: you build it from your own dump.",
     "version": "v1.4.3",
     "releasedAt": "2026-11-30",
@@ -4029,7 +4085,7 @@
       "macOS",
       "iOS"
     ],
-    "stars": 388,
+    "stars": 389,
     "description": "The iOS and MacOS port of Xenia, the Xbox 360 Emulator Research project.",
     "version": "release-v2.3.5-build-12326",
     "releasedAt": "2026-11-26",
@@ -4076,7 +4132,7 @@
       "Android",
       "iOS"
     ],
-    "stars": 267,
+    "stars": 268,
     "description": "A PC port of Downhill Domination (PS2), built on a matching decompilation. Bring your own disc.",
     "version": "v0.8.13",
     "releasedAt": "2026-11-25",
@@ -4356,7 +4412,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 140,
+    "stars": 141,
     "description": "Burnout 3: Takedown, native on every platform",
     "version": "v1.4.0",
     "releasedAt": "2026-11-24",
@@ -4754,7 +4810,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 126,
+    "stars": 127,
     "description": "A native PC port of SSX (2012), decoded from the Xbox 360 disc and rebuilt in Rust on Bevy.",
     "version": "v0.4.2",
     "releasedAt": "2026-11-22",
@@ -4795,7 +4851,7 @@
     "console": "Xbox 360",
     "mechanism": "native",
     "platforms": [],
-    "stars": 107,
+    "stars": 108,
     "description": "This project is a PC port of the game Battlefield: Bad Company, which was released for the Xbox 360.",
     "version": "v1.4.0",
     "releasedAt": "2026-11-22",
@@ -5756,7 +5812,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 45,
+    "stars": 46,
     "description": "Static recompilation of Killer Instinct Gold (N64) for Windows, built on N64Recomp, N64ModernRuntime and RT64",
     "version": "v0.4.1",
     "releasedAt": "2026-11-15",
@@ -6021,27 +6077,6 @@
     "releaseUrl": "https://github.com/n0madic/StarCraft64-recomp/releases/tag/v0.2.0",
     "licenseId": "NOASSERTION",
     "licenseUrl": null,
-    "curated": true
-  },
-  {
-    "id": "supermedo-bloodborne-pc",
-    "repo": "Supermedo/bloodborne_pc",
-    "title": "Bloodborne",
-    "game": "bloodborne",
-    "author": "Supermedo",
-    "console": "PlayStation 4",
-    "mechanism": "native",
-    "platforms": [
-      "Windows"
-    ],
-    "stars": 5851,
-    "description": "Bloodborne running natively on Windows 10/11: launcher in 13 languages, DLSS, FSR 3.1/4, unlocked FPS, cheats, mods, one-click updates.",
-    "version": "windows-v1.9.8.6",
-    "releasedAt": "2026-11-13",
-    "sizeBytes": 292965915,
-    "releaseUrl": "https://github.com/Supermedo/bloodborne_pc/releases/tag/windows-v1.9.8.6",
-    "licenseId": "GPL-2.0",
-    "licenseUrl": "https://api.github.com/licenses/gpl-2.0",
     "curated": true
   },
   {
@@ -7697,7 +7732,7 @@
     "console": "Nintendo Switch",
     "mechanism": "native",
     "platforms": [],
-    "stars": 8524,
+    "stars": 8526,
     "description": "Play your own Tears of the Kingdom and Breath of the Wild natively on Apple silicon Mac, iPhone and iPad. Not an emulator: the game's ARM64 code runs directly, NVN rebuilt on Metal. Bring your own game.",
     "version": "v2026.10.25",
     "releasedAt": "2026-10-25",
@@ -8025,7 +8060,7 @@
     "console": "Nintendo Switch",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 662,
+    "stars": 663,
     "description": "Unofficial static recompilation of Bayonetta 2 (Switch) for Windows. Builds the game on your PC from your own legally dumped copy. No game files, keys or SDK code included.",
     "version": "v0.3.3",
     "releasedAt": "2026-10-22",
@@ -8672,7 +8707,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 43,
+    "stars": 44,
     "description": "A static recompilation of God of War 2 HD from ps3 to windows",
     "version": "v0.1.0",
     "releasedAt": "2026-10-12",
@@ -9088,7 +9123,7 @@
       "Android",
       "iOS"
     ],
-    "stars": 6627,
+    "stars": 6628,
     "description": "Dusklight brings a classic adventure to PC and mobile platforms with a variety of fixes and improvements.",
     "version": "v2.0.3",
     "releasedAt": "2026-09-30",
@@ -9174,7 +9209,7 @@
     "platforms": [
       "Linux"
     ],
-    "stars": 101,
+    "stars": 102,
     "description": "PSX recompilation of Bloody Roar II (SLES-01722 EU / SCUS-94424 USA). Anti-copyright: bring your own disc. Dual-region builds, from-scratch widescreen + curated mods.",
     "version": "v0.7.1",
     "releasedAt": "2026-09-26",
