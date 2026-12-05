@@ -153,7 +153,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 822,
+    "stars": 823,
     "description": "A native Windows PC port of Super Mario Odyssey by static recompilation. Bring your own game: no game files included.",
     "version": "v1.2.4",
     "releasedAt": "2026-12-05",
@@ -319,7 +319,7 @@
     "console": "Xbox 360",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 385,
+    "stars": 386,
     "description": "A static recompilation of Midnight Club: Los Angeles (Complete Edition) for Windows and Linux (x86-64), built on the ReXGlue SDK.",
     "version": null,
     "releasedAt": "2026-12-05",
@@ -509,7 +509,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 8819,
+    "stars": 8823,
     "description": "Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64, with a Vulkan renderer. Game files not included.",
     "version": "v0.5.2",
     "releasedAt": "2026-12-05",
@@ -518,6 +518,91 @@
     "licenseId": "MIT",
     "licenseUrl": "https://api.github.com/licenses/mit",
     "curated": true
+  },
+  {
+    "id": "destinity13-timesplitters-2-native-recomp-windows-linux-steamdeck",
+    "repo": "Destinity13/TimeSplitters-2-Native-Recomp-Windows-Linux-SteamDeck",
+    "title": "TimeSplitters 2",
+    "game": "timesplitters-2",
+    "author": "Destinity13",
+    "console": "PlayStation 2",
+    "mechanism": "recompiled",
+    "platforms": [
+      "Windows",
+      "Linux"
+    ],
+    "stars": 105,
+    "description": "Crystal Cut: a native PC port of TimeSplitters 2 (PS2, USA and PAL) with cut content restored from your own disc. Windows, Linux and Steam Deck, 60 FPS, true 16:9, up to 8x resolution, online play. Statically recompiled and checked against PCSX2. No game files included.",
+    "version": "v1.5.1",
+    "releasedAt": "2026-12-05",
+    "sizeBytes": 209927260,
+    "releaseUrl": "https://github.com/Destinity13/TimeSplitters-2-Native-Recomp-Windows-Linux-SteamDeck/releases/tag/v1.5.1",
+    "licenseId": "GPL-3.0",
+    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
+    "curated": true
+  },
+  {
+    "id": "gustavomorinaga-project-vekta",
+    "repo": "gustavomorinaga/project-vekta",
+    "title": "Killzone HD",
+    "game": null,
+    "author": "gustavomorinaga",
+    "console": "PlayStation 3",
+    "mechanism": "recompiled",
+    "platforms": [],
+    "stars": 143,
+    "description": "Unofficial native PC port of Killzone HD (PS3) by static recompilation. Builds on your PC from your own game.",
+    "version": null,
+    "releasedAt": "2026-12-05",
+    "sizeBytes": null,
+    "releaseUrl": "https://github.com/gustavomorinaga/project-vekta/releases",
+    "licenseId": "MIT",
+    "licenseUrl": "https://api.github.com/licenses/mit"
+  },
+  {
+    "id": "gamboozino-ngbrecomp",
+    "repo": "gamboozino/ngbrecomp",
+    "title": "Ninja Gaiden Black",
+    "game": "ninja-gaiden-black",
+    "author": "gamboozino",
+    "console": "Xbox",
+    "mechanism": "recompiled",
+    "platforms": [
+      "Windows",
+      "Linux",
+      "Android"
+    ],
+    "stars": 427,
+    "description": "Ninja Gaiden Black (Xbox, 2005) statically recompiled into native Linux, Windows and Android, drawn by its own Vulkan renderer. A steady 60 fps, widescreen and ultrawide, keyboard and mouse, touch controls on Android, Steam Deck ready. Bring your own copy of the game.",
+    "version": "v1.1.1",
+    "releasedAt": "2026-12-05",
+    "sizeBytes": 42203640,
+    "releaseUrl": "https://github.com/gamboozino/ngbrecomp/releases/tag/v1.1.1",
+    "licenseId": "GPL-3.0",
+    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
+    "curated": true
+  },
+  {
+    "id": "artemnikonov-hpengine",
+    "repo": "artemnikonov/hpengine",
+    "title": "Harry Potter and the Philosopher's Stone / Sorcerer's Stone",
+    "game": null,
+    "author": "artemnikonov",
+    "console": "PC",
+    "mechanism": "native",
+    "platforms": [
+      "Windows",
+      "Linux",
+      "macOS"
+    ],
+    "stars": 65,
+    "description": "Open-source engine port of Harry Potter and the Philosopher's Stone / Sorcerer's Stone (PC, 2001), checked against the original. Native on macOS, Windows and Linux. Requires your own game files.",
+    "version": "v1.1.2",
+    "releasedAt": "2026-12-05",
+    "sizeBytes": 101448925,
+    "releaseUrl": "https://github.com/artemnikonov/hpengine/releases/tag/v1.1.2",
+    "licenseId": "GPL-3.0",
+    "licenseUrl": "https://api.github.com/licenses/gpl-3.0"
   },
   {
     "id": "henrykun55-celosia",
@@ -574,7 +659,7 @@
       "Linux",
       "Android"
     ],
-    "stars": 178,
+    "stars": 179,
     "description": "Recomp of Asura's Wrath using RexGlue for PC (playable, dlc support, wip)",
     "version": "v0.4.6",
     "releasedAt": "2026-12-04",
@@ -799,7 +884,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 71,
+    "stars": 72,
     "description": "Native Windows/Linux build of your own Hyrule Warriors: Age of Imprisonment (Switch 2): static recompilation, step-by-step setup, full settings, native controllers, RecompLauncher-ready. No game files included.",
     "version": "v0.4.1",
     "releasedAt": "2026-12-04",
@@ -874,28 +959,6 @@
     "curated": true
   },
   {
-    "id": "destinity13-timesplitters-2-native-recomp-windows-linux-steamdeck",
-    "repo": "Destinity13/TimeSplitters-2-Native-Recomp-Windows-Linux-SteamDeck",
-    "title": "TimeSplitters 2",
-    "game": "timesplitters-2",
-    "author": "Destinity13",
-    "console": "PlayStation 2",
-    "mechanism": "recompiled",
-    "platforms": [
-      "Windows",
-      "Linux"
-    ],
-    "stars": 105,
-    "description": "Crystal Cut: a native PC port of TimeSplitters 2 (PS2, USA and PAL) with cut content restored from your own disc. Windows, Linux and Steam Deck, 60 FPS, true 16:9, up to 8x resolution, online play. Statically recompiled and checked against PCSX2. No game files included.",
-    "version": "v1.5.0",
-    "releasedAt": "2026-12-04",
-    "sizeBytes": 209810099,
-    "releaseUrl": "https://github.com/Destinity13/TimeSplitters-2-Native-Recomp-Windows-Linux-SteamDeck/releases/tag/v1.5.0",
-    "licenseId": "GPL-3.0",
-    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
-    "curated": true
-  },
-  {
     "id": "rimidalv333-longshot-oberon",
     "repo": "rimidalv333/longshot-oberon",
     "title": "Longshot targeting 0400486024DEC000 rev 1",
@@ -904,7 +967,7 @@
     "console": "PC",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 117,
+    "stars": 118,
     "description": "Port of Longshot targeting 0400486024DEC000 rev 1.1.1 NS2 for Oberon APU optimized for RDNA2-class GPU (compute shaders) and a stable 30 (up to 60 with framegen) on PS5. Build on Linux/Windows(WSL) - No copyrighted files included ",
     "version": "v3.0.0-bugfix",
     "releasedAt": "2026-12-04",
@@ -1293,7 +1356,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 954,
+    "stars": 955,
     "description": "Recompilation of Blue Dragon",
     "version": "v1.4.1",
     "releasedAt": "2026-12-04",
@@ -1374,7 +1437,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 53,
+    "stars": 54,
     "description": "Ridge Racer V native PC version, high framerate, high screen res",
     "version": "v1.1.1",
     "releasedAt": "2026-12-04",
@@ -1440,24 +1503,6 @@
     "licenseId": "MPL-2.0",
     "licenseUrl": "https://api.github.com/licenses/mpl-2.0",
     "curated": true
-  },
-  {
-    "id": "gustavomorinaga-project-vekta",
-    "repo": "gustavomorinaga/project-vekta",
-    "title": "Killzone HD",
-    "game": null,
-    "author": "gustavomorinaga",
-    "console": "PlayStation 3",
-    "mechanism": "recompiled",
-    "platforms": [],
-    "stars": 143,
-    "description": "Unofficial native PC port of Killzone HD (PS3) by static recompilation. Builds on your PC from your own game.",
-    "version": null,
-    "releasedAt": "2026-12-03",
-    "sizeBytes": null,
-    "releaseUrl": "https://github.com/gustavomorinaga/project-vekta/releases",
-    "licenseId": "MIT",
-    "licenseUrl": "https://api.github.com/licenses/mit"
   },
   {
     "id": "petexy-tekken-tag-2-ultimate-edition",
@@ -1666,7 +1711,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 108,
+    "stars": 109,
     "description": "Perfect Dark Zero [Xbox360] game static recompilation project based on RexGlue-SDK",
     "version": "2.3",
     "releasedAt": "2026-12-03",
@@ -1818,29 +1863,6 @@
     "releaseUrl": "https://github.com/saulob/dragons-crown-pro-pc/releases/tag/v1.7.0",
     "licenseId": "GPL-2.0",
     "licenseUrl": "https://api.github.com/licenses/gpl-2.0",
-    "curated": true
-  },
-  {
-    "id": "gamboozino-ngbrecomp",
-    "repo": "gamboozino/ngbrecomp",
-    "title": "Ninja Gaiden Black",
-    "game": "ninja-gaiden-black",
-    "author": "gamboozino",
-    "console": "Xbox",
-    "mechanism": "recompiled",
-    "platforms": [
-      "Windows",
-      "Linux",
-      "Android"
-    ],
-    "stars": 427,
-    "description": "Ninja Gaiden Black (Xbox, 2005) statically recompiled into native Linux, Windows and Android, drawn by its own Vulkan renderer. A steady 60 fps, widescreen and ultrawide, keyboard and mouse, touch controls on Android, Steam Deck ready. Bring your own copy of the game.",
-    "version": "v1.1.0",
-    "releasedAt": "2026-12-03",
-    "sizeBytes": 42252792,
-    "releaseUrl": "https://github.com/gamboozino/ngbrecomp/releases/tag/v1.1.0",
-    "licenseId": "GPL-3.0",
-    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
     "curated": true
   },
   {
@@ -2166,7 +2188,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 2686,
+    "stars": 2687,
     "description": "Static recompilation of Link's Awakening (Switch) to native macOS, Windows, Linux, iOS and Android.",
     "version": "v0.6.2",
     "releasedAt": "2026-12-02",
@@ -2316,28 +2338,6 @@
     "licenseUrl": null
   },
   {
-    "id": "artemnikonov-hpengine",
-    "repo": "artemnikonov/hpengine",
-    "title": "Harry Potter and the Philosopher's Stone / Sorcerer's Stone",
-    "game": null,
-    "author": "artemnikonov",
-    "console": "PC",
-    "mechanism": "native",
-    "platforms": [
-      "Windows",
-      "Linux",
-      "macOS"
-    ],
-    "stars": 65,
-    "description": "Open-source engine port of Harry Potter and the Philosopher's Stone / Sorcerer's Stone (PC, 2001), checked against the original. Native on macOS, Windows and Linux. Requires your own game files.",
-    "version": "v1.1.1",
-    "releasedAt": "2026-12-02",
-    "sizeBytes": 101377502,
-    "releaseUrl": "https://github.com/artemnikonov/hpengine/releases/tag/v1.1.1",
-    "licenseId": "GPL-3.0",
-    "licenseUrl": "https://api.github.com/licenses/gpl-3.0"
-  },
-  {
     "id": "masterspike52-renut",
     "repo": "masterspike52/reNut",
     "title": "Banjo-Kazooie: Nuts & Bolts",
@@ -2348,7 +2348,7 @@
     "platforms": [
       "Linux"
     ],
-    "stars": 259,
+    "stars": 260,
     "description": "Banjo-Kazooie: Nuts and Bolts Recompilation with Rexglue",
     "version": "gonnatakeasmallbreak",
     "releasedAt": "2026-12-02",
@@ -3508,7 +3508,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 2423,
+    "stars": 2424,
     "description": "Uncharted: The Nathan Drake Collection running natively on Windows - by SuperMedo",
     "version": "v0.3.16",
     "releasedAt": "2026-11-28",
@@ -3668,7 +3668,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 394,
+    "stars": 395,
     "description": "GTA V (Xbox 360, TU27) static recompilation with ReXGlue",
     "version": "v0.5.0",
     "releasedAt": "2026-11-28",
@@ -4076,7 +4076,7 @@
       "Android",
       "iOS"
     ],
-    "stars": 266,
+    "stars": 267,
     "description": "A PC port of Downhill Domination (PS2), built on a matching decompilation. Bring your own disc.",
     "version": "v0.8.13",
     "releasedAt": "2026-11-25",
@@ -4437,7 +4437,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 139,
+    "stars": 140,
     "description": "SplatPC SPLATOON 1 PORT",
     "version": "v1.0.11",
     "releasedAt": "2026-11-24",
@@ -5045,7 +5045,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 62,
+    "stars": 63,
     "description": "Def Jam Vendetta (PS2) recompiled for PC with PS2Recomp — source only, build from your own disc",
     "version": "v0.7.3",
     "releasedAt": "2026-11-19",
@@ -5221,7 +5221,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 263,
+    "stars": 264,
     "description": "A matching decompilation and PC port for the Ratchet & Clank series",
     "version": "launcher-v1.1.0",
     "releasedAt": "2026-11-18",
@@ -6034,7 +6034,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 5850,
+    "stars": 5851,
     "description": "Bloodborne running natively on Windows 10/11: launcher in 13 languages, DLSS, FSR 3.1/4, unlocked FPS, cheats, mods, one-click updates.",
     "version": "windows-v1.9.8.6",
     "releasedAt": "2026-11-13",
@@ -7472,7 +7472,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 4267,
+    "stars": 4268,
     "description": "Bloodborne (v1.09) running natively on Linux and Windows: the game's x86-64 code runs as is, GPU side translated to Vulkan; FSR 4 / DLSS, co-op (BBSC). Bring your own dump.",
     "version": "0.7",
     "releasedAt": "2026-10-28",
@@ -7697,7 +7697,7 @@
     "console": "Nintendo Switch",
     "mechanism": "native",
     "platforms": [],
-    "stars": 8522,
+    "stars": 8524,
     "description": "Play your own Tears of the Kingdom and Breath of the Wild natively on Apple silicon Mac, iPhone and iPad. Not an emulator: the game's ARM64 code runs directly, NVN rebuilt on Metal. Bring your own game.",
     "version": "v2026.10.25",
     "releasedAt": "2026-10-25",
@@ -8047,7 +8047,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 412,
+    "stars": 413,
     "description": "A playable PC port of Sly Cooper and the Thievius Raccoonus, rebuilt through reverse engineering.",
     "version": "decompilation",
     "releasedAt": "2026-10-21",
@@ -8286,7 +8286,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 6217,
+    "stars": 6216,
     "description": "Ship of Harkinian: a PC port of Ocarina of Time built from the decompilation, with widescreen, high framerate and mod support.",
     "version": "9.3.1",
     "releasedAt": "2026-10-18",
@@ -9088,7 +9088,7 @@
       "Android",
       "iOS"
     ],
-    "stars": 6626,
+    "stars": 6627,
     "description": "Dusklight brings a classic adventure to PC and mobile platforms with a variety of fixes and improvements.",
     "version": "v2.0.3",
     "releasedAt": "2026-09-30",
@@ -10419,7 +10419,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 5456,
+    "stars": 5457,
     "description": "An unofficial PC port of the Xbox 360 version of Sonic Unleashed created through the process of static recompilation.",
     "version": "v1.0.3",
     "releasedAt": "2025-04-03",
