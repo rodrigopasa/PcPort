@@ -214,7 +214,7 @@
       "Linux",
       "Android"
     ],
-    "stars": 87,
+    "stars": 88,
     "description": "Native Linux, Windows and Android port of Shadow of the Colossus (PS2 USA), based on Celosia/PS2Recomp; requires your own ROM.",
     "version": "v1.2.26",
     "releasedAt": "2026-12-05",
@@ -352,6 +352,25 @@
     "curated": true
   },
   {
+    "id": "portingpete-the-darkness-recomp",
+    "repo": "portingpete/The-Darkness-Recomp",
+    "title": "The Darkness",
+    "game": "the-darkness",
+    "author": "portingpete",
+    "console": "Xbox 360",
+    "mechanism": "native",
+    "platforms": [],
+    "stars": 441,
+    "description": "A native PC port of The Darkness (Xbox 360) for Windows, featuring DirectX 11 graphics, mouse and keyboard controls, and customizable settings.",
+    "version": null,
+    "releasedAt": "2026-12-05",
+    "sizeBytes": null,
+    "releaseUrl": "https://github.com/portingpete/The-Darkness-Recomp/releases",
+    "licenseId": "GPL-3.0",
+    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
+    "curated": true
+  },
+  {
     "id": "henrykun55-celosia",
     "repo": "HenryKun55/celosia",
     "title": "Shadow of the Colossus",
@@ -360,7 +379,7 @@
     "console": "PlayStation 2",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 95,
+    "stars": 96,
     "description": "Native port of Shadow of the Colossus (PS2) to macOS and PS Vita: static recompilation with PS2Recomp, a native Metal/OpenGL renderer, and a decompilation in progress",
     "version": null,
     "releasedAt": "2026-12-04",
@@ -567,7 +586,7 @@
     "console": "Nintendo Switch",
     "mechanism": "native",
     "platforms": [],
-    "stars": 2518,
+    "stars": 2517,
     "description": "Decompilation of The Legend of Zelda: Breath of the Wild (Switch 1.5.0)",
     "version": null,
     "releasedAt": "2026-12-04",
@@ -818,7 +837,7 @@
     "console": "PC",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 115,
+    "stars": 116,
     "description": "Port of Longshot targeting 0400486024DEC000 rev 1.1.1 NS2 for Oberon APU optimized for RDNA2-class GPU (compute shaders) and a stable 30 (up to 60 with framegen) on PS5. Build on Linux/Windows(WSL) - No copyrighted files included ",
     "version": "v3.0.0-bugfix",
     "releasedAt": "2026-12-04",
@@ -1207,7 +1226,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 954,
+    "stars": 953,
     "description": "Recompilation of Blue Dragon",
     "version": "v1.4.1",
     "releasedAt": "2026-12-04",
@@ -1288,7 +1307,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 41,
+    "stars": 42,
     "description": "Ridge Racer V native PC version, high framerate, high screen res",
     "version": "v1.1.1",
     "releasedAt": "2026-12-04",
@@ -2133,25 +2152,6 @@
     "releasedAt": "2026-12-02",
     "sizeBytes": 205351537,
     "releaseUrl": "https://github.com/FH1-ReImagined/ForzaHorizon1-ReImagined/releases/tag/v0.4.4",
-    "licenseId": "GPL-3.0",
-    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
-    "curated": true
-  },
-  {
-    "id": "portingpete-the-darkness-recomp",
-    "repo": "portingpete/The-Darkness-Recomp",
-    "title": "The Darkness",
-    "game": "the-darkness",
-    "author": "portingpete",
-    "console": "Xbox 360",
-    "mechanism": "native",
-    "platforms": [],
-    "stars": 441,
-    "description": "A native PC port of The Darkness (Xbox 360) for Windows, featuring DirectX 11 graphics, mouse and keyboard controls, and customizable settings.",
-    "version": null,
-    "releasedAt": "2026-12-02",
-    "sizeBytes": null,
-    "releaseUrl": "https://github.com/portingpete/The-Darkness-Recomp/releases",
     "licenseId": "GPL-3.0",
     "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
     "curated": true
@@ -3593,6 +3593,30 @@
     "licenseUrl": "https://api.github.com/licenses/gpl-3.0"
   },
   {
+    "id": "andrewnakas-gtav-recomp",
+    "repo": "andrewnakas/gtav-recomp",
+    "title": "Grand Theft Auto V",
+    "game": "gta-v",
+    "author": "andrewnakas",
+    "console": "Xbox 360",
+    "mechanism": "recompiled",
+    "platforms": [
+      "Windows",
+      "Linux",
+      "macOS",
+      "Android"
+    ],
+    "stars": 392,
+    "description": "GTA V (Xbox 360, TU27) static recompilation with ReXGlue",
+    "version": "v0.5.0",
+    "releasedAt": "2026-11-28",
+    "sizeBytes": 212766975,
+    "releaseUrl": "https://github.com/andrewnakas/gtav-recomp/releases/tag/v0.5.0",
+    "licenseId": "GPL-3.0",
+    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
+    "curated": true
+  },
+  {
     "id": "zeldawwhdrecomp-zeldawwhdrecomp",
     "repo": "ZeldaWWHDRecomp/ZeldaWWHDRecomp",
     "title": "The Legend of Zelda: The Wind Waker HD",
@@ -3896,7 +3920,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 53,
+    "stars": 54,
     "description": "Yo-kai Watch 4++ statically recompiled into native Windows and Linux builds. w/120++ fps, ultrawide support, DLSS FSR XeSS + Framegen, Keyboard and Mouse, Online and Mod support. Bring your own dump: no game files or keys included.",
     "version": "launcher-v1.7.1",
     "releasedAt": "2026-11-26",
@@ -4052,7 +4076,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 225,
+    "stars": 226,
     "description": "God of War: Ascension PC port: an unofficial, native Windows port of the PS3 game by static recompilation, no emulator. No game files included: you build it from your own copy.",
     "version": "v0.4.1",
     "releasedAt": "2026-11-25",
@@ -4373,7 +4397,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 124,
+    "stars": 127,
     "description": "SplatPC SPLATOON 1 PORT",
     "version": "v1.0.11",
     "releasedAt": "2026-11-24",
@@ -5837,7 +5861,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 823,
+    "stars": 824,
     "description": "A native Windows and Linux port of Grand Theft Auto: Vice City Stories (PS2, USA, SLUS-21590), made by recompiling the game's PS2 executable into C++",
     "version": "v0.3.0",
     "releasedAt": "2026-11-14",
@@ -5970,7 +5994,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 5845,
+    "stars": 5847,
     "description": "Bloodborne running natively on Windows 10/11: launcher in 13 languages, DLSS, FSR 3.1/4, unlocked FPS, cheats, mods, one-click updates.",
     "version": "windows-v1.9.8.6",
     "releasedAt": "2026-11-13",
@@ -6351,7 +6375,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 309,
+    "stars": 308,
     "description": "Native Windows port of Tekken Tag Tournament 2 (Xbox 360) by static recompilation. Not an emulator. Ships no game data - the installer builds the game from your own disc image and Title Update 3.",
     "version": "v0.2.0",
     "releasedAt": "2026-11-09",
@@ -6893,29 +6917,6 @@
     "curated": true
   },
   {
-    "id": "andrewnakas-gtav-recomp",
-    "repo": "andrewnakas/gtav-recomp",
-    "title": "Grand Theft Auto V",
-    "game": "gta-v",
-    "author": "andrewnakas",
-    "console": "Xbox 360",
-    "mechanism": "recompiled",
-    "platforms": [
-      "Windows",
-      "Linux",
-      "macOS"
-    ],
-    "stars": 392,
-    "description": "GTA V (Xbox 360, TU27) static recompilation with ReXGlue",
-    "version": "v0.3.0",
-    "releasedAt": "2026-11-02",
-    "sizeBytes": 155071186,
-    "releaseUrl": "https://github.com/andrewnakas/gtav-recomp/releases/tag/v0.3.0",
-    "licenseId": "GPL-3.0",
-    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
-    "curated": true
-  },
-  {
     "id": "jorjbarbosa-naruto-rise-recomp",
     "repo": "jorjbarbosa/naruto-rise-recomp",
     "title": "Naruto: Rise of a Ninja",
@@ -7248,7 +7249,7 @@
     "platforms": [
       "Linux"
     ],
-    "stars": 92,
+    "stars": 93,
     "description": "Urban Reign (PS2) static recompilation: native PC port with 60 FPS, high resolution, HD textures and up to 8 players",
     "version": "v1.4.1",
     "releasedAt": "2026-10-29",
@@ -7656,7 +7657,7 @@
     "console": "Nintendo Switch",
     "mechanism": "native",
     "platforms": [],
-    "stars": 8505,
+    "stars": 8507,
     "description": "Play your own Tears of the Kingdom and Breath of the Wild natively on Apple silicon Mac, iPhone and iPad. Not an emulator: the game's ARM64 code runs directly, NVN rebuilt on Metal. Bring your own game.",
     "version": "v2026.10.25",
     "releasedAt": "2026-10-25",
