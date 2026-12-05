@@ -48,7 +48,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 115,
+    "stars": 116,
     "description": "Unofficial PC port of Gran Turismo 5 on ps3recomp. Needs your own GT5 disc, EBOOT v1.00, no update: Europe BCES00569 (tested) or US BCUS98114 (untested). Code and tools only: no game files, keys or firmware.",
     "version": "v0.1.189",
     "releasedAt": "2026-12-05",
@@ -88,7 +88,7 @@
     "platforms": [
       "Linux"
     ],
-    "stars": 653,
+    "stars": 655,
     "description": "This is an open source, all-in-one, static recompilation project that I built from the ground up for the Xbox 360 Gears of War series. All 4 games have been personally recompiled for use with a fully native renderer by me.",
     "version": "0.7.2",
     "releasedAt": "2026-12-05",
@@ -379,6 +379,7 @@
     "console": "Nintendo Switch",
     "mechanism": "recompiled",
     "platforms": [
+      "Windows",
       "Linux",
       "macOS"
     ],
@@ -386,7 +387,7 @@
     "description": "Kid Icarus: Uprising Recompiled — Native self-bootstrapping AOT & Vulkan port for Windows, macOS (Apple Silicon), Linux/Steam Deck & Nintendo Switch. Compiles from your own decrypted USA/EU ROM.",
     "version": "v0.3.7",
     "releasedAt": "2026-12-05",
-    "sizeBytes": 23138429,
+    "sizeBytes": 31263744,
     "releaseUrl": "https://github.com/Angle-Brackets/UprisingRecompiled/releases/tag/v0.3.7",
     "licenseId": "NOASSERTION",
     "licenseUrl": null
@@ -411,6 +412,28 @@
     "releaseUrl": "https://github.com/n64hub/mario-party-recomp/releases/tag/v0.2.52",
     "licenseId": "GPL-3.0",
     "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
+    "curated": true
+  },
+  {
+    "id": "hayatog-iss-pc",
+    "repo": "HayatoG/iss_pc",
+    "title": "inFAMOUS Second Son",
+    "game": "infamous-second-son",
+    "author": "HayatoG",
+    "console": "PlayStation 4",
+    "mechanism": "in-progress",
+    "platforms": [
+      "Windows",
+      "Linux"
+    ],
+    "stars": 1313,
+    "description": "Native PC port (Linux/Windows) of inFAMOUS Second Son (PS4, CUSA00223) — in development, playable; runs your own game dump; no game or firmware files included. Motion sensor emulation. | Port nativo para PC de inFAMOUS Second Son (em desenvolvimento) — usa o seu próprio dump.",
+    "version": "v2026.12.05-6eeab66",
+    "releasedAt": "2026-12-05",
+    "sizeBytes": 168781910,
+    "releaseUrl": "https://github.com/HayatoG/iss_pc/releases/tag/v2026.12.05-6eeab66",
+    "licenseId": null,
+    "licenseUrl": null,
     "curated": true
   },
   {
@@ -648,7 +671,7 @@
     "console": "PC",
     "mechanism": "native",
     "platforms": [],
-    "stars": 641,
+    "stars": 642,
     "description": "Decompilation of 東方紅魔郷　～ the Embodiment of Scarlet Devil (1.02h)",
     "version": null,
     "releasedAt": "2026-12-04",
@@ -817,7 +840,7 @@
     "console": "PlayStation 4",
     "mechanism": "native",
     "platforms": [],
-    "stars": 236,
+    "stars": 237,
     "description": "A decompilation of Bloodborne (CUSA03173 v1.09) with its own runtime: the game's code rewritten as readable C++, one verified function at a time. The game doesn't run on it yet; 21 functions verified. No game files included.",
     "version": null,
     "releasedAt": "2026-12-04",
@@ -858,7 +881,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 62,
+    "stars": 63,
     "description": "The Need for Speed SE (1996) on a new open-source engine, written from scratch in C: not an emulator, not a recompiled executable. Race it as it shipped, or with night, weather, new layouts and mods. macOS, Windows, Linux. Bring your own CD.",
     "version": "v0.14.0",
     "releasedAt": "2026-12-04",
@@ -1306,7 +1329,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 46,
+    "stars": 47,
     "description": "Ridge Racer V native PC version, high framerate, high screen res",
     "version": "v1.1.1",
     "releasedAt": "2026-12-04",
@@ -1601,7 +1624,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 80,
+    "stars": 81,
     "description": "Wet [Xbox360] game static recompilation project based on RexGlue-SDK",
     "version": "1.9",
     "releasedAt": "2026-12-03",
@@ -1622,7 +1645,7 @@
     "platforms": [
       "Linux"
     ],
-    "stars": 2148,
+    "stars": 2149,
     "description": "Native Windows port of Shadow of the Colossus (PS4, CUSA08809) - bring your own game dump. Port nativo para PC.",
     "version": "v0.79.1",
     "releasedAt": "2026-12-03",
@@ -1747,7 +1770,7 @@
       "Linux",
       "Android"
     ],
-    "stars": 426,
+    "stars": 427,
     "description": "Ninja Gaiden Black (Xbox, 2005) statically recompiled into native Linux, Windows and Android, drawn by its own Vulkan renderer. A steady 60 fps, widescreen and ultrawide, keyboard and mouse, touch controls on Android, Steam Deck ready. Bring your own copy of the game.",
     "version": "v1.1.0",
     "releasedAt": "2026-12-03",
@@ -2145,7 +2168,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 558,
+    "stars": 559,
     "description": "The 2012 Forza Horizon, native on Windows and Linux, and online again: Horizon World, leaderboards and Rivals on a public server you can also self-host. Bring your own copy.",
     "version": "v0.4.4",
     "releasedAt": "2026-12-02",
@@ -2458,7 +2481,7 @@
     "console": "Xbox 360",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 196,
+    "stars": 197,
     "description": "Unofficial PC port of the Xbox 360 version of Army of Two (2008). Online co-op supported.",
     "version": "v1.6.1",
     "releasedAt": "2026-12-01",
@@ -3233,7 +3256,7 @@
     "platforms": [
       "Linux"
     ],
-    "stars": 134,
+    "stars": 135,
     "description": "Dragon Ball Z: Burst Limit Recompiled - native PC port via ReXGlue static recompilation",
     "version": "v0.8.3",
     "releasedAt": "2026-11-29",
@@ -3582,7 +3605,7 @@
       "Android",
       "iOS"
     ],
-    "stars": 781,
+    "stars": 782,
     "description": "Mario Kart Wii and Retro Rewind, native for Android, iOS, iPadOS and macOS, with an experimental tvOS preview.",
     "version": "v0.8.13",
     "releasedAt": "2026-11-28",
@@ -3741,7 +3764,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 8809,
+    "stars": 8810,
     "description": "Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64, with a Vulkan renderer. Game files not included.",
     "version": "v0.5.1",
     "releasedAt": "2026-11-27",
@@ -4396,7 +4419,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 129,
+    "stars": 131,
     "description": "SplatPC SPLATOON 1 PORT",
     "version": "v1.0.11",
     "releasedAt": "2026-11-24",
@@ -5348,7 +5371,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 284,
+    "stars": 285,
     "description": "A desktop app where AI agents decompile the games you own into C/C++ that rebuilds them byte for byte. ",
     "version": "v1.0.10-alpha.3",
     "releasedAt": "2026-11-17",
@@ -6374,7 +6397,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 308,
+    "stars": 309,
     "description": "Native Windows port of Tekken Tag Tournament 2 (Xbox 360) by static recompilation. Not an emulator. Ships no game data - the installer builds the game from your own disc image and Title Update 3.",
     "version": "v0.2.0",
     "releasedAt": "2026-11-09",
@@ -7097,7 +7120,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 34456,
+    "stars": 34455,
     "description": "PlayStation 4 emulator for Windows, Linux, macOS and FreeBSD written in C++",
     "version": "v.0.21.0",
     "releasedAt": "2026-10-30",
@@ -7656,7 +7679,7 @@
     "console": "Nintendo Switch",
     "mechanism": "native",
     "platforms": [],
-    "stars": 8510,
+    "stars": 8513,
     "description": "Play your own Tears of the Kingdom and Breath of the Wild natively on Apple silicon Mac, iPhone and iPad. Not an emulator: the game's ARM64 code runs directly, NVN rebuilt on Metal. Bring your own game.",
     "version": "v2026.10.25",
     "releasedAt": "2026-10-25",
@@ -7952,28 +7975,6 @@
     "releasedAt": "2026-10-23",
     "sizeBytes": null,
     "releaseUrl": "https://github.com/pmret/papermario/releases",
-    "licenseId": null,
-    "licenseUrl": null,
-    "curated": true
-  },
-  {
-    "id": "hayatog-iss-pc",
-    "repo": "HayatoG/iss_pc",
-    "title": "inFAMOUS Second Son",
-    "game": "infamous-second-son",
-    "author": "HayatoG",
-    "console": "PlayStation 4",
-    "mechanism": "in-progress",
-    "platforms": [
-      "Windows",
-      "Linux"
-    ],
-    "stars": 1312,
-    "description": "Native PC port (Linux/Windows) of inFAMOUS Second Son (PS4, CUSA00223) — in development, playable; runs your own game dump; no game or firmware files included. Motion sensor emulation. | Port nativo para PC de inFAMOUS Second Son (em desenvolvimento) — usa o seu próprio dump.",
-    "version": "v1.0",
-    "releasedAt": "2026-10-22",
-    "sizeBytes": 122650527,
-    "releaseUrl": "https://github.com/HayatoG/iss_pc/releases/tag/v1.0",
     "licenseId": null,
     "licenseUrl": null,
     "curated": true
@@ -8856,7 +8857,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 126,
+    "stars": 127,
     "description": "Fan PC port of WET (Xbox 360) using ReXGlue. Does not include game files.",
     "version": "v0.6.0",
     "releasedAt": "2026-10-05",
