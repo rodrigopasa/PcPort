@@ -48,7 +48,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 110,
+    "stars": 111,
     "description": "Unofficial PC port of Gran Turismo 5 on ps3recomp. Needs your own GT5 disc, EBOOT v1.00, no update: Europe BCES00569 (tested) or US BCUS98114 (untested). Code and tools only: no game files, keys or firmware.",
     "version": "v0.1.189",
     "releasedAt": "2026-12-05",
@@ -153,7 +153,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 820,
+    "stars": 821,
     "description": "A native Windows PC port of Super Mario Odyssey by static recompilation. Bring your own game: no game files included.",
     "version": "v1.2.3",
     "releasedAt": "2026-12-05",
@@ -322,9 +322,31 @@
     "stars": 384,
     "description": "A static recompilation of Midnight Club: Los Angeles (Complete Edition) for Windows and Linux (x86-64), built on the ReXGlue SDK.",
     "version": null,
-    "releasedAt": "2026-12-04",
+    "releasedAt": "2026-12-05",
     "sizeBytes": null,
     "releaseUrl": "https://github.com/mzzvxm/LARecomp/releases",
+    "licenseId": "GPL-3.0",
+    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
+    "curated": true
+  },
+  {
+    "id": "kayliox-transformers-armada-recomp",
+    "repo": "kayliox/transformers-armada-recomp",
+    "title": "Transformers",
+    "game": "transformers-armada",
+    "author": "kayliox",
+    "console": "PlayStation 2",
+    "mechanism": "recompiled",
+    "platforms": [
+      "Windows",
+      "Linux"
+    ],
+    "stars": 76,
+    "description": "Transformers (PS2, 2004) as a native PC game: static recompilation from your own disc, native Direct3D 12 renderer, up to 4K / 240 fps / ultrawide. Bring your own disc.",
+    "version": "setup-v1.0.1",
+    "releasedAt": "2026-12-05",
+    "sizeBytes": 6478400,
+    "releaseUrl": "https://github.com/kayliox/transformers-armada-recomp/releases/tag/setup-v1.0.1",
     "licenseId": "GPL-3.0",
     "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
     "curated": true
@@ -484,7 +506,7 @@
     "console": "Nintendo Switch",
     "mechanism": "emulator",
     "platforms": [],
-    "stars": 398,
+    "stars": 399,
     "description": "Static ARM64 to x86 recompiler (GPLv3)",
     "version": null,
     "releasedAt": "2026-12-04",
@@ -628,7 +650,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 70,
+    "stars": 71,
     "description": "Native Windows/Linux build of your own Hyrule Warriors: Age of Imprisonment (Switch 2): static recompilation, step-by-step setup, full settings, native controllers, RecompLauncher-ready. No game files included.",
     "version": "v0.4.1",
     "releasedAt": "2026-12-04",
@@ -872,28 +894,6 @@
     "curated": true
   },
   {
-    "id": "kayliox-transformers-armada-recomp",
-    "repo": "kayliox/transformers-armada-recomp",
-    "title": "Transformers",
-    "game": "transformers-armada",
-    "author": "kayliox",
-    "console": "PlayStation 2",
-    "mechanism": "recompiled",
-    "platforms": [
-      "Windows",
-      "Linux"
-    ],
-    "stars": 76,
-    "description": "Transformers (PS2, 2004) as a native PC game: static recompilation from your own disc, native Direct3D 12 renderer, up to 4K / 240 fps / ultrawide. Bring your own disc.",
-    "version": "setup-v1.0.0",
-    "releasedAt": "2026-12-04",
-    "sizeBytes": 6478400,
-    "releaseUrl": "https://github.com/kayliox/transformers-armada-recomp/releases/tag/setup-v1.0.0",
-    "licenseId": "GPL-3.0",
-    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
-    "curated": true
-  },
-  {
     "id": "neutrondustpillage-gta6-leonida-pc-research",
     "repo": "NeutronDustPillage/GTA6-Leonida-PC-Research",
     "title": "GTA6 Leonida Research",
@@ -1050,7 +1050,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 298,
+    "stars": 299,
     "description": "Def Jam: Fight for NY PC port — static recompilation of the original Xbox game for native Windows and macOS (Direct3D 11 / Vulkan). Bring your own game dump.",
     "version": "v1.3.1",
     "releasedAt": "2026-12-04",
@@ -1278,6 +1278,26 @@
     "licenseUrl": null
   },
   {
+    "id": "danisandoval-kamata",
+    "repo": "danisandoval/Kamata",
+    "title": "Kamata",
+    "game": null,
+    "author": "danisandoval",
+    "console": "PC",
+    "mechanism": "native",
+    "platforms": [
+      "Windows"
+    ],
+    "stars": 41,
+    "description": "Ridge Racer V native PC version, high framerate, high screen res",
+    "version": "v1.1.1",
+    "releasedAt": "2026-12-04",
+    "sizeBytes": 6651733,
+    "releaseUrl": "https://github.com/danisandoval/Kamata/releases/tag/v1.1.1",
+    "licenseId": "NOASSERTION",
+    "licenseUrl": null
+  },
+  {
     "id": "undecuple-project-helghast",
     "repo": "undecuple/project-helghast",
     "title": "Killzone 3",
@@ -1369,7 +1389,7 @@
       "Windows",
       "macOS"
     ],
-    "stars": 1030,
+    "stars": 1031,
     "description": "An unofficial PC port of the Xbox 360 version of Sonic the Hedgehog (2006) created through the process of static recompilation",
     "version": "v1.0.1",
     "releasedAt": "2026-12-03",
@@ -2182,7 +2202,7 @@
     "console": "Game Boy Advance",
     "mechanism": "native",
     "platforms": [],
-    "stars": 3739,
+    "stars": 3740,
     "description": "Decompilation of Pokémon Emerald",
     "version": null,
     "releasedAt": "2026-12-02",
@@ -3698,7 +3718,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 8800,
+    "stars": 8802,
     "description": "Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64, with a Vulkan renderer. Game files not included.",
     "version": "v0.5.1",
     "releasedAt": "2026-11-27",
@@ -4203,7 +4223,7 @@
     "console": "Nintendo Switch 2",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 130,
+    "stars": 131,
     "description": "Experimental Hyrule Warriors: Age of Imprisonment recompilation for Windows, with a local NUP compiler. Non-60 FPS modes accelerate gameplay; higher resolutions are unstable.",
     "version": null,
     "releasedAt": "2026-11-25",
@@ -4353,7 +4373,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 123,
+    "stars": 124,
     "description": "SplatPC SPLATOON 1 PORT",
     "version": "v1.0.11",
     "releasedAt": "2026-11-24",
@@ -4477,7 +4497,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 473,
+    "stars": 475,
     "description": "An unofficial PC port of the Xbox version of Shadow the Hedgehog, created through the process of static recompilation. ",
     "version": "v1.0.1",
     "releasedAt": "2026-11-23",
@@ -4537,7 +4557,7 @@
     "console": "Xbox 360",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 292,
+    "stars": 293,
     "description": "A Recompilation of Project Gotham Racing 4",
     "version": "v2.0.2",
     "releasedAt": "2026-11-23",
@@ -5950,7 +5970,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 5842,
+    "stars": 5845,
     "description": "Bloodborne running natively on Windows 10/11: launcher in 13 languages, DLSS, FSR 3.1/4, unlocked FPS, cheats, mods, one-click updates.",
     "version": "windows-v1.9.8.6",
     "releasedAt": "2026-11-13",
@@ -6352,7 +6372,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 986,
+    "stars": 987,
     "description": "Xbox 360 to PC port of Dante's Inferno using ReXGlue (static recompilation)",
     "version": "v0.8.6-beta-hotfix",
     "releasedAt": "2026-11-08",
@@ -7077,7 +7097,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 34455,
+    "stars": 34456,
     "description": "PlayStation 4 emulator for Windows, Linux, macOS and FreeBSD written in C++",
     "version": "v.0.21.0",
     "releasedAt": "2026-10-30",
@@ -7328,7 +7348,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 75,
+    "stars": 76,
     "description": "Native Direct3D 12 renderer for the Project Gotham Racing 4 static recompilation",
     "version": "v0.3.0",
     "releasedAt": "2026-10-29",
@@ -7411,7 +7431,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 4264,
+    "stars": 4265,
     "description": "Bloodborne (v1.09) running natively on Linux and Windows: the game's x86-64 code runs as is, GPU side translated to Vulkan; FSR 4 / DLSS, co-op (BBSC). Bring your own dump.",
     "version": "0.7",
     "releasedAt": "2026-10-28",
@@ -7636,7 +7656,7 @@
     "console": "Nintendo Switch",
     "mechanism": "native",
     "platforms": [],
-    "stars": 8504,
+    "stars": 8505,
     "description": "Play your own Tears of the Kingdom and Breath of the Wild natively on Apple silicon Mac, iPhone and iPad. Not an emulator: the game's ARM64 code runs directly, NVN rebuilt on Metal. Bring your own game.",
     "version": "v2026.10.25",
     "releasedAt": "2026-10-25",
@@ -7787,7 +7807,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 228,
+    "stars": 229,
     "description": "Eternal Darkness: Sanity's Requiem static recompilation (DolRecomp + GXRuntime) for Mac, Windows and Linux / Steam Deck. Bring your own disc.",
     "version": "v0.9.6",
     "releasedAt": "2026-10-24",
@@ -8069,7 +8089,7 @@
     "console": "Game Boy Advance",
     "mechanism": "native",
     "platforms": [],
-    "stars": 1740,
+    "stars": 1741,
     "description": "Decompilation of Pokémon FireRed/LeafGreen",
     "version": null,
     "releasedAt": "2026-10-20",
@@ -8672,7 +8692,7 @@
     "platforms": [
       "PC"
     ],
-    "stars": 139,
+    "stars": 138,
     "description": "Gears of War Judgement Native on Windows",
     "version": "v0.2.1",
     "releasedAt": "2026-10-11",
@@ -9091,7 +9111,7 @@
     "console": "Game Boy Advance",
     "mechanism": "native",
     "platforms": [],
-    "stars": 1020,
+    "stars": 1021,
     "description": "Decompilation of Pokémon Ruby/Sapphire",
     "version": null,
     "releasedAt": "2026-09-29",
