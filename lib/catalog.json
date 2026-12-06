@@ -133,7 +133,7 @@
     "platforms": [
       "Linux"
     ],
-    "stars": 672,
+    "stars": 674,
     "description": "This is an open source, all-in-one, static recompilation project that I built from the ground up for the Xbox 360 Gears of War series. All 4 games have been personally recompiled for use with a fully native renderer by me.",
     "version": "0.7.3.1",
     "releasedAt": "2026-12-06",
@@ -216,10 +216,10 @@
     ],
     "stars": 72,
     "description": "GTA 2 (PC, 2004 freeware) statically recompiled for Linux, Windows and Android - Vulkan, no game data included",
-    "version": "v1.3.3",
+    "version": "v1.3.4",
     "releasedAt": "2026-12-06",
-    "sizeBytes": 136169976,
-    "releaseUrl": "https://github.com/almost-drowned-rat/Grand-Theft-Auto-2-Recompiled/releases/tag/v1.3.3",
+    "sizeBytes": 136018424,
+    "releaseUrl": "https://github.com/almost-drowned-rat/Grand-Theft-Auto-2-Recompiled/releases/tag/v1.3.4",
     "licenseId": "MIT",
     "licenseUrl": "https://api.github.com/licenses/mit"
   },
@@ -298,7 +298,8 @@
     "platforms": [
       "Windows",
       "Linux",
-      "macOS"
+      "macOS",
+      "Android"
     ],
     "stars": 285,
     "description": "CPS-2 Recomp: unofficial native PC ports of Capcom CPS-2 arcade games (Street Fighter Alpha 2, Super Puzzle Fighter II Turbo, Vampire Savior) via static recompilation, with training modes, in one launcher: macOS, Linux, Steam Deck, Windows. Requires your own ROM sets. Beta.",
@@ -471,7 +472,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 65,
+    "stars": 66,
     "description": "Perfect Dark Remaster 2010 [Xbox360] game static recompilation project based on RexGlue-SDK",
     "version": "1.8",
     "releasedAt": "2026-12-06",
@@ -578,7 +579,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 5872,
+    "stars": 5873,
     "description": "Bloodborne running natively on Windows 10/11: launcher in 13 languages, DLSS, FSR 3.1/4, unlocked FPS, cheats, mods, one-click updates.",
     "version": "windows-v1.9.8.8",
     "releasedAt": "2026-12-06",
@@ -662,7 +663,7 @@
       "Linux",
       "Android"
     ],
-    "stars": 59,
+    "stars": 60,
     "description": "Tenchu Z Recomp: native Windows and Linux PC port of Tenchu Z (Xbox 360) by static recompilation. Bring your own disc; no game data included.",
     "version": "v0.4.6",
     "releasedAt": "2026-12-06",
@@ -948,7 +949,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 990,
+    "stars": 991,
     "description": "Xbox 360 to PC port of Dante's Inferno using ReXGlue (static recompilation)",
     "version": "v0.8.7-beta",
     "releasedAt": "2026-12-06",
@@ -990,11 +991,53 @@
     "stars": 63,
     "description": "Matching decompilation of Shadow of the Colossus (PS2, NTSC-U) aiming for a native PC port",
     "version": null,
-    "releasedAt": "2026-12-05",
+    "releasedAt": "2026-12-06",
     "sizeBytes": null,
     "releaseUrl": "https://github.com/TheRealestNwah/sotc-decomp/releases",
     "licenseId": "CC0-1.0",
     "licenseUrl": "https://api.github.com/licenses/cc0-1.0",
+    "curated": true
+  },
+  {
+    "id": "zeldaret-botw",
+    "repo": "zeldaret/botw",
+    "title": "The Legend of Zelda: Breath of the Wild",
+    "game": "breath-of-the-wild",
+    "author": "zeldaret",
+    "console": "Nintendo Switch",
+    "mechanism": "native",
+    "platforms": [],
+    "stars": 2520,
+    "description": "Decompilation of The Legend of Zelda: Breath of the Wild (Switch 1.5.0)",
+    "version": null,
+    "releasedAt": "2026-12-06",
+    "sizeBytes": null,
+    "releaseUrl": "https://github.com/zeldaret/botw/releases",
+    "licenseId": null,
+    "licenseUrl": null,
+    "curated": true
+  },
+  {
+    "id": "vyanhursky-defjamffny-recomp",
+    "repo": "vyanhursky/DefJamFFNY-recomp",
+    "title": "Def Jam: Fight for NY",
+    "game": "def-jam-ffny",
+    "author": "vyanhursky",
+    "console": "Xbox",
+    "mechanism": "recompiled",
+    "platforms": [
+      "Windows",
+      "Linux",
+      "macOS"
+    ],
+    "stars": 301,
+    "description": "Def Jam: Fight for NY PC port — static recompilation of the original Xbox game for native Windows and macOS (Direct3D 11 / Vulkan). Bring your own game dump.",
+    "version": "v1.3.2",
+    "releasedAt": "2026-12-06",
+    "sizeBytes": 205167096,
+    "releaseUrl": "https://github.com/vyanhursky/DefJamFFNY-recomp/releases/tag/v1.3.2",
+    "licenseId": "NOASSERTION",
+    "licenseUrl": null,
     "curated": true
   },
   {
@@ -1057,7 +1100,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 1215,
+    "stars": 1216,
     "description": "A cozy life-simulation and sandbox builder with fantastical creatures (Switch 2), recompiled to run natively on Windows, Linux and macOS. Multiplayer, all events, modding, enhancements and more.",
     "version": "v0.23.1",
     "releasedAt": "2026-12-05",
@@ -1227,7 +1270,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 8880,
+    "stars": 8881,
     "description": "Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64, with a Vulkan renderer. Game files not included.",
     "version": "v0.5.2",
     "releasedAt": "2026-12-05",
@@ -1334,7 +1377,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 73,
+    "stars": 74,
     "description": "An unofficial Conker: Live & Reloaded native recompilation and enhancement project.",
     "version": "v7.0.0",
     "releasedAt": "2026-12-05",
@@ -1353,7 +1396,7 @@
     "console": "Xbox 360",
     "mechanism": "native",
     "platforms": [],
-    "stars": 43,
+    "stars": 44,
     "description": "Native YouTube app for the Xbox 360 with no PC needed. Your own account, live streams, 720p60 and sound on a Google Nest.",
     "version": "v0.4.1",
     "releasedAt": "2026-12-05",
@@ -1450,7 +1493,7 @@
     "console": "Nintendo 3DS",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 103,
+    "stars": 104,
     "description": "Fire Emblem Fates, statically recompiled to a native Windows program. Contains no game files: you build it from your own dump.",
     "version": "v1.4.4",
     "releasedAt": "2026-12-05",
@@ -1749,7 +1792,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 298,
+    "stars": 299,
     "description": "Native Windows port of Demon's Souls (PS3, BLUS-30443) via ps3recomp static recompilation. Bring your own disc image; no game files included.",
     "version": "v2026.12.05",
     "releasedAt": "2026-12-05",
@@ -1768,7 +1811,7 @@
     "console": "Xbox 360",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 42,
+    "stars": 43,
     "description": "An unofficial PC port of Saints Row (2006) via static recompilation.",
     "version": "V1",
     "releasedAt": "2026-12-05",
@@ -1786,7 +1829,7 @@
     "console": "PlayStation 2",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 96,
+    "stars": 97,
     "description": "Native port of Shadow of the Colossus (PS2) to macOS and PS Vita: static recompilation with PS2Recomp, a native Metal/OpenGL renderer, and a decompilation in progress",
     "version": null,
     "releasedAt": "2026-12-04",
@@ -1860,25 +1903,6 @@
     "releaseUrl": "https://github.com/SailmakerSave/portwatch-vi-toolkit/releases/tag/v1.3.0",
     "licenseId": null,
     "licenseUrl": null
-  },
-  {
-    "id": "zeldaret-botw",
-    "repo": "zeldaret/botw",
-    "title": "The Legend of Zelda: Breath of the Wild",
-    "game": "breath-of-the-wild",
-    "author": "zeldaret",
-    "console": "Nintendo Switch",
-    "mechanism": "native",
-    "platforms": [],
-    "stars": 2519,
-    "description": "Decompilation of The Legend of Zelda: Breath of the Wild (Switch 1.5.0)",
-    "version": null,
-    "releasedAt": "2026-12-04",
-    "sizeBytes": null,
-    "releaseUrl": "https://github.com/zeldaret/botw/releases",
-    "licenseId": null,
-    "licenseUrl": null,
-    "curated": true
   },
   {
     "id": "tangosdev-sm64ds-decomp",
@@ -2028,29 +2052,6 @@
     "releaseUrl": "https://github.com/lakshya16157/midtown-madness-3-PC-Native/releases/tag/v2.8.7",
     "licenseId": "GPL-3.0",
     "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
-    "curated": true
-  },
-  {
-    "id": "vyanhursky-defjamffny-recomp",
-    "repo": "vyanhursky/DefJamFFNY-recomp",
-    "title": "Def Jam: Fight for NY",
-    "game": "def-jam-ffny",
-    "author": "vyanhursky",
-    "console": "Xbox",
-    "mechanism": "recompiled",
-    "platforms": [
-      "Windows",
-      "Linux",
-      "macOS"
-    ],
-    "stars": 300,
-    "description": "Def Jam: Fight for NY PC port — static recompilation of the original Xbox game for native Windows and macOS (Direct3D 11 / Vulkan). Bring your own game dump.",
-    "version": "v1.3.1",
-    "releasedAt": "2026-12-04",
-    "sizeBytes": 205138424,
-    "releaseUrl": "https://github.com/vyanhursky/DefJamFFNY-recomp/releases/tag/v1.3.1",
-    "licenseId": "NOASSERTION",
-    "licenseUrl": null,
     "curated": true
   },
   {
@@ -2219,7 +2220,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 72,
+    "stars": 74,
     "description": "Ridge Racer V native PC version, high framerate, high screen res",
     "version": "v1.1.1",
     "releasedAt": "2026-12-04",
@@ -2237,7 +2238,7 @@
     "console": "PC",
     "mechanism": "native",
     "platforms": [],
-    "stars": 136,
+    "stars": 138,
     "description": "Native Instruments Absynth 6: semi-modular software synthesizer for Windows 10/11, with hybrid wavetable and granular synthesis, drawable envelope curves, multi-stage modulation routing and 2000+ preset library for soundtrack and sound design work.",
     "version": null,
     "releasedAt": "2026-12-04",
@@ -2255,7 +2256,7 @@
     "console": "PC",
     "mechanism": "native",
     "platforms": [],
-    "stars": 137,
+    "stars": 144,
     "description": "Native Instruments Reaktor 7: modular sound design environment for Windows 10/11, with visual patching, block-based ensembles, built-in DSP modules and MIDI and CV routing for electronic music producers and sound designers.",
     "version": null,
     "releasedAt": "2026-12-04",
@@ -2273,7 +2274,7 @@
     "console": "PC",
     "mechanism": "native",
     "platforms": [],
-    "stars": 136,
+    "stars": 137,
     "description": "Native Instruments Battery 5: drum sampler and beat production plugin for Windows 10/11, with multi-cell drum pads, sample browser, per-cell effects and MIDI groove editing for electronic music producers and beat makers.",
     "version": null,
     "releasedAt": "2026-12-04",
@@ -2607,7 +2608,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 630,
+    "stars": 632,
     "description": "Dragon's Crown Pro native PC port for Windows, with direct PS4 PKG installation, TRG launcher and modern graphics options",
     "version": "v1.7.0",
     "releasedAt": "2026-12-03",
@@ -2724,7 +2725,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 158,
+    "stars": 159,
     "description": "Halo CE: Ported for Everyone. Windows, Mac, Linux, Steam Deck, Android and FreeBSD, with online play and stats. Bring your own copy of the game.",
     "version": "v0.9.2c",
     "releasedAt": "2026-12-03",
@@ -2761,7 +2762,7 @@
     "console": "PC",
     "mechanism": "native",
     "platforms": [],
-    "stars": 139,
+    "stars": 145,
     "description": "Native Instruments Fm 8: FM synthesis plugin for Windows 10/11, with four-operator FM engine, 8-voice polyphony, built-in effects and preset browser for sound design and electronic music production.",
     "version": null,
     "releasedAt": "2026-12-03",
@@ -2779,7 +2780,7 @@
     "console": "PC",
     "mechanism": "native",
     "platforms": [],
-    "stars": 134,
+    "stars": 139,
     "description": "Native Instruments Monark: analog modeling synthesizer plugin for Windows 10/11, with dual oscillators, multi-mode filter, per-oscillator waveform shaping and a hardware-style modulation section for sound design and studio production.",
     "version": null,
     "releasedAt": "2026-12-03",
@@ -2844,7 +2845,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 1863,
+    "stars": 1864,
     "description": "A native recompilation of Skate 3 for Windows, Linux, and macOS.",
     "version": "v2.1.0",
     "releasedAt": "2026-12-02",
@@ -3290,7 +3291,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 116,
+    "stars": 117,
     "description": "Static recompiler for 26 retro machines : your own dumps become standalone, native Windows & Linux executables, with a counted interpreter fallback. A gamepad-ready front-end for your collection, and online multiplayer for every game: rollback netplay, up to 4 players, handheld link cable.",
     "version": "v1.12.1",
     "releasedAt": "2026-12-01",
@@ -3741,7 +3742,7 @@
     "platforms": [
       "Linux"
     ],
-    "stars": 136,
+    "stars": 137,
     "description": "Dragon Ball Z: Burst Limit Recompiled - native PC port via ReXGlue static recompilation",
     "version": "v0.8.3",
     "releasedAt": "2026-11-29",
@@ -3803,7 +3804,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 204,
+    "stars": 205,
     "description": "Super Mario World recompiled for the Super Nintendo using snesrecomp · Part of the R.A.I.D. community",
     "version": "v0.15.14",
     "releasedAt": "2026-11-28",
@@ -3930,7 +3931,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 2430,
+    "stars": 2433,
     "description": "Uncharted: The Nathan Drake Collection running natively on Windows - by SuperMedo",
     "version": "v0.3.16",
     "releasedAt": "2026-11-28",
@@ -4090,7 +4091,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 405,
+    "stars": 406,
     "description": "GTA V (Xbox 360, TU27) static recompilation with ReXGlue",
     "version": "v0.5.0",
     "releasedAt": "2026-11-28",
@@ -4497,7 +4498,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 2613,
+    "stars": 2614,
     "description": "Native PC port of P.T. (runs from your own PS4 game files)",
     "version": "v1.1.2",
     "releasedAt": "2026-11-25",
@@ -4648,7 +4649,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 119,
+    "stars": 120,
     "description": "Call of Duty 2: Big Red One - Custom Engine: our own engine implementation of the Xbox game, built from source for Linux and Windows (bring your own game).",
     "version": "v1.0.11",
     "releasedAt": "2026-11-24",
@@ -4776,7 +4777,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 158,
+    "stars": 159,
     "description": "SplatPC SPLATOON 1 PORT",
     "version": "v1.0.11",
     "releasedAt": "2026-11-24",
@@ -5071,7 +5072,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 44,
+    "stars": 45,
     "description": "Otogi: Myth of Demons natively recompiled for Windows PC. Static recompilation of the original Xbox game (no emulator) with widescreen, high frame rates and up to 4x resolution. Bring your own disc.",
     "version": "v0.13.0",
     "releasedAt": "2026-11-23",
@@ -5219,7 +5220,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 356,
+    "stars": 357,
     "description": "StarFox Remake [recompiled]: static recompilation of Star Fox (Nintendo Switch 2) into a native Windows app, built on your PC from your own copy. No game files included.",
     "version": "v1.2.0",
     "releasedAt": "2026-11-21",
@@ -5326,7 +5327,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 1115,
+    "stars": 1116,
     "description": "A playable preview of Forza Horizon static recompilation",
     "version": "v0.9.5",
     "releasedAt": "2026-11-20",
@@ -5372,6 +5373,27 @@
     "releaseUrl": "https://github.com/chrissotraidis/bellpad/releases/tag/v0.2.5",
     "licenseId": "NOASSERTION",
     "licenseUrl": null
+  },
+  {
+    "id": "tyscorp-openpete",
+    "repo": "tyscorp/openpete",
+    "title": "Openpete",
+    "game": null,
+    "author": "tyscorp",
+    "console": "PC",
+    "mechanism": "recompiled",
+    "platforms": [
+      "Windows",
+      "Linux"
+    ],
+    "stars": 41,
+    "description": "Spyro 1/2/3 Recompilation",
+    "version": "v0.4.3",
+    "releasedAt": "2026-11-20",
+    "sizeBytes": 124610222,
+    "releaseUrl": "https://github.com/tyscorp/openpete/releases/tag/v0.4.3",
+    "licenseId": "MIT",
+    "licenseUrl": "https://api.github.com/licenses/mit"
   },
   {
     "id": "jcsix694-def-jam-vendetta-recomp",
@@ -5516,7 +5538,7 @@
       "Windows",
       "macOS"
     ],
-    "stars": 43,
+    "stars": 44,
     "description": "R4: Ridge Racer Type 4 (USA) statically recompiled with psxrecomp + recomp-ui",
     "version": "v0.2.4",
     "releasedAt": "2026-11-19",
@@ -5806,7 +5828,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 919,
+    "stars": 920,
     "description": "Definitive Bloodborne PC Experience",
     "version": "v0.2.35",
     "releasedAt": "2026-11-15",
@@ -7042,7 +7064,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 813,
+    "stars": 814,
     "description": "PC port of Dragon Ball Z: Budokai Tenkaichi 3, built on the BT3-Decompiled project.",
     "version": "v0.1.39.6",
     "releasedAt": "2026-11-03",
@@ -7388,7 +7410,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 34466,
+    "stars": 34467,
     "description": "PlayStation 4 emulator for Windows, Linux, macOS and FreeBSD written in C++",
     "version": "v.0.21.0",
     "releasedAt": "2026-10-30",
@@ -7947,7 +7969,7 @@
     "console": "Nintendo Switch",
     "mechanism": "native",
     "platforms": [],
-    "stars": 8556,
+    "stars": 8557,
     "description": "Play your own Tears of the Kingdom and Breath of the Wild natively on Apple silicon Mac, iPhone and iPad. Not an emulator: the game's ARM64 code runs directly, NVN rebuilt on Metal. Bring your own game.",
     "version": "v2026.10.25",
     "releasedAt": "2026-10-25",
@@ -9317,7 +9339,7 @@
       "Android",
       "iOS"
     ],
-    "stars": 6640,
+    "stars": 6641,
     "description": "Dusklight brings a classic adventure to PC and mobile platforms with a variety of fixes and improvements.",
     "version": "v2.0.3",
     "releasedAt": "2026-09-30",
