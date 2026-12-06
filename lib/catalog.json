@@ -49,7 +49,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 394,
+    "stars": 395,
     "description": "Ninja Gaiden II (Xbox 360, 2008) statically recompiled into native Linux and Windows builds, drawn by its own Vulkan renderer. A steady 60 fps, up to 8x render scale, widescreen and ultrawide, keyboard and mouse, mods, Steam Deck ready. Bring your own copy of the game.",
     "version": "v0.9.7",
     "releasedAt": "2026-12-06",
@@ -133,7 +133,7 @@
     "platforms": [
       "Linux"
     ],
-    "stars": 660,
+    "stars": 661,
     "description": "This is an open source, all-in-one, static recompilation project that I built from the ground up for the Xbox 360 Gears of War series. All 4 games have been personally recompiled for use with a fully native renderer by me.",
     "version": "0.7.3.1",
     "releasedAt": "2026-12-06",
@@ -258,7 +258,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 74,
+    "stars": 73,
     "description": "Native Windows/Linux build of your own Hyrule Warriors: Age of Imprisonment (Switch 2): static recompilation, step-by-step setup, full settings, native controllers, RecompLauncher-ready. No game files included.",
     "version": "v0.4.2",
     "releasedAt": "2026-12-06",
@@ -334,6 +334,48 @@
     "releaseUrl": "https://github.com/YuutaTsubasa/ChaotixRecompiled/releases/tag/v0.15.28",
     "licenseId": "MIT",
     "licenseUrl": "https://api.github.com/licenses/mit",
+    "curated": true
+  },
+  {
+    "id": "simon3sarkis-super-odyssey-pc-recomp",
+    "repo": "Simon3Sarkis/super-odyssey-pc-recomp",
+    "title": "Super Mario Odyssey",
+    "game": "super-mario-odyssey",
+    "author": "Simon3Sarkis",
+    "console": "Nintendo Switch",
+    "mechanism": "recompiled",
+    "platforms": [
+      "Windows",
+      "Linux",
+      "macOS"
+    ],
+    "stars": 827,
+    "description": "A native Windows PC port of Super Mario Odyssey by static recompilation. Bring your own game: no game files included.",
+    "version": "v1.2.5",
+    "releasedAt": "2026-12-06",
+    "sizeBytes": 231776216,
+    "releaseUrl": "https://github.com/Simon3Sarkis/super-odyssey-pc-recomp/releases/tag/v1.2.5",
+    "licenseId": "NOASSERTION",
+    "licenseUrl": null,
+    "curated": true
+  },
+  {
+    "id": "yharnam-hunters-paleblood",
+    "repo": "Yharnam-Hunters/Paleblood",
+    "title": "Bloodborne",
+    "game": "bloodborne",
+    "author": "Yharnam-Hunters",
+    "console": "PlayStation 4",
+    "mechanism": "native",
+    "platforms": [],
+    "stars": 238,
+    "description": "A decompilation of Bloodborne (CUSA03173 v1.09) with its own runtime: the game's code rewritten as readable C++, one verified function at a time. The game doesn't run on it yet; 21 functions verified. No game files included.",
+    "version": null,
+    "releasedAt": "2026-12-06",
+    "sizeBytes": null,
+    "releaseUrl": "https://github.com/Yharnam-Hunters/Paleblood/releases",
+    "licenseId": "GPL-2.0",
+    "licenseUrl": "https://api.github.com/licenses/gpl-2.0",
     "curated": true
   },
   {
@@ -419,29 +461,6 @@
     "curated": true
   },
   {
-    "id": "simon3sarkis-super-odyssey-pc-recomp",
-    "repo": "Simon3Sarkis/super-odyssey-pc-recomp",
-    "title": "Super Mario Odyssey",
-    "game": "super-mario-odyssey",
-    "author": "Simon3Sarkis",
-    "console": "Nintendo Switch",
-    "mechanism": "recompiled",
-    "platforms": [
-      "Windows",
-      "Linux",
-      "macOS"
-    ],
-    "stars": 827,
-    "description": "A native Windows PC port of Super Mario Odyssey by static recompilation. Bring your own game: no game files included.",
-    "version": "v1.2.4",
-    "releasedAt": "2026-12-05",
-    "sizeBytes": 231776066,
-    "releaseUrl": "https://github.com/Simon3Sarkis/super-odyssey-pc-recomp/releases/tag/v1.2.4",
-    "licenseId": "NOASSERTION",
-    "licenseUrl": null,
-    "curated": true
-  },
-  {
     "id": "genissonemilio-shadowofthecolossuspc",
     "repo": "GenissonEmilio/ShadowOfTheColossusPC",
     "title": "Shadow of the Colossus",
@@ -500,7 +519,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 351,
+    "stars": 352,
     "description": "Experimental static recompilation of Mario Kart 8 Deluxe 4.0.1 for Windows x64 and Linux amd64. Native Vulkan runtime, Mii creator, online play via Nextendo and Steam rooms. Bring your own game files and keys: no ROMs, assets or keys included.",
     "version": "v0.7.0",
     "releasedAt": "2026-12-05",
@@ -639,25 +658,6 @@
     "curated": true
   },
   {
-    "id": "yharnam-hunters-paleblood",
-    "repo": "Yharnam-Hunters/Paleblood",
-    "title": "Bloodborne",
-    "game": "bloodborne",
-    "author": "Yharnam-Hunters",
-    "console": "PlayStation 4",
-    "mechanism": "native",
-    "platforms": [],
-    "stars": 238,
-    "description": "A decompilation of Bloodborne (CUSA03173 v1.09) with its own runtime: the game's code rewritten as readable C++, one verified function at a time. The game doesn't run on it yet; 21 functions verified. No game files included.",
-    "version": null,
-    "releasedAt": "2026-12-05",
-    "sizeBytes": null,
-    "releaseUrl": "https://github.com/Yharnam-Hunters/Paleblood/releases",
-    "licenseId": "GPL-2.0",
-    "licenseUrl": "https://api.github.com/licenses/gpl-2.0",
-    "curated": true
-  },
-  {
     "id": "gensokyoclub-th06",
     "repo": "GensokyoClub/th06",
     "title": "Touhou 6: The Embodiment of Scarlet Devil",
@@ -689,7 +689,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 113,
+    "stars": 114,
     "description": "Virtua Fighter 2 (Sega Model 2, 1994) for Mac, Windows and Steam Deck: the arcade's i960 program recompiled to native code, up to 6x, widescreen, smooth 120 fps. Bring your own vf2.zip.",
     "version": "v0.1.25",
     "releasedAt": "2026-12-05",
@@ -711,7 +711,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 8839,
+    "stars": 8842,
     "description": "Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64, with a Vulkan renderer. Game files not included.",
     "version": "v0.5.2",
     "releasedAt": "2026-12-05",
@@ -817,7 +817,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 5858,
+    "stars": 5860,
     "description": "Bloodborne running natively on Windows 10/11: launcher in 13 languages, DLSS, FSR 3.1/4, unlocked FPS, cheats, mods, one-click updates.",
     "version": "windows-v1.9.8.7",
     "releasedAt": "2026-12-05",
@@ -1445,7 +1445,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 507,
+    "stars": 508,
     "description": "Static recompilation of Metroid Dread (Switch, 2.1.0) for Windows, Linux and Steam Deck. Bring your own dump: no game files, keys or dumping tools included.",
     "version": "v0.6.1",
     "releasedAt": "2026-12-04",
@@ -1969,7 +1969,7 @@
     "console": "PC",
     "mechanism": "native",
     "platforms": [],
-    "stars": 67,
+    "stars": 70,
     "description": "Native Instruments Absynth 6: semi-modular software synthesizer for Windows 10/11, with hybrid wavetable and granular synthesis, drawable envelope curves, multi-stage modulation routing and 2000+ preset library for soundtrack and sound design work.",
     "version": null,
     "releasedAt": "2026-12-04",
@@ -1987,7 +1987,7 @@
     "console": "PC",
     "mechanism": "native",
     "platforms": [],
-    "stars": 72,
+    "stars": 75,
     "description": "Native Instruments Reaktor 7: modular sound design environment for Windows 10/11, with visual patching, block-based ensembles, built-in DSP modules and MIDI and CV routing for electronic music producers and sound designers.",
     "version": null,
     "releasedAt": "2026-12-04",
@@ -2005,7 +2005,7 @@
     "console": "PC",
     "mechanism": "native",
     "platforms": [],
-    "stars": 72,
+    "stars": 76,
     "description": "Native Instruments Battery 5: drum sampler and beat production plugin for Windows 10/11, with multi-cell drum pads, sample browser, per-cell effects and MIDI groove editing for electronic music producers and beat makers.",
     "version": null,
     "releasedAt": "2026-12-04",
@@ -2279,7 +2279,7 @@
     "platforms": [
       "Linux"
     ],
-    "stars": 2152,
+    "stars": 2153,
     "description": "Native Windows port of Shadow of the Colossus (PS4, CUSA08809) - bring your own game dump. Port nativo para PC.",
     "version": "v0.79.1",
     "releasedAt": "2026-12-03",
@@ -2381,7 +2381,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 625,
+    "stars": 626,
     "description": "Dragon's Crown Pro native PC port for Windows, with direct PS4 PKG installation, TRG launcher and modern graphics options",
     "version": "v1.7.0",
     "releasedAt": "2026-12-03",
@@ -2557,7 +2557,7 @@
     "console": "PC",
     "mechanism": "native",
     "platforms": [],
-    "stars": 70,
+    "stars": 72,
     "description": "Native Instruments Fm 8: FM synthesis plugin for Windows 10/11, with four-operator FM engine, 8-voice polyphony, built-in effects and preset browser for sound design and electronic music production.",
     "version": null,
     "releasedAt": "2026-12-03",
@@ -2575,7 +2575,7 @@
     "console": "PC",
     "mechanism": "native",
     "platforms": [],
-    "stars": 72,
+    "stars": 76,
     "description": "Native Instruments Monark: analog modeling synthesizer plugin for Windows 10/11, with dual oscillators, multi-mode filter, per-oscillator waveform shaping and a hardware-style modulation section for sound design and studio production.",
     "version": null,
     "releasedAt": "2026-12-03",
@@ -2687,7 +2687,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 2688,
+    "stars": 2687,
     "description": "Static recompilation of Link's Awakening (Switch) to native macOS, Windows, Linux, iOS and Android.",
     "version": "v0.6.2",
     "releasedAt": "2026-12-02",
@@ -2752,7 +2752,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 560,
+    "stars": 561,
     "description": "The 2012 Forza Horizon, native on Windows and Linux, and online again: Horizon World, leaderboards and Rivals on a public server you can also self-host. Bring your own copy.",
     "version": "v0.4.4",
     "releasedAt": "2026-12-02",
@@ -3704,7 +3704,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 419,
+    "stars": 420,
     "description": "WipEout Omega Collection (PS4) native PC port for Windows and Linux: the game's own x86-64 code on the CPU, a PS4 runtime and the shadPS4 Vulkan video core. Playable, in active development. No game files included. ⭐ Star it if you like it! 💙 Donate: PayPal a.deghbouche@esi-sba.dz or ko-fi.com/abd_dbh",
     "version": "windows-v0.2.77",
     "releasedAt": "2026-11-28",
@@ -4077,7 +4077,7 @@
     "console": "Nintendo DS",
     "mechanism": "native",
     "platforms": [],
-    "stars": 776,
+    "stars": 777,
     "description": "Decompilation of Pokemon HeartGold/SoulSilver",
     "version": null,
     "releasedAt": "2026-11-27",
@@ -4651,7 +4651,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 149,
+    "stars": 150,
     "description": "SplatPC SPLATOON 1 PORT",
     "version": "v1.0.11",
     "releasedAt": "2026-11-24",
@@ -5603,7 +5603,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 285,
+    "stars": 286,
     "description": "A desktop app where AI agents decompile the games you own into C/C++ that rebuilds them byte for byte. ",
     "version": "v1.0.10-alpha.3",
     "releasedAt": "2026-11-17",
@@ -5728,7 +5728,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 913,
+    "stars": 914,
     "description": "Definitive Bloodborne PC Experience",
     "version": "v0.2.35",
     "releasedAt": "2026-11-15",
@@ -6480,7 +6480,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 234,
+    "stars": 235,
     "description": "Forza Motorsport 4 native on PC",
     "version": "v0.3.11",
     "releasedAt": "2026-11-10",
@@ -7375,7 +7375,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 540,
+    "stars": 541,
     "description": "An unofficial PC port of the Xbox 360 version of Spider-Man: Edge of Time created through the process of static recompilation.",
     "version": "v1.1",
     "releasedAt": "2026-10-30",
@@ -7396,7 +7396,7 @@
     "platforms": [
       "PC"
     ],
-    "stars": 71,
+    "stars": 72,
     "description": "Unofficial PC port of Naruto: The Broken Bond (Xbox 360) - static recompilation with a full PC options menu. Bring your own game ISO.",
     "version": "v2.7",
     "releasedAt": "2026-10-30",
@@ -7890,7 +7890,7 @@
     "console": "Nintendo Switch",
     "mechanism": "native",
     "platforms": [],
-    "stars": 8534,
+    "stars": 8535,
     "description": "Play your own Tears of the Kingdom and Breath of the Wild natively on Apple silicon Mac, iPhone and iPad. Not an emulator: the game's ARM64 code runs directly, NVN rebuilt on Metal. Bring your own game.",
     "version": "v2026.10.25",
     "releasedAt": "2026-10-25",
@@ -7934,7 +7934,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 78,
+    "stars": 79,
     "description": "Geometry Wars: Retro Evolved 2 native PC port via static recompilation, with TRG launcher, high frame rates, local achievements and offline leaderboards",
     "version": "v0.6.1",
     "releasedAt": "2026-10-25",
@@ -8282,7 +8282,7 @@
       "Linux",
       "Android"
     ],
-    "stars": 52,
+    "stars": 53,
     "description": "Pilotwings 64 as a native PC game for Windows and Linux: widescreen, 144+ FPS, gamepads, multiplayer! Bring your own ROM, no emulator.",
     "version": "v1.5.1",
     "releasedAt": "2026-10-21",
@@ -8479,7 +8479,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 6217,
+    "stars": 6218,
     "description": "Ship of Harkinian: a PC port of Ocarina of Time built from the decompilation, with widescreen, high framerate and mod support.",
     "version": "9.3.1",
     "releasedAt": "2026-10-18",
