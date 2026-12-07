@@ -132,7 +132,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 848,
+    "stars": 849,
     "description": "A native Windows PC port of Super Mario Odyssey by static recompilation. Bring your own game: no game files included.",
     "version": "v1.3.2",
     "releasedAt": "2026-12-07",
@@ -319,10 +319,10 @@
     ],
     "stars": 66,
     "description": "EarthBound Companion 1.0: native Windows port with Original and MaternalBound Redux, widescreen/4K, MSU music, controllers, Story Shuffle and 46 offline achievements. Linux, macOS and Android community previews. Bring your own clean USA ROM.",
-    "version": "v1.0.43",
+    "version": "v1.0.44",
     "releasedAt": "2026-12-07",
-    "sizeBytes": 128776429,
-    "releaseUrl": "https://github.com/rages4calm/earthbound-companion/releases/tag/v1.0.43",
+    "sizeBytes": 128776748,
+    "releaseUrl": "https://github.com/rages4calm/earthbound-companion/releases/tag/v1.0.44",
     "licenseId": "NOASSERTION",
     "licenseUrl": null,
     "curated": true
@@ -340,7 +340,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 6221,
+    "stars": 6222,
     "description": "Ship of Harkinian: a PC port of Ocarina of Time built from the decompilation, with widescreen, high framerate and mod support.",
     "version": "9.3.2",
     "releasedAt": "2026-12-07",
@@ -407,10 +407,10 @@
     ],
     "stars": 104,
     "description": "Native port of Sonic Riders (GameCube) for Windows, Linux / Steam Deck, Nintendo Switch, Switch 2 (experimental alpha), Android and iPhone / iPad. Built from your own disc image; no game data included.",
-    "version": "v0.13.0",
+    "version": "v0.13.5",
     "releasedAt": "2026-12-07",
-    "sizeBytes": 13730358,
-    "releaseUrl": "https://github.com/teclilla18/sonic-riders-recomp/releases/tag/v0.13.0",
+    "sizeBytes": 120218989,
+    "releaseUrl": "https://github.com/teclilla18/sonic-riders-recomp/releases/tag/v0.13.5",
     "licenseId": "MPL-2.0",
     "licenseUrl": "https://api.github.com/licenses/mpl-2.0",
     "curated": true
@@ -471,10 +471,10 @@
     ],
     "stars": 52,
     "description": "AI-written static recompilation of Mario Party (N64, USA) for PC and the web. Bring your own ROM.",
-    "version": "v0.2.58",
+    "version": "v0.2.59",
     "releasedAt": "2026-12-07",
-    "sizeBytes": 88096768,
-    "releaseUrl": "https://github.com/n64hub/mario-party-recomp/releases/tag/v0.2.58",
+    "sizeBytes": 88141824,
+    "releaseUrl": "https://github.com/n64hub/mario-party-recomp/releases/tag/v0.2.59",
     "licenseId": "GPL-3.0",
     "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
     "curated": true
@@ -807,7 +807,7 @@
     "console": "Xbox",
     "mechanism": "native",
     "platforms": [],
-    "stars": 49,
+    "stars": 50,
     "description": "Unofficial native PC port of Tom Clancy's Ghost Recon 2 and Ghost Recon 2: Summit Strike (Xbox), made with Xbox XBE Recomp. No game assets included.",
     "version": "v1.3",
     "releasedAt": "2026-12-07",
@@ -969,7 +969,7 @@
     "console": "PC",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 136,
+    "stars": 137,
     "description": "Port of Longshot targeting 0400486024****** rev 1.1.1 NS2 for Oberon APU optimized for RDNA2-class GPU (compute shaders) and a stable 30 (up to 60 with framegen) on PS5. Build on Linux/Windows(WSL) - No copyrighted files included ",
     "version": "v3.1.0",
     "releasedAt": "2026-12-07",
@@ -1013,7 +1013,7 @@
       "Linux",
       "Android"
     ],
-    "stars": 209,
+    "stars": 210,
     "description": "Gears of War 2 native PC port: the Xbox 360 game statically recompiled to x64 (not an emulator). 1440p/4K, FSR, 4K texture packs, keyboard & mouse, Android in progress. Bring your own copy.",
     "version": "v0.4.14",
     "releasedAt": "2026-12-07",
@@ -1022,6 +1022,64 @@
     "licenseId": "BSD-3-Clause",
     "licenseUrl": "https://api.github.com/licenses/bsd-3-clause",
     "curated": true
+  },
+  {
+    "id": "paulcombal-mw2-recompiled",
+    "repo": "PaulCombal/mw2-recompiled",
+    "title": "Call of Duty: Modern Warfare 2",
+    "game": "cod-mw2",
+    "author": "PaulCombal",
+    "console": "Xbox 360",
+    "mechanism": "recompiled",
+    "platforms": [
+      "Windows",
+      "Linux"
+    ],
+    "stars": 236,
+    "description": "Call of Duty: Modern Warfare 2 (2009) for Xbox 360 recompiled for Windows & Linux",
+    "version": "v0.9.6",
+    "releasedAt": "2026-12-07",
+    "sizeBytes": 18223013,
+    "releaseUrl": "https://github.com/PaulCombal/mw2-recompiled/releases/tag/v0.9.6",
+    "licenseId": "GPL-3.0",
+    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
+    "curated": true
+  },
+  {
+    "id": "tailmacboard-gta-6-pc-portable",
+    "repo": "Tailmacboard/gta-6-pc-portable",
+    "title": "Gta 6 Portable",
+    "game": null,
+    "author": "Tailmacboard",
+    "console": "PC",
+    "mechanism": "native",
+    "platforms": [],
+    "stars": 83,
+    "description": "GTA 6 PC Portable explores Windows porting concepts, graphics, performance, input and runtime compatibility for GTA VI. Provided as a portable x64 package.",
+    "version": "latest",
+    "releasedAt": "2026-12-07",
+    "sizeBytes": 13949867,
+    "releaseUrl": "https://github.com/Tailmacboard/gta-6-pc-portable/releases/tag/latest",
+    "licenseId": "MIT",
+    "licenseUrl": "https://api.github.com/licenses/mit"
+  },
+  {
+    "id": "planeshieldrivet-gta-6-pc-port",
+    "repo": "PlaneShieldRivet/gta-6-pc-port",
+    "title": "Gta 6",
+    "game": null,
+    "author": "PlaneShieldRivet",
+    "console": "PC",
+    "mechanism": "native",
+    "platforms": [],
+    "stars": 78,
+    "description": "GTA 6 Vice City PC Port explores Windows porting concepts, graphics, performance, input and runtime compatibility for GTA VI. Provided as a portable x64 package.",
+    "version": "latest",
+    "releasedAt": "2026-12-07",
+    "sizeBytes": 13949867,
+    "releaseUrl": "https://github.com/PlaneShieldRivet/gta-6-pc-port/releases/tag/latest",
+    "licenseId": "MIT",
+    "licenseUrl": "https://api.github.com/licenses/mit"
   },
   {
     "id": "norain211-doa2u-re",
@@ -1078,7 +1136,7 @@
     "platforms": [
       "Linux"
     ],
-    "stars": 679,
+    "stars": 680,
     "description": "This is an open source, all-in-one, static recompilation project that I built from the ground up for the Xbox 360 Gears of War series. All 4 games have been personally recompiled for use with a fully native renderer by me.",
     "version": "0.7.3.1",
     "releasedAt": "2026-12-06",
@@ -1479,7 +1537,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 121,
+    "stars": 122,
     "description": "A native PC port of Mario Kart Arcade GP and GP 2 by static recompilation. Builds the games from your own disc images.",
     "version": "v1.1.0",
     "releasedAt": "2026-12-06",
@@ -1689,7 +1747,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 1227,
+    "stars": 1229,
     "description": "A cozy life-simulation and sandbox builder with fantastical creatures (Switch 2), recompiled to run natively on Windows, Linux and macOS. Multiplayer, all events, modding, enhancements and more.",
     "version": "v0.24.0",
     "releasedAt": "2026-12-06",
@@ -1799,7 +1857,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 358,
+    "stars": 359,
     "description": "Experimental static recompilation of Mario Kart 8 Deluxe 4.0.1 for Windows x64 and Linux amd64. Native Vulkan runtime, Mii creator, online play via Nextendo and Steam rooms. Bring your own game files and keys: no ROMs, assets or keys included.",
     "version": "v0.7.0",
     "releasedAt": "2026-12-05",
@@ -1904,7 +1962,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 8915,
+    "stars": 8917,
     "description": "Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64, with a Vulkan renderer. Game files not included.",
     "version": "v0.5.2",
     "releasedAt": "2026-12-05",
@@ -1912,28 +1970,6 @@
     "releaseUrl": "https://github.com/valentderah/totk-pc-recomp/releases/tag/v0.5.2",
     "licenseId": "MIT",
     "licenseUrl": "https://api.github.com/licenses/mit",
-    "curated": true
-  },
-  {
-    "id": "paulcombal-mw2-recompiled",
-    "repo": "PaulCombal/mw2-recompiled",
-    "title": "Call of Duty: Modern Warfare 2",
-    "game": "cod-mw2",
-    "author": "PaulCombal",
-    "console": "Xbox 360",
-    "mechanism": "recompiled",
-    "platforms": [
-      "Windows",
-      "Linux"
-    ],
-    "stars": 235,
-    "description": "Call of Duty: Modern Warfare 2 (2009) for Xbox 360 recompiled for Windows & Linux",
-    "version": "v0.9.5",
-    "releasedAt": "2026-12-05",
-    "sizeBytes": 18205533,
-    "releaseUrl": "https://github.com/PaulCombal/mw2-recompiled/releases/tag/v0.9.5",
-    "licenseId": "GPL-3.0",
-    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
     "curated": true
   },
   {
@@ -2323,7 +2359,7 @@
     "console": "Xbox 360",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 80,
+    "stars": 82,
     "description": "An unofficial PC port of Saints Row (2006) via static recompilation.",
     "version": "V1",
     "releasedAt": "2026-12-05",
@@ -2341,7 +2377,7 @@
     "console": "PC",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 123,
+    "stars": 125,
     "description": "Turn Windows, Linux, and classic 32-bit Mac apps into native Apple Silicon macOS apps without Rosetta or Wine.",
     "version": "v0.2.0",
     "releasedAt": "2026-12-05",
@@ -2695,6 +2731,24 @@
     "curated": true
   },
   {
+    "id": "estebanpdn-dusklight-3ds",
+    "repo": "EstebanPdN/dusklight-3ds",
+    "title": "Twilight Princess",
+    "game": null,
+    "author": "EstebanPdN",
+    "console": "PC",
+    "mechanism": "native",
+    "platforms": [],
+    "stars": 40,
+    "description": "Experimental native New Nintendo 3DS port of Twilight Princess, based on Dusklight. Public betas are pre-releases; game data comes from your own disc.",
+    "version": null,
+    "releasedAt": "2026-12-04",
+    "sizeBytes": null,
+    "releaseUrl": "https://github.com/EstebanPdN/dusklight-3ds/releases",
+    "licenseId": "CC0-1.0",
+    "licenseUrl": "https://api.github.com/licenses/cc0-1.0"
+  },
+  {
     "id": "undecuple-project-helghast",
     "repo": "undecuple/project-helghast",
     "title": "Killzone 3",
@@ -2937,7 +2991,7 @@
     "console": "PlayStation",
     "mechanism": "native",
     "platforms": [],
-    "stars": 59,
+    "stars": 60,
     "description": "Alien Trilogy: Remastered - a native Windows port of Alien Trilogy (1996) with new modes. Bring your own PS1 disc; no game files included.",
     "version": null,
     "releasedAt": "2026-12-03",
@@ -3162,7 +3216,7 @@
     "description": "inFAMOUS 2 (PS3) as a native PC program for Windows and Linux: Setup recompiles YOUR copy on your PC (static recompilation, Vulkan). No game files included.",
     "version": "v0.6.4",
     "releasedAt": "2026-12-02",
-    "sizeBytes": 69268717,
+    "sizeBytes": 69273809,
     "releaseUrl": "https://github.com/SamiEnazi/infamous2-port/releases/tag/v0.6.4",
     "licenseId": "MIT",
     "licenseUrl": "https://api.github.com/licenses/mit",
@@ -4538,7 +4592,7 @@
       "Android",
       "iOS"
     ],
-    "stars": 272,
+    "stars": 273,
     "description": "A PC port of Downhill Domination (PS2), built on a matching decompilation. Bring your own disc.",
     "version": "v0.8.13",
     "releasedAt": "2026-11-25",
@@ -4599,7 +4653,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 2621,
+    "stars": 2622,
     "description": "Native PC port of P.T. (runs from your own PS4 game files)",
     "version": "v1.1.2",
     "releasedAt": "2026-11-25",
@@ -4684,7 +4738,7 @@
     "console": "Nintendo Switch 2",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 134,
+    "stars": 135,
     "description": "Experimental Hyrule Warriors: Age of Imprisonment recompilation for Windows, with a local NUP compiler. Non-60 FPS modes accelerate gameplay; higher resolutions are unstable.",
     "version": null,
     "releasedAt": "2026-11-25",
@@ -4855,7 +4909,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 166,
+    "stars": 167,
     "description": "SplatPC SPLATOON 1 PORT",
     "version": "v1.0.11",
     "releasedAt": "2026-11-24",
@@ -5060,7 +5114,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 204,
+    "stars": 205,
     "description": "A native PC port of Call of Duty: Finest Hour (original Xbox) with a remastered renderer",
     "version": "update",
     "releasedAt": "2026-11-23",
@@ -5254,7 +5308,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 369,
+    "stars": 370,
     "description": "StarFox Remake [recompiled]: static recompilation of Star Fox (Nintendo Switch 2) into a native Windows app, built on your PC from your own copy. No game files included.",
     "version": "v1.2.0",
     "releasedAt": "2026-11-21",
@@ -5840,7 +5894,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 922,
+    "stars": 923,
     "description": "Definitive Bloodborne PC Experience",
     "version": "v0.2.35",
     "releasedAt": "2026-11-15",
@@ -6042,7 +6096,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 72,
+    "stars": 73,
     "description": "A native recompilation of Mario & Luigi: Brothership",
     "version": "Release1.0.1",
     "releasedAt": "2026-11-15",
@@ -6552,7 +6606,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 277,
+    "stars": 278,
     "description": "A Recompilation of Viva Pinata: Trouble In Paradise",
     "version": "1.15.0",
     "releasedAt": "2026-11-10",
@@ -6947,7 +7001,7 @@
     "console": "PlayStation 2",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 242,
+    "stars": 243,
     "description": "Native PC port of God of War (PS2) via static recompilation with PS2Recomp",
     "version": null,
     "releasedAt": "2026-11-06",
@@ -7424,7 +7478,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 88,
+    "stars": 89,
     "description": "Gears of War 3 (Xbox 360) statically recompiled to native Windows x64 with the ReXGlue SDK. Bring your own copy of the game; no game files are included.",
     "version": "v0.3.1",
     "releasedAt": "2026-10-30",
@@ -7447,7 +7501,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 541,
+    "stars": 542,
     "description": "An unofficial PC port of the Xbox 360 version of Spider-Man: Edge of Time created through the process of static recompilation.",
     "version": "v1.1",
     "releasedAt": "2026-10-30",
@@ -7737,7 +7791,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 4277,
+    "stars": 4276,
     "description": "Bloodborne (v1.09) running natively on Linux and Windows: the game's x86-64 code runs as is, GPU side translated to Vulkan; FSR 4 / DLSS, co-op (BBSC). Bring your own dump.",
     "version": "0.7",
     "releasedAt": "2026-10-28",
@@ -7962,7 +8016,7 @@
     "console": "Nintendo Switch",
     "mechanism": "native",
     "platforms": [],
-    "stars": 8573,
+    "stars": 8574,
     "description": "Play your own Tears of the Kingdom and Breath of the Wild natively on Apple silicon Mac, iPhone and iPad. Not an emulator: the game's ARM64 code runs directly, NVN rebuilt on Metal. Bring your own game.",
     "version": "v2026.10.25",
     "releasedAt": "2026-10-25",
@@ -8049,7 +8103,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 129,
+    "stars": 128,
     "description": "Dead or Alive 3 PC Port ",
     "version": "v1.0.7",
     "releasedAt": "2026-10-24",
@@ -8992,7 +9046,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 105,
+    "stars": 106,
     "description": "",
     "version": "v0.9.6",
     "releasedAt": "2026-10-08",
@@ -9968,7 +10022,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 2565,
+    "stars": 2567,
     "description": "2 Ship 2 Harkinian: a PC port of Majora's Mask built from the decompilation, with widescreen, high resolution and mod support.",
     "version": "5.0.1",
     "releasedAt": "2026-08-25",
@@ -10411,7 +10465,7 @@
     "console": "PlayStation 2",
     "mechanism": "native",
     "platforms": [],
-    "stars": 161,
+    "stars": 162,
     "description": "An  in-progress decompilation of the preview version of Shadow of the Colossus on the PlayStation 2",
     "version": null,
     "releasedAt": "2026-03-02",
