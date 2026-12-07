@@ -132,7 +132,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 839,
+    "stars": 841,
     "description": "A native Windows PC port of Super Mario Odyssey by static recompilation. Bring your own game: no game files included.",
     "version": "v1.3.1",
     "releasedAt": "2026-12-07",
@@ -155,10 +155,10 @@
     ],
     "stars": 138,
     "description": "Unofficial PC port of Gran Turismo 5 on ps3recomp. Needs your own GT5 disc, EBOOT v1.00, no update: Europe BCES00569 (tested) or US BCUS98114 (untested). Code and tools only: no game files, keys or firmware.",
-    "version": "v0.1.199",
+    "version": "v0.1.200",
     "releasedAt": "2026-12-07",
-    "sizeBytes": 5204761,
-    "releaseUrl": "https://github.com/MormonFTP-hub/gt5-recomp/releases/tag/v0.1.199",
+    "sizeBytes": 5207686,
+    "releaseUrl": "https://github.com/MormonFTP-hub/gt5-recomp/releases/tag/v0.1.200",
     "licenseId": "MIT",
     "licenseUrl": "https://api.github.com/licenses/mit",
     "curated": true
@@ -243,6 +243,47 @@
     "curated": true
   },
   {
+    "id": "gamboozino-ngbrecomp",
+    "repo": "gamboozino/ngbrecomp",
+    "title": "Ninja Gaiden Black",
+    "game": "ninja-gaiden-black",
+    "author": "gamboozino",
+    "console": "Xbox",
+    "mechanism": "recompiled",
+    "platforms": [
+      "Windows",
+      "Linux",
+      "Android"
+    ],
+    "stars": 431,
+    "description": "Ninja Gaiden Black (Xbox, 2005) statically recompiled into native Linux, Windows and Android, drawn by its own Vulkan renderer. A steady 60 fps, widescreen and ultrawide, keyboard and mouse, touch controls on Android, Steam Deck ready. Bring your own copy of the game.",
+    "version": "v1.1.2",
+    "releasedAt": "2026-12-07",
+    "sizeBytes": 42203640,
+    "releaseUrl": "https://github.com/gamboozino/ngbrecomp/releases/tag/v1.1.2",
+    "licenseId": "GPL-3.0",
+    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
+    "curated": true
+  },
+  {
+    "id": "thebozos-vp2s-recomp",
+    "repo": "TheBozos/VP2S_Recomp",
+    "title": "Valkyrie Profile 2: Silmeria",
+    "game": null,
+    "author": "TheBozos",
+    "console": "PlayStation 2",
+    "mechanism": "recompiled",
+    "platforms": [],
+    "stars": 40,
+    "description": "Native PC port of Valkyrie Profile 2: Silmeria (USA, SLUS-21452) by static recompilation with PS2Recomp: native renderer and audio, no GS/VU1/SPU2 emulation. No game data or keys included.",
+    "version": null,
+    "releasedAt": "2026-12-07",
+    "sizeBytes": null,
+    "releaseUrl": "https://github.com/TheBozos/VP2S_Recomp/releases",
+    "licenseId": "NOASSERTION",
+    "licenseUrl": null
+  },
+  {
     "id": "gamboozino-ng2recomp",
     "repo": "gamboozino/ng2recomp",
     "title": "Ninja Gaiden II",
@@ -298,7 +339,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 418,
+    "stars": 419,
     "description": "Unoficial Native Windows PC port of The Last of Us Remastered (PS4, CUSA00552). Runs the game’s own x86-64 code on a custom runtime, with PS4 system libraries reimplemented and a Vulkan renderer based on shadPS4. Includes a launcher. No game files included: you need your own copy.",
     "version": "v0.6.5",
     "releasedAt": "2026-12-06",
@@ -639,7 +680,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 5873,
+    "stars": 5874,
     "description": "Bloodborne running natively on Windows 10/11: launcher in 13 languages, DLSS, FSR 3.1/4, unlocked FPS, cheats, mods, one-click updates.",
     "version": "windows-v1.9.8.8",
     "releasedAt": "2026-12-06",
@@ -1184,7 +1225,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 357,
+    "stars": 358,
     "description": "Experimental static recompilation of Mario Kart 8 Deluxe 4.0.1 for Windows x64 and Linux amd64. Native Vulkan runtime, Mii creator, online play via Nextendo and Steam rooms. Bring your own game files and keys: no ROMs, assets or keys included.",
     "version": "v0.7.0",
     "releasedAt": "2026-12-05",
@@ -1332,7 +1373,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 8886,
+    "stars": 8887,
     "description": "Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64, with a Vulkan renderer. Game files not included.",
     "version": "v0.5.2",
     "releasedAt": "2026-12-05",
@@ -1359,29 +1400,6 @@
     "releaseUrl": "https://github.com/gustavomorinaga/project-vekta/releases",
     "licenseId": "MIT",
     "licenseUrl": "https://api.github.com/licenses/mit"
-  },
-  {
-    "id": "gamboozino-ngbrecomp",
-    "repo": "gamboozino/ngbrecomp",
-    "title": "Ninja Gaiden Black",
-    "game": "ninja-gaiden-black",
-    "author": "gamboozino",
-    "console": "Xbox",
-    "mechanism": "recompiled",
-    "platforms": [
-      "Windows",
-      "Linux",
-      "Android"
-    ],
-    "stars": 431,
-    "description": "Ninja Gaiden Black (Xbox, 2005) statically recompiled into native Linux, Windows and Android, drawn by its own Vulkan renderer. A steady 60 fps, widescreen and ultrawide, keyboard and mouse, touch controls on Android, Steam Deck ready. Bring your own copy of the game.",
-    "version": "v1.1.1",
-    "releasedAt": "2026-12-05",
-    "sizeBytes": 42203640,
-    "releaseUrl": "https://github.com/gamboozino/ngbrecomp/releases/tag/v1.1.1",
-    "licenseId": "GPL-3.0",
-    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
-    "curated": true
   },
   {
     "id": "mango77x-mhforever",
@@ -1873,7 +1891,7 @@
     "console": "Xbox 360",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 51,
+    "stars": 52,
     "description": "An unofficial PC port of Saints Row (2006) via static recompilation.",
     "version": "V1",
     "releasedAt": "2026-12-05",
@@ -2261,7 +2279,7 @@
       "Linux",
       "Android"
     ],
-    "stars": 104,
+    "stars": 105,
     "description": "Native C++ recompilation of The Binding of Isaac (Flash) — 60 fps, 1080p, Windows/Linux/Switch. Requires the original game from Steam",
     "version": "v1.8.0",
     "releasedAt": "2026-12-04",
@@ -2300,7 +2318,7 @@
     "console": "PC",
     "mechanism": "native",
     "platforms": [],
-    "stars": 155,
+    "stars": 159,
     "description": "Native Instruments Absynth 6: semi-modular software synthesizer for Windows 10/11, with hybrid wavetable and granular synthesis, drawable envelope curves, multi-stage modulation routing and 2000+ preset library for soundtrack and sound design work.",
     "version": null,
     "releasedAt": "2026-12-04",
@@ -2318,7 +2336,7 @@
     "console": "PC",
     "mechanism": "native",
     "platforms": [],
-    "stars": 156,
+    "stars": 160,
     "description": "Native Instruments Reaktor 7: modular sound design environment for Windows 10/11, with visual patching, block-based ensembles, built-in DSP modules and MIDI and CV routing for electronic music producers and sound designers.",
     "version": null,
     "releasedAt": "2026-12-04",
@@ -2336,7 +2354,7 @@
     "console": "PC",
     "mechanism": "native",
     "platforms": [],
-    "stars": 154,
+    "stars": 157,
     "description": "Native Instruments Battery 5: drum sampler and beat production plugin for Windows 10/11, with multi-cell drum pads, sample browser, per-cell effects and MIDI groove editing for electronic music producers and beat makers.",
     "version": null,
     "releasedAt": "2026-12-04",
@@ -2502,7 +2520,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 208,
+    "stars": 210,
     "description": "Conker's Bad Fur Day running natively on PC: an N64 recompilation with a Classic mode true to the N64 and a Modern mode (widescreen, smooth frame rate, free camera).",
     "version": "v1.4.8",
     "releasedAt": "2026-12-03",
@@ -2547,7 +2565,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 110,
+    "stars": 111,
     "description": "Unofficial static recompilation of Splatoon Raiders (Switch 2) to native Linux/Windows x86-64 with a Vulkan renderer. No game data included: bring your own dump.",
     "version": "v0.2.6",
     "releasedAt": "2026-12-03",
@@ -2670,7 +2688,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 635,
+    "stars": 636,
     "description": "Dragon's Crown Pro native PC port for Windows, with direct PS4 PKG installation, TRG launcher and modern graphics options",
     "version": "v1.7.0",
     "releasedAt": "2026-12-03",
@@ -2695,7 +2713,7 @@
       "Android",
       "iOS"
     ],
-    "stars": 615,
+    "stars": 616,
     "description": "PC, Android, iOS and macOS port of the ICO (PS2) decompilation (nathanialf/ico): Windows, Linux, Steam Deck, Android, iPhone via LiveContainer and Apple-silicon Mac (contributed). Contains no game data.",
     "version": "v0.12.0",
     "releasedAt": "2026-12-03",
@@ -2824,7 +2842,7 @@
     "console": "PC",
     "mechanism": "native",
     "platforms": [],
-    "stars": 156,
+    "stars": 157,
     "description": "Native Instruments Fm 8: FM synthesis plugin for Windows 10/11, with four-operator FM engine, 8-voice polyphony, built-in effects and preset browser for sound design and electronic music production.",
     "version": null,
     "releasedAt": "2026-12-03",
@@ -2842,7 +2860,7 @@
     "console": "PC",
     "mechanism": "native",
     "platforms": [],
-    "stars": 156,
+    "stars": 160,
     "description": "Native Instruments Monark: analog modeling synthesizer plugin for Windows 10/11, with dual oscillators, multi-mode filter, per-oscillator waveform shaping and a hardware-style modulation section for sound design and studio production.",
     "version": null,
     "releasedAt": "2026-12-03",
@@ -3742,7 +3760,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 64,
+    "stars": 66,
     "description": "A fully playable (AI assisted) static recompilation of Star Wars: Rogue Squadron on N64 for Windows 10, Linux, MacOS & Android",
     "version": "v1.0.1",
     "releasedAt": "2026-11-29",
@@ -3993,7 +4011,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 2434,
+    "stars": 2435,
     "description": "Uncharted: The Nathan Drake Collection running natively on Windows - by SuperMedo",
     "version": "v0.3.16",
     "releasedAt": "2026-11-28",
@@ -4153,7 +4171,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 406,
+    "stars": 407,
     "description": "GTA V (Xbox 360, TU27) static recompilation with ReXGlue",
     "version": "v0.5.0",
     "releasedAt": "2026-11-28",
@@ -4431,7 +4449,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 55,
+    "stars": 56,
     "description": "Unofficial native recompilation of Super Robot Wars 64 for Windows, macOS, Linux/Steam Deck, Android and Switch: Japanese, English, Simplified and Traditional Chinese, Korean, widescreen, optional HD art, mods and bug fixes. Requires your own ROM.",
     "version": "v0.5.4.1",
     "releasedAt": "2026-11-26",
@@ -4560,7 +4578,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 2616,
+    "stars": 2618,
     "description": "Native PC port of P.T. (runs from your own PS4 game files)",
     "version": "v1.1.2",
     "releasedAt": "2026-11-25",
@@ -5238,7 +5256,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 360,
+    "stars": 361,
     "description": "StarFox Remake [recompiled]: static recompilation of Star Fox (Nintendo Switch 2) into a native Windows app, built on your PC from your own copy. No game files included.",
     "version": "v1.2.0",
     "releasedAt": "2026-11-21",
@@ -5424,7 +5442,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 66,
+    "stars": 67,
     "description": "Def Jam Vendetta (PS2) recompiled for PC with PS2Recomp — source only, build from your own disc",
     "version": "v0.7.3",
     "releasedAt": "2026-11-19",
@@ -6003,7 +6021,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 108,
+    "stars": 107,
     "description": "007 Nightfire recompilation for a native PC port.",
     "version": "v1.2.0",
     "releasedAt": "2026-11-15",
@@ -6214,7 +6232,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 836,
+    "stars": 837,
     "description": "A native Windows and Linux port of Grand Theft Auto: Vice City Stories (PS2, USA, SLUS-21590), made by recompiling the game's PS2 executable into C++",
     "version": "v0.3.0",
     "releasedAt": "2026-11-14",
@@ -6515,7 +6533,7 @@
     "console": "Xbox",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 205,
+    "stars": 206,
     "description": "An unofficial original Xbox version PC port of Red Dead Revolver via static recompilation.",
     "version": "V2",
     "releasedAt": "2026-11-11",
@@ -7968,7 +7986,7 @@
     "console": "Nintendo Switch",
     "mechanism": "native",
     "platforms": [],
-    "stars": 8559,
+    "stars": 8561,
     "description": "Play your own Tears of the Kingdom and Breath of the Wild natively on Apple silicon Mac, iPhone and iPad. Not an emulator: the game's ARM64 code runs directly, NVN rebuilt on Metal. Bring your own game.",
     "version": "v2026.10.25",
     "releasedAt": "2026-10-25",
