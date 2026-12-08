@@ -52,7 +52,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 143,
+    "stars": 142,
     "description": "Unofficial PC port of Gran Turismo 5 on ps3recomp. Needs your own GT5 disc, EBOOT v1.00, no update: Europe BCES00569 (tested) or US BCUS98114 (untested). Code and tools only: no game files, keys or firmware.",
     "version": "v0.1.211",
     "releasedAt": "2026-12-08",
@@ -326,7 +326,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 252,
+    "stars": 253,
     "description": "Mega Man X recompiled for the Super Nintendo using snesrecomp · Part of the R.A.I.D. community",
     "version": "v2.4.15",
     "releasedAt": "2026-12-08",
@@ -414,6 +414,51 @@
     "licenseId": "GPL-3.0",
     "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
     "curated": true
+  },
+  {
+    "id": "yuutatsubasa-chaotixrecompiled",
+    "repo": "YuutaTsubasa/ChaotixRecompiled",
+    "title": "Knuckles' Chaotix",
+    "game": "knuckles-chaotix",
+    "author": "YuutaTsubasa",
+    "console": "Sega 32X",
+    "mechanism": "recompiled",
+    "platforms": [
+      "Windows",
+      "Linux",
+      "macOS",
+      "Android",
+      "iOS"
+    ],
+    "stars": 81,
+    "description": "Static recompilation of the Sega 32X game Knuckles' Chaotix into native C++ (Windows/Linux/macOS/Android), with true widescreen. Bring your own ROM; no game data included.",
+    "version": "v0.16.0",
+    "releasedAt": "2026-12-08",
+    "sizeBytes": 33497016,
+    "releaseUrl": "https://github.com/YuutaTsubasa/ChaotixRecompiled/releases/tag/v0.16.0",
+    "licenseId": "MIT",
+    "licenseUrl": "https://api.github.com/licenses/mit",
+    "curated": true
+  },
+  {
+    "id": "yassinsolim-mw3-recomp",
+    "repo": "yassinsolim/mw3-recomp",
+    "title": "Mw 3",
+    "game": null,
+    "author": "yassinsolim",
+    "console": "Xbox 360",
+    "mechanism": "recompiled",
+    "platforms": [
+      "Android"
+    ],
+    "stars": 60,
+    "description": "Call of Duty: Modern Warfare 3 natively on Android (ARM64) and PC, statically recompiled from your own Xbox 360 disc. No game files included.",
+    "version": "v0.1.21",
+    "releasedAt": "2026-12-08",
+    "sizeBytes": 19640364,
+    "releaseUrl": "https://github.com/yassinsolim/mw3-recomp/releases/tag/v0.1.21",
+    "licenseId": "NOASSERTION",
+    "licenseUrl": null
   },
   {
     "id": "soyjxck-dod3-recomp",
@@ -895,7 +940,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 427,
+    "stars": 428,
     "description": "WipEout Omega Collection (PS4) native PC port for Windows and Linux: the game's own x86-64 code on the CPU, a PS4 runtime and the shadPS4 Vulkan video core. Playable, in active development. No game files included. ⭐ Star it if you like it! 💙 Donate: PayPal a.deghbouche@esi-sba.dz or ko-fi.com/abd_dbh",
     "version": "windows-v0.2.81",
     "releasedAt": "2026-12-07",
@@ -1210,7 +1255,7 @@
     "console": "PC",
     "mechanism": "native",
     "platforms": [],
-    "stars": 83,
+    "stars": 81,
     "description": "GTA 6 PC Portable explores Windows porting concepts, graphics, performance, input and runtime compatibility for GTA VI. Provided as a portable x64 package.",
     "version": "latest",
     "releasedAt": "2026-12-07",
@@ -1228,7 +1273,7 @@
     "console": "PC",
     "mechanism": "native",
     "platforms": [],
-    "stars": 78,
+    "stars": 76,
     "description": "GTA 6 Vice City PC Port explores Windows porting concepts, graphics, performance, input and runtime compatibility for GTA VI. Provided as a portable x64 package.",
     "version": "latest",
     "releasedAt": "2026-12-07",
@@ -1382,7 +1427,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 294,
+    "stars": 295,
     "description": "CPS-2 Recomp: unofficial native PC ports of Capcom CPS-2 arcade games (Street Fighter Alpha 2, Super Puzzle Fighter II Turbo, Vampire Savior) via static recompilation, with training modes, in one launcher: macOS, Linux, Steam Deck, Windows. Requires your own ROM sets. Beta.",
     "version": "v2.3.1",
     "releasedAt": "2026-12-06",
@@ -1390,31 +1435,6 @@
     "releaseUrl": "https://github.com/tmcleroy/cps2recomp/releases/tag/v2.3.1",
     "licenseId": "GPL-3.0",
     "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
-    "curated": true
-  },
-  {
-    "id": "yuutatsubasa-chaotixrecompiled",
-    "repo": "YuutaTsubasa/ChaotixRecompiled",
-    "title": "Knuckles' Chaotix",
-    "game": "knuckles-chaotix",
-    "author": "YuutaTsubasa",
-    "console": "Sega 32X",
-    "mechanism": "recompiled",
-    "platforms": [
-      "Windows",
-      "Linux",
-      "macOS",
-      "Android",
-      "iOS"
-    ],
-    "stars": 81,
-    "description": "Static recompilation of the Sega 32X game Knuckles' Chaotix into native C++ (Windows/Linux/macOS/Android), with true widescreen. Bring your own ROM; no game data included.",
-    "version": "v0.15.28",
-    "releasedAt": "2026-12-06",
-    "sizeBytes": 33357384,
-    "releaseUrl": "https://github.com/YuutaTsubasa/ChaotixRecompiled/releases/tag/v0.15.28",
-    "licenseId": "MIT",
-    "licenseUrl": "https://api.github.com/licenses/mit",
     "curated": true
   },
   {
@@ -2056,7 +2076,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 8944,
+    "stars": 8945,
     "description": "Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64, with a Vulkan renderer. Game files not included.",
     "version": "v0.5.2",
     "releasedAt": "2026-12-05",
@@ -2105,26 +2125,6 @@
     "releaseUrl": "https://github.com/revive360/tube360/releases/tag/v0.4.1",
     "licenseId": "MIT",
     "licenseUrl": "https://api.github.com/licenses/mit"
-  },
-  {
-    "id": "yassinsolim-mw3-recomp",
-    "repo": "yassinsolim/mw3-recomp",
-    "title": "Mw 3",
-    "game": null,
-    "author": "yassinsolim",
-    "console": "Xbox 360",
-    "mechanism": "recompiled",
-    "platforms": [
-      "Android"
-    ],
-    "stars": 59,
-    "description": "Call of Duty: Modern Warfare 3 natively on Android (ARM64) and PC, statically recompiled from your own Xbox 360 disc. No game files included.",
-    "version": "v0.1.20",
-    "releasedAt": "2026-12-05",
-    "sizeBytes": 19473632,
-    "releaseUrl": "https://github.com/yassinsolim/mw3-recomp/releases/tag/v0.1.20",
-    "licenseId": "NOASSERTION",
-    "licenseUrl": null
   },
   {
     "id": "tyle-beep-haiku",
@@ -2177,7 +2177,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 42,
+    "stars": 43,
     "description": "Star Fox recompiled for the Super Nintendo using snesrecomp · Part of the R.A.I.D. community",
     "version": "snes-unify-20261205",
     "releasedAt": "2026-12-05",
@@ -2453,7 +2453,7 @@
     "console": "Xbox 360",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 94,
+    "stars": 95,
     "description": "An unofficial PC port of Saints Row (2006) via static recompilation.",
     "version": "V1",
     "releasedAt": "2026-12-05",
@@ -2471,7 +2471,7 @@
     "console": "PC",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 133,
+    "stars": 135,
     "description": "Turn Windows, Linux, and classic 32-bit Mac apps into native Apple Silicon macOS apps without Rosetta or Wine.",
     "version": "v0.2.0",
     "releasedAt": "2026-12-05",
@@ -2851,7 +2851,7 @@
     "console": "PC",
     "mechanism": "native",
     "platforms": [],
-    "stars": 41,
+    "stars": 42,
     "description": "Experimental native New Nintendo 3DS port of Twilight Princess, based on Dusklight. Public betas are pre-releases; game data comes from your own disc.",
     "version": null,
     "releasedAt": "2026-12-04",
@@ -2891,7 +2891,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 174,
+    "stars": 175,
     "description": "Native port of Tekken Tag Tournament 2 Wii U Edition by static recompilation with the possibility to add new characters and mod the game easily. No files included.",
     "version": "v0.9.1",
     "releasedAt": "2026-12-03",
@@ -3101,7 +3101,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 651,
+    "stars": 652,
     "description": "Dragon's Crown Pro native PC port for Windows, with direct PS4 PKG installation, TRG launcher and modern graphics options",
     "version": "v1.7.0",
     "releasedAt": "2026-12-03",
@@ -3744,7 +3744,7 @@
     "console": "Xbox",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 537,
+    "stars": 538,
     "description": "An unofficial original Xbox version PC port of Splinter Cell: Double Agent via static recompilation.",
     "version": "V4",
     "releasedAt": "2026-11-30",
@@ -4356,7 +4356,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 1886,
+    "stars": 1887,
     "description": "Zelda Wind Waker HD Recomp",
     "version": "v0.5.3",
     "releasedAt": "2026-11-27",
@@ -6307,7 +6307,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 840,
+    "stars": 841,
     "description": "A native Windows and Linux port of Grand Theft Auto: Vice City Stories (PS2, USA, SLUS-21590), made by recompiling the game's PS2 executable into C++",
     "version": "v0.3.0",
     "releasedAt": "2026-11-14",
@@ -6395,7 +6395,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 628,
+    "stars": 629,
     "description": "Native PC port (Linux/Windows) of The Last Guardian (PS4, CUSA03627) — runs your own game dump; no game or firmware files included. Mouse/keyboard, optional 60 FPS, SMAA/CAS filters. | Port nativo para PC de The Last Guardian — usa o seu próprio dump.",
     "version": "v2026.11.14-ee3327d",
     "releasedAt": "2026-11-14",
@@ -8039,7 +8039,7 @@
     "console": "Nintendo Switch",
     "mechanism": "native",
     "platforms": [],
-    "stars": 8582,
+    "stars": 8585,
     "description": "Play your own Tears of the Kingdom and Breath of the Wild natively on Apple silicon Mac, iPhone and iPad. Not an emulator: the game's ARM64 code runs directly, NVN rebuilt on Metal. Bring your own game.",
     "version": "v2026.10.25",
     "releasedAt": "2026-10-25",
@@ -10883,7 +10883,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 2070,
+    "stars": 2071,
     "description": "A game made by the Celeste developers in a week(ish, closer to 2)",
     "version": "v1.1.1",
     "releasedAt": "2024-02-06",
