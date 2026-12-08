@@ -31,7 +31,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 855,
+    "stars": 856,
     "description": "A native Windows PC port of Super Mario Odyssey by static recompilation. Bring your own game: no game files included.",
     "version": "v1.3.3",
     "releasedAt": "2026-12-08",
@@ -326,7 +326,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 251,
+    "stars": 252,
     "description": "Mega Man X recompiled for the Super Nintendo using snesrecomp · Part of the R.A.I.D. community",
     "version": "v2.4.15",
     "releasedAt": "2026-12-08",
@@ -353,6 +353,67 @@
     "releaseUrl": "https://github.com/gustavomorinaga/project-vekta/releases",
     "licenseId": "MIT",
     "licenseUrl": "https://api.github.com/licenses/mit"
+  },
+  {
+    "id": "ctr-tools-ctr-native",
+    "repo": "CTR-tools/ctr-native",
+    "title": "Crash Team Racing",
+    "game": "crash-team-racing",
+    "author": "CTR-tools",
+    "console": "PlayStation",
+    "mechanism": "native",
+    "platforms": [],
+    "stars": 452,
+    "description": "A Crash Team Racing Decompilation Project",
+    "version": null,
+    "releasedAt": "2026-12-08",
+    "sizeBytes": null,
+    "releaseUrl": "https://github.com/CTR-tools/ctr-native/releases",
+    "licenseId": "GPL-3.0",
+    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
+    "curated": true
+  },
+  {
+    "id": "mzzvxm-larecomp",
+    "repo": "mzzvxm/LARecomp",
+    "title": "Midnight Club: Los Angeles",
+    "game": "midnight-club-la",
+    "author": "mzzvxm",
+    "console": "Xbox 360",
+    "mechanism": "recompiled",
+    "platforms": [],
+    "stars": 388,
+    "description": "A static recompilation of Midnight Club: Los Angeles (Complete Edition) for Windows and Linux (x86-64), built on the ReXGlue SDK.",
+    "version": null,
+    "releasedAt": "2026-12-08",
+    "sizeBytes": null,
+    "releaseUrl": "https://github.com/mzzvxm/LARecomp/releases",
+    "licenseId": "GPL-3.0",
+    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
+    "curated": true
+  },
+  {
+    "id": "rerevvedrecomp-rerevved",
+    "repo": "ReRevvedRecomp/rerevved",
+    "title": "Civilization Revolution",
+    "game": "civilization-revolution",
+    "author": "ReRevvedRecomp",
+    "console": "Xbox 360",
+    "mechanism": "recompiled",
+    "platforms": [
+      "Windows",
+      "Linux",
+      "macOS"
+    ],
+    "stars": 44,
+    "description": "A static recomp of Civilization Revolution.",
+    "version": "v0.8.3",
+    "releasedAt": "2026-12-08",
+    "sizeBytes": 196177414,
+    "releaseUrl": "https://github.com/ReRevvedRecomp/rerevved/releases/tag/v0.8.3",
+    "licenseId": "GPL-3.0",
+    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
+    "curated": true
   },
   {
     "id": "soyjxck-dod3-recomp",
@@ -617,7 +678,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 134,
+    "stars": 135,
     "description": "Kid Icarus: Uprising Recompiled — Native self-bootstrapping AOT & Vulkan port for Windows, macOS (Apple Silicon), Linux/Steam Deck & Nintendo Switch. Compiles from your own decrypted USA/EU ROM.",
     "version": "v0.3.9",
     "releasedAt": "2026-12-07",
@@ -823,25 +884,6 @@
     "curated": true
   },
   {
-    "id": "ctr-tools-ctr-native",
-    "repo": "CTR-tools/ctr-native",
-    "title": "Crash Team Racing",
-    "game": "crash-team-racing",
-    "author": "CTR-tools",
-    "console": "PlayStation",
-    "mechanism": "native",
-    "platforms": [],
-    "stars": 452,
-    "description": "A Crash Team Racing Decompilation Project",
-    "version": null,
-    "releasedAt": "2026-12-07",
-    "sizeBytes": null,
-    "releaseUrl": "https://github.com/CTR-tools/ctr-native/releases",
-    "licenseId": "GPL-3.0",
-    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
-    "curated": true
-  },
-  {
     "id": "abdelmoumendeghbouche-wipeout-pc",
     "repo": "AbdelmoumenDeghbouche/wipeout_pc",
     "title": "WipEout Omega Collection",
@@ -853,7 +895,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 425,
+    "stars": 427,
     "description": "WipEout Omega Collection (PS4) native PC port for Windows and Linux: the game's own x86-64 code on the CPU, a PS4 runtime and the shadPS4 Vulkan video core. Playable, in active development. No game files included. ⭐ Star it if you like it! 💙 Donate: PayPal a.deghbouche@esi-sba.dz or ko-fi.com/abd_dbh",
     "version": "windows-v0.2.81",
     "releasedAt": "2026-12-07",
@@ -861,25 +903,6 @@
     "releaseUrl": "https://github.com/AbdelmoumenDeghbouche/wipeout_pc/releases/tag/windows-v0.2.81",
     "licenseId": "GPL-2.0",
     "licenseUrl": "https://api.github.com/licenses/gpl-2.0",
-    "curated": true
-  },
-  {
-    "id": "mzzvxm-larecomp",
-    "repo": "mzzvxm/LARecomp",
-    "title": "Midnight Club: Los Angeles",
-    "game": "midnight-club-la",
-    "author": "mzzvxm",
-    "console": "Xbox 360",
-    "mechanism": "recompiled",
-    "platforms": [],
-    "stars": 388,
-    "description": "A static recompilation of Midnight Club: Los Angeles (Complete Edition) for Windows and Linux (x86-64), built on the ReXGlue SDK.",
-    "version": null,
-    "releasedAt": "2026-12-07",
-    "sizeBytes": null,
-    "releaseUrl": "https://github.com/mzzvxm/LARecomp/releases",
-    "licenseId": "GPL-3.0",
-    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
     "curated": true
   },
   {
@@ -896,7 +919,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 67,
+    "stars": 68,
     "description": "A fully playable (AI assisted) static recompilation of Star Wars: Rogue Squadron on N64 for Windows 10, Linux, MacOS & Android",
     "version": "v1.0.2",
     "releasedAt": "2026-12-07",
@@ -1225,7 +1248,7 @@
     "platforms": [
       "Linux"
     ],
-    "stars": 681,
+    "stars": 682,
     "description": "This is an open source, all-in-one, static recompilation project that I built from the ground up for the Xbox 360 Gears of War series. All 4 games have been personally recompiled for use with a fully native renderer by me.",
     "version": "0.7.4",
     "releasedAt": "2026-12-07",
@@ -1292,7 +1315,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 421,
+    "stars": 422,
     "description": "Unoficial Native Windows PC port of The Last of Us Remastered (PS4, CUSA00552). Runs the game’s own x86-64 code on a custom runtime, with PS4 system libraries reimplemented and a Vulkan renderer based on shadPS4. Includes a launcher. No game files included: you need your own copy.",
     "version": "v0.6.5",
     "releasedAt": "2026-12-06",
@@ -2033,7 +2056,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 8941,
+    "stars": 8944,
     "description": "Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64, with a Vulkan renderer. Game files not included.",
     "version": "v0.5.2",
     "releasedAt": "2026-12-05",
@@ -2430,7 +2453,7 @@
     "console": "Xbox 360",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 93,
+    "stars": 94,
     "description": "An unofficial PC port of Saints Row (2006) via static recompilation.",
     "version": "V1",
     "releasedAt": "2026-12-05",
@@ -2828,7 +2851,7 @@
     "console": "PC",
     "mechanism": "native",
     "platforms": [],
-    "stars": 40,
+    "stars": 41,
     "description": "Experimental native New Nintendo 3DS port of Twilight Princess, based on Dusklight. Public betas are pre-releases; game data comes from your own disc.",
     "version": null,
     "releasedAt": "2026-12-04",
@@ -2896,29 +2919,6 @@
     "releasedAt": "2026-12-03",
     "sizeBytes": 43251675,
     "releaseUrl": "https://github.com/sonicnext-dev/MarathonRecomp/releases/tag/v1.0.1",
-    "licenseId": "GPL-3.0",
-    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
-    "curated": true
-  },
-  {
-    "id": "rerevvedrecomp-rerevved",
-    "repo": "ReRevvedRecomp/rerevved",
-    "title": "Civilization Revolution",
-    "game": "civilization-revolution",
-    "author": "ReRevvedRecomp",
-    "console": "Xbox 360",
-    "mechanism": "recompiled",
-    "platforms": [
-      "Windows",
-      "Linux",
-      "macOS"
-    ],
-    "stars": 44,
-    "description": "A static recomp of Civilization Revolution.",
-    "version": "v0.8.2",
-    "releasedAt": "2026-12-03",
-    "sizeBytes": 195902450,
-    "releaseUrl": "https://github.com/ReRevvedRecomp/rerevved/releases/tag/v0.8.2",
     "licenseId": "GPL-3.0",
     "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
     "curated": true
@@ -3744,7 +3744,7 @@
     "console": "Xbox",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 536,
+    "stars": 537,
     "description": "An unofficial original Xbox version PC port of Splinter Cell: Double Agent via static recompilation.",
     "version": "V4",
     "releasedAt": "2026-11-30",
@@ -4356,7 +4356,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 1885,
+    "stars": 1886,
     "description": "Zelda Wind Waker HD Recomp",
     "version": "v0.5.3",
     "releasedAt": "2026-11-27",
@@ -4850,7 +4850,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 248,
+    "stars": 249,
     "description": "Native SDL3 port of Colin McRae Rally 2.0 built from the CMR2Decomp decompilation. No game data included.",
     "version": "v1.9.1",
     "releasedAt": "2026-11-24",
@@ -5015,7 +5015,7 @@
     "console": "PlayStation 2",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 3961,
+    "stars": 3962,
     "description": "Playstation 2 Static Recompiler & Runtime Tool to make native PC ports",
     "version": null,
     "releasedAt": "2026-11-24",
@@ -5353,7 +5353,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 371,
+    "stars": 372,
     "description": "StarFox Remake [recompiled]: static recompilation of Star Fox (Nintendo Switch 2) into a native Windows app, built on your PC from your own copy. No game files included.",
     "version": "v1.2.0",
     "releasedAt": "2026-11-21",
@@ -5671,7 +5671,7 @@
       "Windows",
       "macOS"
     ],
-    "stars": 44,
+    "stars": 45,
     "description": "R4: Ridge Racer Type 4 (USA) statically recompiled with psxrecomp + recomp-ui",
     "version": "v0.2.4",
     "releasedAt": "2026-11-19",
@@ -6119,7 +6119,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 47,
+    "stars": 48,
     "description": "metal-gear-solid: source for the standalone setup release candidate",
     "version": "v0.1.4",
     "releasedAt": "2026-11-15",
@@ -6141,7 +6141,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 77,
+    "stars": 78,
     "description": "A native recompilation of Mario & Luigi: Brothership",
     "version": "Release1.0.1",
     "releasedAt": "2026-11-15",
@@ -6162,7 +6162,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 46,
+    "stars": 47,
     "description": "Static recompilation of Killer Instinct Gold (N64) for Windows, built on N64Recomp, N64ModernRuntime and RT64",
     "version": "v0.4.1",
     "releasedAt": "2026-11-15",
@@ -6523,7 +6523,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 103,
+    "stars": 104,
     "description": "Experimental PC port of Resident Evil 3: Nemesis (PS1), built on the PSXRecomp static recompiler",
     "version": "v2.3.1",
     "releasedAt": "2026-11-12",
@@ -6759,7 +6759,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 444,
+    "stars": 445,
     "description": "Super Mario Strikers for PC, Mac, Linux & Nintendo Switch. Ported from decompiled code. Not a recompilation.",
     "version": "v2.0.0",
     "releasedAt": "2026-11-09",
@@ -7375,7 +7375,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 409,
+    "stars": 410,
     "description": "Breath of the Wild (Wii U, v1.5.0) statically recompiled to a native Windows program with a Vulkan renderer. ",
     "version": "v0.1.2",
     "releasedAt": "2026-10-31",
@@ -8039,7 +8039,7 @@
     "console": "Nintendo Switch",
     "mechanism": "native",
     "platforms": [],
-    "stars": 8581,
+    "stars": 8582,
     "description": "Play your own Tears of the Kingdom and Breath of the Wild natively on Apple silicon Mac, iPhone and iPad. Not an emulator: the game's ARM64 code runs directly, NVN rebuilt on Metal. Bring your own game.",
     "version": "v2026.10.25",
     "releasedAt": "2026-10-25",
@@ -8752,7 +8752,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 3689,
+    "stars": 3690,
     "description": "Reviving the language that brought us the Jak & Daxter Series",
     "version": "v0.3.9",
     "releasedAt": "2026-10-15",
@@ -9404,7 +9404,7 @@
       "Android",
       "iOS"
     ],
-    "stars": 6649,
+    "stars": 6651,
     "description": "Dusklight brings a classic adventure to PC and mobile platforms with a variety of fixes and improvements.",
     "version": "v2.0.3",
     "releasedAt": "2026-09-30",
