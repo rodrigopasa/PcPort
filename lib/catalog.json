@@ -54,10 +54,10 @@
     ],
     "stars": 143,
     "description": "Unofficial PC port of Gran Turismo 5 on ps3recomp. Needs your own GT5 disc, EBOOT v1.00, no update: Europe BCES00569 (tested) or US BCUS98114 (untested). Code and tools only: no game files, keys or firmware.",
-    "version": "v0.1.209",
+    "version": "v0.1.211",
     "releasedAt": "2026-12-08",
-    "sizeBytes": 5280153,
-    "releaseUrl": "https://github.com/MormonFTP-hub/gt5-recomp/releases/tag/v0.1.209",
+    "sizeBytes": 5282456,
+    "releaseUrl": "https://github.com/MormonFTP-hub/gt5-recomp/releases/tag/v0.1.211",
     "licenseId": "MIT",
     "licenseUrl": "https://api.github.com/licenses/mit",
     "curated": true
@@ -92,13 +92,18 @@
     "author": "RodoLy",
     "console": "PC",
     "mechanism": "native",
-    "platforms": [],
+    "platforms": [
+      "Windows",
+      "Linux",
+      "macOS",
+      "Android"
+    ],
     "stars": 46,
     "description": "Harvest Moon (SNES) decompiled to readable C, verified byte by byte — and playable natively from that C: launcher, widescreen 16:9, HM64-style pause menu, endless game, cheats, save states. ROM not included.",
-    "version": null,
+    "version": "v1.5.0",
     "releasedAt": "2026-12-08",
-    "sizeBytes": null,
-    "releaseUrl": "https://github.com/RodoLy/HarvestMoonSnesDecomp/releases",
+    "sizeBytes": 8085078,
+    "releaseUrl": "https://github.com/RodoLy/HarvestMoonSnesDecomp/releases/tag/v1.5.0",
     "licenseId": "NOASSERTION",
     "licenseUrl": null
   },
@@ -132,7 +137,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 5886,
+    "stars": 5887,
     "description": "Bloodborne running natively on Windows 10/11: launcher in 13 languages, DLSS, FSR 3.1/4, unlocked FPS, cheats, mods, one-click updates.",
     "version": "windows-v1.9.8.9",
     "releasedAt": "2026-12-08",
@@ -173,7 +178,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 359,
+    "stars": 360,
     "description": "Experimental static recompilation of Mario Kart 8 Deluxe 4.0.1 for Windows x64 and Linux amd64. Native Vulkan runtime, Mii creator, online play via Nextendo and Steam rooms. Bring your own game files and keys: no ROMs, assets or keys included.",
     "version": "v0.7.1",
     "releasedAt": "2026-12-08",
@@ -236,7 +241,7 @@
       "PC",
       "Android"
     ],
-    "stars": 207,
+    "stars": 208,
     "description": "Unofficial native PC port of WWE SmackDown vs. Raw 2011 (Xbox 360). Bring your own disc.",
     "version": "v2.2.7",
     "releasedAt": "2026-12-08",
@@ -244,6 +249,28 @@
     "releaseUrl": "https://github.com/KaikoClanworth1/wwe-svr2011-pc/releases/tag/v2.2.7",
     "licenseId": "NOASSERTION",
     "licenseUrl": null,
+    "curated": true
+  },
+  {
+    "id": "kayliox-transformers-armada-recomp",
+    "repo": "kayliox/transformers-armada-recomp",
+    "title": "Transformers",
+    "game": "transformers-armada",
+    "author": "kayliox",
+    "console": "PlayStation 2",
+    "mechanism": "recompiled",
+    "platforms": [
+      "Windows",
+      "Linux"
+    ],
+    "stars": 76,
+    "description": "Transformers (PS2, 2004) as a native PC game: static recompilation from your own disc, native Direct3D 12 renderer, up to 4K / 240 fps / ultrawide. Bring your own disc.",
+    "version": "setup-v1.0.7",
+    "releasedAt": "2026-12-08",
+    "sizeBytes": 6478400,
+    "releaseUrl": "https://github.com/kayliox/transformers-armada-recomp/releases/tag/setup-v1.0.7",
+    "licenseId": "GPL-3.0",
+    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
     "curated": true
   },
   {
@@ -550,7 +577,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 69,
+    "stars": 70,
     "description": "The Need for Speed SE (1996) on a new open-source engine, written from scratch in C: not an emulator, not a recompiled executable. Race it as it shipped, or with night, weather, new layouts and mods. macOS, Windows, Linux. Bring your own CD.",
     "version": "v0.15.0",
     "releasedAt": "2026-12-07",
@@ -570,7 +597,7 @@
     "platforms": [
       "Linux"
     ],
-    "stars": 105,
+    "stars": 106,
     "description": "Native port of Sonic Riders (GameCube) for Windows, Linux / Steam Deck, Nintendo Switch, Switch 2 (experimental alpha), Android and iPhone / iPad. Built from your own disc image; no game data included.",
     "version": "v0.13.5",
     "releasedAt": "2026-12-07",
@@ -664,28 +691,6 @@
     "releaseUrl": "https://github.com/OpenPortroid/ArmyOfTwoRecompilation/releases/tag/v1.6.2",
     "licenseId": "MIT",
     "licenseUrl": "https://api.github.com/licenses/mit",
-    "curated": true
-  },
-  {
-    "id": "kayliox-transformers-armada-recomp",
-    "repo": "kayliox/transformers-armada-recomp",
-    "title": "Transformers",
-    "game": "transformers-armada",
-    "author": "kayliox",
-    "console": "PlayStation 2",
-    "mechanism": "recompiled",
-    "platforms": [
-      "Windows",
-      "Linux"
-    ],
-    "stars": 76,
-    "description": "Transformers (PS2, 2004) as a native PC game: static recompilation from your own disc, native Direct3D 12 renderer, up to 4K / 240 fps / ultrawide. Bring your own disc.",
-    "version": "setup-v1.0.6",
-    "releasedAt": "2026-12-07",
-    "sizeBytes": 6478400,
-    "releaseUrl": "https://github.com/kayliox/transformers-armada-recomp/releases/tag/setup-v1.0.6",
-    "licenseId": "GPL-3.0",
-    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
     "curated": true
   },
   {
@@ -1038,7 +1043,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 70,
+    "stars": 71,
     "description": "A PC port of Twisted Metal 2 (PlayStation, 1996)",
     "version": "v1.1.14",
     "releasedAt": "2026-12-07",
@@ -1287,7 +1292,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 75,
+    "stars": 74,
     "description": "GTA 2 (PC, 2004 freeware) statically recompiled for Linux, Windows and Android - Vulkan, no game data included",
     "version": "v1.3.4",
     "releasedAt": "2026-12-06",
@@ -1332,7 +1337,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 292,
+    "stars": 293,
     "description": "CPS-2 Recomp: unofficial native PC ports of Capcom CPS-2 arcade games (Street Fighter Alpha 2, Super Puzzle Fighter II Turbo, Vampire Savior) via static recompilation, with training modes, in one launcher: macOS, Linux, Steam Deck, Windows. Requires your own ROM sets. Beta.",
     "version": "v2.3.1",
     "releasedAt": "2026-12-06",
@@ -1836,7 +1841,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 1230,
+    "stars": 1231,
     "description": "A cozy life-simulation and sandbox builder with fantastical creatures (Switch 2), recompiled to run natively on Windows, Linux and macOS. Multiplayer, all events, modding, enhancements and more.",
     "version": "v0.24.0",
     "releasedAt": "2026-12-06",
@@ -1879,7 +1884,7 @@
     "platforms": [
       "Linux"
     ],
-    "stars": 40,
+    "stars": 41,
     "description": "Soulcalibur III (USA) static recompilation with PS2Recomp - configs, overrides, notes (no game data)",
     "version": "v0.3.0",
     "releasedAt": "2026-12-06",
@@ -2006,7 +2011,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 8929,
+    "stars": 8933,
     "description": "Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64, with a Vulkan renderer. Game files not included.",
     "version": "v0.5.2",
     "releasedAt": "2026-12-05",
@@ -2384,7 +2389,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 300,
+    "stars": 301,
     "description": "Native Windows port of Demon's Souls (PS3, BLUS-30443) via ps3recomp static recompilation. Bring your own disc image; no game files included.",
     "version": "v2026.12.05",
     "releasedAt": "2026-12-05",
@@ -2993,7 +2998,7 @@
     "platforms": [
       "Linux"
     ],
-    "stars": 54,
+    "stars": 55,
     "description": "Twisted Metal: Black (USA, SCUS-97101) as a native PC port: static recompilation with PS2Recomp (no game data)",
     "version": "v0.8.1",
     "releasedAt": "2026-12-03",
@@ -3274,7 +3279,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 353,
+    "stars": 354,
     "description": "inFAMOUS 2 (PS3) as a native PC program for Windows and Linux: Setup recompiles YOUR copy on your PC (static recompilation, Vulkan). No game files included.",
     "version": "v0.6.4",
     "releasedAt": "2026-12-02",
@@ -3698,7 +3703,7 @@
     "console": "Xbox",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 191,
+    "stars": 190,
     "description": "An unofficial original Xbox version PC port of 007: Nightfire via static recompilation.",
     "version": "V3",
     "releasedAt": "2026-11-30",
@@ -4021,7 +4026,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 108,
+    "stars": 109,
     "description": "God of War: Sons of Sparta native PC port for Windows and Linux, with direct PS4 PKG installation, TRG launcher and modern graphics options",
     "version": "v0.1.2",
     "releasedAt": "2026-11-29",
@@ -4105,7 +4110,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 71,
+    "stars": 72,
     "description": "Native Windows port of Dead or Alive 3 (Xbox), built by static recompilation with a hand-written runtime. Requires your own copy of the game.",
     "version": "v0.8.2",
     "releasedAt": "2026-11-28",
@@ -4351,7 +4356,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 1882,
+    "stars": 1883,
     "description": "Zelda Wind Waker HD Recomp",
     "version": "v0.5.3",
     "releasedAt": "2026-11-27",
@@ -5348,7 +5353,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 370,
+    "stars": 371,
     "description": "StarFox Remake [recompiled]: static recompilation of Star Fox (Nintendo Switch 2) into a native Windows app, built on your PC from your own copy. No game files included.",
     "version": "v1.2.0",
     "releasedAt": "2026-11-21",
@@ -5830,7 +5835,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 204,
+    "stars": 205,
     "description": "Conker: Live & Reloaded (Xbox) on Windows & Linux: a native recompilation with a launcher that builds it from your own disc, widescreen up to 240 FPS, enhancements, and online play with room codes.",
     "version": "v1.4.3",
     "releasedAt": "2026-11-16",
@@ -5872,7 +5877,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 190,
+    "stars": 191,
     "description": "Ratchet & Clank: Tools of Destruction native PC port (PS3 static recompilation) – 4K, 60 fps, DualSense, Windows",
     "version": "v1.3.0",
     "releasedAt": "2026-11-16",
@@ -5934,7 +5939,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 923,
+    "stars": 924,
     "description": "Definitive Bloodborne PC Experience",
     "version": "v0.2.35",
     "releasedAt": "2026-11-15",
@@ -6049,7 +6054,7 @@
       "Windows",
       "macOS"
     ],
-    "stars": 230,
+    "stars": 231,
     "description": "Forza Motorsport 4 recompilation based on ShiftGlue",
     "version": "v0.3.3",
     "releasedAt": "2026-11-15",
@@ -6114,7 +6119,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 47,
+    "stars": 48,
     "description": "metal-gear-solid: source for the standalone setup release candidate",
     "version": "v0.1.4",
     "releasedAt": "2026-11-15",
@@ -6562,7 +6567,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 72,
+    "stars": 73,
     "description": "A native PC / Android / Linux / Switch / Steam Deck port of Rampage: Total Destruction (PS2)",
     "version": "v1.2.8",
     "releasedAt": "2026-11-11",
@@ -6667,7 +6672,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 236,
+    "stars": 237,
     "description": "Forza Motorsport 4 native on PC",
     "version": "v0.3.11",
     "releasedAt": "2026-11-10",
@@ -7475,7 +7480,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 34477,
+    "stars": 34478,
     "description": "PlayStation 4 emulator for Windows, Linux, macOS and FreeBSD written in C++",
     "version": "v.0.21.0",
     "releasedAt": "2026-10-30",
@@ -7496,7 +7501,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 89,
+    "stars": 90,
     "description": "Gears of War 3 (Xbox 360) statically recompiled to native Windows x64 with the ReXGlue SDK. Bring your own copy of the game; no game files are included.",
     "version": "v0.3.1",
     "releasedAt": "2026-10-30",
@@ -8034,7 +8039,7 @@
     "console": "Nintendo Switch",
     "mechanism": "native",
     "platforms": [],
-    "stars": 8575,
+    "stars": 8576,
     "description": "Play your own Tears of the Kingdom and Breath of the Wild natively on Apple silicon Mac, iPhone and iPad. Not an emulator: the game's ARM64 code runs directly, NVN rebuilt on Metal. Bring your own game.",
     "version": "v2026.10.25",
     "releasedAt": "2026-10-25",
@@ -8983,7 +8988,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 47,
+    "stars": 48,
     "description": "A static recompilation of God of War 2 HD from ps3 to windows",
     "version": "v0.1.0",
     "releasedAt": "2026-10-12",
@@ -9399,7 +9404,7 @@
       "Android",
       "iOS"
     ],
-    "stars": 6648,
+    "stars": 6649,
     "description": "Dusklight brings a classic adventure to PC and mobile platforms with a variety of fixes and improvements.",
     "version": "v2.0.3",
     "releasedAt": "2026-09-30",
@@ -10916,7 +10921,7 @@
     "console": "SNES",
     "mechanism": "native",
     "platforms": [],
-    "stars": 5050,
+    "stars": 5051,
     "description": "",
     "version": "v0.3",
     "releasedAt": "2023-08-17",
