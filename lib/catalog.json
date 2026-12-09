@@ -272,7 +272,7 @@
     "console": "PC",
     "mechanism": "native",
     "platforms": [],
-    "stars": 93,
+    "stars": 124,
     "description": "GTA 6 Vice City PC Port is an unofficial project investigating Windows desktop porting concepts and GTA VI performance and compatibility topics.",
     "version": null,
     "releasedAt": "2026-12-09",
@@ -290,7 +290,7 @@
     "console": "PC",
     "mechanism": "in-progress",
     "platforms": [],
-    "stars": 93,
+    "stars": 124,
     "description": "GTA 6 Vice City PC Port explores Windows desktop porting research, including graphics, input, performance, and runtime compatibility.",
     "version": null,
     "releasedAt": "2026-12-09",
@@ -308,7 +308,7 @@
     "console": "PC",
     "mechanism": "native",
     "platforms": [],
-    "stars": 95,
+    "stars": 123,
     "description": "GTA 6 Vice City PC Port explores Windows porting, graphics, performance, input, and runtime compatibility concepts for GTA VI.",
     "version": null,
     "releasedAt": "2026-12-09",
@@ -326,7 +326,7 @@
     "console": "PC",
     "mechanism": "native",
     "platforms": [],
-    "stars": 88,
+    "stars": 119,
     "description": "GTA 6 Vice City PC Port explores Windows porting concepts, including graphics, performance, controllers, and runtime compatibility.",
     "version": null,
     "releasedAt": "2026-12-09",
@@ -344,7 +344,7 @@
     "console": "PC",
     "mechanism": "in-progress",
     "platforms": [],
-    "stars": 65,
+    "stars": 76,
     "description": "GTA 6 Vice City PC Port explores Windows desktop porting concepts and research into graphics, input, performance, and runtime compatibility.",
     "version": null,
     "releasedAt": "2026-12-09",
@@ -391,7 +391,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 72,
+    "stars": 71,
     "description": "Static recompilation of Skyward Sword HD for Windows, Linux and macOS (Vulkan / Metal). Unofficial, not affiliated with Nintendo",
     "version": "v0.9.0",
     "releasedAt": "2026-12-09",
@@ -537,12 +537,52 @@
     ],
     "stars": 146,
     "description": "Burnout 3: Takedown, native on every platform",
-    "version": "v1.5.0",
+    "version": "v1.5.1",
     "releasedAt": "2026-12-09",
-    "sizeBytes": 32838583,
-    "releaseUrl": "https://github.com/u0rhs/burnout3-native/releases/tag/v1.5.0",
+    "sizeBytes": 32836488,
+    "releaseUrl": "https://github.com/u0rhs/burnout3-native/releases/tag/v1.5.1",
     "licenseId": "MIT",
     "licenseUrl": "https://api.github.com/licenses/mit",
+    "curated": true
+  },
+  {
+    "id": "yharnam-hunters-paleblood",
+    "repo": "Yharnam-Hunters/Paleblood",
+    "title": "Bloodborne",
+    "game": "bloodborne",
+    "author": "Yharnam-Hunters",
+    "console": "PlayStation 4",
+    "mechanism": "native",
+    "platforms": [],
+    "stars": 240,
+    "description": "A decompilation of Bloodborne (CUSA03173 v1.09) with its own runtime: the game's code rewritten as readable C++, one verified function at a time. The game doesn't run on it yet; 21 functions verified. No game files included.",
+    "version": null,
+    "releasedAt": "2026-12-09",
+    "sizeBytes": null,
+    "releaseUrl": "https://github.com/Yharnam-Hunters/Paleblood/releases",
+    "licenseId": "GPL-2.0",
+    "licenseUrl": "https://api.github.com/licenses/gpl-2.0",
+    "curated": true
+  },
+  {
+    "id": "ajncsystem-shadowofthecolossus-pc",
+    "repo": "AjncSystem/ShadowOfTheColossus-PC",
+    "title": "Shadow of the Colossus",
+    "game": "sotc-ps4",
+    "author": "AjncSystem",
+    "console": "PlayStation 4",
+    "mechanism": "native",
+    "platforms": [
+      "Linux"
+    ],
+    "stars": 2176,
+    "description": "Native Windows port of Shadow of the Colossus (PS4, CUSA08809) - bring your own game dump. Port nativo para PC.",
+    "version": "v0.80",
+    "releasedAt": "2026-12-09",
+    "sizeBytes": 99811151,
+    "releaseUrl": "https://github.com/AjncSystem/ShadowOfTheColossus-PC/releases/tag/v0.80",
+    "licenseId": "GPL-2.0",
+    "licenseUrl": "https://api.github.com/licenses/gpl-2.0",
     "curated": true
   },
   {
@@ -558,7 +598,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 864,
+    "stars": 865,
     "description": "A native Windows PC port of Super Mario Odyssey by static recompilation. Bring your own game: no game files included.",
     "version": "v1.3.4",
     "releasedAt": "2026-12-08",
@@ -579,7 +619,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 5909,
+    "stars": 5910,
     "description": "Bloodborne running natively on Windows 10/11: launcher in 13 languages, DLSS, FSR 3.1/4, unlocked FPS, cheats, mods, one-click updates.",
     "version": "windows-v1.9.9",
     "releasedAt": "2026-12-08",
@@ -694,25 +734,6 @@
     "releaseUrl": "https://github.com/kayliox/transformers-armada-recomp/releases/tag/setup-v1.0.7",
     "licenseId": "GPL-3.0",
     "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
-    "curated": true
-  },
-  {
-    "id": "yharnam-hunters-paleblood",
-    "repo": "Yharnam-Hunters/Paleblood",
-    "title": "Bloodborne",
-    "game": "bloodborne",
-    "author": "Yharnam-Hunters",
-    "console": "PlayStation 4",
-    "mechanism": "native",
-    "platforms": [],
-    "stars": 240,
-    "description": "A decompilation of Bloodborne (CUSA03173 v1.09) with its own runtime: the game's code rewritten as readable C++, one verified function at a time. The game doesn't run on it yet; 21 functions verified. No game files included.",
-    "version": null,
-    "releasedAt": "2026-12-08",
-    "sizeBytes": null,
-    "releaseUrl": "https://github.com/Yharnam-Hunters/Paleblood/releases",
-    "licenseId": "GPL-2.0",
-    "licenseUrl": "https://api.github.com/licenses/gpl-2.0",
     "curated": true
   },
   {
@@ -855,7 +876,7 @@
     "platforms": [
       "Android"
     ],
-    "stars": 62,
+    "stars": 63,
     "description": "Call of Duty: Modern Warfare 3 natively on Android (ARM64) and PC, statically recompiled from your own Xbox 360 disc. No game files included.",
     "version": "v0.1.21",
     "releasedAt": "2026-12-08",
@@ -922,7 +943,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 322,
+    "stars": 323,
     "description": "CPS-2 Recomp: unofficial native PC ports of Capcom CPS-2 arcade games (Street Fighter Alpha 2, Super Puzzle Fighter II Turbo, Vampire Savior) via static recompilation, with training modes, in one launcher: macOS, Linux, Steam Deck, Windows. Requires your own ROM sets. Beta.",
     "version": "v2.4.0",
     "releasedAt": "2026-12-08",
@@ -1039,7 +1060,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 1911,
+    "stars": 1913,
     "description": "Zelda Wind Waker HD Recomp",
     "version": "v0.6.1",
     "releasedAt": "2026-12-08",
@@ -1106,7 +1127,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 1245,
+    "stars": 1246,
     "description": "A cozy life-simulation and sandbox builder with fantastical creatures (Switch 2), recompiled to run natively on Windows, Linux and macOS. Multiplayer, all events, modding, enhancements and more.",
     "version": "v0.24.1",
     "releasedAt": "2026-12-08",
@@ -1211,7 +1232,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 1863,
+    "stars": 1865,
     "description": "A native recompilation of Skate 3 for Windows, Linux, and macOS.",
     "version": "v2.1.1",
     "releasedAt": "2026-12-08",
@@ -1484,7 +1505,7 @@
     "platforms": [
       "Linux"
     ],
-    "stars": 110,
+    "stars": 112,
     "description": "Native port of Sonic Riders (GameCube) for Windows, Linux / Steam Deck, Nintendo Switch, Switch 2 (experimental alpha), Android and iPhone / iPad. Built from your own disc image; no game data included.",
     "version": "v0.13.5",
     "releasedAt": "2026-12-07",
@@ -1658,7 +1679,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 74,
+    "stars": 75,
     "description": "A fully playable (AI assisted) static recompilation of Star Wars: Rogue Squadron on N64 for Windows 10, Linux, MacOS & Android",
     "version": "v1.0.2",
     "releasedAt": "2026-12-07",
@@ -1883,7 +1904,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 102,
+    "stars": 103,
     "description": "Super Mario 3D Land (3DS) on PC, Steam Deck, Mac and Android without an emulator: the game's code recompiled from your own dump, on one screen, widescreen, up to 144 FPS",
     "version": "v0.1.1",
     "releasedAt": "2026-12-07",
@@ -1904,7 +1925,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 425,
+    "stars": 426,
     "description": "Unoficial Native Windows PC port of The Last of Us Remastered (PS4, CUSA00552). Runs the game’s own x86-64 code on a custom runtime, with PS4 system libraries reimplemented and a Vulkan renderer based on shadPS4. Includes a launcher. No game files included: you need your own copy.",
     "version": "v0.6.5",
     "releasedAt": "2026-12-06",
@@ -2009,7 +2030,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 203,
+    "stars": 204,
     "description": "Battlefield 1943 Reborn: the Xbox 360 game running natively on PC, with its online multiplayer restored. Releases and server packages.",
     "version": "v0.4.8.9",
     "releasedAt": "2026-12-06",
@@ -2569,7 +2590,7 @@
     "console": "Xbox 360",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 118,
+    "stars": 120,
     "description": "An unofficial PC port of Saints Row (2006) via static recompilation.",
     "version": "V1",
     "releasedAt": "2026-12-05",
@@ -2943,7 +2964,7 @@
     "console": "Nintendo Switch",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 151,
+    "stars": 152,
     "description": "Amateur Pokémon Legends: Arceus recompilation project. Requires your own game files. More optimizations and size reductions are coming in future updates!",
     "version": "v1.2.3",
     "releasedAt": "2026-12-04",
@@ -3123,27 +3144,6 @@
     "curated": true
   },
   {
-    "id": "ajncsystem-shadowofthecolossus-pc",
-    "repo": "AjncSystem/ShadowOfTheColossus-PC",
-    "title": "Shadow of the Colossus",
-    "game": "sotc-ps4",
-    "author": "AjncSystem",
-    "console": "PlayStation 4",
-    "mechanism": "native",
-    "platforms": [
-      "Linux"
-    ],
-    "stars": 2176,
-    "description": "Native Windows port of Shadow of the Colossus (PS4, CUSA08809) - bring your own game dump. Port nativo para PC.",
-    "version": "v0.79.1",
-    "releasedAt": "2026-12-03",
-    "sizeBytes": 99360572,
-    "releaseUrl": "https://github.com/AjncSystem/ShadowOfTheColossus-PC/releases/tag/v0.79.1",
-    "licenseId": "GPL-2.0",
-    "licenseUrl": "https://api.github.com/licenses/gpl-2.0",
-    "curated": true
-  },
-  {
     "id": "thebozos-tmb-recomp",
     "repo": "TheBozos/TMB_Recomp",
     "title": "Twisted Metal: Black",
@@ -3214,7 +3214,7 @@
     "console": "PlayStation",
     "mechanism": "native",
     "platforms": [],
-    "stars": 61,
+    "stars": 62,
     "description": "Alien Trilogy: Remastered - a native Windows port of Alien Trilogy (1996) with new modes. Bring your own PS1 disc; no game files included.",
     "version": null,
     "releasedAt": "2026-12-03",
@@ -3235,7 +3235,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 656,
+    "stars": 657,
     "description": "Dragon's Crown Pro native PC port for Windows, with direct PS4 PKG installation, TRG launcher and modern graphics options",
     "version": "v1.7.0",
     "releasedAt": "2026-12-03",
@@ -3259,7 +3259,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 243,
+    "stars": 244,
     "description": "Eternal Sonata, recompiled for PC.",
     "version": "v1.4.0",
     "releasedAt": "2026-12-03",
@@ -3394,11 +3394,11 @@
       "Windows",
       "Linux"
     ],
-    "stars": 373,
+    "stars": 374,
     "description": "inFAMOUS 2 (PS3) as a native PC program for Windows and Linux: Setup recompiles YOUR copy on your PC (static recompilation, Vulkan). No game files included.",
     "version": "v0.6.4",
     "releasedAt": "2026-12-02",
-    "sizeBytes": 69274320,
+    "sizeBytes": 69291079,
     "releaseUrl": "https://github.com/SamiEnazi/infamous2-port/releases/tag/v0.6.4",
     "licenseId": "MIT",
     "licenseUrl": "https://api.github.com/licenses/mit",
@@ -3837,7 +3837,7 @@
     "console": "Xbox",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 541,
+    "stars": 542,
     "description": "An unofficial original Xbox version PC port of Splinter Cell: Double Agent via static recompilation.",
     "version": "V4",
     "releasedAt": "2026-11-30",
@@ -5548,7 +5548,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 250,
+    "stars": 251,
     "description": "Odin Sphere Leifthrasir native PC port for Windows, with direct PS4 PKG installation, TRG launcher and modern graphics options",
     "version": "v0.3.0",
     "releasedAt": "2026-11-19",
@@ -5818,7 +5818,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 191,
+    "stars": 192,
     "description": "Ratchet & Clank: Tools of Destruction native PC port (PS3 static recompilation) – 4K, 60 fps, DualSense, Windows",
     "version": "v1.3.0",
     "releasedAt": "2026-11-16",
@@ -6187,7 +6187,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 303,
+    "stars": 304,
     "description": "Native Windows PC port of God of War (PS2), built by statically recompiling MIPS R5900 code to C++ with PS2Recomp. Includes an installer launcher, one-click build, fan-translation support and a 60 fps target. No game files included: you need your own copy.",
     "version": "v0.6.1",
     "releasedAt": "2026-11-14",
@@ -6549,7 +6549,7 @@
     "console": "Xbox",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 213,
+    "stars": 214,
     "description": "An unofficial original Xbox version PC port of Red Dead Revolver via static recompilation.",
     "version": "V2",
     "releasedAt": "2026-11-11",
@@ -6592,7 +6592,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 279,
+    "stars": 280,
     "description": "A Recompilation of Viva Pinata: Trouble In Paradise",
     "version": "1.15.0",
     "releasedAt": "2026-11-10",
@@ -6677,7 +6677,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 172,
+    "stars": 173,
     "description": "13 Sentinels: Aegis Rim native PC port for Windows and Linux, with direct PS4 PKG installation, TRG launcher and modern graphics options",
     "version": "v0.1.0",
     "releasedAt": "2026-11-09",
@@ -7421,7 +7421,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 34487,
+    "stars": 34488,
     "description": "PlayStation 4 emulator for Windows, Linux, macOS and FreeBSD written in C++",
     "version": "v.0.21.0",
     "releasedAt": "2026-10-30",
@@ -7959,7 +7959,7 @@
     "console": "Nintendo Switch",
     "mechanism": "native",
     "platforms": [],
-    "stars": 8607,
+    "stars": 8608,
     "description": "Play your own Tears of the Kingdom and Breath of the Wild natively on Apple silicon Mac, iPhone and iPad. Not an emulator: the game's ARM64 code runs directly, NVN rebuilt on Metal. Bring your own game.",
     "version": "v2026.10.25",
     "releasedAt": "2026-10-25",
@@ -8068,7 +8068,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 198,
+    "stars": 197,
     "description": "Native PC port (Linux/Windows) of Gravity Rush 2 (PS4, CUSA03694) — runs your own game dump; no game or firmware files included. Bilingual launcher (English/Portuguese). | Port nativo para PC de Gravity Rush 2 — usa o seu próprio dump.",
     "version": "v2026.10.24-a2e69a1",
     "releasedAt": "2026-10-24",
@@ -8968,7 +8968,7 @@
     "platforms": [
       "PC"
     ],
-    "stars": 134,
+    "stars": 135,
     "description": "A recompilation of the Xbox 360 release for Ridge Racer 6 on PC",
     "version": "v0.1.5",
     "releasedAt": "2026-10-09",
@@ -9324,7 +9324,7 @@
       "Android",
       "iOS"
     ],
-    "stars": 6654,
+    "stars": 6656,
     "description": "Dusklight brings a classic adventure to PC and mobile platforms with a variety of fixes and improvements.",
     "version": "v2.0.3",
     "releasedAt": "2026-09-30",
@@ -10655,7 +10655,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 5463,
+    "stars": 5464,
     "description": "An unofficial PC port of the Xbox 360 version of Sonic Unleashed created through the process of static recompilation.",
     "version": "v1.0.3",
     "releasedAt": "2025-04-03",
