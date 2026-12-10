@@ -211,10 +211,10 @@
     ],
     "stars": 53,
     "description": "AI-written static recompilation of Mario Party (N64, USA) for PC and the web. Bring your own ROM.",
-    "version": "v0.2.76",
+    "version": "v0.2.77",
     "releasedAt": "2026-12-10",
     "sizeBytes": 88854528,
-    "releaseUrl": "https://github.com/n64hub/mario-party-recomp/releases/tag/v0.2.76",
+    "releaseUrl": "https://github.com/n64hub/mario-party-recomp/releases/tag/v0.2.77",
     "licenseId": "GPL-3.0",
     "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
     "curated": true
@@ -256,7 +256,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 125,
+    "stars": 126,
     "description": "Super Mario 3D Land (3DS) on PC, Steam Deck, Mac and Android without an emulator: the game's code recompiled from your own dump, on one screen, widescreen, up to 144 FPS",
     "version": "v0.1.5",
     "releasedAt": "2026-12-10",
@@ -279,7 +279,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 1941,
+    "stars": 1944,
     "description": "Zelda Wind Waker HD Recomp",
     "version": "v0.6.2",
     "releasedAt": "2026-12-10",
@@ -490,7 +490,7 @@
       "Linux",
       "Android"
     ],
-    "stars": 102,
+    "stars": 103,
     "description": "Native Linux, Windows and Android port of Shadow of the Colossus (PS2 USA), based on Celosia/PS2Recomp; requires your own ROM.",
     "version": "v1.2.30",
     "releasedAt": "2026-12-10",
@@ -536,7 +536,7 @@
       "Linux"
     ],
     "stars": 114,
-    "description": "God of War: Sons of Sparta native PC port for Windows and Linux, with direct PS4 PKG installation, TRG launcher and modern graphics options",
+    "description": "God of War: Sons of Sparta native PC port with exclusive online co-op, worldwide leaderboards, trophies, True Ultrawide, 4K and 240 FPS for Windows, Linux and Steam Deck",
     "version": "v0.2.0",
     "releasedAt": "2026-12-10",
     "sizeBytes": 20952920,
@@ -574,17 +574,59 @@
     "console": "Nintendo Switch",
     "mechanism": "recompiled",
     "platforms": [
+      "Windows",
       "Linux"
     ],
     "stars": 145,
     "description": "Mario Kart 8 Deluxe recompiled to run natively on your PC: no JIT, FSR 3.1 + frame generation, experimental DLSS, 720p to 4K output, HDR10. Bring your own game files.",
     "version": "v0.2.6",
     "releasedAt": "2026-12-10",
-    "sizeBytes": 205703672,
+    "sizeBytes": 214474328,
     "releaseUrl": "https://github.com/galarianpikachu2021-hue/Racing-8-DX-Recomp/releases/tag/v0.2.6",
     "licenseId": "GPL-3.0",
     "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
     "curated": true
+  },
+  {
+    "id": "rigaz29-ascension-r",
+    "repo": "rigaz29/Ascension-R",
+    "title": "God of War: Ascension",
+    "game": "god-of-war-ascension",
+    "author": "rigaz29",
+    "console": "PlayStation 3",
+    "mechanism": "recompiled",
+    "platforms": [
+      "Windows"
+    ],
+    "stars": 239,
+    "description": "God of War: Ascension PC port: an unofficial, native Windows port of the PS3 game by static recompilation, no emulator. No game files included: you build it from your own copy.",
+    "version": "v0.4.4",
+    "releasedAt": "2026-12-10",
+    "sizeBytes": 156641089,
+    "releaseUrl": "https://github.com/rigaz29/Ascension-R/releases/tag/v0.4.4",
+    "licenseId": "NOASSERTION",
+    "licenseUrl": null,
+    "curated": true
+  },
+  {
+    "id": "leoncon99-spyro-recomp-trilogy",
+    "repo": "leoncon99/Spyro-Recomp-Trilogy",
+    "title": "Spyro Trilogy",
+    "game": null,
+    "author": "leoncon99",
+    "console": "PlayStation",
+    "mechanism": "recompiled",
+    "platforms": [
+      "Linux"
+    ],
+    "stars": 48,
+    "description": "A non-commercial fan project dedicated to recompiling all three original Spyro the Dragon games for PlayStation 1, with support for both PAL and NTSC versions.",
+    "version": "v0.10.1",
+    "releasedAt": "2026-12-10",
+    "sizeBytes": 14369225,
+    "releaseUrl": "https://github.com/leoncon99/Spyro-Recomp-Trilogy/releases/tag/v0.10.1",
+    "licenseId": "NOASSERTION",
+    "licenseUrl": null
   },
   {
     "id": "soyjxck-dod3-recomp",
@@ -595,7 +637,7 @@
     "console": "PlayStation 3",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 404,
+    "stars": 405,
     "description": "Drakengard 3 (PS3) static recompilation using ps3recomp",
     "version": null,
     "releasedAt": "2026-12-09",
@@ -890,27 +932,6 @@
     "licenseUrl": null
   },
   {
-    "id": "rigaz29-ascension-r",
-    "repo": "rigaz29/Ascension-R",
-    "title": "God of War: Ascension",
-    "game": "god-of-war-ascension",
-    "author": "rigaz29",
-    "console": "PlayStation 3",
-    "mechanism": "recompiled",
-    "platforms": [
-      "Windows"
-    ],
-    "stars": 239,
-    "description": "God of War: Ascension PC port: an unofficial, native Windows port of the PS3 game by static recompilation, no emulator. No game files included: you build it from your own copy.",
-    "version": "v0.4.3",
-    "releasedAt": "2026-12-09",
-    "sizeBytes": 156633420,
-    "releaseUrl": "https://github.com/rigaz29/Ascension-R/releases/tag/v0.4.3",
-    "licenseId": "NOASSERTION",
-    "licenseUrl": null,
-    "curated": true
-  },
-  {
     "id": "victor-takai-rogue-galaxy-recomp",
     "repo": "victor-takai/rogue-galaxy-recomp",
     "title": "Rogue Galaxy",
@@ -919,7 +940,7 @@
     "console": "PlayStation 2",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 108,
+    "stars": 109,
     "description": "Rogue Galaxy (PS2) as a native Windows game: a static recompilation on PS2Recomp, built from your own disc.",
     "version": null,
     "releasedAt": "2026-12-09",
@@ -962,7 +983,7 @@
     "platforms": [
       "Linux"
     ],
-    "stars": 2184,
+    "stars": 2183,
     "description": "Native Windows port of Shadow of the Colossus (PS4, CUSA08809) - bring your own game dump. Port nativo para PC.",
     "version": "v0.80",
     "releasedAt": "2026-12-09",
@@ -1232,7 +1253,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 42,
+    "stars": 43,
     "description": "Yakuza: Dead Souls (PS3) recompiled into a native PC program for Windows and Linux. 60 FPS, Vulkan, no emulator. Bring your own disc (BLUS30826).",
     "version": "v0.3.2",
     "releasedAt": "2026-12-09",
@@ -1275,7 +1296,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 5930,
+    "stars": 5931,
     "description": "Bloodborne running natively on Windows 10/11: launcher in 13 languages, DLSS, FSR 3.1/4, unlocked FPS, cheats, mods, one-click updates.",
     "version": "windows-v1.9.9",
     "releasedAt": "2026-12-08",
@@ -1629,7 +1650,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 1259,
+    "stars": 1260,
     "description": "A cozy life-simulation and sandbox builder with fantastical creatures (Switch 2), recompiled to run natively on Windows, Linux and macOS. Multiplayer, all events, modding, enhancements and more.",
     "version": "v0.24.1",
     "releasedAt": "2026-12-08",
@@ -1669,7 +1690,7 @@
     "console": "PC",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 97,
+    "stars": 98,
     "description": "Project Gotham Racing 4 recompiled for PC (Windows)",
     "version": "v1.80",
     "releasedAt": "2026-12-08",
@@ -1902,7 +1923,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 151,
+    "stars": 152,
     "description": "Kid Icarus: Uprising Recompiled — Native self-bootstrapping AOT & Vulkan port for Windows, macOS (Apple Silicon), Linux/Steam Deck & Nintendo Switch. Compiles from your own decrypted USA/EU ROM.",
     "version": "v0.3.9",
     "releasedAt": "2026-12-07",
@@ -2053,7 +2074,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 100,
+    "stars": 101,
     "description": "A fully playable (AI assisted) static recompilation of Star Wars: Rogue Squadron on N64 for Windows 10, Linux, MacOS & Android",
     "version": "v1.0.2",
     "releasedAt": "2026-12-07",
@@ -2174,7 +2195,7 @@
     "console": "PC",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 155,
+    "stars": 156,
     "description": "Port of Longshot targeting 0400486024****** rev 1.1.1 NS2 for Oberon APU optimized for RDNA2-class GPU (compute shaders) and a stable 30 (up to 60 with framegen) on PS5. Build on Linux/Windows(WSL) - No copyrighted files included ",
     "version": "v3.1.0",
     "releasedAt": "2026-12-07",
@@ -2257,7 +2278,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 79,
+    "stars": 80,
     "description": "TvC Stars: port nativo para PC de Tatsunoko vs. Capcom (Wii) por recompilación estática. Sin archivos del juego.",
     "version": "v0.4.3",
     "releasedAt": "2026-12-07",
@@ -2622,26 +2643,6 @@
     "curated": true
   },
   {
-    "id": "leoncon99-spyro-recomp-trilogy",
-    "repo": "leoncon99/Spyro-Recomp-Trilogy",
-    "title": "Spyro Trilogy",
-    "game": null,
-    "author": "leoncon99",
-    "console": "PlayStation",
-    "mechanism": "recompiled",
-    "platforms": [
-      "Linux"
-    ],
-    "stars": 48,
-    "description": "A non-commercial fan project dedicated to recompiling all three original Spyro the Dragon games for PlayStation 1, with support for both PAL and NTSC versions.",
-    "version": "v0.10.0",
-    "releasedAt": "2026-12-06",
-    "sizeBytes": 14368328,
-    "releaseUrl": "https://github.com/leoncon99/Spyro-Recomp-Trilogy/releases/tag/v0.10.0",
-    "licenseId": "NOASSERTION",
-    "licenseUrl": null
-  },
-  {
     "id": "vyanhursky-defjamffny-recomp",
     "repo": "vyanhursky/DefJamFFNY-recomp",
     "title": "Def Jam: Fight for NY",
@@ -2802,7 +2803,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 9024,
+    "stars": 9025,
     "description": "Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64, with a Vulkan renderer. Game files not included.",
     "version": "v0.5.2",
     "releasedAt": "2026-12-05",
@@ -2903,7 +2904,7 @@
     "console": "Xbox 360",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 130,
+    "stars": 131,
     "description": "An unofficial PC port of Saints Row (2006) via static recompilation.",
     "version": "V1",
     "releasedAt": "2026-12-05",
@@ -3059,7 +3060,7 @@
       "Android",
       "iOS"
     ],
-    "stars": 111,
+    "stars": 112,
     "description": "Android · iOS · Windows · Linux — Nightjar, a native port of Resident Evil 4 (GameCube) built from the game's decompilation. No emulator. Touch, controller, keyboard and mouse. Bring your own disc. Linux build in progress.",
     "version": "nightly-20261204-2",
     "releasedAt": "2026-12-04",
@@ -3314,7 +3315,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 176,
+    "stars": 177,
     "description": "Native port of Tekken Tag Tournament 2 Wii U Edition by static recompilation with the possibility to add new characters and mod the game easily. No files included.",
     "version": "v0.9.1",
     "releasedAt": "2026-12-03",
@@ -3485,7 +3486,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 666,
+    "stars": 667,
     "description": "Dragon's Crown Pro native PC port for Windows, with direct PS4 PKG installation, TRG launcher and modern graphics options",
     "version": "v1.7.0",
     "releasedAt": "2026-12-03",
@@ -3622,7 +3623,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 2705,
+    "stars": 2706,
     "description": "Static recompilation of Link's Awakening (Switch) to native macOS, Windows, Linux, iOS and Android.",
     "version": "v0.6.2",
     "releasedAt": "2026-12-02",
@@ -3644,7 +3645,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 381,
+    "stars": 382,
     "description": "inFAMOUS 2 (PS3) as a native PC program for Windows and Linux: Setup recompiles YOUR copy on your PC (static recompilation, Vulkan). No game files included.",
     "version": "v0.6.4",
     "releasedAt": "2026-12-02",
@@ -3811,7 +3812,7 @@
       "Linux",
       "iOS"
     ],
-    "stars": 718,
+    "stars": 719,
     "description": "The Legend of Zelda: The Wind Waker Recompiled. Native for macOS, iOS, Windows, Linux, and Android.",
     "version": "v0.13.0",
     "releasedAt": "2026-12-01",
@@ -4028,7 +4029,7 @@
       "Linux",
       "Android"
     ],
-    "stars": 68,
+    "stars": 67,
     "description": "Bayonetta 3 PC, Steam Deck and Android native port: static ARM-to-C++ recompiler, Horizon/NVN runtime and Vulkan backend. No emulator; bring your own 1.2.0 game files.",
     "version": "v0.5.1",
     "releasedAt": "2026-11-30",
@@ -4135,7 +4136,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 367,
+    "stars": 369,
     "description": "CrashBandicoot native pc port",
     "version": "2.9",
     "releasedAt": "2026-11-30",
@@ -4498,7 +4499,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 430,
+    "stars": 431,
     "description": "GTA V (Xbox 360, TU27) static recompilation with ReXGlue",
     "version": "v0.5.0",
     "releasedAt": "2026-11-28",
@@ -5171,7 +5172,7 @@
     "console": "Xbox 360",
     "mechanism": "native",
     "platforms": [],
-    "stars": 139,
+    "stars": 140,
     "description": "",
     "version": "v1.7.0",
     "releasedAt": "2026-11-23",
@@ -5679,7 +5680,7 @@
       "Windows",
       "macOS"
     ],
-    "stars": 45,
+    "stars": 46,
     "description": "R4: Ridge Racer Type 4 (USA) statically recompiled with psxrecomp + recomp-ui",
     "version": "v0.2.4",
     "releasedAt": "2026-11-19",
@@ -6635,7 +6636,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 238,
+    "stars": 239,
     "description": "Forza Motorsport 4 native on PC",
     "version": "v0.3.11",
     "releasedAt": "2026-11-10",
@@ -6699,7 +6700,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 173,
+    "stars": 174,
     "description": "13 Sentinels: Aegis Rim native PC port for Windows and Linux, with direct PS4 PKG installation, TRG launcher and modern graphics options",
     "version": "v0.1.0",
     "releasedAt": "2026-11-09",
@@ -7251,7 +7252,7 @@
       "Android",
       "iOS"
     ],
-    "stars": 1630,
+    "stars": 1631,
     "description": "Unofficial Windows/Linux/macOS/Android/iOS Port of Animal Crossing Gamecube",
     "version": "v1.0.0",
     "releasedAt": "2026-11-02",
@@ -7755,7 +7756,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 265,
+    "stars": 266,
     "description": "A static native recompilation of Need for Speed: Most Wanted (2005) Xbox 360",
     "version": "v1.0.2",
     "releasedAt": "2026-10-28",
@@ -8331,7 +8332,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 417,
+    "stars": 418,
     "description": "A playable PC port of Sly Cooper and the Thievius Raccoonus, rebuilt through reverse engineering.",
     "version": "decompilation",
     "releasedAt": "2026-10-21",
@@ -8694,7 +8695,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 3690,
+    "stars": 3691,
     "description": "Reviving the language that brought us the Jak & Daxter Series",
     "version": "v0.3.9",
     "releasedAt": "2026-10-15",
@@ -9878,7 +9879,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 53,
+    "stars": 54,
     "description": "Made with PSXrecomp, a Sony PlayStation game static recompiler ecosystem · Part of the R.A.I.D. community",
     "version": "v1.0.0",
     "releasedAt": "2026-09-03",
