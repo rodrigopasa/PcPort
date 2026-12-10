@@ -301,7 +301,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 946,
+    "stars": 945,
     "description": "Definitive Bloodborne PC Experience",
     "version": "v0.2.36",
     "releasedAt": "2026-12-10",
@@ -745,7 +745,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 154,
+    "stars": 155,
     "description": "Kid Icarus: Uprising Recompiled — Native self-bootstrapping AOT & Vulkan port for Windows, macOS (Apple Silicon), Linux/Steam Deck & Nintendo Switch. Compiles from your own decrypted USA/EU ROM.",
     "version": "v0.4.0",
     "releasedAt": "2026-12-10",
@@ -884,6 +884,63 @@
     "releasedAt": "2026-12-10",
     "sizeBytes": null,
     "releaseUrl": "https://github.com/miroslavdanutalexandru-alt/Resistance2Port/releases",
+    "licenseId": "NOASSERTION",
+    "licenseUrl": null
+  },
+  {
+    "id": "tazzkiller-pgr4-2026",
+    "repo": "tazzkiller/PGR4_2026",
+    "title": "PGR4 2026",
+    "game": null,
+    "author": "tazzkiller",
+    "console": "PC",
+    "mechanism": "recompiled",
+    "platforms": [],
+    "stars": 98,
+    "description": "Project Gotham Racing 4 recompiled for PC (Windows)",
+    "version": "v1.81",
+    "releasedAt": "2026-12-10",
+    "sizeBytes": 144526583,
+    "releaseUrl": "https://github.com/tazzkiller/PGR4_2026/releases/tag/v1.81",
+    "licenseId": null,
+    "licenseUrl": null
+  },
+  {
+    "id": "ravencaio-tlou-remastered-pc",
+    "repo": "ravencaio/tlou-remastered-pc",
+    "title": "The Last of Us Remastered",
+    "game": "last-of-us-remastered",
+    "author": "ravencaio",
+    "console": "PlayStation 4",
+    "mechanism": "native",
+    "platforms": [
+      "Windows"
+    ],
+    "stars": 433,
+    "description": "Unoficial Native Windows PC port of The Last of Us Remastered (PS4, CUSA00552). Runs the game’s own x86-64 code on a custom runtime, with PS4 system libraries reimplemented and a Vulkan renderer based on shadPS4. Includes a launcher. No game files included: you need your own copy.",
+    "version": "v0.6.6",
+    "releasedAt": "2026-12-10",
+    "sizeBytes": 173915964,
+    "releaseUrl": "https://github.com/ravencaio/tlou-remastered-pc/releases/tag/v0.6.6",
+    "licenseId": "GPL-2.0",
+    "licenseUrl": "https://api.github.com/licenses/gpl-2.0",
+    "curated": true
+  },
+  {
+    "id": "kerokline-breathoffire3pcport",
+    "repo": "kerokline/BreathOfFire3PCPort",
+    "title": "Breath of Fire III",
+    "game": null,
+    "author": "kerokline",
+    "console": "PC",
+    "mechanism": "native",
+    "platforms": [],
+    "stars": 40,
+    "description": "A renovation of the 2001 Chinese PC port of Breath of Fire III.",
+    "version": null,
+    "releasedAt": "2026-12-10",
+    "sizeBytes": null,
+    "releaseUrl": "https://github.com/kerokline/BreathOfFire3PCPort/releases",
     "licenseId": "NOASSERTION",
     "licenseUrl": null
   },
@@ -1371,7 +1428,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 43,
+    "stars": 44,
     "description": "Yakuza: Dead Souls (PS3) recompiled into a native PC program for Windows and Linux. 60 FPS, Vulkan, no emulator. Bring your own disc (BLUS30826).",
     "version": "v0.3.2",
     "releasedAt": "2026-12-09",
@@ -1414,7 +1471,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 40,
+    "stars": 41,
     "description": "Catherine: Full Body native PC port for Windows and Linux/Steam Deck, with up to 240 FPS, online multiplayer, Brazilian Portuguese translation, TRG launcher and modern graphics options",
     "version": "v0.1.1",
     "releasedAt": "2026-12-09",
@@ -1436,7 +1493,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 878,
+    "stars": 880,
     "description": "A native Windows PC port of Super Mario Odyssey by static recompilation. Bring your own game: no game files included.",
     "version": "v1.3.4",
     "releasedAt": "2026-12-08",
@@ -1564,7 +1621,7 @@
     "console": "PlayStation 3",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 154,
+    "stars": 155,
     "description": "Unofficial native PC port of Killzone HD (PS3) by static recompilation. Builds on your PC from your own game.",
     "version": null,
     "releasedAt": "2026-12-08",
@@ -1744,7 +1801,7 @@
       "Linux",
       "Android"
     ],
-    "stars": 214,
+    "stars": 215,
     "description": "Gears of War 2 native PC port: the Xbox 360 game statically recompiled to x64 (not an emulator). 1440p/4K, FSR, 4K texture packs, keyboard & mouse, Android in progress. Bring your own copy.",
     "version": "v0.4.16",
     "releasedAt": "2026-12-08",
@@ -1811,7 +1868,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 1263,
+    "stars": 1264,
     "description": "A cozy life-simulation and sandbox builder with fantastical creatures (Switch 2), recompiled to run natively on Windows, Linux and macOS. Multiplayer, all events, modding, enhancements and more.",
     "version": "v0.24.1",
     "releasedAt": "2026-12-08",
@@ -1841,24 +1898,6 @@
     "licenseId": "MIT",
     "licenseUrl": "https://api.github.com/licenses/mit",
     "curated": true
-  },
-  {
-    "id": "tazzkiller-pgr4-2026",
-    "repo": "tazzkiller/PGR4_2026",
-    "title": "PGR4 2026",
-    "game": null,
-    "author": "tazzkiller",
-    "console": "PC",
-    "mechanism": "recompiled",
-    "platforms": [],
-    "stars": 98,
-    "description": "Project Gotham Racing 4 recompiled for PC (Windows)",
-    "version": "v1.80",
-    "releasedAt": "2026-12-08",
-    "sizeBytes": 144462086,
-    "releaseUrl": "https://github.com/tazzkiller/PGR4_2026/releases/tag/v1.80",
-    "licenseId": null,
-    "licenseUrl": null
   },
   {
     "id": "nikolaygorb-wetrecomp",
@@ -2061,7 +2100,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 6237,
+    "stars": 6238,
     "description": "Ship of Harkinian: a PC port of Ocarina of Time built from the decompilation, with widescreen, high framerate and mod support.",
     "version": "9.3.2",
     "releasedAt": "2026-12-07",
@@ -2145,7 +2184,7 @@
       "Linux",
       "Android"
     ],
-    "stars": 1018,
+    "stars": 1019,
     "description": "Xbox 360 to PC port of Dante's Inferno using ReXGlue (static recompilation)",
     "version": "v0.8.8-beta",
     "releasedAt": "2026-12-07",
@@ -2189,7 +2228,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 444,
+    "stars": 445,
     "description": "WipEout Omega Collection (PS4) native PC port for Windows and Linux: the game's own x86-64 code on the CPU, a PS4 runtime and the shadPS4 Vulkan video core. Playable, in active development. No game files included. ⭐ Star it if you like it! 💙 Donate: PayPal a.deghbouche@esi-sba.dz or ko-fi.com/abd_dbh",
     "version": "windows-v0.2.81",
     "releasedAt": "2026-12-07",
@@ -2213,7 +2252,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 102,
+    "stars": 105,
     "description": "A fully playable (AI assisted) static recompilation of Star Wars: Rogue Squadron on N64 for Windows 10, Linux, MacOS & Android",
     "version": "v1.0.2",
     "releasedAt": "2026-12-07",
@@ -2357,7 +2396,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 84,
+    "stars": 85,
     "description": "TvC Stars: port nativo para PC de Tatsunoko vs. Capcom (Wii) por recompilación estática. Sin archivos del juego.",
     "version": "v0.4.3",
     "releasedAt": "2026-12-07",
@@ -2365,28 +2404,6 @@
     "releaseUrl": "https://github.com/kensaiken/TvC-Stars/releases/tag/v0.4.3",
     "licenseId": "NOASSERTION",
     "licenseUrl": null
-  },
-  {
-    "id": "ravencaio-tlou-remastered-pc",
-    "repo": "ravencaio/tlou-remastered-pc",
-    "title": "The Last of Us Remastered",
-    "game": "last-of-us-remastered",
-    "author": "ravencaio",
-    "console": "PlayStation 4",
-    "mechanism": "native",
-    "platforms": [
-      "Windows",
-      "Linux"
-    ],
-    "stars": 433,
-    "description": "Unoficial Native Windows PC port of The Last of Us Remastered (PS4, CUSA00552). Runs the game’s own x86-64 code on a custom runtime, with PS4 system libraries reimplemented and a Vulkan renderer based on shadPS4. Includes a launcher. No game files included: you need your own copy.",
-    "version": "v0.6.5",
-    "releasedAt": "2026-12-06",
-    "sizeBytes": 168856508,
-    "releaseUrl": "https://github.com/ravencaio/tlou-remastered-pc/releases/tag/v0.6.5",
-    "licenseId": "GPL-2.0",
-    "licenseUrl": "https://api.github.com/licenses/gpl-2.0",
-    "curated": true
   },
   {
     "id": "icosisenpai-age-of-decomp",
@@ -2586,7 +2603,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 122,
+    "stars": 123,
     "description": "A native PC port of Mario Kart Arcade GP and GP 2 by static recompilation. Builds the games from your own disc images.",
     "version": "v1.1.0",
     "releasedAt": "2026-12-06",
@@ -2882,7 +2899,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 9030,
+    "stars": 9031,
     "description": "Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64, with a Vulkan renderer. Game files not included.",
     "version": "v0.5.2",
     "releasedAt": "2026-12-05",
@@ -2983,7 +3000,7 @@
     "console": "Xbox 360",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 132,
+    "stars": 133,
     "description": "An unofficial PC port of Saints Row (2006) via static recompilation.",
     "version": "V1",
     "releasedAt": "2026-12-05",
@@ -3565,7 +3582,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 667,
+    "stars": 669,
     "description": "Dragon's Crown Pro native PC port for Windows, with direct PS4 PKG installation, TRG launcher and modern graphics options",
     "version": "v1.7.0",
     "releasedAt": "2026-12-03",
@@ -4023,7 +4040,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 123,
+    "stars": 124,
     "description": "Static recompiler for 26 retro machines : your own dumps become standalone, native Windows & Linux executables, with a counted interpreter fallback. A gamepad-ready front-end for your collection, and online multiplayer for every game: rollback netplay, up to 4 players, handheld link cable.",
     "version": "v1.12.1",
     "releasedAt": "2026-12-01",
@@ -5464,7 +5481,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 384,
+    "stars": 386,
     "description": "StarFox Remake [recompiled]: static recompilation of Star Fox (Nintendo Switch 2) into a native Windows app, built on your PC from your own copy. No game files included.",
     "version": "v1.2.0",
     "releasedAt": "2026-11-21",
@@ -5695,7 +5712,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 251,
+    "stars": 252,
     "description": "Odin Sphere Leifthrasir native PC port for Windows, with direct PS4 PKG installation, TRG launcher and modern graphics options",
     "version": "v0.3.0",
     "releasedAt": "2026-11-19",
@@ -6184,7 +6201,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 98,
+    "stars": 99,
     "description": "A native recompilation of Mario & Luigi: Brothership",
     "version": "Release1.0.1",
     "releasedAt": "2026-11-15",
@@ -6779,7 +6796,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 174,
+    "stars": 175,
     "description": "13 Sentinels: Aegis Rim native PC port for Windows and Linux, with direct PS4 PKG installation, TRG launcher and modern graphics options",
     "version": "v0.1.0",
     "releasedAt": "2026-11-09",
@@ -7523,7 +7540,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 34490,
+    "stars": 34489,
     "description": "PlayStation 4 emulator for Windows, Linux, macOS and FreeBSD written in C++",
     "version": "v.0.21.0",
     "releasedAt": "2026-10-30",
@@ -7674,7 +7691,7 @@
     "platforms": [
       "Linux"
     ],
-    "stars": 95,
+    "stars": 96,
     "description": "Urban Reign (PS2) static recompilation: native PC port with 60 FPS, high resolution, HD textures and up to 8 players",
     "version": "v1.4.1",
     "releasedAt": "2026-10-29",
@@ -7857,7 +7874,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 4291,
+    "stars": 4290,
     "description": "Bloodborne (v1.09) running natively on Linux and Windows: the game's x86-64 code runs as is, GPU side translated to Vulkan; FSR 4 / DLSS, co-op (BBSC). Bring your own dump.",
     "version": "0.7",
     "releasedAt": "2026-10-28",
@@ -8061,7 +8078,7 @@
     "console": "Nintendo Switch",
     "mechanism": "native",
     "platforms": [],
-    "stars": 8621,
+    "stars": 8622,
     "description": "Play your own Tears of the Kingdom and Breath of the Wild natively on Apple silicon Mac, iPhone and iPad. Not an emulator: the game's ARM64 code runs directly, NVN rebuilt on Metal. Bring your own game.",
     "version": "v2026.10.25",
     "releasedAt": "2026-10-25",
@@ -9426,7 +9443,7 @@
       "Android",
       "iOS"
     ],
-    "stars": 6657,
+    "stars": 6658,
     "description": "Dusklight brings a classic adventure to PC and mobile platforms with a variety of fixes and improvements.",
     "version": "v2.0.3",
     "releasedAt": "2026-09-30",
@@ -10388,7 +10405,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 947,
+    "stars": 946,
     "description": "",
     "version": "Goldeneye1.2.4",
     "releasedAt": "2026-06-18",
