@@ -127,7 +127,7 @@
       "Linux",
       "Android"
     ],
-    "stars": 72,
+    "stars": 73,
     "description": "Tenchu Z Recomp: native Windows and Linux PC port of Tenchu Z (Xbox 360) by static recompilation. Bring your own disc; no game data included.",
     "version": "v0.5.1",
     "releasedAt": "2026-12-10",
@@ -279,7 +279,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 1955,
+    "stars": 1958,
     "description": "Zelda Wind Waker HD Recomp",
     "version": "v0.6.2",
     "releasedAt": "2026-12-10",
@@ -781,7 +781,7 @@
     "console": "PC",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 156,
+    "stars": 157,
     "description": "Port of Longshot targeting 0400486024****** rev 1.1.1 NS2 for Oberon APU optimized for RDNA2-class GPU (compute shaders) and a stable 30 (up to 60 with framegen) on PS5. Build on Linux/Windows(WSL) - No copyrighted files included ",
     "version": "v3.2.0",
     "releasedAt": "2026-12-10",
@@ -914,7 +914,8 @@
     "console": "PlayStation 4",
     "mechanism": "native",
     "platforms": [
-      "Windows"
+      "Windows",
+      "Linux"
     ],
     "stars": 433,
     "description": "Unoficial Native Windows PC port of The Last of Us Remastered (PS4, CUSA00552). Runs the game’s own x86-64 code on a custom runtime, with PS4 system libraries reimplemented and a Vulkan renderer based on shadPS4. Includes a launcher. No game files included: you need your own copy.",
@@ -943,6 +944,46 @@
     "releaseUrl": "https://github.com/kerokline/BreathOfFire3PCPort/releases",
     "licenseId": "NOASSERTION",
     "licenseUrl": null
+  },
+  {
+    "id": "norain211-doa2u-re",
+    "repo": "NoRain211/Shizzo2U",
+    "title": "Dead or Alive 2 Ultimate",
+    "game": "dead-or-alive-2-ultimate",
+    "author": "NoRain211",
+    "console": "Xbox",
+    "mechanism": "recompiled",
+    "platforms": [
+      "Linux",
+      "macOS"
+    ],
+    "stars": 147,
+    "description": "Native Windows port of an Xbox game, built by static recompilation with a hand-written runtime. Requires your own copy of the game.",
+    "version": "v0.7.6",
+    "releasedAt": "2026-12-10",
+    "sizeBytes": 199073787,
+    "releaseUrl": "https://github.com/NoRain211/Shizzo2U/releases/tag/v0.7.6",
+    "licenseId": "GPL-3.0",
+    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
+    "curated": true
+  },
+  {
+    "id": "gustavomorinaga-project-vekta",
+    "repo": "gustavomorinaga/project-vekta",
+    "title": "Killzone HD",
+    "game": null,
+    "author": "gustavomorinaga",
+    "console": "PlayStation 3",
+    "mechanism": "recompiled",
+    "platforms": [],
+    "stars": 156,
+    "description": "Unofficial native PC port of Killzone HD (PS3) by static recompilation. Builds on your PC from your own game.",
+    "version": null,
+    "releasedAt": "2026-12-10",
+    "sizeBytes": null,
+    "releaseUrl": "https://github.com/gustavomorinaga/project-vekta/releases",
+    "licenseId": "MIT",
+    "licenseUrl": "https://api.github.com/licenses/mit"
   },
   {
     "id": "soyjxck-dod3-recomp",
@@ -1298,7 +1339,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 256,
+    "stars": 257,
     "description": "Mega Man X recompiled for the Super Nintendo using snesrecomp · Part of the R.A.I.D. community",
     "version": "v2.4.17",
     "releasedAt": "2026-12-09",
@@ -1438,28 +1479,6 @@
     "licenseUrl": null
   },
   {
-    "id": "norain211-doa2u-re",
-    "repo": "NoRain211/Shizzo2U",
-    "title": "Dead or Alive 2 Ultimate",
-    "game": "dead-or-alive-2-ultimate",
-    "author": "NoRain211",
-    "console": "Xbox",
-    "mechanism": "recompiled",
-    "platforms": [
-      "Linux",
-      "macOS"
-    ],
-    "stars": 147,
-    "description": "Native Windows port of an Xbox game, built by static recompilation with a hand-written runtime. Requires your own copy of the game.",
-    "version": "v0.7.5",
-    "releasedAt": "2026-12-09",
-    "sizeBytes": 199058667,
-    "releaseUrl": "https://github.com/NoRain211/Shizzo2U/releases/tag/v0.7.5",
-    "licenseId": "GPL-3.0",
-    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
-    "curated": true
-  },
-  {
     "id": "saulob-catherine-full-body-pc",
     "repo": "saulob/catherine-full-body-pc",
     "title": "Catherine Full Body",
@@ -1493,7 +1512,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 880,
+    "stars": 881,
     "description": "A native Windows PC port of Super Mario Odyssey by static recompilation. Bring your own game: no game files included.",
     "version": "v1.3.4",
     "releasedAt": "2026-12-08",
@@ -1536,7 +1555,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 375,
+    "stars": 376,
     "description": "Experimental static recompilation of Mario Kart 8 Deluxe 4.0.1 for Windows x64 and Linux amd64. Native Vulkan runtime, Mii creator, online play via Nextendo and Steam rooms. Bring your own game files and keys: no ROMs, assets or keys included.",
     "version": "v0.7.1",
     "releasedAt": "2026-12-08",
@@ -1558,7 +1577,7 @@
       "PC",
       "Android"
     ],
-    "stars": 210,
+    "stars": 211,
     "description": "Unofficial native PC port of WWE SmackDown vs. Raw 2011 (Xbox 360). Bring your own disc.",
     "version": "v2.2.7.1",
     "releasedAt": "2026-12-08",
@@ -1611,24 +1630,6 @@
     "licenseId": "NOASSERTION",
     "licenseUrl": null,
     "curated": true
-  },
-  {
-    "id": "gustavomorinaga-project-vekta",
-    "repo": "gustavomorinaga/project-vekta",
-    "title": "Killzone HD",
-    "game": null,
-    "author": "gustavomorinaga",
-    "console": "PlayStation 3",
-    "mechanism": "recompiled",
-    "platforms": [],
-    "stars": 155,
-    "description": "Unofficial native PC port of Killzone HD (PS3) by static recompilation. Builds on your PC from your own game.",
-    "version": null,
-    "releasedAt": "2026-12-08",
-    "sizeBytes": null,
-    "releaseUrl": "https://github.com/gustavomorinaga/project-vekta/releases",
-    "licenseId": "MIT",
-    "licenseUrl": "https://api.github.com/licenses/mit"
   },
   {
     "id": "ctr-tools-ctr-native",
@@ -1933,7 +1934,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 1867,
+    "stars": 1868,
     "description": "A native recompilation of Skate 3 for Windows, Linux, and macOS.",
     "version": "v2.1.1",
     "releasedAt": "2026-12-08",
@@ -1990,7 +1991,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 112,
+    "stars": 113,
     "description": "A native Windows port of Rayman 3 HD (Xbox 360) using static recompilation, with HD+ enhancements and Turkish localization.",
     "version": "v1.5.0",
     "releasedAt": "2026-12-07",
@@ -2119,7 +2120,7 @@
     "console": "Game Boy Advance",
     "mechanism": "in-progress",
     "platforms": [],
-    "stars": 164,
+    "stars": 165,
     "description": "WIP Decompilation of Kirby & The Amazing Mirror (USA)",
     "version": null,
     "releasedAt": "2026-12-07",
@@ -2161,7 +2162,7 @@
     "console": "Xbox 360",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 201,
+    "stars": 202,
     "description": "Unofficial PC port of the Xbox 360 version of Army of Two (2008). Online co-op supported.",
     "version": "v1.6.2",
     "releasedAt": "2026-12-07",
@@ -2728,7 +2729,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 283,
+    "stars": 285,
     "description": "A matching decompilation and PC port for the Ratchet & Clank series",
     "version": "launcher-v1.2.0",
     "releasedAt": "2026-12-06",
@@ -2899,7 +2900,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 9031,
+    "stars": 9032,
     "description": "Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64, with a Vulkan renderer. Game files not included.",
     "version": "v0.5.2",
     "releasedAt": "2026-12-05",
@@ -3036,7 +3037,7 @@
     "console": "PC",
     "mechanism": "native",
     "platforms": [],
-    "stars": 46,
+    "stars": 47,
     "description": "Beast Busters: Second Nightmare (SNK / ADK, 1998, Hyper Neo Geo 64) rebuilt for Windows: an unofficial native PC version. Mouse as gun, up to three players. Bring your own ROMs.",
     "version": "v0.1.11",
     "releasedAt": "2026-12-05",
@@ -3054,7 +3055,7 @@
     "console": "PC",
     "mechanism": "native",
     "platforms": [],
-    "stars": 97,
+    "stars": 98,
     "description": "A native PC port of Perfect Dark Zero featuring a native Direct X 12 renderer, optional graphics improvements and restored gameplay features. ",
     "version": "v1.0.5",
     "releasedAt": "2026-12-05",
@@ -3433,7 +3434,7 @@
       "Windows",
       "macOS"
     ],
-    "stars": 1048,
+    "stars": 1049,
     "description": "An unofficial PC port of the Xbox 360 version of Sonic the Hedgehog (2006) created through the process of static recompilation",
     "version": "v1.0.1",
     "releasedAt": "2026-12-03",
@@ -3866,7 +3867,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 318,
+    "stars": 319,
     "description": "Native PC port of Peter Jackson's King Kong (Xbox 360) via static recompilation",
     "version": "v2.1.4",
     "releasedAt": "2026-12-01",
@@ -4913,7 +4914,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 1096,
+    "stars": 1097,
     "description": "Experimental native PC port of Lost Odyssey using static recompilation. No game assets included.",
     "version": "v1.2.0",
     "releasedAt": "2026-11-25",
@@ -5122,7 +5123,7 @@
     "console": "Nintendo 64",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 59,
+    "stars": 60,
     "description": "Native PC port of WWF No Mercy (N64) via static recompilation. No game assets included — bring your own ROM.",
     "version": null,
     "releasedAt": "2026-11-24",
@@ -5164,7 +5165,7 @@
     "console": "PlayStation 2",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 3969,
+    "stars": 3971,
     "description": "Playstation 2 Static Recompiler & Runtime Tool to make native PC ports",
     "version": null,
     "releasedAt": "2026-11-24",
@@ -5874,7 +5875,7 @@
     "console": "Game Boy Advance",
     "mechanism": "native",
     "platforms": [],
-    "stars": 705,
+    "stars": 706,
     "description": "A decompilation and port of Sonic Advance 1 & 2 - GameBoy Advance game's written in C",
     "version": null,
     "releasedAt": "2026-11-17",
@@ -6043,7 +6044,7 @@
       "Linux",
       "Android"
     ],
-    "stars": 470,
+    "stars": 471,
     "description": "A work in progress recomp of the The Simpsons Game 2007 from the Xbox 360 using the RexXGlue recomping tool to get the game running",
     "version": "v0.0.7.1",
     "releasedAt": "2026-11-15",
@@ -6266,7 +6267,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 40,
+    "stars": 41,
     "description": "Owned-input PSX recompilation project for Parasite Eve",
     "version": "v0.4.2",
     "releasedAt": "2026-11-15",
@@ -6819,7 +6820,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 445,
+    "stars": 446,
     "description": "Super Mario Strikers for PC, Mac, Linux & Nintendo Switch. Ported from decompiled code. Not a recompilation.",
     "version": "v2.0.0",
     "releasedAt": "2026-11-09",
@@ -7435,7 +7436,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 412,
+    "stars": 413,
     "description": "Breath of the Wild (Wii U, v1.5.0) statically recompiled to a native Windows program with a Vulkan renderer. ",
     "version": "v0.1.2",
     "releasedAt": "2026-10-31",
@@ -7710,7 +7711,7 @@
     "console": "Xbox",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 1047,
+    "stars": 1048,
     "description": "An unofficial original Xbox version PC port of BLACK (2006) via static recompilation.",
     "version": "V3",
     "releasedAt": "2026-10-29",
@@ -7729,7 +7730,7 @@
     "console": "Xbox 360",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 254,
+    "stars": 255,
     "description": "Static recompilation of Midnight Club: Los Angeles (Xbox 360) for PC and PS5. No game data included.",
     "version": "v1.0.14",
     "releasedAt": "2026-10-29",
@@ -8038,7 +8039,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 60,
+    "stars": 61,
     "description": "Soulcalibur II HD native recompilation",
     "version": "v0.3.0",
     "releasedAt": "2026-10-26",
@@ -8187,7 +8188,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 199,
+    "stars": 200,
     "description": "Native PC port (Linux/Windows) of Gravity Rush 2 (PS4, CUSA03694) — runs your own game dump; no game or firmware files included. Bilingual launcher (English/Portuguese). | Port nativo para PC de Gravity Rush 2 — usa o seu próprio dump.",
     "version": "v2026.10.24-a2e69a1",
     "releasedAt": "2026-10-24",
@@ -8406,7 +8407,7 @@
     "console": "Nintendo Switch",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 667,
+    "stars": 668,
     "description": "Unofficial static recompilation of Bayonetta 2 (Switch) for Windows. Builds the game on your PC from your own legally dumped copy. No game files, keys or SDK code included.",
     "version": "v0.3.3",
     "releasedAt": "2026-10-22",
@@ -8791,7 +8792,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 3691,
+    "stars": 3692,
     "description": "Reviving the language that brought us the Jak & Daxter Series",
     "version": "v0.3.9",
     "releasedAt": "2026-10-15",
