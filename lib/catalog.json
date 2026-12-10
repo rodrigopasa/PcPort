@@ -11,9 +11,105 @@
     "stars": 52,
     "description": "Static Recomp for Hot Shots Tennis Get a Grip, LittleBigPlanet, Star Wars Battlefront Elite Squadron and countless other PSP games. Works on Windows with plans for more platforms. ",
     "version": null,
-    "releasedAt": "2026-12-09",
+    "releasedAt": "2026-12-10",
     "sizeBytes": null,
     "releaseUrl": "https://github.com/Jstar269/Nakagawa-Recomp/releases",
+    "licenseId": "GPL-3.0",
+    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
+    "curated": true
+  },
+  {
+    "id": "thebozos-vp2s-recomp",
+    "repo": "TheBozos/VP2S_Recomp",
+    "title": "Valkyrie Profile 2: Silmeria",
+    "game": null,
+    "author": "TheBozos",
+    "console": "PlayStation 2",
+    "mechanism": "recompiled",
+    "platforms": [],
+    "stars": 44,
+    "description": "Native PC port of Valkyrie Profile 2: Silmeria (USA, SLUS-21452) by static recompilation with PS2Recomp: native renderer and audio, no GS/VU1/SPU2 emulation. No game data or keys included.",
+    "version": null,
+    "releasedAt": "2026-12-10",
+    "sizeBytes": null,
+    "releaseUrl": "https://github.com/TheBozos/VP2S_Recomp/releases",
+    "licenseId": "NOASSERTION",
+    "licenseUrl": null
+  },
+  {
+    "id": "scarletnx-scarletnx",
+    "repo": "scarletnx/ScarletNX",
+    "title": "ScarletNX",
+    "game": null,
+    "author": "scarletnx",
+    "console": "Nintendo Switch",
+    "mechanism": "emulator",
+    "platforms": [],
+    "stars": 411,
+    "description": "Static ARM64 to x86 recompiler (GPLv3)",
+    "version": null,
+    "releasedAt": "2026-12-10",
+    "sizeBytes": null,
+    "releaseUrl": "https://github.com/scarletnx/ScarletNX/releases",
+    "licenseId": "GPL-3.0",
+    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
+    "curated": true
+  },
+  {
+    "id": "yharnam-hunters-paleblood",
+    "repo": "Yharnam-Hunters/Paleblood",
+    "title": "Bloodborne",
+    "game": "bloodborne",
+    "author": "Yharnam-Hunters",
+    "console": "PlayStation 4",
+    "mechanism": "native",
+    "platforms": [],
+    "stars": 240,
+    "description": "A decompilation of Bloodborne (CUSA03173 v1.09) with its own runtime: the game's code rewritten as readable C++, one verified function at a time. The game doesn't run on it yet; 21 functions verified. No game files included.",
+    "version": null,
+    "releasedAt": "2026-12-10",
+    "sizeBytes": null,
+    "releaseUrl": "https://github.com/Yharnam-Hunters/Paleblood/releases",
+    "licenseId": "GPL-2.0",
+    "licenseUrl": "https://api.github.com/licenses/gpl-2.0",
+    "curated": true
+  },
+  {
+    "id": "therealestnwah-sotc-decomp",
+    "repo": "TheRealestNwah/sotc-decomp",
+    "title": "Shadow of the Colossus",
+    "game": "shadow-of-the-colossus",
+    "author": "TheRealestNwah",
+    "console": "PlayStation 2",
+    "mechanism": "in-progress",
+    "platforms": [],
+    "stars": 64,
+    "description": "Matching decompilation of Shadow of the Colossus (PS2, NTSC-U) aiming for a native PC port",
+    "version": null,
+    "releasedAt": "2026-12-10",
+    "sizeBytes": null,
+    "releaseUrl": "https://github.com/TheRealestNwah/sotc-decomp/releases",
+    "licenseId": "CC0-1.0",
+    "licenseUrl": "https://api.github.com/licenses/cc0-1.0",
+    "curated": true
+  },
+  {
+    "id": "therealafsan-shinobi-ps2-recomp",
+    "repo": "TheRealAfsan/Shinobi-PS2-Recomp",
+    "title": "Shinobi",
+    "game": "shinobi-ps2",
+    "author": "TheRealAfsan",
+    "console": "PlayStation 2",
+    "mechanism": "native",
+    "platforms": [
+      "Windows"
+    ],
+    "stars": 75,
+    "description": "Native Windows port of Shinobi (PS2, USA). Bring your own disc image. Launcher included.",
+    "version": "v0.8.0",
+    "releasedAt": "2026-12-10",
+    "sizeBytes": 31461730,
+    "releaseUrl": "https://github.com/TheRealAfsan/Shinobi-PS2-Recomp/releases/tag/v0.8.0",
     "licenseId": "GPL-3.0",
     "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
     "curated": true
@@ -36,24 +132,6 @@
     "licenseId": "NOASSERTION",
     "licenseUrl": null,
     "curated": true
-  },
-  {
-    "id": "thebozos-vp2s-recomp",
-    "repo": "TheBozos/VP2S_Recomp",
-    "title": "Valkyrie Profile 2: Silmeria",
-    "game": null,
-    "author": "TheBozos",
-    "console": "PlayStation 2",
-    "mechanism": "recompiled",
-    "platforms": [],
-    "stars": 44,
-    "description": "Native PC port of Valkyrie Profile 2: Silmeria (USA, SLUS-21452) by static recompilation with PS2Recomp: native renderer and audio, no GS/VU1/SPU2 emulation. No game data or keys included.",
-    "version": null,
-    "releasedAt": "2026-12-09",
-    "sizeBytes": null,
-    "releaseUrl": "https://github.com/TheBozos/VP2S_Recomp/releases",
-    "licenseId": "NOASSERTION",
-    "licenseUrl": null
   },
   {
     "id": "mstan-zeldaalttpsnesrecomp",
@@ -127,7 +205,7 @@
       "Linux",
       "Android"
     ],
-    "stars": 97,
+    "stars": 99,
     "description": "Native Linux, Windows and Android port of Shadow of the Colossus (PS2 USA), based on Celosia/PS2Recomp; requires your own ROM.",
     "version": "v1.2.29",
     "releasedAt": "2026-12-09",
@@ -441,25 +519,6 @@
     "curated": true
   },
   {
-    "id": "scarletnx-scarletnx",
-    "repo": "scarletnx/ScarletNX",
-    "title": "ScarletNX",
-    "game": null,
-    "author": "scarletnx",
-    "console": "Nintendo Switch",
-    "mechanism": "emulator",
-    "platforms": [],
-    "stars": 411,
-    "description": "Static ARM64 to x86 recompiler (GPLv3)",
-    "version": null,
-    "releasedAt": "2026-12-09",
-    "sizeBytes": null,
-    "releaseUrl": "https://github.com/scarletnx/ScarletNX/releases",
-    "licenseId": "GPL-3.0",
-    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
-    "curated": true
-  },
-  {
     "id": "n64hub-mario-party-recomp",
     "repo": "n64hub/mario-party-recomp",
     "title": "Mario Party",
@@ -543,25 +602,6 @@
     "releaseUrl": "https://github.com/u0rhs/burnout3-native/releases/tag/v1.5.1",
     "licenseId": "MIT",
     "licenseUrl": "https://api.github.com/licenses/mit",
-    "curated": true
-  },
-  {
-    "id": "yharnam-hunters-paleblood",
-    "repo": "Yharnam-Hunters/Paleblood",
-    "title": "Bloodborne",
-    "game": "bloodborne",
-    "author": "Yharnam-Hunters",
-    "console": "PlayStation 4",
-    "mechanism": "native",
-    "platforms": [],
-    "stars": 240,
-    "description": "A decompilation of Bloodborne (CUSA03173 v1.09) with its own runtime: the game's code rewritten as readable C++, one verified function at a time. The game doesn't run on it yet; 21 functions verified. No game files included.",
-    "version": null,
-    "releasedAt": "2026-12-09",
-    "sizeBytes": null,
-    "releaseUrl": "https://github.com/Yharnam-Hunters/Paleblood/releases",
-    "licenseId": "GPL-2.0",
-    "licenseUrl": "https://api.github.com/licenses/gpl-2.0",
     "curated": true
   },
   {
@@ -882,25 +922,6 @@
     "curated": true
   },
   {
-    "id": "therealestnwah-sotc-decomp",
-    "repo": "TheRealestNwah/sotc-decomp",
-    "title": "Shadow of the Colossus",
-    "game": "shadow-of-the-colossus",
-    "author": "TheRealestNwah",
-    "console": "PlayStation 2",
-    "mechanism": "in-progress",
-    "platforms": [],
-    "stars": 64,
-    "description": "Matching decompilation of Shadow of the Colossus (PS2, NTSC-U) aiming for a native PC port",
-    "version": null,
-    "releasedAt": "2026-12-09",
-    "sizeBytes": null,
-    "releaseUrl": "https://github.com/TheRealestNwah/sotc-decomp/releases",
-    "licenseId": "CC0-1.0",
-    "licenseUrl": "https://api.github.com/licenses/cc0-1.0",
-    "curated": true
-  },
-  {
     "id": "pret-pmd-red",
     "repo": "pret/pmd-red",
     "title": "Pokémon Mystery Dungeon: Red Rescue Team",
@@ -918,6 +939,27 @@
     "licenseId": null,
     "licenseUrl": null,
     "curated": true
+  },
+  {
+    "id": "madebyjordan-halo-3-reloaded",
+    "repo": "madebyjordan/halo-3-reloaded",
+    "title": "Halo 3 Reloaded",
+    "game": null,
+    "author": "madebyjordan",
+    "console": "Xbox 360",
+    "mechanism": "native",
+    "platforms": [
+      "Windows",
+      "Linux"
+    ],
+    "stars": 40,
+    "description": "Halo 3 Reloaded also referred to as OpenH3 is the original Halo 3 (2007), rebuilt for PC",
+    "version": "v0.20.3",
+    "releasedAt": "2026-12-09",
+    "sizeBytes": 11225559,
+    "releaseUrl": "https://github.com/madebyjordan/halo-3-reloaded/releases/tag/v0.20.3",
+    "licenseId": "NOASSERTION",
+    "licenseUrl": null
   },
   {
     "id": "simon3sarkis-super-odyssey-pc-recomp",
@@ -1168,7 +1210,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 410,
+    "stars": 411,
     "description": "Ninja Gaiden II (Xbox 360, 2008) statically recompiled into native Linux and Windows builds, drawn by its own Vulkan renderer. A steady 60 fps, up to 8x render scale, widescreen and ultrawide, keyboard and mouse, mods, Steam Deck ready. Bring your own copy of the game.",
     "version": "v0.9.9",
     "releasedAt": "2026-12-08",
@@ -1192,7 +1234,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 333,
+    "stars": 334,
     "description": "CPS-2 Recomp: unofficial native PC ports of Capcom CPS-2 arcade games (Street Fighter Alpha 2, Super Puzzle Fighter II Turbo, Vampire Savior) via static recompilation, with training modes, in one launcher: macOS, Linux, Steam Deck, Windows. Requires your own ROM sets. Beta.",
     "version": "v2.4.0",
     "releasedAt": "2026-12-08",
@@ -1286,7 +1328,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 1919,
+    "stars": 1921,
     "description": "Zelda Wind Waker HD Recomp",
     "version": "v0.6.1",
     "releasedAt": "2026-12-08",
@@ -1308,7 +1350,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 75,
+    "stars": 76,
     "description": "GTA 2 (PC, 2004 freeware) statically recompiled for Linux, Windows and Android - Vulkan, no game data included",
     "version": "v1.3.5",
     "releasedAt": "2026-12-08",
@@ -1458,7 +1500,7 @@
     "description": "GTA 6 PC Port package for GTA6 and GTA VI — graphics presets, input mapping and portable structure. GTA 6, GTA6, GTA VI. Updated package.",
     "version": "latest",
     "releasedAt": "2026-12-08",
-    "sizeBytes": 20040646,
+    "sizeBytes": 20027476,
     "releaseUrl": "https://github.com/Uploadtreclip/gta6-gta-6-pc-updated/releases/tag/latest",
     "licenseId": "MIT",
     "licenseUrl": "https://api.github.com/licenses/mit"
@@ -1476,7 +1518,7 @@
     "description": "GTA VI PC Port standalone layout for GTA 6 and GTA6 — input presets and performance profiles. GTA 6, GTA6, GTA VI. Updated package.",
     "version": "latest",
     "releasedAt": "2026-12-08",
-    "sizeBytes": 20040646,
+    "sizeBytes": 20027476,
     "releaseUrl": "https://github.com/neutronattorneygraph/gta6-pc-gta-6-updated/releases/tag/latest",
     "licenseId": "MIT",
     "licenseUrl": "https://api.github.com/licenses/mit"
@@ -1579,7 +1621,7 @@
       "Linux",
       "Android"
     ],
-    "stars": 436,
+    "stars": 437,
     "description": "Ninja Gaiden Black (Xbox, 2005) statically recompiled into native Linux, Windows and Android, drawn by its own Vulkan renderer. A steady 60 fps, widescreen and ultrawide, keyboard and mouse, touch controls on Android, Steam Deck ready. Bring your own copy of the game.",
     "version": "v1.1.4",
     "releasedAt": "2026-12-07",
@@ -1648,7 +1690,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 139,
+    "stars": 143,
     "description": "Kid Icarus: Uprising Recompiled — Native self-bootstrapping AOT & Vulkan port for Windows, macOS (Apple Silicon), Linux/Steam Deck & Nintendo Switch. Compiles from your own decrypted USA/EU ROM.",
     "version": "v0.3.9",
     "releasedAt": "2026-12-07",
@@ -1820,7 +1862,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 88,
+    "stars": 89,
     "description": "A fully playable (AI assisted) static recompilation of Star Wars: Rogue Squadron on N64 for Windows 10, Linux, MacOS & Android",
     "version": "v1.0.2",
     "releasedAt": "2026-12-07",
@@ -2003,7 +2045,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 120,
+    "stars": 121,
     "description": "Virtua Fighter 2 (Sega Model 2, 1994) for Mac, Windows and Steam Deck: the arcade's i960 program recompiled to native code, up to 6x, widescreen, smooth 120 fps. Bring your own vf2.zip.",
     "version": "v0.1.26",
     "releasedAt": "2026-12-07",
@@ -2399,7 +2441,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 283,
+    "stars": 281,
     "description": "A matching decompilation and PC port for the Ratchet & Clank series",
     "version": "launcher-v1.2.0",
     "releasedAt": "2026-12-06",
@@ -2527,7 +2569,7 @@
     "console": "Xbox 360",
     "mechanism": "native",
     "platforms": [],
-    "stars": 449,
+    "stars": 452,
     "description": "A native PC port of The Darkness (Xbox 360) for Windows, featuring DirectX 11 graphics, mouse and keyboard controls, and customizable settings.",
     "version": null,
     "releasedAt": "2026-12-05",
@@ -2590,7 +2632,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 8997,
+    "stars": 8999,
     "description": "Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64, with a Vulkan renderer. Game files not included.",
     "version": "v0.5.2",
     "releasedAt": "2026-12-05",
@@ -4053,7 +4095,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 134,
+    "stars": 135,
     "description": "Virtua Fighter 3 (Sega Model 3, 1996) for Mac, Windows and Steam Deck: the arcade's PowerPC program recompiled to native code, up to 6x, widescreen, smooth 120 fps. Bring your own vf3.zip.",
     "version": "v0.1.23-alpha",
     "releasedAt": "2026-11-29",
@@ -4076,7 +4118,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 103,
+    "stars": 104,
     "description": "Virtua Fighter (Sega Model 1, 1993) statically recompiled for Mac, Windows and Steam Deck: up to 6x, widescreen, smooth 120 fps. Bring your own vf.zip.",
     "version": "v1.9.0",
     "releasedAt": "2026-11-29",
@@ -4202,7 +4244,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 286,
+    "stars": 287,
     "description": "Native Windows port of Dead or Alive Xtreme Beach Volleyball (Xbox), built by static recompilation with a hand-written runtime. Requires your own copy of the game.",
     "version": "v0.8.1",
     "releasedAt": "2026-11-28",
@@ -4285,7 +4327,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 2450,
+    "stars": 2451,
     "description": "Uncharted: The Nathan Drake Collection running natively on Windows - by SuperMedo",
     "version": "v0.3.16",
     "releasedAt": "2026-11-28",
@@ -4515,27 +4557,6 @@
     "releaseUrl": "https://github.com/zeldaret/mm/releases",
     "licenseId": null,
     "licenseUrl": null,
-    "curated": true
-  },
-  {
-    "id": "therealafsan-shinobi-ps2-recomp",
-    "repo": "TheRealAfsan/Shinobi-PS2-Recomp",
-    "title": "Shinobi",
-    "game": "shinobi-ps2",
-    "author": "TheRealAfsan",
-    "console": "PlayStation 2",
-    "mechanism": "native",
-    "platforms": [
-      "Windows"
-    ],
-    "stars": 75,
-    "description": "Native Windows port of Shinobi (PS2, USA). Bring your own disc image. Launcher included.",
-    "version": "v0.7.4",
-    "releasedAt": "2026-11-26",
-    "sizeBytes": 30862710,
-    "releaseUrl": "https://github.com/TheRealAfsan/Shinobi-PS2-Recomp/releases/tag/v0.7.4",
-    "licenseId": "GPL-3.0",
-    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
     "curated": true
   },
   {
@@ -4999,7 +5020,7 @@
     "console": "PlayStation 2",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 3969,
+    "stars": 3970,
     "description": "Playstation 2 Static Recompiler & Runtime Tool to make native PC ports",
     "version": null,
     "releasedAt": "2026-11-24",
@@ -5444,7 +5465,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 1119,
+    "stars": 1120,
     "description": "A playable preview of Forza Horizon static recompilation",
     "version": "v0.9.5",
     "releasedAt": "2026-11-20",
@@ -5546,7 +5567,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 359,
+    "stars": 360,
     "description": "Conker's Bad Fur Day Recompiled",
     "version": "V0.1.7",
     "releasedAt": "2026-11-19",
@@ -6207,7 +6228,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 303,
+    "stars": 304,
     "description": "Native Windows PC port of God of War (PS2), built by statically recompiling MIPS R5900 code to C++ with PS2Recomp. Includes an installer launcher, one-click build, fan-translation support and a 60 fps target. No game files included: you need your own copy.",
     "version": "v0.6.1",
     "releasedAt": "2026-11-14",
@@ -7441,7 +7462,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 34488,
+    "stars": 34489,
     "description": "PlayStation 4 emulator for Windows, Linux, macOS and FreeBSD written in C++",
     "version": "v.0.21.0",
     "releasedAt": "2026-10-30",
@@ -7462,7 +7483,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 90,
+    "stars": 89,
     "description": "Gears of War 3 (Xbox 360) statically recompiled to native Windows x64 with the ReXGlue SDK. Bring your own copy of the game; no game files are included.",
     "version": "v0.3.1",
     "releasedAt": "2026-10-30",
@@ -8307,7 +8328,7 @@
     "console": "Nintendo Switch",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 667,
+    "stars": 666,
     "description": "Unofficial static recompilation of Bayonetta 2 (Switch) for Windows. Builds the game on your PC from your own legally dumped copy. No game files, keys or SDK code included.",
     "version": "v0.3.3",
     "releasedAt": "2026-10-22",
@@ -8692,7 +8713,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 3690,
+    "stars": 3689,
     "description": "Reviving the language that brought us the Jak & Daxter Series",
     "version": "v0.3.9",
     "releasedAt": "2026-10-15",
@@ -8888,7 +8909,7 @@
     "platforms": [
       "Android"
     ],
-    "stars": 126,
+    "stars": 127,
     "description": "Experimental static recompilation of Need for Speed Carbon for Xbox 360 using ReXGlue. Windows x64 prototype, analysis fixes and build instructions.",
     "version": "v0.3.3",
     "releasedAt": "2026-10-12",
@@ -8928,7 +8949,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 48,
+    "stars": 49,
     "description": "A static recompilation of God of War 2 HD from ps3 to windows",
     "version": "v0.1.0",
     "releasedAt": "2026-10-12",
@@ -9192,7 +9213,7 @@
     "console": "GameCube",
     "mechanism": "native",
     "platforms": [],
-    "stars": 420,
+    "stars": 419,
     "description": "Resident Evil 4 (GameCube, G4BE08 debug build) — complete byte-identical decompilation to C/C++",
     "version": null,
     "releasedAt": "2026-10-02",
