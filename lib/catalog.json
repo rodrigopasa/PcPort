@@ -27,7 +27,7 @@
     "console": "PlayStation 2",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 44,
+    "stars": 45,
     "description": "Native PC port of Valkyrie Profile 2: Silmeria (USA, SLUS-21452) by static recompilation with PS2Recomp: native renderer and audio, no GS/VU1/SPU2 emulation. No game data or keys included.",
     "version": null,
     "releasedAt": "2026-12-10",
@@ -104,7 +104,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 75,
+    "stars": 76,
     "description": "Native Windows port of Shinobi (PS2, USA). Bring your own disc image. Launcher included.",
     "version": "v0.8.1",
     "releasedAt": "2026-12-10",
@@ -198,6 +198,120 @@
     "curated": true
   },
   {
+    "id": "n64hub-mario-party-recomp",
+    "repo": "n64hub/mario-party-recomp",
+    "title": "Mario Party",
+    "game": "mario-party",
+    "author": "n64hub",
+    "console": "Nintendo 64",
+    "mechanism": "recompiled",
+    "platforms": [
+      "Windows",
+      "Linux"
+    ],
+    "stars": 52,
+    "description": "AI-written static recompilation of Mario Party (N64, USA) for PC and the web. Bring your own ROM.",
+    "version": "v0.2.72",
+    "releasedAt": "2026-12-10",
+    "sizeBytes": 88428544,
+    "releaseUrl": "https://github.com/n64hub/mario-party-recomp/releases/tag/v0.2.72",
+    "licenseId": "GPL-3.0",
+    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
+    "curated": true
+  },
+  {
+    "id": "u0rhs-burnout3-native",
+    "repo": "u0rhs/burnout3-native",
+    "title": "Burnout 3: Takedown",
+    "game": "burnout-3",
+    "author": "u0rhs",
+    "console": "PlayStation 2",
+    "mechanism": "native",
+    "platforms": [
+      "Windows",
+      "Linux",
+      "macOS"
+    ],
+    "stars": 146,
+    "description": "Burnout 3: Takedown, native on every platform",
+    "version": "v1.5.2",
+    "releasedAt": "2026-12-10",
+    "sizeBytes": 33191299,
+    "releaseUrl": "https://github.com/u0rhs/burnout3-native/releases/tag/v1.5.2",
+    "licenseId": "MIT",
+    "licenseUrl": "https://api.github.com/licenses/mit",
+    "curated": true
+  },
+  {
+    "id": "gminustwo-3dnewland",
+    "repo": "gminustwo/3DNewLand",
+    "title": "3DNew Land",
+    "game": null,
+    "author": "gminustwo",
+    "console": "PC",
+    "mechanism": "recompiled",
+    "platforms": [
+      "Windows",
+      "Linux",
+      "macOS",
+      "Android"
+    ],
+    "stars": 115,
+    "description": "Super Mario 3D Land (3DS) on PC, Steam Deck, Mac and Android without an emulator: the game's code recompiled from your own dump, on one screen, widescreen, up to 144 FPS",
+    "version": "v0.1.5",
+    "releasedAt": "2026-12-10",
+    "sizeBytes": 10174380,
+    "releaseUrl": "https://github.com/gminustwo/3DNewLand/releases/tag/v0.1.5",
+    "licenseId": "GPL-2.0",
+    "licenseUrl": "https://api.github.com/licenses/gpl-2.0"
+  },
+  {
+    "id": "zeldawwhdrecomp-zeldawwhdrecomp",
+    "repo": "ZeldaWWHDRecomp/ZeldaWWHDRecomp",
+    "title": "The Legend of Zelda: The Wind Waker HD",
+    "game": "wind-waker-hd",
+    "author": "ZeldaWWHDRecomp",
+    "console": "Wii U",
+    "mechanism": "native",
+    "platforms": [
+      "Windows",
+      "Linux",
+      "macOS",
+      "Android"
+    ],
+    "stars": 1926,
+    "description": "Zelda Wind Waker HD Recomp",
+    "version": "v0.6.2",
+    "releasedAt": "2026-12-10",
+    "sizeBytes": 445001674,
+    "releaseUrl": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/tag/v0.6.2",
+    "licenseId": "MPL-2.0",
+    "licenseUrl": "https://api.github.com/licenses/mpl-2.0",
+    "curated": true
+  },
+  {
+    "id": "droogie-bbhost",
+    "repo": "droogie/bbhost",
+    "title": "Bloodborne",
+    "game": "bloodborne",
+    "author": "droogie",
+    "console": "PlayStation 4",
+    "mechanism": "native",
+    "platforms": [
+      "Windows",
+      "Linux"
+    ],
+    "stars": 934,
+    "description": "Definitive Bloodborne PC Experience",
+    "version": "v0.2.36",
+    "releasedAt": "2026-12-10",
+    "sizeBytes": 223996416,
+    "releaseUrl": "https://github.com/droogie/bbhost/releases/tag/v0.2.36",
+    "licenseId": "GPL-3.0",
+    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
+    "curated": true
+  },
+  {
     "id": "soyjxck-dod3-recomp",
     "repo": "soyjxck/dod3-recomp",
     "title": "Drakengard 3",
@@ -227,7 +341,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 110,
+    "stars": 111,
     "description": "The Legend of Zelda: A Link to the Past recompiled for the Super Nintendo using snesrecomp · Part of the R.A.I.D. community",
     "version": "v0.6.8",
     "releasedAt": "2026-12-09",
@@ -491,7 +605,7 @@
       "Android",
       "iOS"
     ],
-    "stars": 136,
+    "stars": 137,
     "description": "Unofficial static recompilation of Sonic Free Riders for Windows, Linux and Android, with controller/keyboard support, custom VRM avatars, and Kinect v1, Kinect v2 (experimental) and webcam motion controls on Windows.",
     "version": "v0.10.79",
     "releasedAt": "2026-12-09",
@@ -514,7 +628,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 74,
+    "stars": 75,
     "description": "Static recompilation of Skyward Sword HD for Windows, Linux and macOS (Vulkan / Metal). Unofficial, not affiliated with Nintendo",
     "version": "v0.9.0",
     "releasedAt": "2026-12-09",
@@ -564,28 +678,6 @@
     "curated": true
   },
   {
-    "id": "n64hub-mario-party-recomp",
-    "repo": "n64hub/mario-party-recomp",
-    "title": "Mario Party",
-    "game": "mario-party",
-    "author": "n64hub",
-    "console": "Nintendo 64",
-    "mechanism": "recompiled",
-    "platforms": [
-      "Windows",
-      "Linux"
-    ],
-    "stars": 52,
-    "description": "AI-written static recompilation of Mario Party (N64, USA) for PC and the web. Bring your own ROM.",
-    "version": "v0.2.71",
-    "releasedAt": "2026-12-09",
-    "sizeBytes": 88408064,
-    "releaseUrl": "https://github.com/n64hub/mario-party-recomp/releases/tag/v0.2.71",
-    "licenseId": "GPL-3.0",
-    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
-    "curated": true
-  },
-  {
     "id": "victor-takai-rogue-galaxy-recomp",
     "repo": "victor-takai/rogue-galaxy-recomp",
     "title": "Rogue Galaxy",
@@ -625,29 +717,6 @@
     "releaseUrl": "https://github.com/BytesNRust/spirited-drive/releases/tag/v0.16.1",
     "licenseId": "GPL-3.0",
     "licenseUrl": "https://api.github.com/licenses/gpl-3.0"
-  },
-  {
-    "id": "u0rhs-burnout3-native",
-    "repo": "u0rhs/burnout3-native",
-    "title": "Burnout 3: Takedown",
-    "game": "burnout-3",
-    "author": "u0rhs",
-    "console": "PlayStation 2",
-    "mechanism": "native",
-    "platforms": [
-      "Windows",
-      "Linux",
-      "macOS"
-    ],
-    "stars": 146,
-    "description": "Burnout 3: Takedown, native on every platform",
-    "version": "v1.5.1",
-    "releasedAt": "2026-12-09",
-    "sizeBytes": 32836488,
-    "releaseUrl": "https://github.com/u0rhs/burnout3-native/releases/tag/v1.5.1",
-    "licenseId": "MIT",
-    "licenseUrl": "https://api.github.com/licenses/mit",
-    "curated": true
   },
   {
     "id": "ajncsystem-shadowofthecolossus-pc",
@@ -854,29 +923,6 @@
     "licenseUrl": "https://api.github.com/licenses/mit"
   },
   {
-    "id": "gminustwo-3dnewland",
-    "repo": "gminustwo/3DNewLand",
-    "title": "3DNew Land",
-    "game": null,
-    "author": "gminustwo",
-    "console": "PC",
-    "mechanism": "recompiled",
-    "platforms": [
-      "Windows",
-      "Linux",
-      "macOS",
-      "Android"
-    ],
-    "stars": 116,
-    "description": "Super Mario 3D Land (3DS) on PC, Steam Deck, Mac and Android without an emulator: the game's code recompiled from your own dump, on one screen, widescreen, up to 144 FPS",
-    "version": "v0.1.4",
-    "releasedAt": "2026-12-09",
-    "sizeBytes": 10162868,
-    "releaseUrl": "https://github.com/gminustwo/3DNewLand/releases/tag/v0.1.4",
-    "licenseId": "GPL-2.0",
-    "licenseUrl": "https://api.github.com/licenses/gpl-2.0"
-  },
-  {
     "id": "alondero-automobililamborghini-recomp",
     "repo": "alondero/automobililamborghini-recomp",
     "title": "Automobili Lamborghini",
@@ -952,7 +998,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 40,
+    "stars": 41,
     "description": "Halo 3 Reloaded also referred to as OpenH3 is the original Halo 3 (2007), rebuilt for PC",
     "version": "v0.20.3",
     "releasedAt": "2026-12-09",
@@ -1336,30 +1382,6 @@
     "curated": true
   },
   {
-    "id": "zeldawwhdrecomp-zeldawwhdrecomp",
-    "repo": "ZeldaWWHDRecomp/ZeldaWWHDRecomp",
-    "title": "The Legend of Zelda: The Wind Waker HD",
-    "game": "wind-waker-hd",
-    "author": "ZeldaWWHDRecomp",
-    "console": "Wii U",
-    "mechanism": "native",
-    "platforms": [
-      "Windows",
-      "Linux",
-      "macOS",
-      "Android"
-    ],
-    "stars": 1924,
-    "description": "Zelda Wind Waker HD Recomp",
-    "version": "v0.6.1",
-    "releasedAt": "2026-12-08",
-    "sizeBytes": 438683258,
-    "releaseUrl": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/tag/v0.6.1",
-    "licenseId": "MPL-2.0",
-    "licenseUrl": "https://api.github.com/licenses/mpl-2.0",
-    "curated": true
-  },
-  {
     "id": "almost-drowned-rat-grand-theft-auto-2-recompiled",
     "repo": "almost-drowned-rat/Grand-Theft-Auto-2-Recompiled",
     "title": "Grand Theft Auto 2",
@@ -1394,7 +1416,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 1253,
+    "stars": 1254,
     "description": "A cozy life-simulation and sandbox builder with fantastical creatures (Switch 2), recompiled to run natively on Windows, Linux and macOS. Multiplayer, all events, modding, enhancements and more.",
     "version": "v0.24.1",
     "releasedAt": "2026-12-08",
@@ -1862,7 +1884,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 92,
+    "stars": 94,
     "description": "A fully playable (AI assisted) static recompilation of Star Wars: Rogue Squadron on N64 for Windows 10, Linux, MacOS & Android",
     "version": "v1.0.2",
     "releasedAt": "2026-12-07",
@@ -2632,7 +2654,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 9001,
+    "stars": 9003,
     "description": "Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64, with a Vulkan renderer. Game files not included.",
     "version": "v0.5.2",
     "releasedAt": "2026-12-05",
@@ -2733,7 +2755,7 @@
     "console": "Xbox 360",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 127,
+    "stars": 129,
     "description": "An unofficial PC port of Saints Row (2006) via static recompilation.",
     "version": "V1",
     "releasedAt": "2026-12-05",
@@ -2751,7 +2773,7 @@
     "console": "PC",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 163,
+    "stars": 164,
     "description": "Turn Windows, Linux, and classic 32-bit Mac apps into native Apple Silicon macOS apps without Rosetta or Wine.",
     "version": "v0.2.0",
     "releasedAt": "2026-12-05",
@@ -3384,7 +3406,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 244,
+    "stars": 245,
     "description": "Eternal Sonata, recompiled for PC.",
     "version": "v1.4.0",
     "releasedAt": "2026-12-03",
@@ -3429,7 +3451,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 163,
+    "stars": 164,
     "description": "Halo CE: Ported for Everyone. Windows, Mac, Linux, Steam Deck, Android and FreeBSD, with online play and stats. Bring your own copy of the game.",
     "version": "v0.9.2c",
     "releasedAt": "2026-12-03",
@@ -3497,7 +3519,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 2702,
+    "stars": 2703,
     "description": "Static recompilation of Link's Awakening (Switch) to native macOS, Windows, Linux, iOS and Android.",
     "version": "v0.6.2",
     "releasedAt": "2026-12-02",
@@ -4350,7 +4372,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 354,
+    "stars": 355,
     "description": "GoldenEye 007 (N64, 1997) as a native PC game for Windows, Linux, Steam Deck and macOS. Built from the open decompilation, with widescreen, mouse and keyboard or controller, and split-screen. Not an emulator.",
     "version": "v0.7.0",
     "releasedAt": "2026-11-28",
@@ -5358,7 +5380,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 383,
+    "stars": 384,
     "description": "StarFox Remake [recompiled]: static recompilation of Star Fox (Nintendo Switch 2) into a native Windows app, built on your PC from your own copy. No game files included.",
     "version": "v1.2.0",
     "releasedAt": "2026-11-21",
@@ -5379,7 +5401,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 139,
+    "stars": 140,
     "description": "Project Gotham Racing 2 recompilation for a native PC port.",
     "version": "v1.6.4",
     "releasedAt": "2026-11-21",
@@ -5817,7 +5839,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 205,
+    "stars": 204,
     "description": "Conker: Live & Reloaded (Xbox) on Windows & Linux: a native recompilation with a launcher that builds it from your own disc, widescreen up to 240 FPS, enhancements, and online play with room codes.",
     "version": "v1.4.3",
     "releasedAt": "2026-11-16",
@@ -5907,28 +5929,6 @@
     "releaseUrl": "https://github.com/Conker64Recomp/conker64-recompiled/releases",
     "licenseId": "NOASSERTION",
     "licenseUrl": null,
-    "curated": true
-  },
-  {
-    "id": "droogie-bbhost",
-    "repo": "droogie/bbhost",
-    "title": "Bloodborne",
-    "game": "bloodborne",
-    "author": "droogie",
-    "console": "PlayStation 4",
-    "mechanism": "native",
-    "platforms": [
-      "Windows",
-      "Linux"
-    ],
-    "stars": 934,
-    "description": "Definitive Bloodborne PC Experience",
-    "version": "v0.2.35",
-    "releasedAt": "2026-11-15",
-    "sizeBytes": 217861632,
-    "releaseUrl": "https://github.com/droogie/bbhost/releases/tag/v0.2.35",
-    "licenseId": "GPL-3.0",
-    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
     "curated": true
   },
   {
@@ -6549,7 +6549,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 73,
+    "stars": 74,
     "description": "A native PC / Android / Linux / Switch / Steam Deck port of Rampage: Total Destruction (PS2)",
     "version": "v1.2.8",
     "releasedAt": "2026-11-11",
@@ -6633,7 +6633,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 280,
+    "stars": 281,
     "description": "A Recompilation of Viva Pinata: Trouble In Paradise",
     "version": "1.15.0",
     "releasedAt": "2026-11-10",
@@ -6782,7 +6782,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 311,
+    "stars": 312,
     "description": "Native Windows port of Tekken Tag Tournament 2 (Xbox 360) by static recompilation. Not an emulator. Ships no game data - the installer builds the game from your own disc image and Title Update 3.",
     "version": "v0.2.0",
     "releasedAt": "2026-11-09",
@@ -6863,7 +6863,7 @@
     "console": "PlayStation 2",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 65,
+    "stars": 66,
     "description": "A native PC port of God of War (PS2, NTSC-U SCUS-97399): the game's code is statically recompiled to C++, and the PS2 hardware it talked to is replaced by native code, not emulated.",
     "version": null,
     "releasedAt": "2026-11-08",
@@ -7632,7 +7632,7 @@
     "console": "Xbox",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 1044,
+    "stars": 1045,
     "description": "An unofficial original Xbox version PC port of BLACK (2006) via static recompilation.",
     "version": "V3",
     "releasedAt": "2026-10-29",
@@ -8867,7 +8867,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 651,
+    "stars": 652,
     "description": "Static recompilation of a PSP game into a native executable. Vulkan and SDL3. Bring your own copy of the game.",
     "version": "v0.7.5",
     "releasedAt": "2026-10-13",
@@ -9091,7 +9091,7 @@
     "console": "GameCube",
     "mechanism": "native",
     "platforms": [],
-    "stars": 337,
+    "stars": 338,
     "description": "A decompilation of Pikmin brought to you by fans of the series.",
     "version": null,
     "releasedAt": "2026-10-06",
@@ -10149,7 +10149,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 2164,
+    "stars": 2165,
     "description": "PC Port of Banjo-Kazooie made using N64: Recompiled (Windows/Linux/Mac) ",
     "version": "v1.0.2",
     "releasedAt": "2026-07-31",
@@ -10696,7 +10696,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 5466,
+    "stars": 5467,
     "description": "An unofficial PC port of the Xbox 360 version of Sonic Unleashed created through the process of static recompilation.",
     "version": "v1.0.3",
     "releasedAt": "2025-04-03",
