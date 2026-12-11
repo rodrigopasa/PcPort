@@ -103,7 +103,7 @@
     "console": "PlayStation 3",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 166,
+    "stars": 167,
     "description": "Native PC port of Resistance: Fall of Man (PS3) by static recompilation: no emulator. Own Direct3D 12 renderer with DLSS/DLAA, FSR 3.1 and XeSS, 60 fps and more, ultrawide, raw mouse, controllers, optional PC remaster extras, launcher with auto-updates. Bring your own copy; Setup builds it on your PC.",
     "version": null,
     "releasedAt": "2026-12-11",
@@ -202,12 +202,12 @@
       "macOS",
       "Android"
     ],
-    "stars": 1267,
+    "stars": 1268,
     "description": "A cozy life-simulation and sandbox builder with fantastical creatures (Switch 2), recompiled to run natively on Windows, Linux and macOS. Multiplayer, all events, modding, enhancements and more.",
-    "version": "v0.25.1",
+    "version": "v0.25.2",
     "releasedAt": "2026-12-11",
-    "sizeBytes": 206298919,
-    "releaseUrl": "https://github.com/Dittobyte/Recompia/releases/tag/v0.25.1",
+    "sizeBytes": 206298842,
+    "releaseUrl": "https://github.com/Dittobyte/Recompia/releases/tag/v0.25.2",
     "licenseId": "GPL-3.0",
     "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
     "curated": true
@@ -226,7 +226,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 106,
+    "stars": 107,
     "description": "A fully playable (AI assisted) static recompilation of Star Wars: Rogue Squadron on N64 for Windows 10, Linux, MacOS & Android",
     "version": "v1.0.3",
     "releasedAt": "2026-12-11",
@@ -282,6 +282,109 @@
     "curated": true
   },
   {
+    "id": "yharnam-hunters-paleblood",
+    "repo": "Yharnam-Hunters/Paleblood",
+    "title": "Bloodborne",
+    "game": "bloodborne",
+    "author": "Yharnam-Hunters",
+    "console": "PlayStation 4",
+    "mechanism": "native",
+    "platforms": [],
+    "stars": 241,
+    "description": "A decompilation of Bloodborne (CUSA03173 v1.09) with its own runtime: the game's code rewritten as readable C++, one verified function at a time. The game doesn't run on it yet; 21 functions verified. No game files included.",
+    "version": null,
+    "releasedAt": "2026-12-11",
+    "sizeBytes": null,
+    "releaseUrl": "https://github.com/Yharnam-Hunters/Paleblood/releases",
+    "licenseId": "GPL-2.0",
+    "licenseUrl": "https://api.github.com/licenses/gpl-2.0",
+    "curated": true
+  },
+  {
+    "id": "mormonftp-hub-gt5-recomp",
+    "repo": "MormonFTP-hub/gt5-recomp",
+    "title": "Gran Turismo 5",
+    "game": "gran-turismo-5",
+    "author": "MormonFTP-hub",
+    "console": "PlayStation 3",
+    "mechanism": "recompiled",
+    "platforms": [
+      "Windows"
+    ],
+    "stars": 159,
+    "description": "Unofficial PC port of Gran Turismo 5 on ps3recomp. Needs your own GT5 disc, EBOOT v1.00, no update: Europe BCES00569 (tested) or US BCUS98114 (untested). Code and tools only: no game files, keys or firmware.",
+    "version": "v0.1.221",
+    "releasedAt": "2026-12-11",
+    "sizeBytes": 5781403,
+    "releaseUrl": "https://github.com/MormonFTP-hub/gt5-recomp/releases/tag/v0.1.221",
+    "licenseId": "MIT",
+    "licenseUrl": "https://api.github.com/licenses/mit",
+    "curated": true
+  },
+  {
+    "id": "soyjxck-dod3-recomp",
+    "repo": "soyjxck/dod3-recomp",
+    "title": "Drakengard 3",
+    "game": "drakengard-3",
+    "author": "soyjxck",
+    "console": "PlayStation 3",
+    "mechanism": "recompiled",
+    "platforms": [],
+    "stars": 405,
+    "description": "Drakengard 3 (PS3) static recompilation using ps3recomp",
+    "version": null,
+    "releasedAt": "2026-12-11",
+    "sizeBytes": null,
+    "releaseUrl": "https://github.com/soyjxck/dod3-recomp/releases",
+    "licenseId": "NOASSERTION",
+    "licenseUrl": null,
+    "curated": true
+  },
+  {
+    "id": "pauloubirajara-asuras-wrath-recomp",
+    "repo": "PauloUbirajara/asuras-wrath-recomp",
+    "title": "Asura's Wrath",
+    "game": "asuras-wrath",
+    "author": "PauloUbirajara",
+    "console": "PlayStation 3",
+    "mechanism": "in-progress",
+    "platforms": [
+      "Windows",
+      "Linux",
+      "Android"
+    ],
+    "stars": 188,
+    "description": "Recomp of Asura's Wrath using RexGlue for PC (playable, dlc support, wip)",
+    "version": "v0.4.9",
+    "releasedAt": "2026-12-11",
+    "sizeBytes": 487844016,
+    "releaseUrl": "https://github.com/PauloUbirajara/asuras-wrath-recomp/releases/tag/v0.4.9",
+    "licenseId": "MIT",
+    "licenseUrl": "https://api.github.com/licenses/mit",
+    "curated": true
+  },
+  {
+    "id": "carlosexabyte-arceuszada",
+    "repo": "CarlosExabyte/Arceuszada",
+    "title": "Pokémon Legends: Arceus",
+    "game": "pokemon-legends-arceus",
+    "author": "CarlosExabyte",
+    "console": "Nintendo Switch",
+    "mechanism": "recompiled",
+    "platforms": [
+      "Windows"
+    ],
+    "stars": 153,
+    "description": "Amateur Pokémon Legends: Arceus recompilation project. Requires your own game files. More optimizations and size reductions are coming in future updates!",
+    "version": "v1.2.4",
+    "releasedAt": "2026-12-11",
+    "sizeBytes": 69919865,
+    "releaseUrl": "https://github.com/CarlosExabyte/Arceuszada/releases/tag/v1.2.4",
+    "licenseId": "NOASSERTION",
+    "licenseUrl": null,
+    "curated": true
+  },
+  {
     "id": "thebozos-vp2s-recomp",
     "repo": "TheBozos/VP2S_Recomp",
     "title": "Valkyrie Profile 2: Silmeria",
@@ -316,25 +419,6 @@
     "releaseUrl": "https://github.com/scarletnx/ScarletNX/releases",
     "licenseId": "GPL-3.0",
     "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
-    "curated": true
-  },
-  {
-    "id": "yharnam-hunters-paleblood",
-    "repo": "Yharnam-Hunters/Paleblood",
-    "title": "Bloodborne",
-    "game": "bloodborne",
-    "author": "Yharnam-Hunters",
-    "console": "PlayStation 4",
-    "mechanism": "native",
-    "platforms": [],
-    "stars": 241,
-    "description": "A decompilation of Bloodborne (CUSA03173 v1.09) with its own runtime: the game's code rewritten as readable C++, one verified function at a time. The game doesn't run on it yet; 21 functions verified. No game files included.",
-    "version": null,
-    "releasedAt": "2026-12-10",
-    "sizeBytes": null,
-    "releaseUrl": "https://github.com/Yharnam-Hunters/Paleblood/releases",
-    "licenseId": "GPL-2.0",
-    "licenseUrl": "https://api.github.com/licenses/gpl-2.0",
     "curated": true
   },
   {
@@ -504,7 +588,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 1965,
+    "stars": 1966,
     "description": "Zelda Wind Waker HD Recomp",
     "version": "v0.6.2",
     "releasedAt": "2026-12-10",
@@ -526,7 +610,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 944,
+    "stars": 945,
     "description": "Definitive Bloodborne PC Experience",
     "version": "v0.2.36",
     "releasedAt": "2026-12-10",
@@ -855,27 +939,6 @@
     "licenseUrl": null
   },
   {
-    "id": "mormonftp-hub-gt5-recomp",
-    "repo": "MormonFTP-hub/gt5-recomp",
-    "title": "Gran Turismo 5",
-    "game": "gran-turismo-5",
-    "author": "MormonFTP-hub",
-    "console": "PlayStation 3",
-    "mechanism": "recompiled",
-    "platforms": [
-      "Windows"
-    ],
-    "stars": 159,
-    "description": "Unofficial PC port of Gran Turismo 5 on ps3recomp. Needs your own GT5 disc, EBOOT v1.00, no update: Europe BCES00569 (tested) or US BCUS98114 (untested). Code and tools only: no game files, keys or firmware.",
-    "version": "v0.1.220",
-    "releasedAt": "2026-12-10",
-    "sizeBytes": 5379166,
-    "releaseUrl": "https://github.com/MormonFTP-hub/gt5-recomp/releases/tag/v0.1.220",
-    "licenseId": "MIT",
-    "licenseUrl": "https://api.github.com/licenses/mit",
-    "curated": true
-  },
-  {
     "id": "mango77x-mhforever",
     "repo": "Mango77x/MHForever",
     "title": "Monster Hunter Freedom Unite",
@@ -947,7 +1010,7 @@
     "console": "PC",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 157,
+    "stars": 158,
     "description": "Port of Longshot targeting 0400486024****** rev 1.1.1 NS2 for Oberon APU optimized for RDNA2-class GPU (compute shaders) and a stable 30 (up to 60 with framegen) on PS5. Build on Linux/Windows(WSL) - No copyrighted files included ",
     "version": "v3.2.0",
     "releasedAt": "2026-12-10",
@@ -1134,25 +1197,6 @@
     "releasedAt": "2026-12-10",
     "sizeBytes": null,
     "releaseUrl": "https://github.com/nlwstein/skullburglar/releases",
-    "licenseId": "NOASSERTION",
-    "licenseUrl": null,
-    "curated": true
-  },
-  {
-    "id": "soyjxck-dod3-recomp",
-    "repo": "soyjxck/dod3-recomp",
-    "title": "Drakengard 3",
-    "game": "drakengard-3",
-    "author": "soyjxck",
-    "console": "PlayStation 3",
-    "mechanism": "recompiled",
-    "platforms": [],
-    "stars": 405,
-    "description": "Drakengard 3 (PS3) static recompilation using ps3recomp",
-    "version": null,
-    "releasedAt": "2026-12-10",
-    "sizeBytes": null,
-    "releaseUrl": "https://github.com/soyjxck/dod3-recomp/releases",
     "licenseId": "NOASSERTION",
     "licenseUrl": null,
     "curated": true
@@ -1456,7 +1500,7 @@
     "platforms": [
       "Linux"
     ],
-    "stars": 2186,
+    "stars": 2187,
     "description": "Native Windows port of Shadow of the Colossus (PS4, CUSA08809) - bring your own game dump. Port nativo para PC.",
     "version": "v0.80",
     "releasedAt": "2026-12-09",
@@ -1659,6 +1703,26 @@
     "licenseUrl": "https://api.github.com/licenses/gpl-2.0"
   },
   {
+    "id": "xpxavierx-bleach-soul-resurreccion-recomp",
+    "repo": "xPXavierx/bleach-soul-resurreccion-recomp",
+    "title": "Bleach: Soul Resurrección",
+    "game": null,
+    "author": "xPXavierx",
+    "console": "PlayStation 3",
+    "mechanism": "recompiled",
+    "platforms": [
+      "Windows"
+    ],
+    "stars": 40,
+    "description": "A static recompilation of Bleach: Soul Resurrección (PS3, BLUS30769) for Windows.",
+    "version": "v1.4.1",
+    "releasedAt": "2026-12-09",
+    "sizeBytes": 122403250,
+    "releaseUrl": "https://github.com/xPXavierx/bleach-soul-resurreccion-recomp/releases/tag/v1.4.1",
+    "licenseId": null,
+    "licenseUrl": null
+  },
+  {
     "id": "simon3sarkis-super-odyssey-pc-recomp",
     "repo": "Simon3Sarkis/super-odyssey-pc-recomp",
     "title": "Super Mario Odyssey",
@@ -1692,7 +1756,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 5936,
+    "stars": 5937,
     "description": "Bloodborne running natively on Windows 10/11: launcher in 13 languages, DLSS, FSR 3.1/4, unlocked FPS, cheats, mods, one-click updates.",
     "version": "windows-v1.9.9",
     "releasedAt": "2026-12-08",
@@ -2109,29 +2173,6 @@
     "releaseUrl": "https://github.com/MysteriousAeon/rayman3-hd-recompiled/releases/tag/v1.5.0",
     "licenseId": "NOASSERTION",
     "licenseUrl": null,
-    "curated": true
-  },
-  {
-    "id": "pauloubirajara-asuras-wrath-recomp",
-    "repo": "PauloUbirajara/asuras-wrath-recomp",
-    "title": "Asura's Wrath",
-    "game": "asuras-wrath",
-    "author": "PauloUbirajara",
-    "console": "PlayStation 3",
-    "mechanism": "in-progress",
-    "platforms": [
-      "Windows",
-      "Linux",
-      "Android"
-    ],
-    "stars": 188,
-    "description": "Recomp of Asura's Wrath using RexGlue for PC (playable, dlc support, wip)",
-    "version": "v0.4.8",
-    "releasedAt": "2026-12-07",
-    "sizeBytes": 487844016,
-    "releaseUrl": "https://github.com/PauloUbirajara/asuras-wrath-recomp/releases/tag/v0.4.8",
-    "licenseId": "MIT",
-    "licenseUrl": "https://api.github.com/licenses/mit",
     "curated": true
   },
   {
@@ -2945,7 +2986,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 9034,
+    "stars": 9038,
     "description": "Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64, with a Vulkan renderer. Game files not included.",
     "version": "v0.5.2",
     "releasedAt": "2026-12-05",
@@ -3064,7 +3105,7 @@
     "console": "PC",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 165,
+    "stars": 164,
     "description": "Turn Windows, Linux, and classic 32-bit Mac apps into native Apple Silicon macOS apps without Rosetta or Wine.",
     "version": "v0.2.0",
     "releasedAt": "2026-12-05",
@@ -3364,25 +3405,6 @@
     "releaseUrl": "https://github.com/zolaware/reblue/releases/tag/v1.4.1",
     "licenseId": "BSD-3-Clause",
     "licenseUrl": "https://api.github.com/licenses/bsd-3-clause",
-    "curated": true
-  },
-  {
-    "id": "carlosexabyte-arceuszada",
-    "repo": "CarlosExabyte/Arceuszada",
-    "title": "Pokémon Legends: Arceus",
-    "game": "pokemon-legends-arceus",
-    "author": "CarlosExabyte",
-    "console": "Nintendo Switch",
-    "mechanism": "recompiled",
-    "platforms": [],
-    "stars": 153,
-    "description": "Amateur Pokémon Legends: Arceus recompilation project. Requires your own game files. More optimizations and size reductions are coming in future updates!",
-    "version": "v1.2.3",
-    "releasedAt": "2026-12-04",
-    "sizeBytes": 69901244,
-    "releaseUrl": "https://github.com/CarlosExabyte/Arceuszada/releases/tag/v1.2.3",
-    "licenseId": "NOASSERTION",
-    "licenseUrl": null,
     "curated": true
   },
   {
@@ -3932,7 +3954,7 @@
       "Linux",
       "iOS"
     ],
-    "stars": 719,
+    "stars": 720,
     "description": "The Legend of Zelda: The Wind Waker Recompiled. Native for macOS, iOS, Windows, Linux, and Android.",
     "version": "v0.13.0",
     "releasedAt": "2026-12-01",
@@ -4531,7 +4553,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 55,
+    "stars": 56,
     "description": "Native port of the original Pokémon Stadium trilogy released as in a bundled application for Windows, Linux, Android and Switch. Bring your own ROMs.",
     "version": "v1.0.0",
     "releasedAt": "2026-11-28",
@@ -5671,7 +5693,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 45,
+    "stars": 46,
     "description": "Spyro 1/2/3 Recompilation",
     "version": "v0.4.3",
     "releasedAt": "2026-11-20",
@@ -7875,7 +7897,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 4290,
+    "stars": 4291,
     "description": "Bloodborne (v1.09) running natively on Linux and Windows: the game's x86-64 code runs as is, GPU side translated to Vulkan; FSR 4 / DLSS, co-op (BBSC). Bring your own dump.",
     "version": "0.7",
     "releasedAt": "2026-10-28",
@@ -8016,7 +8038,7 @@
     "console": "PlayStation 2",
     "mechanism": "native",
     "platforms": [],
-    "stars": 290,
+    "stars": 291,
     "description": "Decompilation of Sly Cooper and the Thievius Raccoonus for PS2",
     "version": null,
     "releasedAt": "2026-10-26",
@@ -9593,7 +9615,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 71,
+    "stars": 72,
     "description": "An unofficial port of Mortal Kombat vs. DC Universe to PC (More platforms coming)",
     "version": "v0.2.1",
     "releasedAt": "2026-09-23",
