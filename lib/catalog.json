@@ -202,7 +202,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 1273,
+    "stars": 1274,
     "description": "A cozy life-simulation and sandbox builder with fantastical creatures (Switch 2), recompiled to run natively on Windows, Linux and macOS. Multiplayer, all events, modding, enhancements and more.",
     "version": "v0.25.3",
     "releasedAt": "2026-12-11",
@@ -226,7 +226,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 111,
+    "stars": 112,
     "description": "A fully playable (AI assisted) static recompilation of Star Wars: Rogue Squadron on N64 for Windows 10, Linux, MacOS & Android",
     "version": "v1.0.3",
     "releasedAt": "2026-12-11",
@@ -354,7 +354,7 @@
       "Android"
     ],
     "stars": 188,
-    "description": "Recomp of Asura's Wrath using RexGlue for PC (playable, dlc support, wip)",
+    "description": "Recomp of Asura's Wrath using RexGlue for PC. Supported on Windows, Linux and Android (dlc support, wip)",
     "version": "v0.4.9",
     "releasedAt": "2026-12-11",
     "sizeBytes": 487844016,
@@ -395,7 +395,7 @@
     "platforms": [
       "Linux"
     ],
-    "stars": 114,
+    "stars": 115,
     "description": "Native port of Sonic Riders (GameCube) for Windows, Linux / Steam Deck, Nintendo Switch, Switch 2 (experimental alpha), Android and iPhone / iPad. Built from your own disc image; no game data included.",
     "version": "v0.14.1",
     "releasedAt": "2026-12-11",
@@ -724,7 +724,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 114,
+    "stars": 115,
     "description": "Unofficial static recompilation of Splatoon Raiders (Switch 2) to native Linux/Windows x86-64 with a Vulkan renderer. No game data included: bring your own dump.",
     "version": "v0.3.0",
     "releasedAt": "2026-12-11",
@@ -769,12 +769,34 @@
       "macOS",
       "Android"
     ],
-    "stars": 45,
+    "stars": 59,
     "description": "GTA San Andreas (PS2) statically recompiled into a native program, with mod support. Bring your own disc.",
-    "version": "v0.1.0",
+    "version": "v0.1.1",
     "releasedAt": "2026-12-11",
     "sizeBytes": 24573771,
-    "releaseUrl": "https://github.com/batinium/gta-sa-ps2-recompiled/releases/tag/v0.1.0",
+    "releaseUrl": "https://github.com/batinium/gta-sa-ps2-recompiled/releases/tag/v0.1.1",
+    "licenseId": "GPL-3.0",
+    "licenseUrl": "https://api.github.com/licenses/gpl-3.0"
+  },
+  {
+    "id": "bytesnrust-spirited-drive",
+    "repo": "BytesNRust/spirited-drive",
+    "title": "Spirited Drive",
+    "game": null,
+    "author": "BytesNRust",
+    "console": "PC",
+    "mechanism": "recompiled",
+    "platforms": [
+      "Windows",
+      "Linux",
+      "macOS"
+    ],
+    "stars": 78,
+    "description": "The Need for Speed SE (1996) on a new open-source engine, written from scratch in C: not an emulator, not a recompiled executable. Race it as it shipped, or with night, weather, new layouts and mods. macOS, Windows, Linux. Bring your own CD.",
+    "version": "v0.16.2",
+    "releasedAt": "2026-12-11",
+    "sizeBytes": 12106468,
+    "releaseUrl": "https://github.com/BytesNRust/spirited-drive/releases/tag/v0.16.2",
     "licenseId": "GPL-3.0",
     "licenseUrl": "https://api.github.com/licenses/gpl-3.0"
   },
@@ -831,7 +853,7 @@
       "Linux",
       "Android"
     ],
-    "stars": 73,
+    "stars": 74,
     "description": "Tenchu Z Recomp: native Windows and Linux PC port of Tenchu Z (Xbox 360) by static recompilation. Bring your own disc; no game data included.",
     "version": "v0.5.1",
     "releasedAt": "2026-12-10",
@@ -900,7 +922,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 1974,
+    "stars": 1976,
     "description": "Zelda Wind Waker HD Recomp",
     "version": "v0.6.2",
     "releasedAt": "2026-12-10",
@@ -922,7 +944,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 946,
+    "stars": 948,
     "description": "Definitive Bloodborne PC Experience",
     "version": "v0.2.36",
     "releasedAt": "2026-12-10",
@@ -1095,7 +1117,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 116,
+    "stars": 117,
     "description": "God of War: Sons of Sparta native PC port with exclusive online co-op, worldwide leaderboards, trophies, True Ultrawide, 4K and 240 FPS for Windows, Linux and Steam Deck",
     "version": "v0.2.0",
     "releasedAt": "2026-12-10",
@@ -1116,7 +1138,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 147,
+    "stars": 146,
     "description": "Mario Kart 8 Deluxe recompiled to run natively on your PC: no JIT, FSR 3.1 + frame generation, experimental DLSS, 720p to 4K output, HDR10. Bring your own game files.",
     "version": "v0.2.6",
     "releasedAt": "2026-12-10",
@@ -1587,28 +1609,6 @@
     "licenseUrl": null
   },
   {
-    "id": "bytesnrust-spirited-drive",
-    "repo": "BytesNRust/spirited-drive",
-    "title": "Spirited Drive",
-    "game": null,
-    "author": "BytesNRust",
-    "console": "PC",
-    "mechanism": "recompiled",
-    "platforms": [
-      "Windows",
-      "Linux",
-      "macOS"
-    ],
-    "stars": 78,
-    "description": "The Need for Speed SE (1996) on a new open-source engine, written from scratch in C: not an emulator, not a recompiled executable. Race it as it shipped, or with night, weather, new layouts and mods. macOS, Windows, Linux. Bring your own CD.",
-    "version": "v0.16.1",
-    "releasedAt": "2026-12-09",
-    "sizeBytes": 12060167,
-    "releaseUrl": "https://github.com/BytesNRust/spirited-drive/releases/tag/v0.16.1",
-    "licenseId": "GPL-3.0",
-    "licenseUrl": "https://api.github.com/licenses/gpl-3.0"
-  },
-  {
     "id": "ajncsystem-shadowofthecolossus-pc",
     "repo": "AjncSystem/ShadowOfTheColossus-PC",
     "title": "Shadow of the Colossus",
@@ -1852,7 +1852,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 5936,
+    "stars": 5937,
     "description": "Bloodborne running natively on Windows 10/11: launcher in 13 languages, DLSS, FSR 3.1/4, unlocked FPS, cheats, mods, one-click updates.",
     "version": "windows-v1.9.9",
     "releasedAt": "2026-12-08",
@@ -3112,7 +3112,7 @@
     "console": "PC",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 169,
+    "stars": 171,
     "description": "Turn Windows, Linux, and classic 32-bit Mac apps into native Apple Silicon macOS apps without Rosetta or Wine.",
     "version": "v0.2.0",
     "releasedAt": "2026-12-05",
@@ -3593,7 +3593,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 154,
+    "stars": 153,
     "description": "Native PC port of Earthworm Jim HD (Xbox Live Arcade) via static recompilation, with the TRG launcher",
     "version": "v2.0.0",
     "releasedAt": "2026-12-03",
@@ -4473,7 +4473,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 2455,
+    "stars": 2456,
     "description": "Uncharted: The Nathan Drake Collection running natively on Windows - by SuperMedo",
     "version": "v0.3.16",
     "releasedAt": "2026-11-28",
@@ -5115,7 +5115,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 169,
+    "stars": 170,
     "description": "SplatPC SPLATOON 1 PORT",
     "version": "v1.0.11",
     "releasedAt": "2026-11-24",
@@ -8048,7 +8048,7 @@
     "console": "Nintendo Switch",
     "mechanism": "native",
     "platforms": [],
-    "stars": 8631,
+    "stars": 8632,
     "description": "Play your own Tears of the Kingdom and Breath of the Wild natively on Apple silicon Mac, iPhone and iPad. Not an emulator: the game's ARM64 code runs directly, NVN rebuilt on Metal. Bring your own game.",
     "version": "v2026.10.25",
     "releasedAt": "2026-10-25",
@@ -9904,7 +9904,7 @@
       "Android",
       "iOS"
     ],
-    "stars": 961,
+    "stars": 962,
     "description": "Multiplatform and Feature-rich Port based on PSX decompilation of Silent Hill 1 made with Claude and Psycross. Still in beta and is in active development.",
     "version": "crossplatform-beta",
     "releasedAt": "2026-09-04",
