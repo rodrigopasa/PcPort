@@ -103,7 +103,7 @@
     "console": "PlayStation 3",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 171,
+    "stars": 172,
     "description": "Native PC port of Resistance: Fall of Man (PS3) by static recompilation: no emulator. Own Direct3D 12 renderer with DLSS/DLAA, FSR 3.1 and XeSS, 60 fps and more, ultrawide, raw mouse, controllers, optional PC remaster extras, launcher with auto-updates. Bring your own copy; Setup builds it on your PC.",
     "version": null,
     "releasedAt": "2026-12-11",
@@ -121,7 +121,7 @@
     "console": "PlayStation 3",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 107,
+    "stars": 108,
     "description": "Native PC port of Resistance 3 (PS3) by static recompilation: no emulator. RPCS3-based Vulkan renderer with DLSS/FSR and Frame Generation, 60 fps and more, ultrawide, keyboard and mouse, controllers, optional PC remaster extras, launcher with auto-updates. Bring your own copy; Setup builds it on your PC.",
     "version": null,
     "releasedAt": "2026-12-11",
@@ -139,7 +139,7 @@
     "console": "PlayStation 3",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 96,
+    "stars": 97,
     "description": "Native PC port of Resistance 2 (PS3) by static recompilation: no emulator. RPCS3-based Vulkan renderer with DLSS/FSR and Frame Generation, 60 fps and more, keyboard and mouse, controllers, optional PC remaster extras, launcher with auto-updates. Bring your own copy; Setup builds it on your PC.",
     "version": null,
     "releasedAt": "2026-12-11",
@@ -432,7 +432,7 @@
     "console": "PlayStation 2",
     "mechanism": "in-progress",
     "platforms": [],
-    "stars": 63,
+    "stars": 64,
     "description": "Matching decompilation of Shadow of the Colossus (PS2, NTSC-U) aiming for a native PC port",
     "version": null,
     "releasedAt": "2026-12-11",
@@ -479,7 +479,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 343,
+    "stars": 344,
     "description": "CPS-2 Recomp: unofficial native PC ports of Capcom CPS-2 arcade games (Street Fighter Alpha 2, Super Puzzle Fighter II Turbo, Vampire Savior) via static recompilation, with training modes, in one launcher: macOS, Linux, Steam Deck, Windows. Requires your own ROM sets. Beta.",
     "version": "v2.5.0",
     "releasedAt": "2026-12-11",
@@ -690,6 +690,95 @@
     "curated": true
   },
   {
+    "id": "simon3sarkis-super-odyssey-pc-recomp",
+    "repo": "Simon3Sarkis/super-odyssey-pc-recomp",
+    "title": "Super Mario Odyssey",
+    "game": "super-mario-odyssey",
+    "author": "Simon3Sarkis",
+    "console": "Nintendo Switch",
+    "mechanism": "recompiled",
+    "platforms": [
+      "Windows",
+      "Linux",
+      "macOS"
+    ],
+    "stars": 888,
+    "description": "A native Windows PC port of Super Mario Odyssey by static recompilation. Bring your own game: no game files included.",
+    "version": "v1.3.5",
+    "releasedAt": "2026-12-11",
+    "sizeBytes": 231953499,
+    "releaseUrl": "https://github.com/Simon3Sarkis/super-odyssey-pc-recomp/releases/tag/v1.3.5",
+    "licenseId": "NOASSERTION",
+    "licenseUrl": null,
+    "curated": true
+  },
+  {
+    "id": "elie-0066-spr-recomp-project",
+    "repo": "Elie-0066/SPR-Recomp-Project",
+    "title": "Splatoon Raiders",
+    "game": null,
+    "author": "Elie-0066",
+    "console": "Nintendo Switch 2",
+    "mechanism": "recompiled",
+    "platforms": [
+      "Windows",
+      "Linux"
+    ],
+    "stars": 114,
+    "description": "Unofficial static recompilation of Splatoon Raiders (Switch 2) to native Linux/Windows x86-64 with a Vulkan renderer. No game data included: bring your own dump.",
+    "version": "v0.3.0",
+    "releasedAt": "2026-12-11",
+    "sizeBytes": 216345080,
+    "releaseUrl": "https://github.com/Elie-0066/SPR-Recomp-Project/releases/tag/v0.3.0",
+    "licenseId": "GPL-3.0",
+    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
+    "curated": true
+  },
+  {
+    "id": "nikolaygorb-perfectdarkzerorecomp",
+    "repo": "nikolaygorb/PerfectDarkZeroRecomp",
+    "title": "Perfect Dark Zero",
+    "game": "perfect-dark-zero",
+    "author": "nikolaygorb",
+    "console": "Xbox 360",
+    "mechanism": "recompiled",
+    "platforms": [
+      "Windows"
+    ],
+    "stars": 111,
+    "description": "Perfect Dark Zero [Xbox360] game static recompilation project based on RexGlue-SDK",
+    "version": "2.5",
+    "releasedAt": "2026-12-11",
+    "sizeBytes": 173373078,
+    "releaseUrl": "https://github.com/nikolaygorb/PerfectDarkZeroRecomp/releases/tag/2.5",
+    "licenseId": "MIT",
+    "licenseUrl": "https://api.github.com/licenses/mit",
+    "curated": true
+  },
+  {
+    "id": "batinium-gta-sa-ps2-recompiled",
+    "repo": "batinium/gta-sa-ps2-recompiled",
+    "title": "Gta Sa Ps 2",
+    "game": null,
+    "author": "batinium",
+    "console": "PlayStation 2",
+    "mechanism": "recompiled",
+    "platforms": [
+      "Windows",
+      "Linux",
+      "macOS",
+      "Android"
+    ],
+    "stars": 45,
+    "description": "GTA San Andreas (PS2) statically recompiled into a native program, with mod support. Bring your own disc.",
+    "version": "v0.1.0",
+    "releasedAt": "2026-12-11",
+    "sizeBytes": 24573771,
+    "releaseUrl": "https://github.com/batinium/gta-sa-ps2-recompiled/releases/tag/v0.1.0",
+    "licenseId": "GPL-3.0",
+    "licenseUrl": "https://api.github.com/licenses/gpl-3.0"
+  },
+  {
     "id": "scarletnx-scarletnx",
     "repo": "scarletnx/ScarletNX",
     "title": "ScarletNX",
@@ -833,7 +922,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 945,
+    "stars": 946,
     "description": "Definitive Bloodborne PC Experience",
     "version": "v0.2.36",
     "releasedAt": "2026-12-10",
@@ -1135,7 +1224,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 156,
+    "stars": 157,
     "description": "Kid Icarus: Uprising Recompiled — Native self-bootstrapping AOT & Vulkan port for Windows, macOS (Apple Silicon), Linux/Steam Deck & Nintendo Switch. Compiles from your own decrypted USA/EU ROM.",
     "version": "v0.4.0",
     "releasedAt": "2026-12-10",
@@ -1488,7 +1577,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 84,
+    "stars": 85,
     "description": "Static recompilation of Skyward Sword HD for Windows, Linux and macOS (Vulkan / Metal). Unofficial, not affiliated with Nintendo",
     "version": "v0.9.0",
     "releasedAt": "2026-12-09",
@@ -1751,29 +1840,6 @@
     "releaseUrl": "https://github.com/xPXavierx/bleach-soul-resurreccion-recomp/releases/tag/v1.4.1",
     "licenseId": null,
     "licenseUrl": null
-  },
-  {
-    "id": "simon3sarkis-super-odyssey-pc-recomp",
-    "repo": "Simon3Sarkis/super-odyssey-pc-recomp",
-    "title": "Super Mario Odyssey",
-    "game": "super-mario-odyssey",
-    "author": "Simon3Sarkis",
-    "console": "Nintendo Switch",
-    "mechanism": "recompiled",
-    "platforms": [
-      "Windows",
-      "Linux",
-      "macOS"
-    ],
-    "stars": 888,
-    "description": "A native Windows PC port of Super Mario Odyssey by static recompilation. Bring your own game: no game files included.",
-    "version": "v1.3.4",
-    "releasedAt": "2026-12-08",
-    "sizeBytes": 231952219,
-    "releaseUrl": "https://github.com/Simon3Sarkis/super-odyssey-pc-recomp/releases/tag/v1.3.4",
-    "licenseId": "NOASSERTION",
-    "licenseUrl": null,
-    "curated": true
   },
   {
     "id": "supermedo-bloodborne-pc",
@@ -2258,7 +2324,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 6243,
+    "stars": 6244,
     "description": "Ship of Harkinian: a PC port of Ocarina of Time built from the decompilation, with widescreen, high framerate and mod support.",
     "version": "9.3.2",
     "releasedAt": "2026-12-07",
@@ -2416,28 +2482,6 @@
     "curated": true
   },
   {
-    "id": "elie-0066-spr-recomp-project",
-    "repo": "Elie-0066/SPR-Recomp-Project",
-    "title": "Splatoon Raiders",
-    "game": null,
-    "author": "Elie-0066",
-    "console": "Nintendo Switch 2",
-    "mechanism": "recompiled",
-    "platforms": [
-      "Windows",
-      "Linux"
-    ],
-    "stars": 114,
-    "description": "Unofficial static recompilation of Splatoon Raiders (Switch 2) to native Linux/Windows x86-64 with a Vulkan renderer. No game data included: bring your own dump.",
-    "version": "v0.2.7",
-    "releasedAt": "2026-12-07",
-    "sizeBytes": 216345080,
-    "releaseUrl": "https://github.com/Elie-0066/SPR-Recomp-Project/releases/tag/v0.2.7",
-    "licenseId": "GPL-3.0",
-    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
-    "curated": true
-  },
-  {
     "id": "pret-pokeemerald",
     "repo": "pret/pokeemerald",
     "title": "Pokémon Emerald",
@@ -2508,7 +2552,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 86,
+    "stars": 87,
     "description": "TvC Stars: port nativo para PC de Tatsunoko vs. Capcom (Wii) por recompilación estática. Sin archivos del juego.",
     "version": "v0.4.3",
     "releasedAt": "2026-12-07",
@@ -2598,27 +2642,6 @@
     "releaseUrl": "https://github.com/TekRantGaming/Battlefield-1943-Reborn/releases/tag/v0.4.8.9",
     "licenseId": "GPL-3.0",
     "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
-    "curated": true
-  },
-  {
-    "id": "nikolaygorb-perfectdarkzerorecomp",
-    "repo": "nikolaygorb/PerfectDarkZeroRecomp",
-    "title": "Perfect Dark Zero",
-    "game": "perfect-dark-zero",
-    "author": "nikolaygorb",
-    "console": "Xbox 360",
-    "mechanism": "recompiled",
-    "platforms": [
-      "Windows"
-    ],
-    "stars": 111,
-    "description": "Perfect Dark Zero [Xbox360] game static recompilation project based on RexGlue-SDK",
-    "version": "2.4",
-    "releasedAt": "2026-12-06",
-    "sizeBytes": 175970922,
-    "releaseUrl": "https://github.com/nikolaygorb/PerfectDarkZeroRecomp/releases/tag/2.4",
-    "licenseId": "MIT",
-    "licenseUrl": "https://api.github.com/licenses/mit",
     "curated": true
   },
   {
@@ -2822,7 +2845,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 307,
+    "stars": 306,
     "description": "Def Jam: Fight for NY PC port — static recompilation of the original Xbox game for native Windows and macOS (Direct3D 11 / Vulkan). Bring your own game dump.",
     "version": "v1.3.2",
     "releasedAt": "2026-12-06",
@@ -2970,7 +2993,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 9046,
+    "stars": 9048,
     "description": "Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64, with a Vulkan renderer. Game files not included.",
     "version": "v0.5.2",
     "releasedAt": "2026-12-05",
@@ -3071,7 +3094,7 @@
     "console": "Xbox 360",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 135,
+    "stars": 136,
     "description": "An unofficial PC port of Saints Row (2006) via static recompilation.",
     "version": "V1",
     "releasedAt": "2026-12-05",
@@ -4151,7 +4174,7 @@
     "console": "Xbox",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 546,
+    "stars": 547,
     "description": "An unofficial original Xbox version PC port of Splinter Cell: Double Agent via static recompilation.",
     "version": "V4",
     "releasedAt": "2026-11-30",
@@ -4429,7 +4452,7 @@
     "platforms": [
       "Linux"
     ],
-    "stars": 123,
+    "stars": 122,
     "description": "",
     "version": "v1.7.3",
     "releasedAt": "2026-11-28",
@@ -4450,7 +4473,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 2454,
+    "stars": 2455,
     "description": "Uncharted: The Nathan Drake Collection running natively on Windows - by SuperMedo",
     "version": "v0.3.16",
     "releasedAt": "2026-11-28",
@@ -4815,7 +4838,7 @@
       "Android",
       "iOS"
     ],
-    "stars": 280,
+    "stars": 281,
     "description": "A PC port of Downhill Domination (PS2), built on a matching decompilation. Bring your own disc.",
     "version": "v0.8.13",
     "releasedAt": "2026-11-25",
@@ -5407,7 +5430,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 85,
+    "stars": 84,
     "description": "WWE SmackDown! Here Comes the Pain (PS2) static recompilation for PC - work in progress. Bring your own disc; no game code or files included.",
     "version": "v0.3.7",
     "releasedAt": "2026-11-21",
@@ -6148,7 +6171,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 102,
+    "stars": 104,
     "description": "A native recompilation of Mario & Luigi: Brothership",
     "version": "Release1.0.1",
     "releasedAt": "2026-11-15",
@@ -6509,7 +6532,7 @@
     "console": "PSP",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 242,
+    "stars": 241,
     "description": "Unofficial native PC ports of God of War: Chains of Olympus and Ghost of Sparta (PSP) by static recompilation. Bring your own disc.",
     "version": "v1.6.0",
     "releasedAt": "2026-11-13",
@@ -6969,7 +6992,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 73,
+    "stars": 72,
     "description": "Unofficial Windows version of WWE All Stars (Xbox 360), recompiled with ReXGlue. Bring your own disc image.",
     "version": "v2.0.0",
     "releasedAt": "2026-11-07",
@@ -7638,7 +7661,7 @@
     "platforms": [
       "Linux"
     ],
-    "stars": 96,
+    "stars": 95,
     "description": "Urban Reign (PS2) static recompilation: native PC port with 60 FPS, high resolution, HD textures and up to 8 players",
     "version": "v1.4.1",
     "releasedAt": "2026-10-29",
@@ -8025,7 +8048,7 @@
     "console": "Nintendo Switch",
     "mechanism": "native",
     "platforms": [],
-    "stars": 8630,
+    "stars": 8631,
     "description": "Play your own Tears of the Kingdom and Breath of the Wild natively on Apple silicon Mac, iPhone and iPad. Not an emulator: the game's ARM64 code runs directly, NVN rebuilt on Metal. Bring your own game.",
     "version": "v2026.10.25",
     "releasedAt": "2026-10-25",
@@ -8353,7 +8376,7 @@
     "console": "Nintendo Switch",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 668,
+    "stars": 669,
     "description": "Unofficial static recompilation of Bayonetta 2 (Switch) for Windows. Builds the game on your PC from your own legally dumped copy. No game files, keys or SDK code included.",
     "version": "v0.3.3",
     "releasedAt": "2026-10-22",
@@ -9076,7 +9099,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 140,
+    "stars": 139,
     "description": "",
     "version": "v1.0",
     "releasedAt": "2026-10-07",
