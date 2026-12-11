@@ -157,7 +157,7 @@
     "console": "Nintendo Switch",
     "mechanism": "native",
     "platforms": [],
-    "stars": 2527,
+    "stars": 2528,
     "description": "Decompilation of The Legend of Zelda: Breath of the Wild (Switch 1.5.0)",
     "version": null,
     "releasedAt": "2026-12-11",
@@ -226,7 +226,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 109,
+    "stars": 111,
     "description": "A fully playable (AI assisted) static recompilation of Star Wars: Rogue Squadron on N64 for Windows 10, Linux, MacOS & Android",
     "version": "v1.0.3",
     "releasedAt": "2026-12-11",
@@ -586,6 +586,69 @@
     "licenseUrl": null
   },
   {
+    "id": "n64hub-mario-party-recomp",
+    "repo": "n64hub/mario-party-recomp",
+    "title": "Mario Party",
+    "game": "mario-party",
+    "author": "n64hub",
+    "console": "Nintendo 64",
+    "mechanism": "recompiled",
+    "platforms": [
+      "Windows",
+      "Linux"
+    ],
+    "stars": 53,
+    "description": "AI-written static recompilation of Mario Party (N64, USA) for PC and the web. Bring your own ROM.",
+    "version": "v0.2.80",
+    "releasedAt": "2026-12-11",
+    "sizeBytes": 88870912,
+    "releaseUrl": "https://github.com/n64hub/mario-party-recomp/releases/tag/v0.2.80",
+    "licenseId": "GPL-3.0",
+    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
+    "curated": true
+  },
+  {
+    "id": "genissonemilio-shadowofthecolossuspc",
+    "repo": "GenissonEmilio/ShadowOfTheColossusPC",
+    "title": "Shadow of the Colossus",
+    "game": "shadow-of-the-colossus",
+    "author": "GenissonEmilio",
+    "console": "PlayStation 2",
+    "mechanism": "recompiled",
+    "platforms": [
+      "Windows",
+      "Linux",
+      "Android"
+    ],
+    "stars": 105,
+    "description": "Native Linux, Windows and Android port of Shadow of the Colossus (PS2 USA), based on Celosia/PS2Recomp; requires your own ROM.",
+    "version": "v1.2.32",
+    "releasedAt": "2026-12-11",
+    "sizeBytes": 279350777,
+    "releaseUrl": "https://github.com/GenissonEmilio/ShadowOfTheColossusPC/releases/tag/v1.2.32",
+    "licenseId": "GPL-3.0",
+    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
+    "curated": true
+  },
+  {
+    "id": "kerokline-breathoffire3pcport",
+    "repo": "kerokline/BreathOfFire3PCPort",
+    "title": "Breath of Fire III",
+    "game": null,
+    "author": "kerokline",
+    "console": "PC",
+    "mechanism": "native",
+    "platforms": [],
+    "stars": 41,
+    "description": "A renovation of the 2001 Chinese PC port of Breath of Fire III.",
+    "version": null,
+    "releasedAt": "2026-12-11",
+    "sizeBytes": null,
+    "releaseUrl": "https://github.com/kerokline/BreathOfFire3PCPort/releases",
+    "licenseId": "NOASSERTION",
+    "licenseUrl": null
+  },
+  {
     "id": "scarletnx-scarletnx",
     "repo": "scarletnx/ScarletNX",
     "title": "ScarletNX",
@@ -671,28 +734,6 @@
     "curated": true
   },
   {
-    "id": "n64hub-mario-party-recomp",
-    "repo": "n64hub/mario-party-recomp",
-    "title": "Mario Party",
-    "game": "mario-party",
-    "author": "n64hub",
-    "console": "Nintendo 64",
-    "mechanism": "recompiled",
-    "platforms": [
-      "Windows",
-      "Linux"
-    ],
-    "stars": 53,
-    "description": "AI-written static recompilation of Mario Party (N64, USA) for PC and the web. Bring your own ROM.",
-    "version": "v0.2.79",
-    "releasedAt": "2026-12-10",
-    "sizeBytes": 88854528,
-    "releaseUrl": "https://github.com/n64hub/mario-party-recomp/releases/tag/v0.2.79",
-    "licenseId": "GPL-3.0",
-    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
-    "curated": true
-  },
-  {
     "id": "u0rhs-burnout3-native",
     "repo": "u0rhs/burnout3-native",
     "title": "Burnout 3: Takedown",
@@ -729,7 +770,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 1969,
+    "stars": 1971,
     "description": "Zelda Wind Waker HD Recomp",
     "version": "v0.6.2",
     "releasedAt": "2026-12-10",
@@ -887,29 +928,6 @@
     "releaseUrl": "https://github.com/theokyr/Project8Native/releases/tag/v1.0.0-beta3",
     "licenseId": "NOASSERTION",
     "licenseUrl": null,
-    "curated": true
-  },
-  {
-    "id": "genissonemilio-shadowofthecolossuspc",
-    "repo": "GenissonEmilio/ShadowOfTheColossusPC",
-    "title": "Shadow of the Colossus",
-    "game": "shadow-of-the-colossus",
-    "author": "GenissonEmilio",
-    "console": "PlayStation 2",
-    "mechanism": "recompiled",
-    "platforms": [
-      "Windows",
-      "Linux",
-      "Android"
-    ],
-    "stars": 105,
-    "description": "Native Linux, Windows and Android port of Shadow of the Colossus (PS2 USA), based on Celosia/PS2Recomp; requires your own ROM.",
-    "version": "v1.2.31",
-    "releasedAt": "2026-12-10",
-    "sizeBytes": 279343952,
-    "releaseUrl": "https://github.com/GenissonEmilio/ShadowOfTheColossusPC/releases/tag/v1.2.31",
-    "licenseId": "GPL-3.0",
-    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
     "curated": true
   },
   {
@@ -1205,24 +1223,6 @@
     "curated": true
   },
   {
-    "id": "kerokline-breathoffire3pcport",
-    "repo": "kerokline/BreathOfFire3PCPort",
-    "title": "Breath of Fire III",
-    "game": null,
-    "author": "kerokline",
-    "console": "PC",
-    "mechanism": "native",
-    "platforms": [],
-    "stars": 41,
-    "description": "A renovation of the 2001 Chinese PC port of Breath of Fire III.",
-    "version": null,
-    "releasedAt": "2026-12-10",
-    "sizeBytes": null,
-    "releaseUrl": "https://github.com/kerokline/BreathOfFire3PCPort/releases",
-    "licenseId": "NOASSERTION",
-    "licenseUrl": null
-  },
-  {
     "id": "norain211-doa2u-re",
     "repo": "NoRain211/Shizzo2U",
     "title": "Dead or Alive 2 Ultimate",
@@ -1300,7 +1300,7 @@
       "Android",
       "iOS"
     ],
-    "stars": 639,
+    "stars": 640,
     "description": "PC, Android, iOS and macOS port of the ICO (PS2) decompilation (nathanialf/ico): Windows, Linux, Steam Deck, Android, iPhone via LiveContainer and Apple-silicon Mac (contributed). Contains no game data.",
     "version": "v0.12.3",
     "releasedAt": "2026-12-10",
@@ -1372,78 +1372,6 @@
     "licenseId": "NOASSERTION",
     "licenseUrl": null,
     "curated": true
-  },
-  {
-    "id": "excellenceofchateau-gta-vi-vice-city-pc-port",
-    "repo": "Excellenceofchateau/GTA-VI-Vice-City-PC-Port",
-    "title": "GTA VI Vice City",
-    "game": null,
-    "author": "Excellenceofchateau",
-    "console": "PC",
-    "mechanism": "in-progress",
-    "platforms": [],
-    "stars": 81,
-    "description": "GTA 6 Vice City PC Port is an unofficial Windows-focused project exploring GTA VI desktop graphics, performance, input, and runtime research.",
-    "version": null,
-    "releasedAt": "2026-12-09",
-    "sizeBytes": null,
-    "releaseUrl": "https://github.com/Excellenceofchateau/GTA-VI-Vice-City-PC-Port/releases",
-    "licenseId": null,
-    "licenseUrl": null
-  },
-  {
-    "id": "domesmithexist-gta6-vice-city-windows-project",
-    "repo": "domesmithexist/GTA6-Vice-City-Windows-Project",
-    "title": "GTA6 Vice City Windows",
-    "game": null,
-    "author": "domesmithexist",
-    "console": "PC",
-    "mechanism": "native",
-    "platforms": [],
-    "stars": 117,
-    "description": "GTA 6 Vice City PC Port is an unofficial project investigating Windows desktop porting concepts and GTA VI performance and compatibility topics.",
-    "version": null,
-    "releasedAt": "2026-12-09",
-    "sizeBytes": null,
-    "releaseUrl": "https://github.com/domesmithexist/GTA6-Vice-City-Windows-Project/releases",
-    "licenseId": null,
-    "licenseUrl": null
-  },
-  {
-    "id": "dragonoverlordnotice-gta-vi-pc-port-research",
-    "repo": "DragonOverlordNotice/GTA-VI-PC-Port-Research",
-    "title": "GTA VI Research",
-    "game": null,
-    "author": "DragonOverlordNotice",
-    "console": "PC",
-    "mechanism": "in-progress",
-    "platforms": [],
-    "stars": 116,
-    "description": "GTA 6 Vice City PC Port explores Windows desktop porting research, including graphics, input, performance, and runtime compatibility.",
-    "version": null,
-    "releasedAt": "2026-12-09",
-    "sizeBytes": null,
-    "releaseUrl": "https://github.com/DragonOverlordNotice/GTA-VI-PC-Port-Research/releases",
-    "licenseId": null,
-    "licenseUrl": null
-  },
-  {
-    "id": "crestfiremanbattle-gta-6-vice-city-pc-port",
-    "repo": "crestfiremanbattle/GTA-6-Vice-City-PC-Port",
-    "title": "GTA 6 Vice City",
-    "game": null,
-    "author": "crestfiremanbattle",
-    "console": "PC",
-    "mechanism": "native",
-    "platforms": [],
-    "stars": 116,
-    "description": "GTA 6 Vice City PC Port explores Windows porting, graphics, performance, input, and runtime compatibility concepts for GTA VI.",
-    "version": null,
-    "releasedAt": "2026-12-09",
-    "sizeBytes": null,
-    "releaseUrl": "https://github.com/crestfiremanbattle/GTA-6-Vice-City-PC-Port/releases",
-    "licenseId": null,
-    "licenseUrl": null
   },
   {
     "id": "neutrondustpillage-gta6-leonida-pc-research",
@@ -1519,7 +1447,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 83,
+    "stars": 84,
     "description": "Static recompilation of Skyward Sword HD for Windows, Linux and macOS (Vulkan / Metal). Unofficial, not affiliated with Nintendo",
     "version": "v0.9.0",
     "releasedAt": "2026-12-09",
@@ -1561,7 +1489,7 @@
     "platforms": [
       "Linux"
     ],
-    "stars": 2191,
+    "stars": 2188,
     "description": "Native Windows port of Shadow of the Colossus (PS4, CUSA08809) - bring your own game dump. Port nativo para PC.",
     "version": "v0.80",
     "releasedAt": "2026-12-09",
@@ -1817,7 +1745,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 5938,
+    "stars": 5937,
     "description": "Bloodborne running natively on Windows 10/11: launcher in 13 languages, DLSS, FSR 3.1/4, unlocked FPS, cheats, mods, one-click updates.",
     "version": "windows-v1.9.9",
     "releasedAt": "2026-12-08",
@@ -2458,7 +2386,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 113,
+    "stars": 114,
     "description": "Unofficial static recompilation of Splatoon Raiders (Switch 2) to native Linux/Windows x86-64 with a Vulkan renderer. No game data included: bring your own dump.",
     "version": "v0.2.7",
     "releasedAt": "2026-12-07",
@@ -2539,7 +2467,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 86,
+    "stars": 85,
     "description": "TvC Stars: port nativo para PC de Tatsunoko vs. Capcom (Wii) por recompilación estática. Sin archivos del juego.",
     "version": "v0.4.3",
     "releasedAt": "2026-12-07",
@@ -2621,7 +2549,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 211,
+    "stars": 210,
     "description": "Battlefield 1943 Reborn: the Xbox 360 game running natively on PC, with its online multiplayer restored. Releases and server packages.",
     "version": "v0.4.8.9",
     "releasedAt": "2026-12-06",
@@ -3120,7 +3048,7 @@
     "console": "PC",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 167,
+    "stars": 168,
     "description": "Turn Windows, Linux, and classic 32-bit Mac apps into native Apple Silicon macOS apps without Rosetta or Wine.",
     "version": "v0.2.0",
     "releasedAt": "2026-12-05",
@@ -3156,7 +3084,7 @@
     "console": "PC",
     "mechanism": "native",
     "platforms": [],
-    "stars": 100,
+    "stars": 101,
     "description": "A native PC port of Perfect Dark Zero featuring a native Direct X 12 renderer, optional graphics improvements and restored gameplay features. ",
     "version": "v1.0.5",
     "releasedAt": "2026-12-05",
@@ -3205,26 +3133,6 @@
     "licenseId": "Apache-2.0",
     "licenseUrl": "https://api.github.com/licenses/apache-2.0",
     "curated": true
-  },
-  {
-    "id": "sailmakersave-portwatch-vi-toolkit",
-    "repo": "SailmakerSave/portwatch-vi-toolkit",
-    "title": "Portwatch Vi Toolkit",
-    "game": null,
-    "author": "SailmakerSave",
-    "console": "PC",
-    "mechanism": "recompiled",
-    "platforms": [
-      "Windows"
-    ],
-    "stars": 194,
-    "description": "Community fork of portwatch-vi — daily tracking of GTA VI PC recompilation and emulation efforts, shipped as a portable desktop tracker with offline cache and release notifications.",
-    "version": "v1.3.0",
-    "releasedAt": "2026-12-04",
-    "sizeBytes": 19291693,
-    "releaseUrl": "https://github.com/SailmakerSave/portwatch-vi-toolkit/releases/tag/v1.3.0",
-    "licenseId": null,
-    "licenseUrl": null
   },
   {
     "id": "tangosdev-sm64ds-decomp",
@@ -3802,7 +3710,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 2709,
+    "stars": 2710,
     "description": "Static recompilation of Link's Awakening (Switch) to native macOS, Windows, Linux, iOS and Android.",
     "version": "v0.6.2",
     "releasedAt": "2026-12-02",
@@ -3824,7 +3732,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 387,
+    "stars": 388,
     "description": "inFAMOUS 2 (PS3) as a native PC program for Windows and Linux: Setup recompiles YOUR copy on your PC (static recompilation, Vulkan). No game files included.",
     "version": "v0.6.4",
     "releasedAt": "2026-12-02",
@@ -3990,7 +3898,7 @@
     "platforms": [
       "Linux"
     ],
-    "stars": 77,
+    "stars": 78,
     "description": "Playable static recompilation of Star Wars: Shadows of the Empire for Nintendo 64",
     "version": "0.9.9",
     "releasedAt": "2026-12-01",
@@ -4734,7 +4642,7 @@
     "console": "Nintendo DS",
     "mechanism": "native",
     "platforms": [],
-    "stars": 779,
+    "stars": 780,
     "description": "Decompilation of Pokemon HeartGold/SoulSilver",
     "version": null,
     "releasedAt": "2026-11-27",
@@ -5034,7 +4942,7 @@
     "console": "Nintendo Switch 2",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 138,
+    "stars": 137,
     "description": "Experimental Hyrule Warriors: Age of Imprisonment recompilation for Windows, with a local NUP compiler. Non-60 FPS modes accelerate gameplay; higher resolutions are unstable.",
     "version": null,
     "releasedAt": "2026-11-25",
@@ -5606,7 +5514,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 346,
+    "stars": 347,
     "description": "Native Windows port of Pokémon: Let's Go, Eevee! (Switch v1.0.0) by static recompilation, built on LAS Recomp. No game files included.",
     "version": "v0.7.8",
     "releasedAt": "2026-11-21",
@@ -6240,7 +6148,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 101,
+    "stars": 102,
     "description": "A native recompilation of Mario & Luigi: Brothership",
     "version": "Release1.0.1",
     "releasedAt": "2026-11-15",
@@ -6771,7 +6679,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 240,
+    "stars": 239,
     "description": "Forza Motorsport 4 native on PC",
     "version": "v0.3.11",
     "releasedAt": "2026-11-10",
@@ -6942,7 +6850,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 355,
+    "stars": 356,
     "description": "Zelda: Tears of the Kingdom (TotK) 1.0.0 recompiled to native Windows and Vulkan. Frame cap up to 240, DLSS option, mouse and keyboard. Open source, mostly written by AI agents. You build it from your own dump; no game files included. Measured on one PC so far.",
     "version": "v0.1.10.1",
     "releasedAt": "2026-11-08",
@@ -7709,7 +7617,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 132,
+    "stars": 133,
     "description": "Marvel Ultimate Alliance 1, Gold Edition and 2 native PC ports via static recompilation, in one bundle with high frame rates, 4K rendering, ultrawide, HD Text, TRG launcher, and experimental Linux/Steam Deck support",
     "version": "v0.2.0",
     "releasedAt": "2026-10-29",
@@ -7913,7 +7821,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 4288,
+    "stars": 4289,
     "description": "Bloodborne (v1.09) running natively on Linux and Windows: the game's x86-64 code runs as is, GPU side translated to Vulkan; FSR 4 / DLSS, co-op (BBSC). Bring your own dump.",
     "version": "0.7",
     "releasedAt": "2026-10-28",
@@ -8117,7 +8025,7 @@
     "console": "Nintendo Switch",
     "mechanism": "native",
     "platforms": [],
-    "stars": 8628,
+    "stars": 8629,
     "description": "Play your own Tears of the Kingdom and Breath of the Wild natively on Apple silicon Mac, iPhone and iPad. Not an emulator: the game's ARM64 code runs directly, NVN rebuilt on Metal. Bring your own game.",
     "version": "v2026.10.25",
     "releasedAt": "2026-10-25",
@@ -8486,7 +8394,7 @@
     "console": "Xbox 360",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 468,
+    "stars": 469,
     "description": "Call of Duty 3 (Xbox 360) static recompilation: host runtime, tools and notes",
     "version": null,
     "releasedAt": "2026-10-21",
@@ -9698,7 +9606,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 82,
+    "stars": 83,
     "description": "Static recompilation port of Beetle Adventure Racing (N64) to native PC, with widescreen, high-FPS and modern input support. Requires your own ROM.",
     "version": "v0.4.2-alpha",
     "releasedAt": "2026-09-20",
