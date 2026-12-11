@@ -121,7 +121,7 @@
     "console": "PlayStation 3",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 105,
+    "stars": 106,
     "description": "Native PC port of Resistance 3 (PS3) by static recompilation: no emulator. RPCS3-based Vulkan renderer with DLSS/FSR and Frame Generation, 60 fps and more, ultrawide, keyboard and mouse, controllers, optional PC remaster extras, launcher with auto-updates. Bring your own copy; Setup builds it on your PC.",
     "version": null,
     "releasedAt": "2026-12-11",
@@ -204,10 +204,10 @@
     ],
     "stars": 1268,
     "description": "A cozy life-simulation and sandbox builder with fantastical creatures (Switch 2), recompiled to run natively on Windows, Linux and macOS. Multiplayer, all events, modding, enhancements and more.",
-    "version": "v0.25.2",
+    "version": "v0.25.3",
     "releasedAt": "2026-12-11",
-    "sizeBytes": 206298842,
-    "releaseUrl": "https://github.com/Dittobyte/Recompia/releases/tag/v0.25.2",
+    "sizeBytes": 206300095,
+    "releaseUrl": "https://github.com/Dittobyte/Recompia/releases/tag/v0.25.3",
     "licenseId": "GPL-3.0",
     "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
     "curated": true
@@ -330,7 +330,7 @@
     "console": "PlayStation 3",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 406,
+    "stars": 407,
     "description": "Drakengard 3 (PS3) static recompilation using ps3recomp",
     "version": null,
     "releasedAt": "2026-12-11",
@@ -432,7 +432,7 @@
     "console": "PlayStation 2",
     "mechanism": "in-progress",
     "platforms": [],
-    "stars": 64,
+    "stars": 63,
     "description": "Matching decompilation of Shadow of the Colossus (PS2, NTSC-U) aiming for a native PC port",
     "version": null,
     "releasedAt": "2026-12-11",
@@ -485,6 +485,62 @@
     "releasedAt": "2026-12-11",
     "sizeBytes": 759353091,
     "releaseUrl": "https://github.com/tmcleroy/cps2recomp/releases/tag/v2.5.0",
+    "licenseId": "GPL-3.0",
+    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
+    "curated": true
+  },
+  {
+    "id": "gustavomorinaga-project-vekta",
+    "repo": "gustavomorinaga/project-vekta",
+    "title": "Killzone HD",
+    "game": null,
+    "author": "gustavomorinaga",
+    "console": "PlayStation 3",
+    "mechanism": "recompiled",
+    "platforms": [],
+    "stars": 156,
+    "description": "Unofficial native PC port of Killzone HD (PS3) by static recompilation. Builds on your PC from your own game.",
+    "version": null,
+    "releasedAt": "2026-12-11",
+    "sizeBytes": null,
+    "releaseUrl": "https://github.com/gustavomorinaga/project-vekta/releases",
+    "licenseId": "MIT",
+    "licenseUrl": "https://api.github.com/licenses/mit"
+  },
+  {
+    "id": "pret-pokeplatinum",
+    "repo": "pret/pokeplatinum",
+    "title": "Pokémon Platinum",
+    "game": "pokemon-platinum",
+    "author": "pret",
+    "console": "Nintendo DS",
+    "mechanism": "native",
+    "platforms": [],
+    "stars": 628,
+    "description": "Decompilation of Pokémon Platinum",
+    "version": null,
+    "releasedAt": "2026-12-11",
+    "sizeBytes": null,
+    "releaseUrl": "https://github.com/pret/pokeplatinum/releases",
+    "licenseId": null,
+    "licenseUrl": null,
+    "curated": true
+  },
+  {
+    "id": "ran-j-ps2recomp",
+    "repo": "ran-j/PS2Recomp",
+    "title": "PS2Recomp",
+    "game": null,
+    "author": "ran-j",
+    "console": "PlayStation 2",
+    "mechanism": "recompiled",
+    "platforms": [],
+    "stars": 3972,
+    "description": "Playstation 2 Static Recompiler & Runtime Tool to make native PC ports",
+    "version": null,
+    "releasedAt": "2026-12-11",
+    "sizeBytes": null,
+    "releaseUrl": "https://github.com/ran-j/PS2Recomp/releases",
     "licenseId": "GPL-3.0",
     "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
     "curated": true
@@ -636,29 +692,6 @@
     "licenseId": "MIT",
     "licenseUrl": "https://api.github.com/licenses/mit",
     "curated": true
-  },
-  {
-    "id": "gminustwo-3dnewland",
-    "repo": "gminustwo/3DNewLand",
-    "title": "3DNew Land",
-    "game": null,
-    "author": "gminustwo",
-    "console": "PC",
-    "mechanism": "recompiled",
-    "platforms": [
-      "Windows",
-      "Linux",
-      "macOS",
-      "Android"
-    ],
-    "stars": 130,
-    "description": "Super Mario 3D Land (3DS) on PC, Steam Deck, Mac and Android without an emulator: the game's code recompiled from your own dump, on one screen, widescreen, up to 144 FPS",
-    "version": "v0.1.5",
-    "releasedAt": "2026-12-10",
-    "sizeBytes": 10174380,
-    "releaseUrl": "https://github.com/gminustwo/3DNewLand/releases/tag/v0.1.5",
-    "licenseId": "GPL-2.0",
-    "licenseUrl": "https://api.github.com/licenses/gpl-2.0"
   },
   {
     "id": "zeldawwhdrecomp-zeldawwhdrecomp",
@@ -847,7 +880,7 @@
       "Linux",
       "Android"
     ],
-    "stars": 104,
+    "stars": 105,
     "description": "Native Linux, Windows and Android port of Shadow of the Colossus (PS2 USA), based on Celosia/PS2Recomp; requires your own ROM.",
     "version": "v1.2.31",
     "releasedAt": "2026-12-10",
@@ -1057,7 +1090,7 @@
     "console": "PC",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 158,
+    "stars": 159,
     "description": "Port of Longshot targeting 0400486024****** rev 1.1.1 NS2 for Oberon APU optimized for RDNA2-class GPU (compute shaders) and a stable 30 (up to 60 with framegen) on PS5. Build on Linux/Windows(WSL) - No copyrighted files included ",
     "version": "v3.2.0",
     "releasedAt": "2026-12-10",
@@ -1190,24 +1223,6 @@
     "curated": true
   },
   {
-    "id": "gustavomorinaga-project-vekta",
-    "repo": "gustavomorinaga/project-vekta",
-    "title": "Killzone HD",
-    "game": null,
-    "author": "gustavomorinaga",
-    "console": "PlayStation 3",
-    "mechanism": "recompiled",
-    "platforms": [],
-    "stars": 156,
-    "description": "Unofficial native PC port of Killzone HD (PS3) by static recompilation. Builds on your PC from your own game.",
-    "version": null,
-    "releasedAt": "2026-12-10",
-    "sizeBytes": null,
-    "releaseUrl": "https://github.com/gustavomorinaga/project-vekta/releases",
-    "licenseId": "MIT",
-    "licenseUrl": "https://api.github.com/licenses/mit"
-  },
-  {
     "id": "n-delic-decompdecomp",
     "repo": "n-delic/decompdecomp",
     "title": "Decompdecomp",
@@ -1220,7 +1235,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 287,
+    "stars": 288,
     "description": "A desktop app where AI agents decompile the games you own into C/C++ that rebuilds them byte for byte. ",
     "version": "v1.0.11-alpha.3",
     "releasedAt": "2026-12-10",
@@ -1696,7 +1711,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 44,
+    "stars": 43,
     "description": "Yakuza: Dead Souls (PS3) recompiled into a native PC program for Windows and Linux. 60 FPS, Vulkan, no emulator. Bring your own disc (BLUS30826).",
     "version": "v0.3.2",
     "releasedAt": "2026-12-09",
@@ -1759,7 +1774,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 884,
+    "stars": 885,
     "description": "A native Windows PC port of Super Mario Odyssey by static recompilation. Bring your own game: no game files included.",
     "version": "v1.3.4",
     "releasedAt": "2026-12-08",
@@ -1887,7 +1902,7 @@
     "console": "PlayStation",
     "mechanism": "native",
     "platforms": [],
-    "stars": 453,
+    "stars": 454,
     "description": "A Crash Team Racing Decompilation Project",
     "version": null,
     "releasedAt": "2026-12-08",
@@ -1910,7 +1925,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 44,
+    "stars": 45,
     "description": "A static recomp of Civilization Revolution.",
     "version": "v0.8.3",
     "releasedAt": "2026-12-08",
@@ -2523,7 +2538,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 85,
+    "stars": 86,
     "description": "Native Windows/Linux build of your own Hyrule Warriors: Age of Imprisonment (Switch 2): static recompilation, step-by-step setup, full settings, native controllers, RecompLauncher-ready. No game files included.",
     "version": "v0.4.2",
     "releasedAt": "2026-12-06",
@@ -2986,7 +3001,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 9038,
+    "stars": 9039,
     "description": "Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64, with a Vulkan renderer. Game files not included.",
     "version": "v0.5.2",
     "releasedAt": "2026-12-05",
@@ -4209,7 +4224,7 @@
     "console": "Xbox",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 545,
+    "stars": 546,
     "description": "An unofficial original Xbox version PC port of Splinter Cell: Double Agent via static recompilation.",
     "version": "V4",
     "releasedAt": "2026-11-30",
@@ -4309,25 +4324,6 @@
     "releaseUrl": "https://github.com/OpenReliant/openreliant/releases/tag/v1.0.2",
     "licenseId": "MPL-2.0",
     "licenseUrl": "https://api.github.com/licenses/mpl-2.0"
-  },
-  {
-    "id": "pret-pokeplatinum",
-    "repo": "pret/pokeplatinum",
-    "title": "Pokémon Platinum",
-    "game": "pokemon-platinum",
-    "author": "pret",
-    "console": "Nintendo DS",
-    "mechanism": "native",
-    "platforms": [],
-    "stars": 628,
-    "description": "Decompilation of Pokémon Platinum",
-    "version": null,
-    "releasedAt": "2026-11-29",
-    "sizeBytes": null,
-    "releaseUrl": "https://github.com/pret/pokeplatinum/releases",
-    "licenseId": null,
-    "licenseUrl": null,
-    "curated": true
   },
   {
     "id": "mr-finster-vf3-recomp",
@@ -4821,7 +4817,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 56,
+    "stars": 57,
     "description": "A recomp of Guitar Hero II (PS2) that runs natively on PC and Mac, and loads content from GH1, GH80s and the 360 port of GH2.",
     "version": "v0.9.2",
     "releasedAt": "2026-11-26",
@@ -5019,7 +5015,7 @@
     "platforms": [
       "PC"
     ],
-    "stars": 59,
+    "stars": 60,
     "description": "Native PC port of Predator: Concrete Jungle (Xbox, 2005) by static recompilation. Build it from your own disc with Install.bat. No game data included.",
     "version": "v0.2.3",
     "releasedAt": "2026-11-25",
@@ -5068,6 +5064,27 @@
     "releaseUrl": "https://github.com/almost-drowned-rat/THPS2X-Recompiled/releases/tag/v2.0.2",
     "licenseId": "GPL-3.0",
     "licenseUrl": "https://api.github.com/licenses/gpl-3.0"
+  },
+  {
+    "id": "beveltipdrip-medievil-dans-revival",
+    "repo": "BevelTipDrip/medievil-dans-revival",
+    "title": "Medievil Dans Revival",
+    "game": null,
+    "author": "BevelTipDrip",
+    "console": "PlayStation 4",
+    "mechanism": "recompiled",
+    "platforms": [
+      "Windows",
+      "Linux"
+    ],
+    "stars": 115,
+    "description": "This is a port for the 2019 MediEvil PS4 Remake for the PC & Steamdeck ( Linux / Windows ). The goal of this project is to optimize performance to the highest degree possible. The project can currently exceed 60 FPS on steam deck, and hold 60 in the heaviest areas. DLSS, custom Glyphs, Mouse input, HDR, native PC menus, and more.",
+    "version": "v2.5.1",
+    "releasedAt": "2026-11-25",
+    "sizeBytes": 132594168,
+    "releaseUrl": "https://github.com/BevelTipDrip/medievil-dans-revival/releases/tag/v2.5.1",
+    "licenseId": "GPL-2.0",
+    "licenseUrl": "https://api.github.com/licenses/gpl-2.0"
   },
   {
     "id": "smokedoggy044-cod2-bro-native-loader",
@@ -5217,25 +5234,6 @@
     "releaseUrl": "https://github.com/fearkov/zakuro/releases/tag/v0.2.33",
     "licenseId": "MIT",
     "licenseUrl": "https://api.github.com/licenses/mit",
-    "curated": true
-  },
-  {
-    "id": "ran-j-ps2recomp",
-    "repo": "ran-j/PS2Recomp",
-    "title": "PS2Recomp",
-    "game": null,
-    "author": "ran-j",
-    "console": "PlayStation 2",
-    "mechanism": "recompiled",
-    "platforms": [],
-    "stars": 3972,
-    "description": "Playstation 2 Static Recompiler & Runtime Tool to make native PC ports",
-    "version": null,
-    "releasedAt": "2026-11-24",
-    "sizeBytes": null,
-    "releaseUrl": "https://github.com/ran-j/PS2Recomp/releases",
-    "licenseId": "GPL-3.0",
-    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
     "curated": true
   },
   {
@@ -6061,7 +6059,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 123,
+    "stars": 124,
     "description": "007 Everything or Nothing recompilation for a native PC port.",
     "version": "v1.3.2",
     "releasedAt": "2026-11-15",
@@ -6197,7 +6195,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 106,
+    "stars": 107,
     "description": "007 Nightfire recompilation for a native PC port.",
     "version": "v1.2.0",
     "releasedAt": "2026-11-15",
@@ -6284,7 +6282,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 92,
+    "stars": 93,
     "description": "007 Agent Under Fire recomp from Xbox to PC Port.",
     "version": "v1.0.3",
     "releasedAt": "2026-11-15",
@@ -8895,7 +8893,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 124,
+    "stars": 125,
     "description": "Native PC port of the Xbox 360 XBLA game Dead Rising 2: Case Zero, by static recompilation. Windows and Linux, Vulkan, keyboard/mouse and controller. You supply your own copy of the game.",
     "version": "v1.1.3",
     "releasedAt": "2026-10-14",
@@ -8918,7 +8916,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 121,
+    "stars": 122,
     "description": "Native PC port of the Xbox 360 XBLA game Dead Rising 2: Case West, by static recompilation. Windows and Linux, Vulkan, keyboard/mouse and controller. You supply your own copy of the game.",
     "version": "v1.1.2",
     "releasedAt": "2026-10-14",
@@ -9149,7 +9147,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 109,
+    "stars": 110,
     "description": "",
     "version": "v0.9.6",
     "releasedAt": "2026-10-08",
@@ -9633,7 +9631,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 72,
+    "stars": 73,
     "description": "An unofficial port of Mortal Kombat vs. DC Universe to PC (More platforms coming)",
     "version": "v0.2.1",
     "releasedAt": "2026-09-23",
