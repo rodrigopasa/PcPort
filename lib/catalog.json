@@ -121,7 +121,7 @@
     "console": "PlayStation 3",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 104,
+    "stars": 105,
     "description": "Native PC port of Resistance 3 (PS3) by static recompilation: no emulator. RPCS3-based Vulkan renderer with DLSS/FSR and Frame Generation, 60 fps and more, ultrawide, keyboard and mouse, controllers, optional PC remaster extras, launcher with auto-updates. Bring your own copy; Setup builds it on your PC.",
     "version": null,
     "releasedAt": "2026-12-11",
@@ -139,7 +139,7 @@
     "console": "PlayStation 3",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 94,
+    "stars": 95,
     "description": "Native PC port of Resistance 2 (PS3) by static recompilation: no emulator. RPCS3-based Vulkan renderer with DLSS/FSR and Frame Generation, 60 fps and more, keyboard and mouse, controllers, optional PC remaster extras, launcher with auto-updates. Bring your own copy; Setup builds it on your PC.",
     "version": null,
     "releasedAt": "2026-12-11",
@@ -374,7 +374,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 153,
+    "stars": 154,
     "description": "Amateur Pokémon Legends: Arceus recompilation project. Requires your own game files. More optimizations and size reductions are coming in future updates!",
     "version": "v1.2.4",
     "releasedAt": "2026-12-11",
@@ -397,10 +397,10 @@
     ],
     "stars": 114,
     "description": "Native port of Sonic Riders (GameCube) for Windows, Linux / Steam Deck, Nintendo Switch, Switch 2 (experimental alpha), Android and iPhone / iPad. Built from your own disc image; no game data included.",
-    "version": "v0.14.0",
+    "version": "v0.14.1",
     "releasedAt": "2026-12-11",
-    "sizeBytes": 121276161,
-    "releaseUrl": "https://github.com/teclilla18/sonic-riders-recomp/releases/tag/v0.14.0",
+    "sizeBytes": 107745570,
+    "releaseUrl": "https://github.com/teclilla18/sonic-riders-recomp/releases/tag/v0.14.1",
     "licenseId": "MPL-2.0",
     "licenseUrl": "https://api.github.com/licenses/mpl-2.0",
     "curated": true
@@ -422,6 +422,72 @@
     "releaseUrl": "https://github.com/Atlantean98/Alien-Trilogy-Remastered/releases",
     "licenseId": "MIT",
     "licenseUrl": "https://api.github.com/licenses/mit"
+  },
+  {
+    "id": "therealestnwah-sotc-decomp",
+    "repo": "TheRealestNwah/sotc-decomp",
+    "title": "Shadow of the Colossus",
+    "game": "shadow-of-the-colossus",
+    "author": "TheRealestNwah",
+    "console": "PlayStation 2",
+    "mechanism": "in-progress",
+    "platforms": [],
+    "stars": 64,
+    "description": "Matching decompilation of Shadow of the Colossus (PS2, NTSC-U) aiming for a native PC port",
+    "version": null,
+    "releasedAt": "2026-12-11",
+    "sizeBytes": null,
+    "releaseUrl": "https://github.com/TheRealestNwah/sotc-decomp/releases",
+    "licenseId": "CC0-1.0",
+    "licenseUrl": "https://api.github.com/licenses/cc0-1.0",
+    "curated": true
+  },
+  {
+    "id": "rodoly-harvestmoonsnesdecomp",
+    "repo": "RodoLy/HarvestMoonSnesDecomp",
+    "title": "Harvest Moon Snes",
+    "game": null,
+    "author": "RodoLy",
+    "console": "PC",
+    "mechanism": "native",
+    "platforms": [
+      "Windows",
+      "Linux",
+      "macOS",
+      "Android"
+    ],
+    "stars": 46,
+    "description": "Harvest Moon (SNES) decompiled to readable C, verified byte by byte, and playable natively with your USA, Europe or Japan ROM: launcher, widescreen 16:9, HM64-style pause menu, endless game, cheats, save states. ROM not included.",
+    "version": "v1.5.2",
+    "releasedAt": "2026-12-11",
+    "sizeBytes": 8114050,
+    "releaseUrl": "https://github.com/RodoLy/HarvestMoonSnesDecomp/releases/tag/v1.5.2",
+    "licenseId": "NOASSERTION",
+    "licenseUrl": null
+  },
+  {
+    "id": "tmcleroy-cps2recomp",
+    "repo": "tmcleroy/cps2recomp",
+    "title": "CPS-2 Recomp",
+    "game": null,
+    "author": "tmcleroy",
+    "console": "Arcade",
+    "mechanism": "recompiled",
+    "platforms": [
+      "Windows",
+      "Linux",
+      "macOS",
+      "Android"
+    ],
+    "stars": 340,
+    "description": "CPS-2 Recomp: unofficial native PC ports of Capcom CPS-2 arcade games (Street Fighter Alpha 2, Super Puzzle Fighter II Turbo, Vampire Savior) via static recompilation, with training modes, in one launcher: macOS, Linux, Steam Deck, Windows. Requires your own ROM sets. Beta.",
+    "version": "v2.5.0",
+    "releasedAt": "2026-12-11",
+    "sizeBytes": 759353091,
+    "releaseUrl": "https://github.com/tmcleroy/cps2recomp/releases/tag/v2.5.0",
+    "licenseId": "GPL-3.0",
+    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
+    "curated": true
   },
   {
     "id": "thebozos-vp2s-recomp",
@@ -458,25 +524,6 @@
     "releaseUrl": "https://github.com/scarletnx/ScarletNX/releases",
     "licenseId": "GPL-3.0",
     "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
-    "curated": true
-  },
-  {
-    "id": "therealestnwah-sotc-decomp",
-    "repo": "TheRealestNwah/sotc-decomp",
-    "title": "Shadow of the Colossus",
-    "game": "shadow-of-the-colossus",
-    "author": "TheRealestNwah",
-    "console": "PlayStation 2",
-    "mechanism": "in-progress",
-    "platforms": [],
-    "stars": 64,
-    "description": "Matching decompilation of Shadow of the Colossus (PS2, NTSC-U) aiming for a native PC port",
-    "version": null,
-    "releasedAt": "2026-12-10",
-    "sizeBytes": null,
-    "releaseUrl": "https://github.com/TheRealestNwah/sotc-decomp/releases",
-    "licenseId": "CC0-1.0",
-    "licenseUrl": "https://api.github.com/licenses/cc0-1.0",
     "curated": true
   },
   {
@@ -604,7 +651,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 129,
+    "stars": 130,
     "description": "Super Mario 3D Land (3DS) on PC, Steam Deck, Mac and Android without an emulator: the game's code recompiled from your own dump, on one screen, widescreen, up to 144 FPS",
     "version": "v0.1.5",
     "releasedAt": "2026-12-10",
@@ -974,7 +1021,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 155,
+    "stars": 156,
     "description": "Kid Icarus: Uprising Recompiled — Native self-bootstrapping AOT & Vulkan port for Windows, macOS (Apple Silicon), Linux/Steam Deck & Nintendo Switch. Compiles from your own decrypted USA/EU ROM.",
     "version": "v0.4.0",
     "releasedAt": "2026-12-10",
@@ -1269,29 +1316,6 @@
     "curated": true
   },
   {
-    "id": "rodoly-harvestmoonsnesdecomp",
-    "repo": "RodoLy/HarvestMoonSnesDecomp",
-    "title": "Harvest Moon Snes",
-    "game": null,
-    "author": "RodoLy",
-    "console": "PC",
-    "mechanism": "native",
-    "platforms": [
-      "Windows",
-      "Linux",
-      "macOS",
-      "Android"
-    ],
-    "stars": 46,
-    "description": "Harvest Moon (SNES) decompiled to readable C, verified byte by byte, and playable natively with your USA, Europe or Japan ROM: launcher, widescreen 16:9, HM64-style pause menu, endless game, cheats, save states. ROM not included.",
-    "version": "v1.5.1",
-    "releasedAt": "2026-12-09",
-    "sizeBytes": 8114054,
-    "releaseUrl": "https://github.com/RodoLy/HarvestMoonSnesDecomp/releases/tag/v1.5.1",
-    "licenseId": "NOASSERTION",
-    "licenseUrl": null
-  },
-  {
     "id": "mstan-starfoxsnesrecomp",
     "repo": "mstan/StarFoxSNESRecomp",
     "title": "Star Fox",
@@ -1458,7 +1482,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 81,
+    "stars": 82,
     "description": "Static recompilation of Skyward Sword HD for Windows, Linux and macOS (Vulkan / Metal). Unofficial, not affiliated with Nintendo",
     "version": "v0.9.0",
     "releasedAt": "2026-12-09",
@@ -1693,7 +1717,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 43,
+    "stars": 44,
     "description": "Catherine: Full Body native PC port for Windows and Linux/Steam Deck, with up to 240 FPS, online multiplayer, Brazilian Portuguese translation, TRG launcher and modern graphics options",
     "version": "v0.1.1",
     "releasedAt": "2026-12-09",
@@ -1735,7 +1759,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 883,
+    "stars": 884,
     "description": "A native Windows PC port of Super Mario Odyssey by static recompilation. Bring your own game: no game files included.",
     "version": "v1.3.4",
     "releasedAt": "2026-12-08",
@@ -1964,30 +1988,6 @@
     "curated": true
   },
   {
-    "id": "tmcleroy-cps2recomp",
-    "repo": "tmcleroy/cps2recomp",
-    "title": "CPS-2 Recomp",
-    "game": null,
-    "author": "tmcleroy",
-    "console": "Arcade",
-    "mechanism": "recompiled",
-    "platforms": [
-      "Windows",
-      "Linux",
-      "macOS",
-      "Android"
-    ],
-    "stars": 340,
-    "description": "CPS-2 Recomp: unofficial native PC ports of Capcom CPS-2 arcade games (Street Fighter Alpha 2, Super Puzzle Fighter II Turbo, Vampire Savior) via static recompilation, with training modes, in one launcher: macOS, Linux, Steam Deck, Windows. Requires your own ROM sets. Beta.",
-    "version": "v2.4.0",
-    "releasedAt": "2026-12-08",
-    "sizeBytes": 735643756,
-    "releaseUrl": "https://github.com/tmcleroy/cps2recomp/releases/tag/v2.4.0",
-    "licenseId": "GPL-3.0",
-    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
-    "curated": true
-  },
-  {
     "id": "santiquiroz-gears-of-war-2-pc-port",
     "repo": "santiquiroz/gears-of-war-2-pc-port",
     "title": "Gears of War 2",
@@ -2108,7 +2108,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 1869,
+    "stars": 1870,
     "description": "A native recompilation of Skate 3 for Windows, Linux, and macOS.",
     "version": "v2.1.1",
     "releasedAt": "2026-12-08",
@@ -2336,7 +2336,7 @@
       "Linux",
       "Android"
     ],
-    "stars": 1020,
+    "stars": 1021,
     "description": "Xbox 360 to PC port of Dante's Inferno using ReXGlue (static recompilation)",
     "version": "v0.8.8-beta",
     "releasedAt": "2026-12-07",
@@ -2732,7 +2732,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 71,
+    "stars": 72,
     "description": "Open-source engine port of Harry Potter and the Philosopher's Stone / Sorcerer's Stone (PC, 2001), checked against the original. Native on macOS, Windows and Linux. Requires your own game files.",
     "version": "v1.1.3",
     "releasedAt": "2026-12-06",
@@ -3087,7 +3087,7 @@
     "console": "Xbox 360",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 133,
+    "stars": 134,
     "description": "An unofficial PC port of Saints Row (2006) via static recompilation.",
     "version": "V1",
     "releasedAt": "2026-12-05",
@@ -3420,7 +3420,7 @@
       "Linux",
       "Android"
     ],
-    "stars": 107,
+    "stars": 108,
     "description": "Native C++ recompilation of The Binding of Isaac (Flash) — 60 fps, 1080p, Windows/Linux/Switch. Requires the original game from Steam",
     "version": "v1.8.0",
     "releasedAt": "2026-12-04",
@@ -3696,7 +3696,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 51,
+    "stars": 52,
     "description": "Native PC ports of Angry Birds Classic, Seasons, Rio and Star Wars (Xbox 360) via static recompilation, in one launcher",
     "version": "v2.0.0",
     "releasedAt": "2026-12-03",
@@ -4457,6 +4457,24 @@
     "licenseId": "GPL-3.0",
     "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
     "curated": true
+  },
+  {
+    "id": "kernel64-harissacube",
+    "repo": "kernel64/HarissaCube",
+    "title": "Harissa Cube",
+    "game": null,
+    "author": "kernel64",
+    "console": "Xbox 360",
+    "mechanism": "emulator",
+    "platforms": [],
+    "stars": 40,
+    "description": "GameCube and Wii emulator for the Xbox 360 (RGH / JTAG), written from scratch.",
+    "version": "v0.1.0-beta",
+    "releasedAt": "2026-11-29",
+    "sizeBytes": 40135824,
+    "releaseUrl": "https://github.com/kernel64/HarissaCube/releases/tag/v0.1.0-beta",
+    "licenseId": "GPL-2.0",
+    "licenseUrl": "https://api.github.com/licenses/gpl-2.0"
   },
   {
     "id": "raycarrot-rayman3readvanced",
@@ -6713,7 +6731,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 1003,
+    "stars": 1002,
     "description": "Unofficial native PC and Steam Deck port of Tears of the Kingdom 1.4.3 using static recompilation. Builds locally from the player's own extracted game dump; no game files included.",
     "version": "v0.4.0",
     "releasedAt": "2026-11-11",
@@ -6842,7 +6860,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 446,
+    "stars": 447,
     "description": "Super Mario Strikers for PC, Mac, Linux & Nintendo Switch. Ported from decompiled code. Not a recompilation.",
     "version": "v2.0.0",
     "releasedAt": "2026-11-09",
@@ -7371,7 +7389,7 @@
       "Android",
       "iOS"
     ],
-    "stars": 1633,
+    "stars": 1634,
     "description": "Unofficial Windows/Linux/macOS/Android/iOS Port of Animal Crossing Gamecube",
     "version": "v1.0.0",
     "releasedAt": "2026-11-02",
@@ -8101,7 +8119,7 @@
     "console": "Nintendo Switch",
     "mechanism": "native",
     "platforms": [],
-    "stars": 8623,
+    "stars": 8624,
     "description": "Play your own Tears of the Kingdom and Breath of the Wild natively on Apple silicon Mac, iPhone and iPad. Not an emulator: the game's ARM64 code runs directly, NVN rebuilt on Metal. Bring your own game.",
     "version": "v2026.10.25",
     "releasedAt": "2026-10-25",
