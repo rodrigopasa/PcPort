@@ -183,7 +183,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 892,
+    "stars": 893,
     "description": "A native Windows PC port of Super Mario Odyssey by static recompilation. Bring your own game: no game files included.",
     "version": "v1.4.1",
     "releasedAt": "2026-12-12",
@@ -558,7 +558,7 @@
     "console": "Xbox 360",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 393,
+    "stars": 394,
     "description": "A static recompilation of Midnight Club: Los Angeles (Complete Edition) for Windows and Linux (x86-64), built on the ReXGlue SDK.",
     "version": "code-493b6068d118",
     "releasedAt": "2026-12-12",
@@ -643,7 +643,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 1711,
+    "stars": 1713,
     "description": "Static recompilation of Donkey Kong Bananza (Switch 2) to native Windows and Linux with Vulkan. 0.7.0 out: ambient occlusion, FXAA, XeSS, high-res and far shadows, NVIDIA Reflex, DLSS model choice, DLSS and AMD FSR 4 frame generation on Linux, RomFS straight from .nup. Requirements: docs/requirements.md. Roadmap: #10. No game files included.",
     "version": "v0.7.0",
     "releasedAt": "2026-12-12",
@@ -651,6 +651,117 @@
     "releaseUrl": "https://github.com/Lucas-blip-png/dkb-pc-recomp/releases/tag/v0.7.0",
     "licenseId": "GPL-3.0",
     "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
+    "curated": true
+  },
+  {
+    "id": "mkst-sssv",
+    "repo": "mkst/sssv",
+    "title": "Space Station Silicon Valley",
+    "game": "space-station-silicon-valley",
+    "author": "mkst",
+    "console": "Nintendo 64",
+    "mechanism": "in-progress",
+    "platforms": [],
+    "stars": 70,
+    "description": "WIP Space Station Silicon Valley N64 Decomp",
+    "version": null,
+    "releasedAt": "2026-12-12",
+    "sizeBytes": null,
+    "releaseUrl": "https://github.com/mkst/sssv/releases",
+    "licenseId": "CC0-1.0",
+    "licenseUrl": "https://api.github.com/licenses/cc0-1.0",
+    "curated": true
+  },
+  {
+    "id": "droogie-bbhost",
+    "repo": "droogie/bbhost",
+    "title": "Bloodborne",
+    "game": "bloodborne",
+    "author": "droogie",
+    "console": "PlayStation 4",
+    "mechanism": "native",
+    "platforms": [
+      "Windows",
+      "Linux"
+    ],
+    "stars": 952,
+    "description": "Definitive Bloodborne PC Experience",
+    "version": "v0.2.37",
+    "releasedAt": "2026-12-12",
+    "sizeBytes": 224804352,
+    "releaseUrl": "https://github.com/droogie/bbhost/releases/tag/v0.2.37",
+    "licenseId": "GPL-3.0",
+    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
+    "curated": true
+  },
+  {
+    "id": "yuutatsubasa-chaotixrecompiled",
+    "repo": "YuutaTsubasa/ChaotixRecompiled",
+    "title": "Knuckles' Chaotix",
+    "game": "knuckles-chaotix",
+    "author": "YuutaTsubasa",
+    "console": "Sega 32X",
+    "mechanism": "recompiled",
+    "platforms": [
+      "Windows",
+      "Linux",
+      "macOS",
+      "Android",
+      "iOS"
+    ],
+    "stars": 84,
+    "description": "Static recompilation of the Sega 32X game Knuckles' Chaotix into native C++ (Windows/Linux/macOS/Android), with true widescreen. Bring your own ROM; no game data included.",
+    "version": "v0.16.1",
+    "releasedAt": "2026-12-12",
+    "sizeBytes": 33557384,
+    "releaseUrl": "https://github.com/YuutaTsubasa/ChaotixRecompiled/releases/tag/v0.16.1",
+    "licenseId": "MIT",
+    "licenseUrl": "https://api.github.com/licenses/mit",
+    "curated": true
+  },
+  {
+    "id": "opengp-dev-opengp",
+    "repo": "OpenGP-dev/OpenGP",
+    "title": "Mario Kart Arcade GP e GP 2",
+    "game": null,
+    "author": "OpenGP-dev",
+    "console": "Arcade",
+    "mechanism": "recompiled",
+    "platforms": [
+      "Windows",
+      "Linux",
+      "macOS"
+    ],
+    "stars": 124,
+    "description": "A native PC port of Mario Kart Arcade GP and GP 2 by static recompilation. Builds the games from your own disc images.",
+    "version": "v1.1.1",
+    "releasedAt": "2026-12-12",
+    "sizeBytes": 54796242,
+    "releaseUrl": "https://github.com/OpenGP-dev/OpenGP/releases/tag/v1.1.1",
+    "licenseId": "GPL-3.0",
+    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
+    "curated": true
+  },
+  {
+    "id": "zer0ducksgiven-forza-motorsport-2-regpu",
+    "repo": "zer0ducksgiven/Forza-Motorsport-2-ReGPU",
+    "title": "Forza Motorsport 2",
+    "game": "forza-motorsport-2",
+    "author": "zer0ducksgiven",
+    "console": "Xbox 360",
+    "mechanism": "recompiled",
+    "platforms": [
+      "Windows",
+      "Linux"
+    ],
+    "stars": 93,
+    "description": "Native PC port of Forza Motorsport 2: static recompilation of the CPU code and a native D3D12 renderer",
+    "version": "v0.15.0",
+    "releasedAt": "2026-12-12",
+    "sizeBytes": 152671297,
+    "releaseUrl": "https://github.com/zer0ducksgiven/Forza-Motorsport-2-ReGPU/releases/tag/v0.15.0",
+    "licenseId": "MIT",
+    "licenseUrl": "https://api.github.com/licenses/mit",
     "curated": true
   },
   {
@@ -745,7 +856,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 1280,
+    "stars": 1281,
     "description": "A cozy life-simulation and sandbox builder with fantastical creatures (Switch 2), recompiled to run natively on Windows, Linux and macOS. Multiplayer, all events, modding, enhancements and more.",
     "version": "v0.25.3",
     "releasedAt": "2026-12-11",
@@ -1057,25 +1168,6 @@
     "curated": true
   },
   {
-    "id": "mkst-sssv",
-    "repo": "mkst/sssv",
-    "title": "Space Station Silicon Valley",
-    "game": "space-station-silicon-valley",
-    "author": "mkst",
-    "console": "Nintendo 64",
-    "mechanism": "in-progress",
-    "platforms": [],
-    "stars": 70,
-    "description": "WIP Space Station Silicon Valley N64 Decomp",
-    "version": null,
-    "releasedAt": "2026-12-11",
-    "sizeBytes": null,
-    "releaseUrl": "https://github.com/mkst/sssv/releases",
-    "licenseId": "CC0-1.0",
-    "licenseUrl": "https://api.github.com/licenses/cc0-1.0",
-    "curated": true
-  },
-  {
     "id": "elie-0066-spr-recomp-project",
     "repo": "Elie-0066/SPR-Recomp-Project",
     "title": "Splatoon Raiders",
@@ -1132,7 +1224,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 184,
+    "stars": 190,
     "description": "GTA San Andreas (PS2) statically recompiled into a native program, with mod support. Bring your own disc.",
     "version": "v0.1.1",
     "releasedAt": "2026-12-11",
@@ -1394,7 +1486,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 1989,
+    "stars": 1990,
     "description": "Zelda Wind Waker HD Recomp",
     "version": "v0.6.2",
     "releasedAt": "2026-12-10",
@@ -1402,28 +1494,6 @@
     "releaseUrl": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/tag/v0.6.2",
     "licenseId": "MPL-2.0",
     "licenseUrl": "https://api.github.com/licenses/mpl-2.0",
-    "curated": true
-  },
-  {
-    "id": "droogie-bbhost",
-    "repo": "droogie/bbhost",
-    "title": "Bloodborne",
-    "game": "bloodborne",
-    "author": "droogie",
-    "console": "PlayStation 4",
-    "mechanism": "native",
-    "platforms": [
-      "Windows",
-      "Linux"
-    ],
-    "stars": 952,
-    "description": "Definitive Bloodborne PC Experience",
-    "version": "v0.2.36",
-    "releasedAt": "2026-12-10",
-    "sizeBytes": 223996416,
-    "releaseUrl": "https://github.com/droogie/bbhost/releases/tag/v0.2.36",
-    "licenseId": "GPL-3.0",
-    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
     "curated": true
   },
   {
@@ -1971,7 +2041,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 87,
+    "stars": 88,
     "description": "Static recompilation of Skyward Sword HD for Windows, Linux and macOS (Vulkan / Metal). Unofficial, not affiliated with Nintendo",
     "version": "v0.9.0",
     "releasedAt": "2026-12-09",
@@ -1991,7 +2061,7 @@
     "platforms": [
       "Linux"
     ],
-    "stars": 2195,
+    "stars": 2196,
     "description": "Native Windows port of Shadow of the Colossus (PS4, CUSA08809) - bring your own game dump. Port nativo para PC.",
     "version": "v0.80",
     "releasedAt": "2026-12-09",
@@ -2163,7 +2233,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 58,
+    "stars": 59,
     "description": "Yakuza: Dead Souls (PS3) recompiled into a native PC program for Windows and Linux. 60 FPS, Vulkan, no emulator. Bring your own disc (BLUS30826).",
     "version": "v0.3.2",
     "releasedAt": "2026-12-09",
@@ -2242,7 +2312,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 5945,
+    "stars": 5946,
     "description": "Bloodborne running natively on Windows 10/11: launcher in 13 languages, DLSS, FSR 3.1/4, unlocked FPS, cheats, mods, one-click updates.",
     "version": "windows-v1.9.9",
     "releasedAt": "2026-12-08",
@@ -2358,31 +2428,6 @@
     "releaseUrl": "https://github.com/ReRevvedRecomp/rerevved/releases/tag/v0.8.3",
     "licenseId": "GPL-3.0",
     "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
-    "curated": true
-  },
-  {
-    "id": "yuutatsubasa-chaotixrecompiled",
-    "repo": "YuutaTsubasa/ChaotixRecompiled",
-    "title": "Knuckles' Chaotix",
-    "game": "knuckles-chaotix",
-    "author": "YuutaTsubasa",
-    "console": "Sega 32X",
-    "mechanism": "recompiled",
-    "platforms": [
-      "Windows",
-      "Linux",
-      "macOS",
-      "Android",
-      "iOS"
-    ],
-    "stars": 84,
-    "description": "Static recompilation of the Sega 32X game Knuckles' Chaotix into native C++ (Windows/Linux/macOS/Android), with true widescreen. Bring your own ROM; no game data included.",
-    "version": "v0.16.0",
-    "releasedAt": "2026-12-08",
-    "sizeBytes": 33497016,
-    "releaseUrl": "https://github.com/YuutaTsubasa/ChaotixRecompiled/releases/tag/v0.16.0",
-    "licenseId": "MIT",
-    "licenseUrl": "https://api.github.com/licenses/mit",
     "curated": true
   },
   {
@@ -2986,29 +3031,6 @@
     "licenseUrl": "https://api.github.com/licenses/mit"
   },
   {
-    "id": "opengp-dev-opengp",
-    "repo": "OpenGP-dev/OpenGP",
-    "title": "Mario Kart Arcade GP e GP 2",
-    "game": null,
-    "author": "OpenGP-dev",
-    "console": "Arcade",
-    "mechanism": "recompiled",
-    "platforms": [
-      "Windows",
-      "Linux",
-      "macOS"
-    ],
-    "stars": 124,
-    "description": "A native PC port of Mario Kart Arcade GP and GP 2 by static recompilation. Builds the games from your own disc images.",
-    "version": "v1.1.0",
-    "releasedAt": "2026-12-06",
-    "sizeBytes": 54344103,
-    "releaseUrl": "https://github.com/OpenGP-dev/OpenGP/releases/tag/v1.1.0",
-    "licenseId": "GPL-3.0",
-    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
-    "curated": true
-  },
-  {
     "id": "pixl27-projectrecity",
     "repo": "pixl27/ProjectReCity",
     "title": "Grand Theft Auto VI",
@@ -3149,7 +3171,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 46,
+    "stars": 48,
     "description": "Native PC port of Xbox 360 version of Grand Theft Autio IV",
     "version": "v0.9.0",
     "releasedAt": "2026-12-06",
@@ -3234,7 +3256,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 9070,
+    "stars": 9073,
     "description": "Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64, with a Vulkan renderer. Game files not included.",
     "version": "v0.5.2",
     "releasedAt": "2026-12-05",
@@ -3275,7 +3297,7 @@
     "console": "Xbox 360",
     "mechanism": "native",
     "platforms": [],
-    "stars": 50,
+    "stars": 51,
     "description": "Native YouTube app for the Xbox 360 with no PC needed. Your own account, live streams, 720p60 and sound on a Google Nest.",
     "version": "v0.4.1",
     "releasedAt": "2026-12-05",
@@ -3453,7 +3475,7 @@
       "Android",
       "iOS"
     ],
-    "stars": 114,
+    "stars": 115,
     "description": "Android · iOS · Windows · Linux — Nightjar, a native port of Resident Evil 4 (GameCube) built from the game's decompilation. No emulator. Touch, controller, keyboard and mouse. Bring your own disc. Linux build in progress.",
     "version": "nightly-20261204-2",
     "releasedAt": "2026-12-04",
@@ -4256,28 +4278,6 @@
     "curated": true
   },
   {
-    "id": "zer0ducksgiven-forza-motorsport-2-regpu",
-    "repo": "zer0ducksgiven/Forza-Motorsport-2-ReGPU",
-    "title": "Forza Motorsport 2",
-    "game": "forza-motorsport-2",
-    "author": "zer0ducksgiven",
-    "console": "Xbox 360",
-    "mechanism": "recompiled",
-    "platforms": [
-      "Windows",
-      "Linux"
-    ],
-    "stars": 93,
-    "description": "Native PC port of Forza Motorsport 2: static recompilation of the CPU code and a native D3D12 renderer",
-    "version": "v0.14.3",
-    "releasedAt": "2026-11-30",
-    "sizeBytes": 152640925,
-    "releaseUrl": "https://github.com/zer0ducksgiven/Forza-Motorsport-2-ReGPU/releases/tag/v0.14.3",
-    "licenseId": "MIT",
-    "licenseUrl": "https://api.github.com/licenses/mit",
-    "curated": true
-  },
-  {
     "id": "aoxzh-bayo3-recomp",
     "repo": "aoxzh/bayo3-recomp",
     "title": "Bayonetta 3",
@@ -4328,7 +4328,7 @@
     "console": "Xbox",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 547,
+    "stars": 548,
     "description": "An unofficial original Xbox version PC port of Splinter Cell: Double Agent via static recompilation.",
     "version": "V4",
     "releasedAt": "2026-11-30",
@@ -4973,7 +4973,7 @@
       "Android",
       "iOS"
     ],
-    "stars": 284,
+    "stars": 286,
     "description": "A PC port of Downhill Domination (PS2), built on a matching decompilation. Bring your own disc.",
     "version": "v0.8.13",
     "releasedAt": "2026-11-25",
@@ -5015,7 +5015,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 2635,
+    "stars": 2636,
     "description": "Native PC port of P.T. (runs from your own PS4 game files)",
     "version": "v1.1.2",
     "releasedAt": "2026-11-25",
@@ -5694,7 +5694,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 1119,
+    "stars": 1120,
     "description": "A playable preview of Forza Horizon static recompilation",
     "version": "v0.9.5",
     "releasedAt": "2026-11-20",
@@ -6218,7 +6218,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 762,
+    "stars": 763,
     "description": "",
     "version": "1.6.1",
     "releasedAt": "2026-11-15",
@@ -6815,7 +6815,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 238,
+    "stars": 239,
     "description": "Forza Motorsport 4 native on PC",
     "version": "v0.3.11",
     "releasedAt": "2026-11-10",
@@ -8161,7 +8161,7 @@
     "console": "Nintendo Switch",
     "mechanism": "native",
     "platforms": [],
-    "stars": 8645,
+    "stars": 8646,
     "description": "Play your own Tears of the Kingdom and Breath of the Wild natively on Apple silicon Mac, iPhone and iPad. Not an emulator: the game's ARM64 code runs directly, NVN rebuilt on Metal. Bring your own game.",
     "version": "v2026.10.25",
     "releasedAt": "2026-10-25",
@@ -9526,7 +9526,7 @@
       "Android",
       "iOS"
     ],
-    "stars": 6660,
+    "stars": 6661,
     "description": "Dusklight brings a classic adventure to PC and mobile platforms with a variety of fixes and improvements.",
     "version": "v2.0.3",
     "releasedAt": "2026-09-30",
