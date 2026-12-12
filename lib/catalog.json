@@ -162,10 +162,10 @@
     ],
     "stars": 53,
     "description": "AI-written static recompilation of Mario Party (N64, USA) for PC and the web. Bring your own ROM.",
-    "version": "v0.2.82",
+    "version": "v0.2.83",
     "releasedAt": "2026-12-12",
-    "sizeBytes": 89010176,
-    "releaseUrl": "https://github.com/n64hub/mario-party-recomp/releases/tag/v0.2.82",
+    "sizeBytes": 89014272,
+    "releaseUrl": "https://github.com/n64hub/mario-party-recomp/releases/tag/v0.2.83",
     "licenseId": "GPL-3.0",
     "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
     "curated": true
@@ -425,7 +425,7 @@
     "console": "PC",
     "mechanism": "in-progress",
     "platforms": [],
-    "stars": 130,
+    "stars": 186,
     "description": "An unofficial Windows-focused research project exploring GTA VI desktop graphics, performance, input, and runtime considerations.",
     "version": null,
     "releasedAt": "2026-12-12",
@@ -443,7 +443,7 @@
     "console": "PC",
     "mechanism": "in-progress",
     "platforms": [],
-    "stars": 130,
+    "stars": 186,
     "description": "GTA6 Vice City Port Research explores the graphics, performance, input, and runtime considerations involved in bringing GTA VI to Windows desktops.",
     "version": null,
     "releasedAt": "2026-12-12",
@@ -461,7 +461,7 @@
     "console": "PC",
     "mechanism": "in-progress",
     "platforms": [],
-    "stars": 131,
+    "stars": 186,
     "description": "GTA 6 Vice City PC Research explores unofficial Windows porting concepts, including graphics, performance, input and runtime compatibility.",
     "version": null,
     "releasedAt": "2026-12-12",
@@ -479,7 +479,7 @@
     "console": "PC",
     "mechanism": "in-progress",
     "platforms": [],
-    "stars": 130,
+    "stars": 185,
     "description": "An unofficial Windows-focused research project for exploring GTA VI desktop porting, graphics, performance, input, and compatibility concepts.",
     "version": null,
     "releasedAt": "2026-12-12",
@@ -487,6 +487,27 @@
     "releaseUrl": "https://github.com/WraithRegentBeam/GTA6-Vice-City-Windows-Research/releases",
     "licenseId": null,
     "licenseUrl": null
+  },
+  {
+    "id": "teclilla18-sonic-riders-recomp",
+    "repo": "teclilla18/sonic-riders-recomp",
+    "title": "Sonic Riders",
+    "game": "sonic-riders",
+    "author": "teclilla18",
+    "console": "GameCube",
+    "mechanism": "recompiled",
+    "platforms": [
+      "Linux"
+    ],
+    "stars": 115,
+    "description": "Native port of Sonic Riders (GameCube) for Windows, Linux / Steam Deck, Nintendo Switch, Switch 2 (experimental alpha), Android and iPhone / iPad. Built from your own disc image; no game data included.",
+    "version": "v0.14.2",
+    "releasedAt": "2026-12-12",
+    "sizeBytes": 107959214,
+    "releaseUrl": "https://github.com/teclilla18/sonic-riders-recomp/releases/tag/v0.14.2",
+    "licenseId": "MPL-2.0",
+    "licenseUrl": "https://api.github.com/licenses/mpl-2.0",
+    "curated": true
   },
   {
     "id": "mzzvxm-larecomp",
@@ -554,7 +575,7 @@
     "console": "Nintendo Switch",
     "mechanism": "native",
     "platforms": [],
-    "stars": 2529,
+    "stars": 2530,
     "description": "Decompilation of The Legend of Zelda: Breath of the Wild (Switch 1.5.0)",
     "version": null,
     "releasedAt": "2026-12-11",
@@ -599,7 +620,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 1276,
+    "stars": 1278,
     "description": "A cozy life-simulation and sandbox builder with fantastical creatures (Switch 2), recompiled to run natively on Windows, Linux and macOS. Multiplayer, all events, modding, enhancements and more.",
     "version": "v0.25.3",
     "releasedAt": "2026-12-11",
@@ -744,27 +765,6 @@
     "curated": true
   },
   {
-    "id": "teclilla18-sonic-riders-recomp",
-    "repo": "teclilla18/sonic-riders-recomp",
-    "title": "Sonic Riders",
-    "game": "sonic-riders",
-    "author": "teclilla18",
-    "console": "GameCube",
-    "mechanism": "recompiled",
-    "platforms": [
-      "Linux"
-    ],
-    "stars": 115,
-    "description": "Native port of Sonic Riders (GameCube) for Windows, Linux / Steam Deck, Nintendo Switch, Switch 2 (experimental alpha), Android and iPhone / iPad. Built from your own disc image; no game data included.",
-    "version": "v0.14.1",
-    "releasedAt": "2026-12-11",
-    "sizeBytes": 107745570,
-    "releaseUrl": "https://github.com/teclilla18/sonic-riders-recomp/releases/tag/v0.14.1",
-    "licenseId": "MPL-2.0",
-    "licenseUrl": "https://api.github.com/licenses/mpl-2.0",
-    "curated": true
-  },
-  {
     "id": "atlantean98-alien-trilogy-remastered",
     "repo": "Atlantean98/Alien-Trilogy-Remastered",
     "title": "Alien Trilogy",
@@ -819,7 +819,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 348,
+    "stars": 349,
     "description": "CPS-2 Recomp: unofficial native PC ports of Capcom CPS-2 arcade games (Street Fighter Alpha 2, Super Puzzle Fighter II Turbo, Vampire Savior) via static recompilation, with training modes, in one launcher: macOS, Linux, Steam Deck, Windows. Requires your own ROM sets. Beta.",
     "version": "v2.5.0",
     "releasedAt": "2026-12-11",
@@ -898,7 +898,7 @@
     "console": "PlayStation 2",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 46,
+    "stars": 47,
     "description": "Native PC port of Valkyrie Profile 2: Silmeria (USA, SLUS-21452) by static recompilation with PS2Recomp: native renderer and audio, no GS/VU1/SPU2 emulation. No game data or keys included.",
     "version": null,
     "releasedAt": "2026-12-11",
@@ -1046,7 +1046,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 151,
+    "stars": 156,
     "description": "GTA San Andreas (PS2) statically recompiled into a native program, with mod support. Bring your own disc.",
     "version": "v0.1.1",
     "releasedAt": "2026-12-11",
@@ -1068,7 +1068,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 78,
+    "stars": 79,
     "description": "The Need for Speed SE (1996) on a new open-source engine, written from scratch in C: not an emulator, not a recompiled executable. Race it as it shipped, or with night, weather, new layouts and mods. macOS, Windows, Linux. Bring your own CD.",
     "version": "v0.16.2",
     "releasedAt": "2026-12-11",
@@ -1308,7 +1308,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 1987,
+    "stars": 1988,
     "description": "Zelda Wind Waker HD Recomp",
     "version": "v0.6.2",
     "releasedAt": "2026-12-10",
@@ -2096,7 +2096,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 51,
+    "stars": 54,
     "description": "Yakuza: Dead Souls (PS3) recompiled into a native PC program for Windows and Linux. 60 FPS, Vulkan, no emulator. Bring your own disc (BLUS30826).",
     "version": "v0.3.2",
     "releasedAt": "2026-12-09",
@@ -2175,7 +2175,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 5940,
+    "stars": 5941,
     "description": "Bloodborne running natively on Windows 10/11: launcher in 13 languages, DLSS, FSR 3.1/4, unlocked FPS, cheats, mods, one-click updates.",
     "version": "windows-v1.9.9",
     "releasedAt": "2026-12-08",
@@ -3211,7 +3211,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 9057,
+    "stars": 9059,
     "description": "Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64, with a Vulkan renderer. Game files not included.",
     "version": "v0.5.2",
     "releasedAt": "2026-12-05",
@@ -4115,7 +4115,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 104,
+    "stars": 105,
     "description": "DOAX 2 Recompilation with RexGlue",
     "version": "v1.2.4",
     "releasedAt": "2026-12-01",
@@ -7623,7 +7623,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 34488,
+    "stars": 34486,
     "description": "PlayStation 4 emulator for Windows, Linux, macOS and FreeBSD written in C++",
     "version": "v.0.21.0",
     "releasedAt": "2026-10-30",
@@ -8511,7 +8511,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 419,
+    "stars": 418,
     "description": "A playable PC port of Sly Cooper and the Thievius Raccoonus, rebuilt through reverse engineering.",
     "version": "decompilation",
     "releasedAt": "2026-10-21",
@@ -9334,7 +9334,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 198,
+    "stars": 199,
     "description": "Deadly Premonition (Xbox 360) native PC port by static recompilation - v2.0.14: native DirectX 12 renderer ready for testing (up to 4x internal resolution); 60 FPS, mouse look, keyboard driving, FSR 3, ISO installer, PAL + USA",
     "version": "v2.0.14",
     "releasedAt": "2026-10-03",
@@ -9415,7 +9415,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 294,
+    "stars": 295,
     "description": "",
     "version": "V1.2.2",
     "releasedAt": "2026-10-02",
