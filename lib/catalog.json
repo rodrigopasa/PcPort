@@ -202,7 +202,7 @@
     "console": "PC",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 166,
+    "stars": 167,
     "description": "Port of Longshot targeting 0400486024****** rev 1.1.1 NS2 for Oberon APU optimized for RDNA2-class GPU (compute shaders) and a stable 30 (up to 60 with framegen) on PS5. Build on Linux/Windows(WSL) - No copyrighted files included ",
     "version": "v3.2.0-bugfix",
     "releasedAt": "2026-12-12",
@@ -576,13 +576,15 @@
     "author": "TheBozos",
     "console": "PlayStation 2",
     "mechanism": "recompiled",
-    "platforms": [],
+    "platforms": [
+      "Linux"
+    ],
     "stars": 51,
     "description": "Native PC port of Valkyrie Profile 2: Silmeria (USA, SLUS-21452) by static recompilation with PS2Recomp: native renderer and audio, no GS/VU1/SPU2 emulation. No game data or keys included.",
-    "version": null,
+    "version": "v0.1.3",
     "releasedAt": "2026-12-12",
-    "sizeBytes": null,
-    "releaseUrl": "https://github.com/TheBozos/VP2S_Recomp/releases",
+    "sizeBytes": 452279508,
+    "releaseUrl": "https://github.com/TheBozos/VP2S_Recomp/releases/tag/v0.1.3",
     "licenseId": "NOASSERTION",
     "licenseUrl": null
   },
@@ -621,7 +623,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 77,
+    "stars": 78,
     "description": "Open-source engine port of Harry Potter and the Philosopher's Stone / Sorcerer's Stone (PC, 2001), checked against the original. Native on macOS, Windows and Linux. Requires your own game files.",
     "version": "v1.2.0",
     "releasedAt": "2026-12-12",
@@ -1048,7 +1050,7 @@
     "console": "Nintendo Switch",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 671,
+    "stars": 672,
     "description": "Unofficial static recompilation of Bayonetta 2 (Switch) for Windows. Builds the game on your PC from your own legally dumped copy. No game files, keys or SDK code included.",
     "version": "v0.3.5",
     "releasedAt": "2026-12-12",
@@ -1056,6 +1058,74 @@
     "releaseUrl": "https://github.com/K0NL/B2recomp/releases/tag/v0.3.5",
     "licenseId": "GPL-3.0",
     "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
+    "curated": true
+  },
+  {
+    "id": "featurejosh-recompia",
+    "repo": "Dittobyte/Recompia",
+    "title": "Pokémon Pokopia",
+    "game": "pokemon-pokopia",
+    "author": "Dittobyte",
+    "console": "Nintendo Switch 2",
+    "mechanism": "recompiled",
+    "platforms": [
+      "Windows",
+      "Linux",
+      "macOS",
+      "Android"
+    ],
+    "stars": 1284,
+    "description": "A cozy life-simulation and sandbox builder with fantastical creatures (Switch 2), recompiled to run natively on Windows, Linux and macOS. Multiplayer, all events, modding, enhancements and more.",
+    "version": "v0.25.4",
+    "releasedAt": "2026-12-12",
+    "sizeBytes": 206314319,
+    "releaseUrl": "https://github.com/Dittobyte/Recompia/releases/tag/v0.25.4",
+    "licenseId": "GPL-3.0",
+    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
+    "curated": true
+  },
+  {
+    "id": "saulob-dragons-crown-pro-pc",
+    "repo": "saulob/dragons-crown-pro-pc",
+    "title": "Dragon's Crown Pro",
+    "game": "dragons-crown",
+    "author": "saulob",
+    "console": "PlayStation 4",
+    "mechanism": "native",
+    "platforms": [
+      "Windows",
+      "Linux",
+      "Android"
+    ],
+    "stars": 674,
+    "description": "Dragon's Crown Pro native PC port for Windows, with direct PS4 PKG installation, TRG launcher and modern graphics options",
+    "version": "v2.0.0",
+    "releasedAt": "2026-12-12",
+    "sizeBytes": 42553178,
+    "releaseUrl": "https://github.com/saulob/dragons-crown-pro-pc/releases/tag/v2.0.0",
+    "licenseId": "GPL-2.0",
+    "licenseUrl": "https://api.github.com/licenses/gpl-2.0",
+    "curated": true
+  },
+  {
+    "id": "rotmill-dino-crisis-modern-edition",
+    "repo": "Rotmill/Dino-Crisis-Modern-Edition",
+    "title": "Dino Crisis",
+    "game": "dino-crisis",
+    "author": "Rotmill",
+    "console": "PlayStation",
+    "mechanism": "recompiled",
+    "platforms": [
+      "Windows"
+    ],
+    "stars": 200,
+    "description": "Fan mod of Dino Crisis (PS1). It brings a modern Resident evil Remakes like over-the-shoulder camera, updated controls, visual/gameplay improvements, and plenty of Quality of Life settings to customize the experience to your liking.",
+    "version": "v1.08",
+    "releasedAt": "2026-12-12",
+    "sizeBytes": 195140608,
+    "releaseUrl": "https://github.com/Rotmill/Dino-Crisis-Modern-Edition/releases/tag/v1.08",
+    "licenseId": "NOASSERTION",
+    "licenseUrl": null,
     "curated": true
   },
   {
@@ -1096,30 +1166,6 @@
     "releaseUrl": "https://github.com/undecuple/project-pyrrhus/releases/tag/v0.1.16",
     "licenseId": "MIT",
     "licenseUrl": "https://api.github.com/licenses/mit",
-    "curated": true
-  },
-  {
-    "id": "featurejosh-recompia",
-    "repo": "Dittobyte/Recompia",
-    "title": "Pokémon Pokopia",
-    "game": "pokemon-pokopia",
-    "author": "Dittobyte",
-    "console": "Nintendo Switch 2",
-    "mechanism": "recompiled",
-    "platforms": [
-      "Windows",
-      "Linux",
-      "macOS",
-      "Android"
-    ],
-    "stars": 1284,
-    "description": "A cozy life-simulation and sandbox builder with fantastical creatures (Switch 2), recompiled to run natively on Windows, Linux and macOS. Multiplayer, all events, modding, enhancements and more.",
-    "version": "v0.25.3",
-    "releasedAt": "2026-12-11",
-    "sizeBytes": 206300095,
-    "releaseUrl": "https://github.com/Dittobyte/Recompia/releases/tag/v0.25.3",
-    "licenseId": "GPL-3.0",
-    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
     "curated": true
   },
   {
@@ -1244,7 +1290,7 @@
     "console": "PlayStation",
     "mechanism": "native",
     "platforms": [],
-    "stars": 65,
+    "stars": 66,
     "description": "Alien Trilogy: Remastered - a native Windows port of Alien Trilogy (1996) with new modes. Bring your own PS1 disc; no game files included.",
     "version": null,
     "releasedAt": "2026-12-11",
@@ -1309,7 +1355,7 @@
     "console": "Nintendo DS",
     "mechanism": "native",
     "platforms": [],
-    "stars": 629,
+    "stars": 630,
     "description": "Decompilation of Pokémon Platinum",
     "version": null,
     "releasedAt": "2026-12-11",
@@ -1440,7 +1486,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 207,
+    "stars": 211,
     "description": "GTA San Andreas (PS2) statically recompiled into a native program, with mod support. Bring your own disc.",
     "version": "v0.1.1",
     "releasedAt": "2026-12-11",
@@ -2394,7 +2440,7 @@
     "console": "Xbox 360",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 44,
+    "stars": 45,
     "description": "Unofficial native PC port of Tekken 6 (Xbox 360) via static recompilation.",
     "version": "V4",
     "releasedAt": "2026-12-09",
@@ -2544,7 +2590,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 124,
+    "stars": 125,
     "description": "Play Midtown Madness 3 natively on Windows 10/11 and Linux: your resolution, widescreen, up to 120 fps, controller or keyboard, and optional mods. Get the installer from Releases; you need your own copy of the Xbox game.",
     "version": "v2.8.9",
     "releasedAt": "2026-12-08",
@@ -3163,7 +3209,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 287,
+    "stars": 288,
     "description": "A matching decompilation and PC port for the Ratchet & Clank series",
     "version": "launcher-v1.2.0",
     "releasedAt": "2026-12-06",
@@ -3208,7 +3254,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 132,
+    "stars": 133,
     "description": "A native PC port of SSX (2012), decoded from the Xbox 360 disc and rebuilt in Rust on Bevy.",
     "version": "v0.4.3",
     "releasedAt": "2026-12-06",
@@ -3886,28 +3932,6 @@
     "curated": true
   },
   {
-    "id": "saulob-dragons-crown-pro-pc",
-    "repo": "saulob/dragons-crown-pro-pc",
-    "title": "Dragon's Crown Pro",
-    "game": "dragons-crown",
-    "author": "saulob",
-    "console": "PlayStation 4",
-    "mechanism": "native",
-    "platforms": [
-      "Windows",
-      "Linux"
-    ],
-    "stars": 674,
-    "description": "Dragon's Crown Pro native PC port for Windows, with direct PS4 PKG installation, TRG launcher and modern graphics options",
-    "version": "v1.7.0",
-    "releasedAt": "2026-12-03",
-    "sizeBytes": 42359195,
-    "releaseUrl": "https://github.com/saulob/dragons-crown-pro-pc/releases/tag/v1.7.0",
-    "licenseId": "GPL-2.0",
-    "licenseUrl": "https://api.github.com/licenses/gpl-2.0",
-    "curated": true
-  },
-  {
     "id": "birabittoh-eternalsonatareprise",
     "repo": "birabittoh/EternalSonataReprise",
     "title": "Eternal Sonata",
@@ -4135,7 +4159,7 @@
       "Linux",
       "iOS"
     ],
-    "stars": 721,
+    "stars": 722,
     "description": "The Legend of Zelda: The Wind Waker Recompiled. Native for macOS, iOS, Windows, Linux, and Android.",
     "version": "v0.13.0",
     "releasedAt": "2026-12-01",
@@ -5648,7 +5672,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 143,
+    "stars": 144,
     "description": "Project Gotham Racing 2 recompilation for a native PC port.",
     "version": "v1.6.4",
     "releasedAt": "2026-11-21",
@@ -6490,7 +6514,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 858,
+    "stars": 857,
     "description": "A native Windows and Linux port of Grand Theft Auto: Vice City Stories (PS2, USA, SLUS-21590), made by recompiling the game's PS2 executable into C++",
     "version": "v0.3.0",
     "releasedAt": "2026-11-14",
@@ -6685,7 +6709,7 @@
     "console": "PSP",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 242,
+    "stars": 243,
     "description": "Unofficial native PC ports of God of War: Chains of Olympus and Ghost of Sparta (PSP) by static recompilation. Bring your own disc.",
     "version": "v1.6.0",
     "releasedAt": "2026-11-13",
@@ -7523,27 +7547,6 @@
     "sizeBytes": 16652425,
     "releaseUrl": "https://github.com/Jorge262007/FFTARecomp/releases/tag/3.1",
     "licenseId": null,
-    "licenseUrl": null,
-    "curated": true
-  },
-  {
-    "id": "rotmill-dino-crisis-modern-edition",
-    "repo": "Rotmill/Dino-Crisis-Modern-Edition",
-    "title": "Dino Crisis",
-    "game": "dino-crisis",
-    "author": "Rotmill",
-    "console": "PlayStation",
-    "mechanism": "recompiled",
-    "platforms": [
-      "Windows"
-    ],
-    "stars": 200,
-    "description": "Fan mod of Dino Crisis (PS1). It brings a modern Resident evil Remakes like over-the-shoulder camera, updated controls, visual/gameplay improvements, and plenty of Quality of Life settings to customize the experience to your liking.",
-    "version": "v1.07",
-    "releasedAt": "2026-11-01",
-    "sizeBytes": 143564800,
-    "releaseUrl": "https://github.com/Rotmill/Dino-Crisis-Modern-Edition/releases/tag/v1.07",
-    "licenseId": "NOASSERTION",
     "licenseUrl": null,
     "curated": true
   },
@@ -9086,7 +9089,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 49,
+    "stars": 50,
     "description": "A static recompilation of God of War 2 HD from ps3 to windows",
     "version": "v0.1.0",
     "releasedAt": "2026-10-12",
