@@ -587,6 +587,73 @@
     "licenseUrl": null
   },
   {
+    "id": "caiuscodes-goldeneye-007-xbla-pc-recomp",
+    "repo": "CaiusCodes/GoldenEye-007-XBLA-PC-Recomp",
+    "title": "GoldenEye 007",
+    "game": "goldeneye-007",
+    "author": "CaiusCodes",
+    "console": "Xbox 360",
+    "mechanism": "recompiled",
+    "platforms": [
+      "Windows",
+      "Linux"
+    ],
+    "stars": 133,
+    "description": "Native Windows PC recompilation of the unreleased GoldenEye 007 Xbox 360/XBLA remaster using ReXGlue. Requires your own copy.",
+    "version": "v0.9.8d",
+    "releasedAt": "2026-12-12",
+    "sizeBytes": 38020016,
+    "releaseUrl": "https://github.com/CaiusCodes/GoldenEye-007-XBLA-PC-Recomp/releases/tag/v0.9.8d",
+    "licenseId": "NOASSERTION",
+    "licenseUrl": null,
+    "curated": true
+  },
+  {
+    "id": "artemnikonov-hpengine",
+    "repo": "artemnikonov/hpengine",
+    "title": "Harry Potter and the Philosopher's Stone / Sorcerer's Stone",
+    "game": null,
+    "author": "artemnikonov",
+    "console": "PC",
+    "mechanism": "native",
+    "platforms": [
+      "Windows",
+      "Linux",
+      "macOS"
+    ],
+    "stars": 76,
+    "description": "Open-source engine port of Harry Potter and the Philosopher's Stone / Sorcerer's Stone (PC, 2001), checked against the original. Native on macOS, Windows and Linux. Requires your own game files.",
+    "version": "v1.2.0",
+    "releasedAt": "2026-12-12",
+    "sizeBytes": 101529602,
+    "releaseUrl": "https://github.com/artemnikonov/hpengine/releases/tag/v1.2.0",
+    "licenseId": "GPL-3.0",
+    "licenseUrl": "https://api.github.com/licenses/gpl-3.0"
+  },
+  {
+    "id": "lucas-blip-png-dkb-pc-recomp",
+    "repo": "Lucas-blip-png/dkb-pc-recomp",
+    "title": "Donkey Kong Bananza",
+    "game": "donkey-kong-bananza",
+    "author": "Lucas-blip-png",
+    "console": "Nintendo Switch 2",
+    "mechanism": "in-progress",
+    "platforms": [
+      "Windows",
+      "Linux",
+      "macOS"
+    ],
+    "stars": 1711,
+    "description": "Static recompilation of Donkey Kong Bananza (Switch 2) to native Windows and Linux with Vulkan. 0.7.0 out: ambient occlusion, FXAA, XeSS, high-res and far shadows, NVIDIA Reflex, DLSS model choice, DLSS and AMD FSR 4 frame generation on Linux, RomFS straight from .nup. Requirements: docs/requirements.md. Roadmap: #10. No game files included.",
+    "version": "v0.7.0",
+    "releasedAt": "2026-12-12",
+    "sizeBytes": 225196536,
+    "releaseUrl": "https://github.com/Lucas-blip-png/dkb-pc-recomp/releases/tag/v0.7.0",
+    "licenseId": "GPL-3.0",
+    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
+    "curated": true
+  },
+  {
     "id": "maryncrt-ultimate-mortal-kombat-3-ios-decompiled",
     "repo": "MaryNCRT/Ultimate-Mortal-Kombat-3-iOS-Decompiled",
     "title": "Ultimate Mortal Kombat 3",
@@ -702,7 +769,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 116,
+    "stars": 117,
     "description": "A fully playable (AI assisted) static recompilation of Star Wars: Rogue Squadron on N64 for Windows 10, Linux, MacOS & Android",
     "version": "v1.0.3",
     "releasedAt": "2026-12-11",
@@ -770,7 +837,7 @@
       "Linux",
       "Android"
     ],
-    "stars": 189,
+    "stars": 191,
     "description": "Recomp of Asura's Wrath using RexGlue for PC. Supported on Windows, Linux and Android (dlc support, wip)",
     "version": "v0.4.9",
     "releasedAt": "2026-12-11",
@@ -1065,7 +1132,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 177,
+    "stars": 184,
     "description": "GTA San Andreas (PS2) statically recompiled into a native program, with mod support. Bring your own disc.",
     "version": "v0.1.1",
     "releasedAt": "2026-12-11",
@@ -1564,7 +1631,7 @@
       "Linux",
       "Android"
     ],
-    "stars": 115,
+    "stars": 116,
     "description": "Unofficial native ports of the classic Monster Hunter games for Windows, Linux and Android, via static recompilation. Freedom, Freedom 2 and Freedom Unite (PSP), plus 4 Ultimate and 4G (3DS) in preview. No emulator. Bring your own copy.",
     "version": "v0.16.0",
     "releasedAt": "2026-12-10",
@@ -2096,7 +2163,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 57,
+    "stars": 58,
     "description": "Yakuza: Dead Souls (PS3) recompiled into a native PC program for Windows and Linux. 60 FPS, Vulkan, no emulator. Bring your own disc (BLUS30826).",
     "version": "v0.3.2",
     "releasedAt": "2026-12-09",
@@ -2249,28 +2316,6 @@
     "releaseUrl": "https://github.com/kayliox/transformers-armada-recomp/releases/tag/setup-v1.0.7",
     "licenseId": "GPL-3.0",
     "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
-    "curated": true
-  },
-  {
-    "id": "caiuscodes-goldeneye-007-xbla-pc-recomp",
-    "repo": "CaiusCodes/GoldenEye-007-XBLA-PC-Recomp",
-    "title": "GoldenEye 007",
-    "game": "goldeneye-007",
-    "author": "CaiusCodes",
-    "console": "Xbox 360",
-    "mechanism": "recompiled",
-    "platforms": [
-      "Windows",
-      "Linux"
-    ],
-    "stars": 133,
-    "description": "Native Windows PC recompilation of the unreleased GoldenEye 007 Xbox 360/XBLA remaster using ReXGlue. Requires your own copy.",
-    "version": "v0.9.8c",
-    "releasedAt": "2026-12-08",
-    "sizeBytes": 37989130,
-    "releaseUrl": "https://github.com/CaiusCodes/GoldenEye-007-XBLA-PC-Recomp/releases/tag/v0.9.8c",
-    "licenseId": "NOASSERTION",
-    "licenseUrl": null,
     "curated": true
   },
   {
@@ -2829,7 +2874,7 @@
     "console": "Nintendo 64",
     "mechanism": "native",
     "platforms": [],
-    "stars": 62,
+    "stars": 63,
     "description": "N64 games for the Miyoo Mini, built from the decomp projects. Bring your own ROM.",
     "version": "1.6.1",
     "releasedAt": "2026-12-06",
@@ -2962,28 +3007,6 @@
     "licenseId": "GPL-3.0",
     "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
     "curated": true
-  },
-  {
-    "id": "artemnikonov-hpengine",
-    "repo": "artemnikonov/hpengine",
-    "title": "Harry Potter and the Philosopher's Stone / Sorcerer's Stone",
-    "game": null,
-    "author": "artemnikonov",
-    "console": "PC",
-    "mechanism": "native",
-    "platforms": [
-      "Windows",
-      "Linux",
-      "macOS"
-    ],
-    "stars": 75,
-    "description": "Open-source engine port of Harry Potter and the Philosopher's Stone / Sorcerer's Stone (PC, 2001), checked against the original. Native on macOS, Windows and Linux. Requires your own game files.",
-    "version": "v1.1.3",
-    "releasedAt": "2026-12-06",
-    "sizeBytes": 101451580,
-    "releaseUrl": "https://github.com/artemnikonov/hpengine/releases/tag/v1.1.3",
-    "licenseId": "GPL-3.0",
-    "licenseUrl": "https://api.github.com/licenses/gpl-3.0"
   },
   {
     "id": "pixl27-projectrecity",
@@ -3211,7 +3234,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 9068,
+    "stars": 9070,
     "description": "Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64, with a Vulkan renderer. Game files not included.",
     "version": "v0.5.2",
     "releasedAt": "2026-12-05",
@@ -3892,29 +3915,6 @@
     "releaseUrl": "https://github.com/saulob/alienation-pc/releases/tag/v0.2.2",
     "licenseId": "GPL-2.0",
     "licenseUrl": "https://api.github.com/licenses/gpl-2.0"
-  },
-  {
-    "id": "lucas-blip-png-dkb-pc-recomp",
-    "repo": "Lucas-blip-png/dkb-pc-recomp",
-    "title": "Donkey Kong Bananza",
-    "game": "donkey-kong-bananza",
-    "author": "Lucas-blip-png",
-    "console": "Nintendo Switch 2",
-    "mechanism": "in-progress",
-    "platforms": [
-      "Windows",
-      "Linux",
-      "macOS"
-    ],
-    "stars": 1564,
-    "description": "Static recompilation of Donkey Kong Bananza (Switch 2) to native Windows and Linux with Vulkan. 0.5.3 out: amiibo, button prompt styles and a Player 2 pad, DLSS Frame Generation, Chinese, shader precompile, low-spec preset; one-file Windows launcher. Requirements: docs/requirements.md. Roadmap: #10. No game files included.",
-    "version": "v0.5.6",
-    "releasedAt": "2026-12-02",
-    "sizeBytes": 223324664,
-    "releaseUrl": "https://github.com/Lucas-blip-png/dkb-pc-recomp/releases/tag/v0.5.6",
-    "licenseId": "GPL-3.0",
-    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
-    "curated": true
   },
   {
     "id": "samienazi-infamous2-port",
@@ -5188,7 +5188,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 254,
+    "stars": 255,
     "description": "Native SDL3 port of Colin McRae Rally 2.0 built from the CMR2Decomp decompilation. No game data included.",
     "version": "v1.9.1",
     "releasedAt": "2026-11-24",
@@ -7431,7 +7431,7 @@
       "Android",
       "iOS"
     ],
-    "stars": 1633,
+    "stars": 1634,
     "description": "Unofficial Windows/Linux/macOS/Android/iOS Port of Animal Crossing Gamecube",
     "version": "v1.0.0",
     "releasedAt": "2026-11-02",
@@ -7476,7 +7476,7 @@
       "Linux",
       "Android"
     ],
-    "stars": 243,
+    "stars": 244,
     "description": "Native Windows port of Final Fantasy Tactics Advance with widescreen, video/audio options and a one-click installer.",
     "version": "3.1",
     "releasedAt": "2026-11-01",
@@ -8161,7 +8161,7 @@
     "console": "Nintendo Switch",
     "mechanism": "native",
     "platforms": [],
-    "stars": 8644,
+    "stars": 8645,
     "description": "Play your own Tears of the Kingdom and Breath of the Wild natively on Apple silicon Mac, iPhone and iPad. Not an emulator: the game's ARM64 code runs directly, NVN rebuilt on Metal. Bring your own game.",
     "version": "v2026.10.25",
     "releasedAt": "2026-10-25",
