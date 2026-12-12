@@ -138,7 +138,7 @@
     "console": "Xbox",
     "mechanism": "native",
     "platforms": [],
-    "stars": 180,
+    "stars": 181,
     "description": "Halo 2 decompilation (decomp) for the original Xbox: a matching decompilation of the retail game into C/C++ source, rebuilt byte for byte, toward native PC, Linux and handheld ports. Contributors welcome. Source only; bring your own disc.",
     "version": null,
     "releasedAt": "2026-12-12",
@@ -202,7 +202,7 @@
     "console": "PC",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 164,
+    "stars": 165,
     "description": "Port of Longshot targeting 0400486024****** rev 1.1.1 NS2 for Oberon APU optimized for RDNA2-class GPU (compute shaders) and a stable 30 (up to 60 with framegen) on PS5. Build on Linux/Windows(WSL) - No copyrighted files included ",
     "version": "v3.2.0-bugfix",
     "releasedAt": "2026-12-12",
@@ -368,7 +368,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 114,
+    "stars": 115,
     "description": "A native Windows port of Rayman 3 HD (Xbox 360) using static recompilation, with HD+ enhancements and Turkish localization.",
     "version": "v1.6.0",
     "releasedAt": "2026-12-12",
@@ -520,7 +520,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 163,
+    "stars": 162,
     "description": "Unofficial PC port of Gran Turismo 5 on ps3recomp. Needs your own GT5 disc, EBOOT v1.00, no update: Europe BCES00569 (tested) or US BCUS98114 (untested). Code and tools only: no game files, keys or firmware.",
     "version": "v0.1.230",
     "releasedAt": "2026-12-12",
@@ -577,7 +577,7 @@
     "console": "PlayStation 2",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 49,
+    "stars": 50,
     "description": "Native PC port of Valkyrie Profile 2: Silmeria (USA, SLUS-21452) by static recompilation with PS2Recomp: native renderer and audio, no GS/VU1/SPU2 emulation. No game data or keys included.",
     "version": null,
     "releasedAt": "2026-12-12",
@@ -621,7 +621,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 76,
+    "stars": 77,
     "description": "Open-source engine port of Harry Potter and the Philosopher's Stone / Sorcerer's Stone (PC, 2001), checked against the original. Native on macOS, Windows and Linux. Requires your own game files.",
     "version": "v1.2.0",
     "releasedAt": "2026-12-12",
@@ -781,6 +781,29 @@
     "releaseUrl": "https://github.com/victor-takai/rogue-galaxy-recomp/releases",
     "licenseId": "GPL-3.0",
     "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
+    "curated": true
+  },
+  {
+    "id": "theokyr-project8recomp",
+    "repo": "theokyr/Project8Native",
+    "title": "Tony Hawk's Project 8",
+    "game": "tony-hawk-project-8",
+    "author": "theokyr",
+    "console": "Xbox 360",
+    "mechanism": "recompiled",
+    "platforms": [
+      "Windows",
+      "Linux",
+      "macOS"
+    ],
+    "stars": 70,
+    "description": "Native PC port of Tony Hawk's Project 8 (Xbox 360) by static recompilation.",
+    "version": "v1.0.0-beta4",
+    "releasedAt": "2026-12-12",
+    "sizeBytes": 28486318,
+    "releaseUrl": "https://github.com/theokyr/Project8Native/releases/tag/v1.0.0-beta4",
+    "licenseId": "NOASSERTION",
+    "licenseUrl": null,
     "curated": true
   },
   {
@@ -948,7 +971,7 @@
       "Linux",
       "Android"
     ],
-    "stars": 191,
+    "stars": 192,
     "description": "Recomp of Asura's Wrath using RexGlue for PC. Supported on Windows, Linux and Android (dlc support, wip)",
     "version": "v0.4.9",
     "releasedAt": "2026-12-11",
@@ -1072,7 +1095,7 @@
     "console": "PlayStation 2",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 3971,
+    "stars": 3972,
     "description": "Playstation 2 Static Recompiler & Runtime Tool to make native PC ports",
     "version": null,
     "releasedAt": "2026-12-11",
@@ -1224,7 +1247,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 194,
+    "stars": 196,
     "description": "GTA San Andreas (PS2) statically recompiled into a native program, with mod support. Bring your own disc.",
     "version": "v0.1.1",
     "releasedAt": "2026-12-11",
@@ -1396,7 +1419,7 @@
     "console": "Nintendo Switch",
     "mechanism": "emulator",
     "platforms": [],
-    "stars": 415,
+    "stars": 416,
     "description": "Static ARM64 to x86 recompiler (GPLv3)",
     "version": null,
     "releasedAt": "2026-12-10",
@@ -1486,7 +1509,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 1990,
+    "stars": 1991,
     "description": "Zelda Wind Waker HD Recomp",
     "version": "v0.6.2",
     "releasedAt": "2026-12-10",
@@ -1583,29 +1606,6 @@
     "licenseUrl": null
   },
   {
-    "id": "theokyr-project8recomp",
-    "repo": "theokyr/Project8Native",
-    "title": "Tony Hawk's Project 8",
-    "game": "tony-hawk-project-8",
-    "author": "theokyr",
-    "console": "Xbox 360",
-    "mechanism": "recompiled",
-    "platforms": [
-      "Windows",
-      "Linux",
-      "macOS"
-    ],
-    "stars": 70,
-    "description": "Native PC port of Tony Hawk's Project 8 (Xbox 360) by static recompilation.",
-    "version": "v1.0.0-beta3",
-    "releasedAt": "2026-12-10",
-    "sizeBytes": 28421911,
-    "releaseUrl": "https://github.com/theokyr/Project8Native/releases/tag/v1.0.0-beta3",
-    "licenseId": "NOASSERTION",
-    "licenseUrl": null,
-    "curated": true
-  },
-  {
     "id": "saulob-god-of-war-sons-of-sparta-pc",
     "repo": "saulob/god-of-war-sons-of-sparta-pc",
     "title": "God Of War Sons Of Sparta",
@@ -1637,7 +1637,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 242,
+    "stars": 243,
     "description": "God of War: Ascension PC port: an unofficial, native Windows port of the PS3 game by static recompilation, no emulator. No game files included: you build it from your own copy.",
     "version": "v0.4.4",
     "releasedAt": "2026-12-10",
@@ -1847,7 +1847,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 290,
+    "stars": 291,
     "description": "A desktop app where AI agents decompile the games you own into C/C++ that rebuilds them byte for byte. ",
     "version": "v1.0.11-alpha.3",
     "releasedAt": "2026-12-10",
@@ -2254,7 +2254,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 47,
+    "stars": 48,
     "description": "Catherine: Full Body native PC port for Windows and Linux/Steam Deck, with up to 240 FPS, online multiplayer, Brazilian Portuguese translation, TRG launcher and modern graphics options",
     "version": "v0.1.1",
     "releasedAt": "2026-12-09",
@@ -2312,7 +2312,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 5946,
+    "stars": 5947,
     "description": "Bloodborne running natively on Windows 10/11: launcher in 13 languages, DLSS, FSR 3.1/4, unlocked FPS, cheats, mods, one-click updates.",
     "version": "windows-v1.9.9",
     "releasedAt": "2026-12-08",
@@ -3039,7 +3039,7 @@
     "console": "Xbox Series X|S",
     "mechanism": "in-progress",
     "platforms": [],
-    "stars": 190,
+    "stars": 191,
     "description": "Project ReCity: GTA VI (Xbox Series) static recompilation for Windows, built on your PC from your own copy. No game files included.",
     "version": null,
     "releasedAt": "2026-12-06",
@@ -3104,7 +3104,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 286,
+    "stars": 287,
     "description": "A matching decompilation and PC port for the Ratchet & Clank series",
     "version": "launcher-v1.2.0",
     "releasedAt": "2026-12-06",
@@ -3256,7 +3256,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 9075,
+    "stars": 9077,
     "description": "Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64, with a Vulkan renderer. Game files not included.",
     "version": "v0.5.2",
     "releasedAt": "2026-12-05",
@@ -3562,7 +3562,7 @@
       "macOS",
       "iOS"
     ],
-    "stars": 757,
+    "stars": 758,
     "description": "Unofficial static recompilation of the Xbox 360 version of Need for Speed: Most Wanted (2005): a native port for Steam Deck, Steam Machine, Steam Frame, Linux and Mac (iPhone/iPad: sideload the experimental IPA or build it yourself). Bring your own disc: no game files included. Not affiliated with EA or Valve.",
     "version": "v0.2.8",
     "releasedAt": "2026-12-04",
@@ -4397,7 +4397,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 370,
+    "stars": 371,
     "description": "CrashBandicoot native pc port",
     "version": "2.9",
     "releasedAt": "2026-11-30",
@@ -4692,7 +4692,7 @@
       "Android",
       "iOS"
     ],
-    "stars": 784,
+    "stars": 785,
     "description": "Mario Kart Wii and Retro Rewind, native for Android, iOS, iPadOS and macOS, with an experimental tvOS preview.",
     "version": "v0.8.13",
     "releasedAt": "2026-11-28",
@@ -5608,7 +5608,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 142,
+    "stars": 143,
     "description": "Project Gotham Racing 2 recompilation for a native PC port.",
     "version": "v1.6.4",
     "releasedAt": "2026-11-21",
@@ -5650,7 +5650,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 347,
+    "stars": 348,
     "description": "Native Windows port of Pokémon: Let's Go, Eevee! (Switch v1.0.0) by static recompilation, built on LAS Recomp. No game files included.",
     "version": "v0.7.8",
     "releasedAt": "2026-11-21",
@@ -7363,7 +7363,7 @@
     "platforms": [
       "Android"
     ],
-    "stars": 121,
+    "stars": 122,
     "description": "Naruto Shippuden: Ultimate Ninja Storm Generations (Xbox 360) rodando nativamente no Android e no PC: recompilação estática, sem emulador de CPU.",
     "version": "v0.4.16",
     "releasedAt": "2026-11-03",
@@ -7623,7 +7623,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 34488,
+    "stars": 34489,
     "description": "PlayStation 4 emulator for Windows, Linux, macOS and FreeBSD written in C++",
     "version": "v.0.21.0",
     "releasedAt": "2026-10-30",
@@ -7957,7 +7957,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 4294,
+    "stars": 4295,
     "description": "Bloodborne (v1.09) running natively on Linux and Windows: the game's x86-64 code runs as is, GPU side translated to Vulkan; FSR 4 / DLSS, co-op (BBSC). Bring your own dump.",
     "version": "0.7",
     "releasedAt": "2026-10-28",
@@ -8161,7 +8161,7 @@
     "console": "Nintendo Switch",
     "mechanism": "native",
     "platforms": [],
-    "stars": 8648,
+    "stars": 8650,
     "description": "Play your own Tears of the Kingdom and Breath of the Wild natively on Apple silicon Mac, iPhone and iPad. Not an emulator: the game's ARM64 code runs directly, NVN rebuilt on Metal. Bring your own game.",
     "version": "v2026.10.25",
     "releasedAt": "2026-10-25",
@@ -8530,7 +8530,7 @@
     "console": "Xbox 360",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 468,
+    "stars": 467,
     "description": "Call of Duty 3 (Xbox 360) static recompilation: host runtime, tools and notes",
     "version": null,
     "releasedAt": "2026-10-21",
@@ -9149,7 +9149,7 @@
     "platforms": [
       "PC"
     ],
-    "stars": 141,
+    "stars": 142,
     "description": "Gears of War Judgement Native on Windows",
     "version": "v0.2.1",
     "releasedAt": "2026-10-11",
