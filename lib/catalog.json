@@ -100,7 +100,7 @@
     "console": "PlayStation 3",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 408,
+    "stars": 409,
     "description": "Drakengard 3 (PS3) static recompilation using ps3recomp",
     "version": null,
     "releasedAt": "2026-12-12",
@@ -183,7 +183,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 893,
+    "stars": 895,
     "description": "A native Windows PC port of Super Mario Odyssey by static recompilation. Bring your own game: no game files included.",
     "version": "v1.4.1",
     "releasedAt": "2026-12-12",
@@ -643,7 +643,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 1714,
+    "stars": 1713,
     "description": "Static recompilation of Donkey Kong Bananza (Switch 2) to native Windows and Linux with Vulkan. 0.7.0 out: ambient occlusion, FXAA, XeSS, high-res and far shadows, NVIDIA Reflex, DLSS model choice, DLSS and AMD FSR 4 frame generation on Linux, RomFS straight from .nup. Requirements: docs/requirements.md. Roadmap: #10. No game files included.",
     "version": "v0.7.0",
     "releasedAt": "2026-12-12",
@@ -711,10 +711,10 @@
     ],
     "stars": 84,
     "description": "Static recompilation of the Sega 32X game Knuckles' Chaotix into native C++ (Windows/Linux/macOS/Android), with true widescreen. Bring your own ROM; no game data included.",
-    "version": "v0.16.1",
+    "version": "v0.16.2",
     "releasedAt": "2026-12-12",
-    "sizeBytes": 33557384,
-    "releaseUrl": "https://github.com/YuutaTsubasa/ChaotixRecompiled/releases/tag/v0.16.1",
+    "sizeBytes": 33558952,
+    "releaseUrl": "https://github.com/YuutaTsubasa/ChaotixRecompiled/releases/tag/v0.16.2",
     "licenseId": "MIT",
     "licenseUrl": "https://api.github.com/licenses/mit",
     "curated": true
@@ -818,11 +818,92 @@
     "stars": 85,
     "description": "Decompiled Ultimate Mortal Kombat 3 (iOS v1.2.59) with a playable native PC port featuring DirectX, Vulkan, OpenGL, widescreen support, HD textures, and multiplayer. Original game assets required.",
     "version": "v1.0.5",
-    "releasedAt": "2026-12-11",
+    "releasedAt": "2026-12-12",
     "sizeBytes": null,
     "releaseUrl": "https://github.com/MaryNCRT/Ultimate-Mortal-Kombat-3-iOS-Decompiled/releases",
     "licenseId": "NOASSERTION",
     "licenseUrl": null,
+    "curated": true
+  },
+  {
+    "id": "kerokline-breathoffire3pcport",
+    "repo": "kerokline/BreathOfFire3PCPort",
+    "title": "Breath of Fire III",
+    "game": null,
+    "author": "kerokline",
+    "console": "PC",
+    "mechanism": "native",
+    "platforms": [],
+    "stars": 41,
+    "description": "A renovation of the 2001 Chinese PC port of Breath of Fire III.",
+    "version": null,
+    "releasedAt": "2026-12-12",
+    "sizeBytes": null,
+    "releaseUrl": "https://github.com/kerokline/BreathOfFire3PCPort/releases",
+    "licenseId": "NOASSERTION",
+    "licenseUrl": null
+  },
+  {
+    "id": "amarillonl-ssx-recomp",
+    "repo": "AmarilloNL/ssx-recomp",
+    "title": "SSX",
+    "game": "ssx-2012",
+    "author": "AmarilloNL",
+    "console": "Xbox 360",
+    "mechanism": "recompiled",
+    "platforms": [
+      "Windows",
+      "Linux"
+    ],
+    "stars": 63,
+    "description": "Native PC port of SSX (2012) via Xbox 360 static recompilation. Bring your own ISO.",
+    "version": "v2.1.3",
+    "releasedAt": "2026-12-12",
+    "sizeBytes": 375160,
+    "releaseUrl": "https://github.com/AmarilloNL/ssx-recomp/releases/tag/v2.1.3",
+    "licenseId": "NOASSERTION",
+    "licenseUrl": null,
+    "curated": true
+  },
+  {
+    "id": "angle-brackets-uprisingrecompiled",
+    "repo": "Angle-Brackets/UprisingRecompiled",
+    "title": "Uprising",
+    "game": null,
+    "author": "Angle-Brackets",
+    "console": "Nintendo Switch",
+    "mechanism": "recompiled",
+    "platforms": [
+      "Windows",
+      "Linux",
+      "macOS"
+    ],
+    "stars": 161,
+    "description": "Kid Icarus: Uprising Recompiled — Native self-bootstrapping AOT & Vulkan port for Windows, macOS (Apple Silicon), Linux/Steam Deck & Nintendo Switch. Compiles from your own decrypted USA/EU ROM.",
+    "version": "v0.4.1",
+    "releasedAt": "2026-12-12",
+    "sizeBytes": 23679101,
+    "releaseUrl": "https://github.com/Angle-Brackets/UprisingRecompiled/releases/tag/v0.4.1",
+    "licenseId": "NOASSERTION",
+    "licenseUrl": null
+  },
+  {
+    "id": "petrishevgeorgii-debug-prototype-pc-slop",
+    "repo": "petrishevgeorgii-debug/prototype-pc-slop",
+    "title": "Prototype e Prototype 2",
+    "game": null,
+    "author": "petrishevgeorgii-debug",
+    "console": "PlayStation 4",
+    "mechanism": "native",
+    "platforms": [],
+    "stars": 48,
+    "description": "PROJECT ZEUS: the native PC port of PROTOTYPE (and PROTOTYPE 2, experimental) from the PS4 PROTOTYPE BIOHAZARD BUNDLE. Keyboard and mouse, FSR 3.1/4, up to 4K and 240 FPS, DualSense haptics, Beta 2008 and Alpha mods. No game files included.",
+    "version": "v2.1.0",
+    "releasedAt": "2026-12-12",
+    "sizeBytes": 88405067,
+    "releaseUrl": "https://github.com/petrishevgeorgii-debug/prototype-pc-slop/releases/tag/v2.1.0",
+    "licenseId": "GPL-2.0",
+    "licenseUrl": "https://api.github.com/licenses/gpl-2.0",
     "curated": true
   },
   {
@@ -855,7 +936,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 206,
+    "stars": 207,
     "description": "Killzone 2 // Unofficial PC Port (static recompilation). Work in progress, partly playable. Builds on your PC from your own game.",
     "version": "v0.1.16",
     "releasedAt": "2026-12-11",
@@ -925,7 +1006,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 578,
+    "stars": 579,
     "description": "The 2012 Forza Horizon, native on Windows and Linux, and online again: Horizon World, leaderboards and Rivals on a public server you can also self-host. Bring your own copy.",
     "version": "v0.5.0",
     "releasedAt": "2026-12-11",
@@ -971,7 +1052,7 @@
       "Linux",
       "Android"
     ],
-    "stars": 192,
+    "stars": 193,
     "description": "Recomp of Asura's Wrath using RexGlue for PC. Supported on Windows, Linux and Android (dlc support, wip)",
     "version": "v0.4.9",
     "releasedAt": "2026-12-11",
@@ -1151,46 +1232,6 @@
     "curated": true
   },
   {
-    "id": "kerokline-breathoffire3pcport",
-    "repo": "kerokline/BreathOfFire3PCPort",
-    "title": "Breath of Fire III",
-    "game": null,
-    "author": "kerokline",
-    "console": "PC",
-    "mechanism": "native",
-    "platforms": [],
-    "stars": 41,
-    "description": "A renovation of the 2001 Chinese PC port of Breath of Fire III.",
-    "version": null,
-    "releasedAt": "2026-12-11",
-    "sizeBytes": null,
-    "releaseUrl": "https://github.com/kerokline/BreathOfFire3PCPort/releases",
-    "licenseId": "NOASSERTION",
-    "licenseUrl": null
-  },
-  {
-    "id": "amarillonl-ssx-recomp",
-    "repo": "AmarilloNL/ssx-recomp",
-    "title": "SSX",
-    "game": "ssx-2012",
-    "author": "AmarilloNL",
-    "console": "Xbox 360",
-    "mechanism": "recompiled",
-    "platforms": [
-      "Windows",
-      "Linux"
-    ],
-    "stars": 63,
-    "description": "Native PC port of SSX (2012) via Xbox 360 static recompilation. Bring your own ISO.",
-    "version": "v2.1.2",
-    "releasedAt": "2026-12-11",
-    "sizeBytes": 373482,
-    "releaseUrl": "https://github.com/AmarilloNL/ssx-recomp/releases/tag/v2.1.2",
-    "licenseId": "NOASSERTION",
-    "licenseUrl": null,
-    "curated": true
-  },
-  {
     "id": "elie-0066-spr-recomp-project",
     "repo": "Elie-0066/SPR-Recomp-Project",
     "title": "Splatoon Raiders",
@@ -1247,7 +1288,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 196,
+    "stars": 199,
     "description": "GTA San Andreas (PS2) statically recompiled into a native program, with mod support. Bring your own disc.",
     "version": "v0.1.1",
     "releasedAt": "2026-12-11",
@@ -1509,7 +1550,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 1991,
+    "stars": 1990,
     "description": "Zelda Wind Waker HD Recomp",
     "version": "v0.6.2",
     "releasedAt": "2026-12-10",
@@ -1712,28 +1753,6 @@
     "curated": true
   },
   {
-    "id": "angle-brackets-uprisingrecompiled",
-    "repo": "Angle-Brackets/UprisingRecompiled",
-    "title": "Uprising",
-    "game": null,
-    "author": "Angle-Brackets",
-    "console": "Nintendo Switch",
-    "mechanism": "recompiled",
-    "platforms": [
-      "Windows",
-      "Linux",
-      "macOS"
-    ],
-    "stars": 161,
-    "description": "Kid Icarus: Uprising Recompiled — Native self-bootstrapping AOT & Vulkan port for Windows, macOS (Apple Silicon), Linux/Steam Deck & Nintendo Switch. Compiles from your own decrypted USA/EU ROM.",
-    "version": "v0.4.0",
-    "releasedAt": "2026-12-10",
-    "sizeBytes": 23605373,
-    "releaseUrl": "https://github.com/Angle-Brackets/UprisingRecompiled/releases/tag/v0.4.0",
-    "licenseId": "NOASSERTION",
-    "licenseUrl": null
-  },
-  {
     "id": "pepperbelly01-gr2-xberecomp",
     "repo": "PepperBelly01/GR2-XBERecomp",
     "title": "Tom Clancy's Ghost Recon 2 and Ghost Recon 2: Summit Strike",
@@ -1895,7 +1914,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 212,
+    "stars": 213,
     "description": "New Super Mario Bros. U: Native Port / Recompilation",
     "version": "v0.13.3",
     "releasedAt": "2026-12-10",
@@ -2233,7 +2252,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 60,
+    "stars": 62,
     "description": "Yakuza: Dead Souls (PS3) recompiled into a native PC program for Windows and Linux. 60 FPS, Vulkan, no emulator. Bring your own disc (BLUS30826).",
     "version": "v0.3.2",
     "releasedAt": "2026-12-09",
@@ -2274,7 +2293,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 41,
+    "stars": 42,
     "description": "A static recompilation of Bleach: Soul Resurrección (PS3, BLUS30769) for Windows.",
     "version": "v1.4.1",
     "releasedAt": "2026-12-09",
@@ -2312,7 +2331,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 5947,
+    "stars": 5948,
     "description": "Bloodborne running natively on Windows 10/11: launcher in 13 languages, DLSS, FSR 3.1/4, unlocked FPS, cheats, mods, one-click updates.",
     "version": "windows-v1.9.9",
     "releasedAt": "2026-12-08",
@@ -2334,7 +2353,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 379,
+    "stars": 380,
     "description": "Experimental static recompilation of Mario Kart 8 Deluxe 4.0.1 for Windows x64 and Linux amd64. Native Vulkan runtime, Mii creator, online play via Nextendo and Steam rooms. Bring your own game files and keys: no ROMs, assets or keys included.",
     "version": "v0.7.1",
     "releasedAt": "2026-12-08",
@@ -2378,7 +2397,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 78,
+    "stars": 79,
     "description": "Transformers (PS2, 2004) as a native PC game: static recompilation from your own disc, native Direct3D 12 renderer, up to 4K / 240 fps / ultrawide. Bring your own disc.",
     "version": "setup-v1.0.7",
     "releasedAt": "2026-12-08",
@@ -3080,7 +3099,7 @@
     "platforms": [
       "Linux"
     ],
-    "stars": 101,
+    "stars": 103,
     "description": "Beta Windows/Linux recompilation port of True Crime: New York City (Xbox US & PAL)",
     "version": "v1.0.0",
     "releasedAt": "2026-12-06",
@@ -3256,7 +3275,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 9077,
+    "stars": 9078,
     "description": "Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64, with a Vulkan renderer. Game files not included.",
     "version": "v0.5.2",
     "releasedAt": "2026-12-05",
@@ -3731,7 +3750,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 215,
+    "stars": 216,
     "description": "Conker's Bad Fur Day running natively on PC: an N64 recompilation with a Classic mode true to the N64 and a Modern mode (widescreen, smooth frame rate, free camera).",
     "version": "v1.4.8",
     "releasedAt": "2026-12-03",
@@ -3954,29 +3973,10 @@
     "description": "inFAMOUS 2 (PS3) as a native PC program for Windows and Linux: Setup recompiles YOUR copy on your PC (static recompilation, Vulkan). No game files included.",
     "version": "v0.6.4",
     "releasedAt": "2026-12-02",
-    "sizeBytes": 69291079,
+    "sizeBytes": 157651229,
     "releaseUrl": "https://github.com/SamiEnazi/infamous2-port/releases/tag/v0.6.4",
     "licenseId": "MIT",
     "licenseUrl": "https://api.github.com/licenses/mit",
-    "curated": true
-  },
-  {
-    "id": "petrishevgeorgii-debug-prototype-pc-slop",
-    "repo": "petrishevgeorgii-debug/prototype-pc-slop",
-    "title": "Prototype e Prototype 2",
-    "game": null,
-    "author": "petrishevgeorgii-debug",
-    "console": "PlayStation 4",
-    "mechanism": "native",
-    "platforms": [],
-    "stars": 48,
-    "description": "PROJECT ZEUS: the native PC port of PROTOTYPE (and PROTOTYPE 2, experimental) from the PS4 PROTOTYPE BIOHAZARD BUNDLE. Keyboard and mouse, FSR 3.1/4, up to 4K and 240 FPS, DualSense haptics, Beta 2008 and Alpha mods. No game files included.",
-    "version": "v2.0.0",
-    "releasedAt": "2026-12-02",
-    "sizeBytes": 88265060,
-    "releaseUrl": "https://github.com/petrishevgeorgii-debug/prototype-pc-slop/releases/tag/v2.0.0",
-    "licenseId": "GPL-2.0",
-    "licenseUrl": "https://api.github.com/licenses/gpl-2.0",
     "curated": true
   },
   {
@@ -4627,7 +4627,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 2457,
+    "stars": 2458,
     "description": "Uncharted: The Nathan Drake Collection running natively on Windows - by SuperMedo",
     "version": "v0.3.16",
     "releasedAt": "2026-11-28",
@@ -5228,7 +5228,7 @@
     "platforms": [
       "PC"
     ],
-    "stars": 67,
+    "stars": 68,
     "description": "Native Windows PC recompilation of the Perfect Dark Xbox 360/XBLA remaster using ReXGlue. Requires your own copy.",
     "version": "v0.9.2a",
     "releasedAt": "2026-11-24",
@@ -5269,7 +5269,7 @@
     "console": "Nintendo 64",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 60,
+    "stars": 61,
     "description": "Native PC port of WWF No Mercy (N64) via static recompilation. No game assets included — bring your own ROM.",
     "version": null,
     "releasedAt": "2026-11-24",
@@ -5629,7 +5629,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 105,
+    "stars": 106,
     "description": "Project Gotham Racing recompilation for a native PC port.",
     "version": "v1.8",
     "releasedAt": "2026-11-21",
@@ -5694,7 +5694,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 1120,
+    "stars": 1121,
     "description": "A playable preview of Forza Horizon static recompilation",
     "version": "v0.9.5",
     "releasedAt": "2026-11-20",
@@ -7957,7 +7957,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 4295,
+    "stars": 4296,
     "description": "Bloodborne (v1.09) running natively on Linux and Windows: the game's x86-64 code runs as is, GPU side translated to Vulkan; FSR 4 / DLSS, co-op (BBSC). Bring your own dump.",
     "version": "0.7",
     "releasedAt": "2026-10-28",
@@ -8161,7 +8161,7 @@
     "console": "Nintendo Switch",
     "mechanism": "native",
     "platforms": [],
-    "stars": 8650,
+    "stars": 8651,
     "description": "Play your own Tears of the Kingdom and Breath of the Wild natively on Apple silicon Mac, iPhone and iPad. Not an emulator: the game's ARM64 code runs directly, NVN rebuilt on Metal. Bring your own game.",
     "version": "v2026.10.25",
     "releasedAt": "2026-10-25",
@@ -8572,7 +8572,7 @@
     "console": "Game Boy Advance",
     "mechanism": "native",
     "platforms": [],
-    "stars": 1746,
+    "stars": 1745,
     "description": "Decompilation of Pokémon FireRed/LeafGreen",
     "version": null,
     "releasedAt": "2026-10-20",
@@ -9526,7 +9526,7 @@
       "Android",
       "iOS"
     ],
-    "stars": 6661,
+    "stars": 6663,
     "description": "Dusklight brings a classic adventure to PC and mobile platforms with a variety of fixes and improvements.",
     "version": "v2.0.3",
     "releasedAt": "2026-09-30",
@@ -10857,7 +10857,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 5474,
+    "stars": 5475,
     "description": "An unofficial PC port of the Xbox 360 version of Sonic Unleashed created through the process of static recompilation.",
     "version": "v1.0.3",
     "releasedAt": "2025-04-03",
