@@ -45,7 +45,7 @@
     "console": "Xbox",
     "mechanism": "native",
     "platforms": [],
-    "stars": 181,
+    "stars": 182,
     "description": "Halo 2 decompilation (decomp) for the original Xbox: a matching decompilation of the retail game into C/C++ source, rebuilt byte for byte, toward native PC, Linux and handheld ports. Contributors welcome. Source only; bring your own disc.",
     "version": null,
     "releasedAt": "2026-12-13",
@@ -95,6 +95,48 @@
     "releaseUrl": "https://github.com/tmcleroy/cps2recomp/releases/tag/v2.6.0",
     "licenseId": "GPL-3.0",
     "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
+    "curated": true
+  },
+  {
+    "id": "soyjxck-dod3-recomp",
+    "repo": "soyjxck/dod3-recomp",
+    "title": "Drakengard 3",
+    "game": "drakengard-3",
+    "author": "soyjxck",
+    "console": "PlayStation 3",
+    "mechanism": "recompiled",
+    "platforms": [],
+    "stars": 411,
+    "description": "Drakengard 3 (PS3) static recompilation using ps3recomp",
+    "version": null,
+    "releasedAt": "2026-12-13",
+    "sizeBytes": null,
+    "releaseUrl": "https://github.com/soyjxck/dod3-recomp/releases",
+    "licenseId": "NOASSERTION",
+    "licenseUrl": null,
+    "curated": true
+  },
+  {
+    "id": "simon3sarkis-super-odyssey-pc-recomp",
+    "repo": "Simon3Sarkis/super-odyssey-pc-recomp",
+    "title": "Super Mario Odyssey",
+    "game": "super-mario-odyssey",
+    "author": "Simon3Sarkis",
+    "console": "Nintendo Switch",
+    "mechanism": "recompiled",
+    "platforms": [
+      "Windows",
+      "Linux",
+      "macOS"
+    ],
+    "stars": 899,
+    "description": "A native Windows PC port of Super Mario Odyssey by static recompilation. Bring your own game: no game files included.",
+    "version": "v1.4.4",
+    "releasedAt": "2026-12-13",
+    "sizeBytes": 232004691,
+    "releaseUrl": "https://github.com/Simon3Sarkis/super-odyssey-pc-recomp/releases/tag/v1.4.4",
+    "licenseId": "NOASSERTION",
+    "licenseUrl": null,
     "curated": true
   },
   {
@@ -172,25 +214,6 @@
     "curated": true
   },
   {
-    "id": "soyjxck-dod3-recomp",
-    "repo": "soyjxck/dod3-recomp",
-    "title": "Drakengard 3",
-    "game": "drakengard-3",
-    "author": "soyjxck",
-    "console": "PlayStation 3",
-    "mechanism": "recompiled",
-    "platforms": [],
-    "stars": 411,
-    "description": "Drakengard 3 (PS3) static recompilation using ps3recomp",
-    "version": null,
-    "releasedAt": "2026-12-12",
-    "sizeBytes": null,
-    "releaseUrl": "https://github.com/soyjxck/dod3-recomp/releases",
-    "licenseId": "NOASSERTION",
-    "licenseUrl": null,
-    "curated": true
-  },
-  {
     "id": "n64hub-mario-party-recomp",
     "repo": "n64hub/mario-party-recomp",
     "title": "Mario Party",
@@ -210,29 +233,6 @@
     "releaseUrl": "https://github.com/n64hub/mario-party-recomp/releases/tag/v0.2.85",
     "licenseId": "GPL-3.0",
     "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
-    "curated": true
-  },
-  {
-    "id": "simon3sarkis-super-odyssey-pc-recomp",
-    "repo": "Simon3Sarkis/super-odyssey-pc-recomp",
-    "title": "Super Mario Odyssey",
-    "game": "super-mario-odyssey",
-    "author": "Simon3Sarkis",
-    "console": "Nintendo Switch",
-    "mechanism": "recompiled",
-    "platforms": [
-      "Windows",
-      "Linux",
-      "macOS"
-    ],
-    "stars": 899,
-    "description": "A native Windows PC port of Super Mario Odyssey by static recompilation. Bring your own game: no game files included.",
-    "version": "v1.4.3",
-    "releasedAt": "2026-12-12",
-    "sizeBytes": 232002760,
-    "releaseUrl": "https://github.com/Simon3Sarkis/super-odyssey-pc-recomp/releases/tag/v1.4.3",
-    "licenseId": "NOASSERTION",
-    "licenseUrl": null,
     "curated": true
   },
   {
@@ -288,7 +288,7 @@
       "Linux",
       "Android"
     ],
-    "stars": 216,
+    "stars": 217,
     "description": "Gears of War 2 native PC port: the Xbox 360 game statically recompiled to x64 (not an emulator). 1440p/4K, FSR, 4K texture packs, keyboard & mouse, Android in progress. Bring your own copy.",
     "version": "v0.4.17",
     "releasedAt": "2026-12-12",
@@ -964,7 +964,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 164,
+    "stars": 165,
     "description": "Crackdown native PC port via static recompilation, with high frame rates, 4K rendering, ultrawide support, offline achievements, language selection, TRG launcher, and experimental Linux/Steam Deck support",
     "version": "v1.0.0",
     "releasedAt": "2026-12-12",
@@ -1142,7 +1142,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 200,
+    "stars": 201,
     "description": "Fan mod of Dino Crisis (PS1). It brings a modern Resident evil Remakes like over-the-shoulder camera, updated controls, visual/gameplay improvements, and plenty of Quality of Life settings to customize the experience to your liking.",
     "version": "v1.08",
     "releasedAt": "2026-12-12",
@@ -1297,7 +1297,7 @@
       "Linux",
       "Android"
     ],
-    "stars": 195,
+    "stars": 196,
     "description": "Recomp of Asura's Wrath using RexGlue for PC. Supported on Windows, Linux and Android (dlc support, wip)",
     "version": "v0.4.9",
     "releasedAt": "2026-12-11",
@@ -1486,7 +1486,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 215,
+    "stars": 217,
     "description": "GTA San Andreas (PS2) statically recompiled into a native program, with mod support. Bring your own disc.",
     "version": "v0.1.1",
     "releasedAt": "2026-12-11",
@@ -1704,7 +1704,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 1992,
+    "stars": 1993,
     "description": "Zelda Wind Waker HD Recomp",
     "version": "v0.6.2",
     "releasedAt": "2026-12-10",
@@ -2084,7 +2084,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 211,
+    "stars": 212,
     "description": "Super Mario World recompiled for the Super Nintendo using snesrecomp · Part of the R.A.I.D. community",
     "version": "v0.15.17",
     "releasedAt": "2026-12-09",
@@ -2612,7 +2612,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 77,
+    "stars": 78,
     "description": "GTA 2 (PC, 2004 freeware) statically recompiled for Linux, Windows and Android - Vulkan, no game data included",
     "version": "v1.3.5",
     "releasedAt": "2026-12-08",
@@ -3209,7 +3209,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 289,
+    "stars": 290,
     "description": "A matching decompilation and PC port for the Ratchet & Clank series",
     "version": "launcher-v1.2.0",
     "releasedAt": "2026-12-06",
@@ -3361,7 +3361,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 9090,
+    "stars": 9091,
     "description": "Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64, with a Vulkan renderer. Game files not included.",
     "version": "v0.5.2",
     "releasedAt": "2026-12-05",
@@ -4691,7 +4691,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 2458,
+    "stars": 2459,
     "description": "Uncharted: The Nathan Drake Collection running natively on Windows - by SuperMedo",
     "version": "v0.3.16",
     "releasedAt": "2026-11-28",
@@ -4779,7 +4779,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 441,
+    "stars": 442,
     "description": "GTA V (Xbox 360, TU27) static recompilation with ReXGlue",
     "version": "v0.5.0",
     "releasedAt": "2026-11-28",
@@ -5056,7 +5056,7 @@
     "console": "PlayStation 3",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 121,
+    "stars": 122,
     "description": "God of War: Ascension native PC port (static recompilation, bring your own disc)",
     "version": "v2026.11.25",
     "releasedAt": "2026-11-25",
@@ -6261,7 +6261,7 @@
       "Windows",
       "macOS"
     ],
-    "stars": 240,
+    "stars": 241,
     "description": "Forza Motorsport 4 recompilation based on ShiftGlue",
     "version": "v0.3.3",
     "releasedAt": "2026-11-15",
@@ -7007,7 +7007,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 317,
+    "stars": 318,
     "description": "Native Windows port of Tekken Tag Tournament 2 (Xbox 360) by static recompilation. Not an emulator. Ships no game data - the installer builds the game from your own disc image and Title Update 3.",
     "version": "v0.2.0",
     "releasedAt": "2026-11-09",
@@ -7470,7 +7470,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 93,
+    "stars": 94,
     "description": "",
     "version": "v0.2.0-beta",
     "releasedAt": "2026-11-02",
@@ -7731,7 +7731,7 @@
     "platforms": [
       "PC"
     ],
-    "stars": 72,
+    "stars": 73,
     "description": "Unofficial PC port of Naruto: The Broken Bond (Xbox 360) - static recompilation with a full PC options menu. Bring your own game ISO.",
     "version": "v2.7",
     "releasedAt": "2026-10-30",
@@ -8204,7 +8204,7 @@
     "console": "Nintendo Switch",
     "mechanism": "native",
     "platforms": [],
-    "stars": 8658,
+    "stars": 8659,
     "description": "Play your own Tears of the Kingdom and Breath of the Wild natively on Apple silicon Mac, iPhone and iPad. Not an emulator: the game's ARM64 code runs directly, NVN rebuilt on Metal. Bring your own game.",
     "version": "v2026.10.25",
     "releasedAt": "2026-10-25",
@@ -8897,7 +8897,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 156,
+    "stars": 157,
     "description": "Experimental static recompilation of Forza Motorsport 4 using ReXGlue. No game files included.",
     "version": "v0.1.0-alpha.2",
     "releasedAt": "2026-10-15",
@@ -9505,7 +9505,7 @@
       "Android",
       "iOS"
     ],
-    "stars": 6664,
+    "stars": 6665,
     "description": "Dusklight brings a classic adventure to PC and mobile platforms with a variety of fixes and improvements.",
     "version": "v2.0.3",
     "releasedAt": "2026-09-30",
@@ -10167,7 +10167,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 58,
+    "stars": 57,
     "description": "Destroy all humans Path of the Furon Recompiled with Rexglue-SDK",
     "version": "new",
     "releasedAt": "2026-08-24",
