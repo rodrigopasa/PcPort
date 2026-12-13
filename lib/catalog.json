@@ -347,7 +347,7 @@
       "Linux",
       "iOS"
     ],
-    "stars": 726,
+    "stars": 727,
     "description": "The Legend of Zelda: The Wind Waker Recompiled. Native for macOS, iOS, Windows, Linux, and Android.",
     "version": "v0.14.0",
     "releasedAt": "2026-12-13",
@@ -433,7 +433,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 82,
+    "stars": 83,
     "description": "Open-source engine port of Harry Potter and the Philosopher's Stone / Sorcerer's Stone (PC, 2001), checked against the original. Native on macOS, Windows and Linux. Requires your own game files.",
     "version": "v1.2.2",
     "releasedAt": "2026-12-13",
@@ -494,7 +494,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 56,
+    "stars": 57,
     "description": "Alienation PS4 running natively on Windows and Linux/Steam Deck with Vulkan, 4K, True Ultrawide, high-refresh presentation, local and online co-op for up to 4 players",
     "version": "v0.3.0",
     "releasedAt": "2026-12-13",
@@ -766,6 +766,71 @@
     "curated": true
   },
   {
+    "id": "gamboozino-ng2recomp",
+    "repo": "gamboozino/ng2recomp",
+    "title": "Ninja Gaiden II",
+    "game": "ninja-gaiden-2",
+    "author": "gamboozino",
+    "console": "Xbox 360",
+    "mechanism": "recompiled",
+    "platforms": [
+      "Windows",
+      "Linux"
+    ],
+    "stars": 418,
+    "description": "Ninja Gaiden II (Xbox 360, 2008) statically recompiled into native Linux and Windows builds, drawn by its own Vulkan renderer. A steady 60 fps, up to 8x render scale, widescreen and ultrawide, keyboard and mouse, mods, Steam Deck ready. Bring your own copy of the game.",
+    "version": "v0.9.11",
+    "releasedAt": "2026-12-13",
+    "sizeBytes": 141155818,
+    "releaseUrl": "https://github.com/gamboozino/ng2recomp/releases/tag/v0.9.11",
+    "licenseId": "GPL-3.0",
+    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
+    "curated": true
+  },
+  {
+    "id": "tokatta007-opentm2",
+    "repo": "Tokatta007/OpenTM2",
+    "title": "Twisted Metal 2",
+    "game": "twisted-metal-2",
+    "author": "Tokatta007",
+    "console": "PlayStation",
+    "mechanism": "recompiled",
+    "platforms": [
+      "Windows",
+      "Linux",
+      "macOS"
+    ],
+    "stars": 75,
+    "description": "A PC port of Twisted Metal 2 (PlayStation, 1996)",
+    "version": "v1.1.21",
+    "releasedAt": "2026-12-13",
+    "sizeBytes": 18945846,
+    "releaseUrl": "https://github.com/Tokatta007/OpenTM2/releases/tag/v1.1.21",
+    "licenseId": "NOASSERTION",
+    "licenseUrl": null,
+    "curated": true
+  },
+  {
+    "id": "thebozos-soulcaliburiii-recomp",
+    "repo": "TheBozos/SoulCaliburIII_Recomp",
+    "title": "Soul Calibur III",
+    "game": null,
+    "author": "TheBozos",
+    "console": "PC",
+    "mechanism": "recompiled",
+    "platforms": [
+      "Linux"
+    ],
+    "stars": 44,
+    "description": "Soulcalibur III (USA) static recompilation with PS2Recomp - configs, overrides, notes (no game data)",
+    "version": "v0.4.2",
+    "releasedAt": "2026-12-13",
+    "sizeBytes": 452280483,
+    "releaseUrl": "https://github.com/TheBozos/SoulCaliburIII_Recomp/releases/tag/v0.4.2",
+    "licenseId": "NOASSERTION",
+    "licenseUrl": null
+  },
+  {
     "id": "gustavomorinaga-project-vekta",
     "repo": "gustavomorinaga/project-vekta",
     "title": "Killzone HD",
@@ -843,28 +908,6 @@
     "curated": true
   },
   {
-    "id": "gamboozino-ng2recomp",
-    "repo": "gamboozino/ng2recomp",
-    "title": "Ninja Gaiden II",
-    "game": "ninja-gaiden-2",
-    "author": "gamboozino",
-    "console": "Xbox 360",
-    "mechanism": "recompiled",
-    "platforms": [
-      "Windows",
-      "Linux"
-    ],
-    "stars": 418,
-    "description": "Ninja Gaiden II (Xbox 360, 2008) statically recompiled into native Linux and Windows builds, drawn by its own Vulkan renderer. A steady 60 fps, up to 8x render scale, widescreen and ultrawide, keyboard and mouse, mods, Steam Deck ready. Bring your own copy of the game.",
-    "version": "v0.9.10",
-    "releasedAt": "2026-12-12",
-    "sizeBytes": 141147290,
-    "releaseUrl": "https://github.com/gamboozino/ng2recomp/releases/tag/v0.9.10",
-    "licenseId": "GPL-3.0",
-    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
-    "curated": true
-  },
-  {
     "id": "santiquiroz-gears-of-war-2-pc-port",
     "repo": "santiquiroz/gears-of-war-2-pc-port",
     "title": "Gears of War 2",
@@ -901,7 +944,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 2715,
+    "stars": 2714,
     "description": "Static recompilation of Link's Awakening (Switch) to native macOS, Windows, Linux, iOS and Android.",
     "version": "v0.6.3",
     "releasedAt": "2026-12-12",
@@ -1159,7 +1202,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 1734,
+    "stars": 1736,
     "description": "Static recompilation of Donkey Kong Bananza (Switch 2) to native Windows and Linux with Vulkan. 0.7.0 out: ambient occlusion, FXAA, XeSS, high-res and far shadows, NVIDIA Reflex, DLSS model choice, DLSS and AMD FSR 4 frame generation on Linux, RomFS straight from .nup. Requirements: docs/requirements.md. Roadmap: #10. No game files included.",
     "version": "v0.7.0",
     "releasedAt": "2026-12-12",
@@ -1422,7 +1465,7 @@
     "console": "Nintendo Switch",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 674,
+    "stars": 675,
     "description": "Unofficial static recompilation of Bayonetta 2 (Switch) for Windows. Builds the game on your PC from your own legally dumped copy. No game files, keys or SDK code included.",
     "version": "v0.3.5",
     "releasedAt": "2026-12-12",
@@ -1446,7 +1489,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 1290,
+    "stars": 1291,
     "description": "A cozy life-simulation and sandbox builder with fantastical creatures (Switch 2), recompiled to run natively on Windows, Linux and macOS. Multiplayer, all events, modding, enhancements and more.",
     "version": "v0.25.4",
     "releasedAt": "2026-12-12",
@@ -1887,29 +1930,6 @@
     "curated": true
   },
   {
-    "id": "tokatta007-opentm2",
-    "repo": "Tokatta007/OpenTM2",
-    "title": "Twisted Metal 2",
-    "game": "twisted-metal-2",
-    "author": "Tokatta007",
-    "console": "PlayStation",
-    "mechanism": "recompiled",
-    "platforms": [
-      "Windows",
-      "Linux",
-      "macOS"
-    ],
-    "stars": 75,
-    "description": "A PC port of Twisted Metal 2 (PlayStation, 1996)",
-    "version": "v1.1.20",
-    "releasedAt": "2026-12-11",
-    "sizeBytes": 18924577,
-    "releaseUrl": "https://github.com/Tokatta007/OpenTM2/releases/tag/v1.1.20",
-    "licenseId": "NOASSERTION",
-    "licenseUrl": null,
-    "curated": true
-  },
-  {
     "id": "bryantmh-rush2recompiled",
     "repo": "bryantmh/rush2recompiled",
     "title": "Rush 2: Extreme Racing USA",
@@ -2105,26 +2125,6 @@
     "licenseId": "GPL-3.0",
     "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
     "curated": true
-  },
-  {
-    "id": "thebozos-soulcaliburiii-recomp",
-    "repo": "TheBozos/SoulCaliburIII_Recomp",
-    "title": "Soul Calibur III",
-    "game": null,
-    "author": "TheBozos",
-    "console": "PC",
-    "mechanism": "recompiled",
-    "platforms": [
-      "Linux"
-    ],
-    "stars": 44,
-    "description": "Soulcalibur III (USA) static recompilation with PS2Recomp - configs, overrides, notes (no game data)",
-    "version": "v0.4.1",
-    "releasedAt": "2026-12-10",
-    "sizeBytes": 452280419,
-    "releaseUrl": "https://github.com/TheBozos/SoulCaliburIII_Recomp/releases/tag/v0.4.1",
-    "licenseId": "NOASSERTION",
-    "licenseUrl": null
   },
   {
     "id": "saulob-god-of-war-sons-of-sparta-pc",
@@ -2786,7 +2786,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 5964,
+    "stars": 5965,
     "description": "Bloodborne running natively on Windows 10/11: launcher in 13 languages, DLSS, FSR 3.1/4, unlocked FPS, cheats, mods, one-click updates.",
     "version": "windows-v1.9.9",
     "releasedAt": "2026-12-08",
@@ -3190,7 +3190,7 @@
       "Linux",
       "Android"
     ],
-    "stars": 1028,
+    "stars": 1029,
     "description": "Xbox 360 to PC port of Dante's Inferno using ReXGlue (static recompilation)",
     "version": "v0.8.8-beta",
     "releasedAt": "2026-12-07",
@@ -3566,7 +3566,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 1344,
+    "stars": 1345,
     "description": "Native PC port (Linux/Windows) of inFAMOUS Second Son (PS4, CUSA00223) — in development, playable; runs your own game dump; no game or firmware files included. Motion sensor emulation. | Port nativo para PC de inFAMOUS Second Son (em desenvolvimento) — usa o seu próprio dump.",
     "version": "v2026.12.05-6eeab66",
     "releasedAt": "2026-12-05",
@@ -3607,7 +3607,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 9111,
+    "stars": 9112,
     "description": "Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64, with a Vulkan renderer. Game files not included.",
     "version": "v0.5.2",
     "releasedAt": "2026-12-05",
@@ -3804,7 +3804,7 @@
       "Android",
       "iOS"
     ],
-    "stars": 117,
+    "stars": 118,
     "description": "Android · iOS · Windows · Linux — Nightjar, a native port of Resident Evil 4 (GameCube) built from the game's decompilation. No emulator. Touch, controller, keyboard and mouse. Bring your own disc. Linux build in progress.",
     "version": "nightly-20261204-2",
     "releasedAt": "2026-12-04",
@@ -4834,7 +4834,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 2459,
+    "stars": 2458,
     "description": "Uncharted: The Nathan Drake Collection running natively on Windows - by SuperMedo",
     "version": "v0.3.16",
     "releasedAt": "2026-11-28",
@@ -5374,7 +5374,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 256,
+    "stars": 257,
     "description": "Native SDL3 port of Colin McRae Rally 2.0 built from the CMR2Decomp decompilation. No game data included.",
     "version": "v1.9.1",
     "releasedAt": "2026-11-24",
@@ -5498,7 +5498,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 484,
+    "stars": 485,
     "description": "An unofficial PC port of the Xbox version of Shadow the Hedgehog, created through the process of static recompilation. ",
     "version": "v1.0.1",
     "releasedAt": "2026-11-23",
@@ -5625,7 +5625,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 150,
+    "stars": 151,
     "description": "Mega Man X4 (USA, SLUS-00561) statically recompiled to a native PC executable with PSXRecomp",
     "version": "v1.0.33",
     "releasedAt": "2026-11-23",
@@ -5666,7 +5666,7 @@
     "console": "Xbox 360",
     "mechanism": "native",
     "platforms": [],
-    "stars": 120,
+    "stars": 121,
     "description": "This project is a PC port of the game Battlefield: Bad Company, which was released for the Xbox 360.",
     "version": "v1.4.0",
     "releasedAt": "2026-11-22",
@@ -5918,7 +5918,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 359,
+    "stars": 360,
     "description": "Conker's Bad Fur Day Recompiled",
     "version": "V0.1.7",
     "releasedAt": "2026-11-19",
@@ -6530,7 +6530,7 @@
     "console": "PlayStation 3",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 123,
+    "stars": 124,
     "description": "Unofficial native Windows port of ARMORED CORE for Answer (PS3), built from your own copy of the game. Part of Project Glintburn.",
     "version": "v0.7.6",
     "releasedAt": "2026-11-14",
@@ -6549,7 +6549,7 @@
     "console": "PlayStation 3",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 90,
+    "stars": 91,
     "description": "Unofficial native Windows port of ARMORED CORE 4 (PS3), built from your own copy of the game. Part of Project Glintburn.",
     "version": "v0.7.0",
     "releasedAt": "2026-11-14",
@@ -7251,7 +7251,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 262,
+    "stars": 263,
     "description": "Experimental native PC runtime for Kingdom Hearts 358/2 Days, developed alongside the matching Nintendo DS decompilation. No copyrighted game data included.",
     "version": "v0.1.5",
     "releasedAt": "2026-11-06",
@@ -7534,7 +7534,7 @@
       "Android",
       "iOS"
     ],
-    "stars": 1636,
+    "stars": 1637,
     "description": "Unofficial Windows/Linux/macOS/Android/iOS Port of Animal Crossing Gamecube",
     "version": "v1.0.0",
     "releasedAt": "2026-11-02",
@@ -7856,7 +7856,7 @@
     "platforms": [
       "Linux"
     ],
-    "stars": 95,
+    "stars": 96,
     "description": "Urban Reign (PS2) static recompilation: native PC port with 60 FPS, high resolution, HD textures and up to 8 players",
     "version": "v1.4.1",
     "releasedAt": "2026-10-29",
@@ -8039,7 +8039,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 4302,
+    "stars": 4301,
     "description": "Bloodborne (v1.09) running natively on Linux and Windows: the game's x86-64 code runs as is, GPU side translated to Vulkan; FSR 4 / DLSS, co-op (BBSC). Bring your own dump.",
     "version": "0.7",
     "releasedAt": "2026-10-28",
@@ -8830,7 +8830,7 @@
     "console": "PC",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 41,
+    "stars": 42,
     "description": "Native PC port of Final Fantasy Crystal Chronicles: Echoes of Time (DS) by static recompilation. Bring your own ROM: the game is built on your PC, nothing of the game is included. Windows and Linux. Alpha.",
     "version": null,
     "releasedAt": "2026-10-18",
@@ -9088,7 +9088,7 @@
     "platforms": [
       "Android"
     ],
-    "stars": 127,
+    "stars": 126,
     "description": "Experimental static recompilation of Need for Speed Carbon for Xbox 360 using ReXGlue. Windows x64 prototype, analysis fixes and build instructions.",
     "version": "v0.3.3",
     "releasedAt": "2026-10-12",
@@ -10116,7 +10116,7 @@
     "console": "Xbox 360",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 381,
+    "stars": 380,
     "description": "Silent Hill: Downpour — native Windows PC port via static recompilation of the Xbox 360 binary. v1.0 stable: 60 FPS unlocked, ROV warm-cache, standalone launcher, DualSense adaptive triggers, portable saves. Tested on USA + Europe X360 dumps.",
     "version": "v1.1.8",
     "releasedAt": "2026-09-02",
@@ -11061,7 +11061,7 @@
     "console": "SNES",
     "mechanism": "native",
     "platforms": [],
-    "stars": 5058,
+    "stars": 5059,
     "description": "",
     "version": "v0.3",
     "releasedAt": "2023-08-17",
