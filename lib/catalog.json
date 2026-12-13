@@ -204,7 +204,7 @@
     "console": "PlayStation 2",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 110,
+    "stars": 111,
     "description": "Rogue Galaxy (PS2) as a native Windows game: a static recompilation on PS2Recomp, built from your own disc.",
     "version": null,
     "releasedAt": "2026-12-13",
@@ -372,7 +372,7 @@
       "Android",
       "iOS"
     ],
-    "stars": 84,
+    "stars": 85,
     "description": "Static recompilation of the Sega 32X game Knuckles' Chaotix into native C++ (Windows/Linux/macOS/Android), with true widescreen. Bring your own ROM; no game data included.",
     "version": "v0.16.4",
     "releasedAt": "2026-12-13",
@@ -419,6 +419,68 @@
     "licenseId": "CC0-1.0",
     "licenseUrl": "https://api.github.com/licenses/cc0-1.0",
     "curated": true
+  },
+  {
+    "id": "artemnikonov-hpengine",
+    "repo": "artemnikonov/hpengine",
+    "title": "Harry Potter and the Philosopher's Stone / Sorcerer's Stone",
+    "game": null,
+    "author": "artemnikonov",
+    "console": "PC",
+    "mechanism": "native",
+    "platforms": [
+      "Windows",
+      "Linux",
+      "macOS"
+    ],
+    "stars": 80,
+    "description": "Open-source engine port of Harry Potter and the Philosopher's Stone / Sorcerer's Stone (PC, 2001), checked against the original. Native on macOS, Windows and Linux. Requires your own game files.",
+    "version": "v1.2.1",
+    "releasedAt": "2026-12-13",
+    "sizeBytes": 101602779,
+    "releaseUrl": "https://github.com/artemnikonov/hpengine/releases/tag/v1.2.1",
+    "licenseId": "GPL-3.0",
+    "licenseUrl": "https://api.github.com/licenses/gpl-3.0"
+  },
+  {
+    "id": "mnkyarts-projectavalanche",
+    "repo": "MnkyArts/ProjectAvalanche",
+    "title": "SSX",
+    "game": "ssx-2012",
+    "author": "MnkyArts",
+    "console": "Xbox 360",
+    "mechanism": "native",
+    "platforms": [
+      "Windows",
+      "Linux"
+    ],
+    "stars": 134,
+    "description": "A native PC port of SSX (2012), decoded from the Xbox 360 disc and rebuilt in Rust on Bevy.",
+    "version": "v0.4.4",
+    "releasedAt": "2026-12-13",
+    "sizeBytes": 193645595,
+    "releaseUrl": "https://github.com/MnkyArts/ProjectAvalanche/releases/tag/v0.4.4",
+    "licenseId": "MIT",
+    "licenseUrl": "https://api.github.com/licenses/mit",
+    "curated": true
+  },
+  {
+    "id": "issdrecomp-issdrecomp",
+    "repo": "issdrecomp/issdrecomp",
+    "title": "Issdrecomp",
+    "game": null,
+    "author": "issdrecomp",
+    "console": "PlayStation",
+    "mechanism": "native",
+    "platforms": [],
+    "stars": 41,
+    "description": "Recomp from International Superstar Soccer Deluxe from PS1",
+    "version": "v0.1.2",
+    "releasedAt": "2026-12-13",
+    "sizeBytes": 40162064,
+    "releaseUrl": "https://github.com/issdrecomp/issdrecomp/releases/tag/v0.1.2",
+    "licenseId": null,
+    "licenseUrl": null
   },
   {
     "id": "gustavomorinaga-project-vekta",
@@ -841,28 +903,6 @@
     "curated": true
   },
   {
-    "id": "artemnikonov-hpengine",
-    "repo": "artemnikonov/hpengine",
-    "title": "Harry Potter and the Philosopher's Stone / Sorcerer's Stone",
-    "game": null,
-    "author": "artemnikonov",
-    "console": "PC",
-    "mechanism": "native",
-    "platforms": [
-      "Windows",
-      "Linux",
-      "macOS"
-    ],
-    "stars": 79,
-    "description": "Open-source engine port of Harry Potter and the Philosopher's Stone / Sorcerer's Stone (PC, 2001), checked against the original. Native on macOS, Windows and Linux. Requires your own game files.",
-    "version": "v1.2.0",
-    "releasedAt": "2026-12-12",
-    "sizeBytes": 101529602,
-    "releaseUrl": "https://github.com/artemnikonov/hpengine/releases/tag/v1.2.0",
-    "licenseId": "GPL-3.0",
-    "licenseUrl": "https://api.github.com/licenses/gpl-3.0"
-  },
-  {
     "id": "lucas-blip-png-dkb-pc-recomp",
     "repo": "Lucas-blip-png/dkb-pc-recomp",
     "title": "Donkey Kong Bananza",
@@ -875,7 +915,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 1726,
+    "stars": 1727,
     "description": "Static recompilation of Donkey Kong Bananza (Switch 2) to native Windows and Linux with Vulkan. 0.7.0 out: ambient occlusion, FXAA, XeSS, high-res and far shadows, NVIDIA Reflex, DLSS model choice, DLSS and AMD FSR 4 frame generation on Linux, RomFS straight from .nup. Requirements: docs/requirements.md. Roadmap: #10. No game files included.",
     "version": "v0.7.0",
     "releasedAt": "2026-12-12",
@@ -897,7 +937,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 956,
+    "stars": 955,
     "description": "Definitive Bloodborne PC Experience",
     "version": "v0.2.37",
     "releasedAt": "2026-12-12",
@@ -1090,7 +1130,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 167,
+    "stars": 168,
     "description": "Crackdown native PC port via static recompilation, with high frame rates, 4K rendering, ultrawide support, offline achievements, language selection, TRG launcher, and experimental Linux/Steam Deck support",
     "version": "v1.0.0",
     "releasedAt": "2026-12-12",
@@ -1288,7 +1328,7 @@
     "console": "Nintendo Switch",
     "mechanism": "native",
     "platforms": [],
-    "stars": 2531,
+    "stars": 2530,
     "description": "Decompilation of The Legend of Zelda: Breath of the Wild (Switch 1.5.0)",
     "version": null,
     "releasedAt": "2026-12-11",
@@ -1355,7 +1395,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 584,
+    "stars": 585,
     "description": "The 2012 Forza Horizon, native on Windows and Linux, and online again: Horizon World, leaderboards and Rivals on a public server you can also self-host. Bring your own copy.",
     "version": "v0.5.0",
     "releasedAt": "2026-12-11",
@@ -1501,7 +1541,7 @@
     "console": "PlayStation 2",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 3974,
+    "stars": 3975,
     "description": "Playstation 2 Static Recompiler & Runtime Tool to make native PC ports",
     "version": null,
     "releasedAt": "2026-12-11",
@@ -1590,7 +1630,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 232,
+    "stars": 234,
     "description": "GTA San Andreas (PS2) statically recompiled into a native program, with mod support. Bring your own disc.",
     "version": "v0.1.1",
     "releasedAt": "2026-12-11",
@@ -1851,7 +1891,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 115,
+    "stars": 116,
     "description": "Army of Two (Army of 2) 2008 [Xbox360] game static recompilation project based on RexGlue-SDK",
     "version": "1.7",
     "releasedAt": "2026-12-10",
@@ -1936,7 +1976,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 244,
+    "stars": 243,
     "description": "God of War: Ascension PC port: an unofficial, native Windows port of the PS3 game by static recompilation, no emulator. No game files included: you build it from your own copy.",
     "version": "v0.4.4",
     "releasedAt": "2026-12-10",
@@ -2903,7 +2943,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 6251,
+    "stars": 6250,
     "description": "Ship of Harkinian: a PC port of Ocarina of Time built from the decompilation, with widescreen, high framerate and mod support.",
     "version": "9.3.2",
     "releasedAt": "2026-12-07",
@@ -3307,28 +3347,6 @@
     "curated": true
   },
   {
-    "id": "mnkyarts-projectavalanche",
-    "repo": "MnkyArts/ProjectAvalanche",
-    "title": "SSX",
-    "game": "ssx-2012",
-    "author": "MnkyArts",
-    "console": "Xbox 360",
-    "mechanism": "native",
-    "platforms": [
-      "Windows",
-      "Linux"
-    ],
-    "stars": 133,
-    "description": "A native PC port of SSX (2012), decoded from the Xbox 360 disc and rebuilt in Rust on Bevy.",
-    "version": "v0.4.3",
-    "releasedAt": "2026-12-06",
-    "sizeBytes": 186874188,
-    "releaseUrl": "https://github.com/MnkyArts/ProjectAvalanche/releases/tag/v0.4.3",
-    "licenseId": "MIT",
-    "licenseUrl": "https://api.github.com/licenses/mit",
-    "curated": true
-  },
-  {
     "id": "azhvibes-reliberty",
     "repo": "azhvibes/reliberty",
     "title": "Reliberty",
@@ -3403,7 +3421,7 @@
     "console": "PC",
     "mechanism": "native",
     "platforms": [],
-    "stars": 643,
+    "stars": 644,
     "description": "Decompilation of 東方紅魔郷　～ the Embodiment of Scarlet Devil (1.02h)",
     "version": null,
     "releasedAt": "2026-12-05",
@@ -3425,7 +3443,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 9102,
+    "stars": 9104,
     "description": "Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64, with a Vulkan renderer. Game files not included.",
     "version": "v0.5.2",
     "releasedAt": "2026-12-05",
@@ -3644,7 +3662,7 @@
       "Android",
       "iOS"
     ],
-    "stars": 115,
+    "stars": 116,
     "description": "Android · iOS · Windows · Linux — Nightjar, a native port of Resident Evil 4 (GameCube) built from the game's decompilation. No emulator. Touch, controller, keyboard and mouse. Bring your own disc. Linux build in progress.",
     "version": "nightly-20261204-2",
     "releasedAt": "2026-12-04",
@@ -4141,7 +4159,7 @@
     "console": "PlayStation",
     "mechanism": "native",
     "platforms": [],
-    "stars": 94,
+    "stars": 95,
     "description": "Matching decompilation of every PlayStation (PS1) BIOS: 25 images built byte-exact from one source tree with Sony's own compiler",
     "version": "v0.9.2",
     "releasedAt": "2026-12-01",
@@ -5059,7 +5077,7 @@
       "Android",
       "iOS"
     ],
-    "stars": 291,
+    "stars": 292,
     "description": "A PC port of Downhill Domination (PS2), built on a matching decompilation. Bring your own disc.",
     "version": "v0.8.13",
     "releasedAt": "2026-11-25",
@@ -5357,7 +5375,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 92,
+    "stars": 93,
     "description": "Runtime for ports or recompilations of 3DS games.",
     "version": "v0.2.33",
     "releasedAt": "2026-11-24",
@@ -5652,7 +5670,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 392,
+    "stars": 393,
     "description": "StarFox Remake [recompiled]: static recompilation of Star Fox (Nintendo Switch 2) into a native Windows app, built on your PC from your own copy. No game files included.",
     "version": "v1.2.0",
     "releasedAt": "2026-11-21",
@@ -5818,7 +5836,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 48,
+    "stars": 49,
     "description": "Spyro 1/2/3 Recompilation",
     "version": "v0.4.3",
     "releasedAt": "2026-11-20",
@@ -7518,7 +7536,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 274,
+    "stars": 275,
     "description": "",
     "version": "v0.4.2-beta",
     "releasedAt": "2026-11-01",
@@ -8186,7 +8204,7 @@
     "platforms": [
       "Linux"
     ],
-    "stars": 182,
+    "stars": 181,
     "description": "Unofficial native PC port of inFAMOUS First Light (PS4). Bring your own game dump - no game files included.",
     "version": "v0.3.8",
     "releasedAt": "2026-10-25",
@@ -8292,7 +8310,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 200,
+    "stars": 199,
     "description": "Native PC port (Linux/Windows) of Gravity Rush 2 (PS4, CUSA03694) — runs your own game dump; no game or firmware files included. Bilingual launcher (English/Portuguese). | Port nativo para PC de Gravity Rush 2 — usa o seu próprio dump.",
     "version": "v2026.10.24-a2e69a1",
     "releasedAt": "2026-10-24",
@@ -8575,7 +8593,7 @@
     "console": "Game Boy Advance",
     "mechanism": "native",
     "platforms": [],
-    "stars": 1745,
+    "stars": 1746,
     "description": "Decompilation of Pokémon FireRed/LeafGreen",
     "version": null,
     "releasedAt": "2026-10-20",
