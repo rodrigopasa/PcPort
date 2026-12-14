@@ -27,7 +27,7 @@
     "console": "PlayStation 2",
     "mechanism": "in-progress",
     "platforms": [],
-    "stars": 65,
+    "stars": 66,
     "description": "Matching decompilation of Shadow of the Colossus (PS2, NTSC-U) aiming for a native PC port",
     "version": null,
     "releasedAt": "2026-12-14",
@@ -228,7 +228,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 908,
+    "stars": 910,
     "description": "A native Windows PC port of Super Mario Odyssey by static recompilation. Bring your own game: no game files included.",
     "version": "v1.4.6",
     "releasedAt": "2026-12-14",
@@ -379,6 +379,47 @@
     "licenseId": "GPL-3.0",
     "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
     "curated": true
+  },
+  {
+    "id": "gamboozino-ngbrecomp",
+    "repo": "gamboozino/ngbrecomp",
+    "title": "Ninja Gaiden Black",
+    "game": "ninja-gaiden-black",
+    "author": "gamboozino",
+    "console": "Xbox",
+    "mechanism": "recompiled",
+    "platforms": [
+      "Windows",
+      "Linux",
+      "Android"
+    ],
+    "stars": 447,
+    "description": "Ninja Gaiden Black (Xbox, 2005) statically recompiled into native Linux, Windows and Android, drawn by its own Vulkan renderer. A steady 60 fps, widescreen and ultrawide, keyboard and mouse, touch controls on Android, Steam Deck ready. Bring your own copy of the game.",
+    "version": "v1.1.8",
+    "releasedAt": "2026-12-14",
+    "sizeBytes": 42232312,
+    "releaseUrl": "https://github.com/gamboozino/ngbrecomp/releases/tag/v1.1.8",
+    "licenseId": "GPL-3.0",
+    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
+    "curated": true
+  },
+  {
+    "id": "tazzkiller-pgr4-2026",
+    "repo": "tazzkiller/PGR4_2026",
+    "title": "PGR4 2026",
+    "game": null,
+    "author": "tazzkiller",
+    "console": "PC",
+    "mechanism": "recompiled",
+    "platforms": [],
+    "stars": 98,
+    "description": "Project Gotham Racing 4 recompiled for PC (Windows)",
+    "version": "v1.83",
+    "releasedAt": "2026-12-14",
+    "sizeBytes": 217759209,
+    "releaseUrl": "https://github.com/tazzkiller/PGR4_2026/releases/tag/v1.83",
+    "licenseId": null,
+    "licenseUrl": null
   },
   {
     "id": "miroslavdanutalexandru-alt-resistance3port",
@@ -659,7 +700,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 84,
+    "stars": 85,
     "description": "Open-source engine port of Harry Potter and the Philosopher's Stone / Sorcerer's Stone (PC, 2001), checked against the original. Native on macOS, Windows and Linux. Requires your own game files.",
     "version": "v1.2.2",
     "releasedAt": "2026-12-13",
@@ -841,7 +882,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 534,
+    "stars": 535,
     "description": "Static recompilation of Metroid Dread (Switch, 2.1.0) for Windows, Linux and Steam Deck. Bring your own dump: no game files, keys or dumping tools included.",
     "version": "v0.7.0",
     "releasedAt": "2026-12-13",
@@ -982,7 +1023,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 422,
+    "stars": 423,
     "description": "Ninja Gaiden II (Xbox 360, 2008) statically recompiled into native Linux and Windows builds, drawn by its own Vulkan renderer. A steady 60 fps, up to 8x render scale, widescreen and ultrawide, keyboard and mouse, mods, Steam Deck ready. Bring your own copy of the game.",
     "version": "v0.9.11",
     "releasedAt": "2026-12-13",
@@ -1102,29 +1143,6 @@
     "releaseUrl": "https://github.com/PauloUbirajara/asuras-wrath-recomp/releases/tag/v0.4.10",
     "licenseId": "MIT",
     "licenseUrl": "https://api.github.com/licenses/mit",
-    "curated": true
-  },
-  {
-    "id": "gamboozino-ngbrecomp",
-    "repo": "gamboozino/ngbrecomp",
-    "title": "Ninja Gaiden Black",
-    "game": "ninja-gaiden-black",
-    "author": "gamboozino",
-    "console": "Xbox",
-    "mechanism": "recompiled",
-    "platforms": [
-      "Windows",
-      "Linux",
-      "Android"
-    ],
-    "stars": 447,
-    "description": "Ninja Gaiden Black (Xbox, 2005) statically recompiled into native Linux, Windows and Android, drawn by its own Vulkan renderer. A steady 60 fps, widescreen and ultrawide, keyboard and mouse, touch controls on Android, Steam Deck ready. Bring your own copy of the game.",
-    "version": "v1.1.7",
-    "releasedAt": "2026-12-13",
-    "sizeBytes": 42220024,
-    "releaseUrl": "https://github.com/gamboozino/ngbrecomp/releases/tag/v1.1.7",
-    "licenseId": "GPL-3.0",
-    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
     "curated": true
   },
   {
@@ -1462,7 +1480,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 1744,
+    "stars": 1745,
     "description": "Static recompilation of Donkey Kong Bananza (Switch 2) to native Windows and Linux with Vulkan. 0.7.0 out: ambient occlusion, FXAA, XeSS, high-res and far shadows, NVIDIA Reflex, DLSS model choice, DLSS and AMD FSR 4 frame generation on Linux, RomFS straight from .nup. Requirements: docs/requirements.md. Roadmap: #10. No game files included.",
     "version": "v0.7.0",
     "releasedAt": "2026-12-12",
@@ -2199,7 +2217,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 2004,
+    "stars": 2005,
     "description": "Zelda Wind Waker HD Recomp",
     "version": "v0.6.2",
     "releasedAt": "2026-12-10",
@@ -2418,24 +2436,6 @@
     "sizeBytes": 23857652,
     "releaseUrl": "https://github.com/danisandoval/Kamata/releases/tag/v1.3.1",
     "licenseId": "NOASSERTION",
-    "licenseUrl": null
-  },
-  {
-    "id": "tazzkiller-pgr4-2026",
-    "repo": "tazzkiller/PGR4_2026",
-    "title": "PGR4 2026",
-    "game": null,
-    "author": "tazzkiller",
-    "console": "PC",
-    "mechanism": "recompiled",
-    "platforms": [],
-    "stars": 98,
-    "description": "Project Gotham Racing 4 recompiled for PC (Windows)",
-    "version": "v1.81",
-    "releasedAt": "2026-12-10",
-    "sizeBytes": 144526583,
-    "releaseUrl": "https://github.com/tazzkiller/PGR4_2026/releases/tag/v1.81",
-    "licenseId": null,
     "licenseUrl": null
   },
   {
@@ -3232,7 +3232,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 6251,
+    "stars": 6252,
     "description": "Ship of Harkinian: a PC port of Ocarina of Time built from the decompilation, with widescreen, high framerate and mod support.",
     "version": "9.3.2",
     "releasedAt": "2026-12-07",
@@ -3695,7 +3695,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 9126,
+    "stars": 9125,
     "description": "Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64, with a Vulkan renderer. Game files not included.",
     "version": "v0.5.2",
     "releasedAt": "2026-12-05",
@@ -3777,7 +3777,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 307,
+    "stars": 308,
     "description": "Native Windows port of Demon's Souls (PS3, BLUS-30443) via ps3recomp static recompilation. Bring your own disc image; no game files included.",
     "version": "v2026.12.05",
     "releasedAt": "2026-12-05",
@@ -3919,7 +3919,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 152,
+    "stars": 153,
     "description": "Crash Twinsanity (PS2, PAL and North American v2.00) running natively on Windows and Linux, played through to the credits: a port of HAB3X's Mac port of Smartkin's C++ decompilation. No game data included: bring your own disc image.",
     "version": "v1.4.1",
     "releasedAt": "2026-12-04",
@@ -4948,7 +4948,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 44,
+    "stars": 45,
     "description": "Guitar Hero: Warriors of Rock (Xbox 360) recompiled to run natively on PC. Xbox 360 guitars, up to 240 FPS, ultrawide, achievements, DLC read from your own folder, and a launcher that installs the game from your own ISO.",
     "version": "v1.2.0",
     "releasedAt": "2026-11-28",
@@ -5185,7 +5185,7 @@
       "Android",
       "iOS"
     ],
-    "stars": 299,
+    "stars": 298,
     "description": "A PC port of Downhill Domination (PS2), built on a matching decompilation. Bring your own disc.",
     "version": "v0.8.13",
     "releasedAt": "2026-11-25",
@@ -5228,7 +5228,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 1104,
+    "stars": 1105,
     "description": "Experimental native PC port of Lost Odyssey using static recompilation. No game assets included.",
     "version": "v1.2.0",
     "releasedAt": "2026-11-25",
@@ -5561,7 +5561,7 @@
     "console": "Xbox 360",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 299,
+    "stars": 298,
     "description": "A Recompilation of Project Gotham Racing 4",
     "version": "v2.0.2",
     "releasedAt": "2026-11-23",
@@ -5817,7 +5817,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 54,
+    "stars": 55,
     "description": "",
     "version": "v1.3.2",
     "releasedAt": "2026-11-21",
@@ -5840,7 +5840,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 1124,
+    "stars": 1125,
     "description": "A playable preview of Forza Horizon static recompilation",
     "version": "v0.9.5",
     "releasedAt": "2026-11-20",
@@ -6575,7 +6575,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 862,
+    "stars": 863,
     "description": "A native Windows and Linux port of Grand Theft Auto: Vice City Stories (PS2, USA, SLUS-21590), made by recompiling the game's PS2 executable into C++",
     "version": "v0.3.0",
     "releasedAt": "2026-11-14",
@@ -7383,7 +7383,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 824,
+    "stars": 825,
     "description": "PC port of Dragon Ball Z: Budokai Tenkaichi 3, built on the BT3-Decompiled project.",
     "version": "v0.1.39.6",
     "releasedAt": "2026-11-03",
@@ -7878,7 +7878,7 @@
     "console": "Xbox",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 1058,
+    "stars": 1059,
     "description": "An unofficial original Xbox version PC port of BLACK (2006) via static recompilation.",
     "version": "V3",
     "releasedAt": "2026-10-29",
@@ -8555,7 +8555,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 419,
+    "stars": 420,
     "description": "A playable PC port of Sly Cooper and the Thievius Raccoonus, rebuilt through reverse engineering.",
     "version": "decompilation",
     "releasedAt": "2026-10-21",
@@ -9547,7 +9547,7 @@
       "Android",
       "iOS"
     ],
-    "stars": 6677,
+    "stars": 6678,
     "description": "Dusklight brings a classic adventure to PC and mobile platforms with a variety of fixes and improvements.",
     "version": "v2.0.3",
     "releasedAt": "2026-09-30",
