@@ -64,7 +64,7 @@
     "console": "Xbox",
     "mechanism": "native",
     "platforms": [],
-    "stars": 184,
+    "stars": 185,
     "description": "Halo 2 decompilation (decomp) for the original Xbox: a matching decompilation of the retail game into C/C++ source, rebuilt byte for byte, toward native PC, Linux and handheld ports. Contributors welcome. Source only; bring your own disc.",
     "version": null,
     "releasedAt": "2026-12-14",
@@ -701,7 +701,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 9134,
+    "stars": 9135,
     "description": "Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64, with a Vulkan renderer. Game files not included.",
     "version": "v0.5.3",
     "releasedAt": "2026-12-14",
@@ -748,6 +748,71 @@
     "licenseId": "CC0-1.0",
     "licenseUrl": "https://api.github.com/licenses/cc0-1.0",
     "curated": true
+  },
+  {
+    "id": "icosisenpai-age-of-decomp",
+    "repo": "iCosiSenpai/age-of-decomp",
+    "title": "Hyrule Warriors: Age of Imprisonment",
+    "game": "hyrule-warriors-aoi",
+    "author": "iCosiSenpai",
+    "console": "Nintendo Switch 2",
+    "mechanism": "recompiled",
+    "platforms": [
+      "Windows",
+      "Linux"
+    ],
+    "stars": 93,
+    "description": "Native Windows/Linux build of your own Hyrule Warriors: Age of Imprisonment (Switch 2): static recompilation, step-by-step setup, full settings, native controllers, RecompLauncher-ready. No game files included.",
+    "version": "v0.4.5",
+    "releasedAt": "2026-12-14",
+    "sizeBytes": 287422968,
+    "releaseUrl": "https://github.com/iCosiSenpai/age-of-decomp/releases/tag/v0.4.5",
+    "licenseId": "GPL-3.0",
+    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
+    "curated": true
+  },
+  {
+    "id": "n64hub-mario-party-recomp",
+    "repo": "n64hub/mario-party-recomp",
+    "title": "Mario Party",
+    "game": "mario-party",
+    "author": "n64hub",
+    "console": "Nintendo 64",
+    "mechanism": "recompiled",
+    "platforms": [
+      "Windows",
+      "Linux"
+    ],
+    "stars": 53,
+    "description": "AI-written static recompilation of Mario Party (N64, USA) for PC and the web. Bring your own ROM.",
+    "version": "v0.2.86",
+    "releasedAt": "2026-12-14",
+    "sizeBytes": 89042944,
+    "releaseUrl": "https://github.com/n64hub/mario-party-recomp/releases/tag/v0.2.86",
+    "licenseId": "GPL-3.0",
+    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
+    "curated": true
+  },
+  {
+    "id": "arthurreboulsalze-retrorecomp",
+    "repo": "ArthurReboulSalze/RetroRecomp",
+    "title": "Retro",
+    "game": null,
+    "author": "ArthurReboulSalze",
+    "console": "Nintendo 64",
+    "mechanism": "recompiled",
+    "platforms": [
+      "Windows",
+      "Linux"
+    ],
+    "stars": 128,
+    "description": "Static recompiler for 26 retro machines : your own dumps become standalone, native Windows & Linux executables, with a counted interpreter fallback. A gamepad-ready front-end for your collection, and online multiplayer for every game: rollback netplay, up to 4 players, handheld link cable.",
+    "version": "v1.15.0",
+    "releasedAt": "2026-12-14",
+    "sizeBytes": 365471089,
+    "releaseUrl": "https://github.com/ArthurReboulSalze/RetroRecomp/releases/tag/v1.15.0",
+    "licenseId": "MIT",
+    "licenseUrl": "https://api.github.com/licenses/mit"
   },
   {
     "id": "miroslavdanutalexandru-alt-resistance2port",
@@ -868,28 +933,6 @@
     "releaseUrl": "https://github.com/CaiusCodes/Perfect-Dark-XBLA-PC-Recomp/releases/tag/v0.9.3",
     "licenseId": "NOASSERTION",
     "licenseUrl": null,
-    "curated": true
-  },
-  {
-    "id": "icosisenpai-age-of-decomp",
-    "repo": "iCosiSenpai/age-of-decomp",
-    "title": "Hyrule Warriors: Age of Imprisonment",
-    "game": "hyrule-warriors-aoi",
-    "author": "iCosiSenpai",
-    "console": "Nintendo Switch 2",
-    "mechanism": "recompiled",
-    "platforms": [
-      "Windows",
-      "Linux"
-    ],
-    "stars": 93,
-    "description": "Native Windows/Linux build of your own Hyrule Warriors: Age of Imprisonment (Switch 2): static recompilation, step-by-step setup, full settings, native controllers, RecompLauncher-ready. No game files included.",
-    "version": "v0.4.4",
-    "releasedAt": "2026-12-13",
-    "sizeBytes": 287312376,
-    "releaseUrl": "https://github.com/iCosiSenpai/age-of-decomp/releases/tag/v0.4.4",
-    "licenseId": "GPL-3.0",
-    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
     "curated": true
   },
   {
@@ -1170,7 +1213,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 242,
+    "stars": 243,
     "description": "Call of Duty: Modern Warfare 2 (2009) for Xbox 360 recompiled for Windows & Linux",
     "version": "v0.9.9",
     "releasedAt": "2026-12-13",
@@ -1471,28 +1514,6 @@
     "licenseUrl": null
   },
   {
-    "id": "n64hub-mario-party-recomp",
-    "repo": "n64hub/mario-party-recomp",
-    "title": "Mario Party",
-    "game": "mario-party",
-    "author": "n64hub",
-    "console": "Nintendo 64",
-    "mechanism": "recompiled",
-    "platforms": [
-      "Windows",
-      "Linux"
-    ],
-    "stars": 53,
-    "description": "AI-written static recompilation of Mario Party (N64, USA) for PC and the web. Bring your own ROM.",
-    "version": "v0.2.85",
-    "releasedAt": "2026-12-12",
-    "sizeBytes": 89042944,
-    "releaseUrl": "https://github.com/n64hub/mario-party-recomp/releases/tag/v0.2.85",
-    "licenseId": "GPL-3.0",
-    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
-    "curated": true
-  },
-  {
     "id": "santiquiroz-gears-of-war-2-pc-port",
     "repo": "santiquiroz/gears-of-war-2-pc-port",
     "title": "Gears of War 2",
@@ -1572,7 +1593,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 123,
+    "stars": 124,
     "description": "A native Windows port of Rayman 3 HD (Xbox 360) using static recompilation, with HD+ enhancements and Turkish localization.",
     "version": "v1.6.0",
     "releasedAt": "2026-12-12",
@@ -2060,7 +2081,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 125,
+    "stars": 126,
     "description": "A fully playable (AI assisted) static recompilation of Star Wars: Rogue Squadron on N64 for Windows 10, Linux, MacOS & Android",
     "version": "v1.0.3",
     "releasedAt": "2026-12-11",
@@ -2276,7 +2297,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 288,
+    "stars": 289,
     "description": "GTA San Andreas (PS2) statically recompiled into a native program, with mod support. Bring your own disc.",
     "version": "v0.1.1",
     "releasedAt": "2026-12-11",
@@ -2407,7 +2428,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 2006,
+    "stars": 2008,
     "description": "Zelda Wind Waker HD Recomp",
     "version": "v0.6.2",
     "releasedAt": "2026-12-10",
@@ -2575,7 +2596,7 @@
     "console": "Xbox",
     "mechanism": "native",
     "platforms": [],
-    "stars": 58,
+    "stars": 59,
     "description": "Unofficial native PC port of Tom Clancy's Ghost Recon 2 and Ghost Recon 2: Summit Strike (Xbox), made with Xbox XBE Recomp. No game assets included.",
     "version": "v1.5",
     "releasedAt": "2026-12-10",
@@ -3058,7 +3079,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 5968,
+    "stars": 5970,
     "description": "Bloodborne running natively on Windows 10/11: launcher in 13 languages, DLSS, FSR 3.1/4, unlocked FPS, cheats, mods, one-click updates.",
     "version": "windows-v1.9.9",
     "releasedAt": "2026-12-08",
@@ -3378,7 +3399,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 6253,
+    "stars": 6254,
     "description": "Ship of Harkinian: a PC port of Ocarina of Time built from the decompilation, with widescreen, high framerate and mod support.",
     "version": "9.3.2",
     "releasedAt": "2026-12-07",
@@ -4413,7 +4434,7 @@
     "platforms": [
       "Linux"
     ],
-    "stars": 78,
+    "stars": 79,
     "description": "Playable static recompilation of Star Wars: Shadows of the Empire for Nintendo 64",
     "version": "0.9.9",
     "releasedAt": "2026-12-01",
@@ -4513,27 +4534,6 @@
     "licenseUrl": null
   },
   {
-    "id": "arthurreboulsalze-retrorecomp",
-    "repo": "ArthurReboulSalze/RetroRecomp",
-    "title": "Retro",
-    "game": null,
-    "author": "ArthurReboulSalze",
-    "console": "Nintendo 64",
-    "mechanism": "recompiled",
-    "platforms": [
-      "Windows",
-      "Linux"
-    ],
-    "stars": 128,
-    "description": "Static recompiler for 26 retro machines : your own dumps become standalone, native Windows & Linux executables, with a counted interpreter fallback. A gamepad-ready front-end for your collection, and online multiplayer for every game: rollback netplay, up to 4 players, handheld link cable.",
-    "version": "v1.12.1",
-    "releasedAt": "2026-12-01",
-    "sizeBytes": 320366710,
-    "releaseUrl": "https://github.com/ArthurReboulSalze/RetroRecomp/releases/tag/v1.12.1",
-    "licenseId": "MIT",
-    "licenseUrl": "https://api.github.com/licenses/mit"
-  },
-  {
     "id": "pascalpixel-alchemy",
     "repo": "PascalPixel/alchemy",
     "title": "Golden Sun",
@@ -4606,7 +4606,7 @@
     "console": "Xbox",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 198,
+    "stars": 199,
     "description": "An unofficial original Xbox version PC port of 007: Nightfire via static recompilation.",
     "version": "V3",
     "releasedAt": "2026-11-30",
@@ -4625,7 +4625,7 @@
     "console": "Xbox",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 550,
+    "stars": 551,
     "description": "An unofficial original Xbox version PC port of Splinter Cell: Double Agent via static recompilation.",
     "version": "V4",
     "releasedAt": "2026-11-30",
@@ -4864,7 +4864,7 @@
     "console": "Xbox 360",
     "mechanism": "emulator",
     "platforms": [],
-    "stars": 48,
+    "stars": 49,
     "description": "GameCube and Wii emulator for the Xbox 360 (RGH / JTAG), written from scratch.",
     "version": "v0.1.0-beta",
     "releasedAt": "2026-11-29",
@@ -5881,7 +5881,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 55,
+    "stars": 56,
     "description": "",
     "version": "v1.3.2",
     "releasedAt": "2026-11-21",
@@ -6703,7 +6703,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 632,
+    "stars": 630,
     "description": "Native PC port (Linux/Windows) of The Last Guardian (PS4, CUSA03627) — runs your own game dump; no game or firmware files included. Mouse/keyboard, optional 60 FPS, SMAA/CAS filters. | Port nativo para PC de The Last Guardian — usa o seu próprio dump.",
     "version": "v2026.11.14-ee3327d",
     "releasedAt": "2026-11-14",
@@ -6897,7 +6897,7 @@
     "console": "Xbox",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 222,
+    "stars": 223,
     "description": "An unofficial original Xbox version PC port of Red Dead Revolver via static recompilation.",
     "version": "V2",
     "releasedAt": "2026-11-11",
@@ -7918,7 +7918,7 @@
     "console": "Xbox",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 1059,
+    "stars": 1060,
     "description": "An unofficial original Xbox version PC port of BLACK (2006) via static recompilation.",
     "version": "V3",
     "releasedAt": "2026-10-29",
@@ -7956,7 +7956,7 @@
     "console": "Xbox",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 211,
+    "stars": 212,
     "description": "An unofficial original Xbox version PC port of 007: From Russia With Love via static recompilation.",
     "version": "V2",
     "releasedAt": "2026-10-29",
@@ -8413,7 +8413,7 @@
     "console": "Xbox",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 66,
+    "stars": 67,
     "description": "An unofficial original Xbox version PC port of The Warriors via static recompilation.",
     "version": "v0.2.0-alpha",
     "releasedAt": "2026-10-24",
@@ -8616,7 +8616,7 @@
       "Linux",
       "Android"
     ],
-    "stars": 55,
+    "stars": 56,
     "description": "Pilotwings 64 as a native PC game for Windows and Linux: widescreen, 144+ FPS, gamepads, multiplayer! Bring your own ROM, no emulator.",
     "version": "v1.5.1",
     "releasedAt": "2026-10-21",
