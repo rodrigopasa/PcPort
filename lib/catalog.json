@@ -272,10 +272,10 @@
     ],
     "stars": 168,
     "description": "Unofficial PC port of Gran Turismo 5 on ps3recomp. Needs your own GT5 disc, EBOOT v1.00, no update: Europe BCES00569 (tested) or US BCUS98114 (untested). Code and tools only: no game files, keys or firmware.",
-    "version": "v0.1.238",
+    "version": "v0.1.239",
     "releasedAt": "2026-12-15",
-    "sizeBytes": 6010972,
-    "releaseUrl": "https://github.com/MormonFTP-hub/gt5-recomp/releases/tag/v0.1.238",
+    "sizeBytes": 6014758,
+    "releaseUrl": "https://github.com/MormonFTP-hub/gt5-recomp/releases/tag/v0.1.239",
     "licenseId": "MIT",
     "licenseUrl": "https://api.github.com/licenses/mit",
     "curated": true
@@ -289,7 +289,7 @@
     "console": "PlayStation 3",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 168,
+    "stars": 169,
     "description": "Unofficial native PC port of Killzone HD (PS3) by static recompilation. Builds on your PC from your own game.",
     "version": null,
     "releasedAt": "2026-12-15",
@@ -332,7 +332,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 918,
+    "stars": 920,
     "description": "A native Windows PC port of Super Mario Odyssey by static recompilation. Bring your own game: no game files included.",
     "version": "v1.4.7",
     "releasedAt": "2026-12-15",
@@ -392,7 +392,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 99,
+    "stars": 100,
     "description": "Native PC port of Resistance 2 (PS3) by static recompilation: no emulator. RPCS3-based Vulkan renderer with DLSS/FSR and Frame Generation, 60 fps and more, keyboard and mouse, controllers, optional PC remaster extras, launcher with auto-updates. Bring your own copy; Setup builds it on your PC.",
     "version": "v0.4.3-beta",
     "releasedAt": "2026-12-15",
@@ -440,24 +440,6 @@
     "licenseUrl": null
   },
   {
-    "id": "villageuepincers-gta6-vice-city-port-research",
-    "repo": "Villageuepincers/GTA6-Vice-City-Port-Research",
-    "title": "GTA6 Vice City Research",
-    "game": null,
-    "author": "Villageuepincers",
-    "console": "PC",
-    "mechanism": "in-progress",
-    "platforms": [],
-    "stars": 20,
-    "description": "GTA6 Vice City Port Research explores the graphics, performance, input, and runtime considerations involved in bringing GTA VI to Windows desktops.",
-    "version": null,
-    "releasedAt": "2026-12-15",
-    "sizeBytes": null,
-    "releaseUrl": "https://github.com/Villageuepincers/GTA6-Vice-City-Port-Research/releases",
-    "licenseId": null,
-    "licenseUrl": null
-  },
-  {
     "id": "unitearrowchaos-gta6-vice-city-pc-research",
     "repo": "UniteArrowChaos/GTA6-Vice-City-PC-Research",
     "title": "GTA6 Vice City Research",
@@ -487,7 +469,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 59,
+    "stars": 62,
     "description": "Spyro 1/2/3 Recompilation",
     "version": "v0.5.0",
     "releasedAt": "2026-12-15",
@@ -668,6 +650,31 @@
     "curated": true
   },
   {
+    "id": "yuutatsubasa-chaotixrecompiled",
+    "repo": "YuutaTsubasa/ChaotixRecompiled",
+    "title": "Knuckles' Chaotix",
+    "game": "knuckles-chaotix",
+    "author": "YuutaTsubasa",
+    "console": "Sega 32X",
+    "mechanism": "recompiled",
+    "platforms": [
+      "Windows",
+      "Linux",
+      "macOS",
+      "Android",
+      "iOS"
+    ],
+    "stars": 85,
+    "description": "Static recompilation of the Sega 32X game Knuckles' Chaotix into native C++ (Windows/Linux/macOS/Android), with true widescreen. Bring your own ROM; no game data included.",
+    "version": "v0.16.5",
+    "releasedAt": "2026-12-15",
+    "sizeBytes": 33564664,
+    "releaseUrl": "https://github.com/YuutaTsubasa/ChaotixRecompiled/releases/tag/v0.16.5",
+    "licenseId": "MIT",
+    "licenseUrl": "https://api.github.com/licenses/mit",
+    "curated": true
+  },
+  {
     "id": "nlwstein-skullburglar",
     "repo": "nlwstein/skullburglar",
     "title": "50 Cent: Blood on the Sand",
@@ -800,7 +807,7 @@
     "console": "PlayStation 3",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 419,
+    "stars": 420,
     "description": "Drakengard 3 (PS3) static recompilation using ps3recomp",
     "version": null,
     "releasedAt": "2026-12-14",
@@ -839,7 +846,7 @@
     "console": "Nintendo Switch",
     "mechanism": "emulator",
     "platforms": [],
-    "stars": 419,
+    "stars": 420,
     "description": "Static ARM64 to x86 recompiler (GPLv3)",
     "version": null,
     "releasedAt": "2026-12-14",
@@ -1111,7 +1118,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 9162,
+    "stars": 9163,
     "description": "Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64, with a Vulkan renderer. Game files not included.",
     "version": "v0.5.3",
     "releasedAt": "2026-12-14",
@@ -1352,31 +1359,6 @@
     "curated": true
   },
   {
-    "id": "yuutatsubasa-chaotixrecompiled",
-    "repo": "YuutaTsubasa/ChaotixRecompiled",
-    "title": "Knuckles' Chaotix",
-    "game": "knuckles-chaotix",
-    "author": "YuutaTsubasa",
-    "console": "Sega 32X",
-    "mechanism": "recompiled",
-    "platforms": [
-      "Windows",
-      "Linux",
-      "macOS",
-      "Android",
-      "iOS"
-    ],
-    "stars": 85,
-    "description": "Static recompilation of the Sega 32X game Knuckles' Chaotix into native C++ (Windows/Linux/macOS/Android), with true widescreen. Bring your own ROM; no game data included.",
-    "version": "v0.16.4",
-    "releasedAt": "2026-12-13",
-    "sizeBytes": 33561000,
-    "releaseUrl": "https://github.com/YuutaTsubasa/ChaotixRecompiled/releases/tag/v0.16.4",
-    "licenseId": "MIT",
-    "licenseUrl": "https://api.github.com/licenses/mit",
-    "curated": true
-  },
-  {
     "id": "jiangzhengwenjz-katam",
     "repo": "jiangzhengwenjz/katam",
     "title": "Kirby & The Amazing Mirror",
@@ -1527,7 +1509,7 @@
     "mechanism": "native",
     "platforms": [],
     "stars": 205,
-    "description": "Serial Experiments Lain (PS1/PSX) 100% matching decompilation — both retail discs (SLPS-01603 / SLPS-01604, 1998) rebuilt byte for byte.",
+    "description": "Serial Experiments Lain (PS1/PSX) 100% matching decompilation: SLPS-01603 and SLPS-01604",
     "version": null,
     "releasedAt": "2026-12-13",
     "sizeBytes": null,
@@ -1692,7 +1674,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 423,
+    "stars": 425,
     "description": "Ninja Gaiden II (Xbox 360, 2008) statically recompiled into native Linux and Windows builds, drawn by its own Vulkan renderer. A steady 60 fps, up to 8x render scale, widescreen and ultrawide, keyboard and mouse, mods, Steam Deck ready. Bring your own copy of the game.",
     "version": "v0.9.11",
     "releasedAt": "2026-12-13",
@@ -1843,7 +1825,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 2723,
+    "stars": 2724,
     "description": "Static recompilation of Link's Awakening (Switch) to native macOS, Windows, Linux, iOS and Android.",
     "version": "v0.6.3",
     "releasedAt": "2026-12-12",
@@ -1865,7 +1847,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 149,
+    "stars": 150,
     "description": "Mario Kart 8 Deluxe recompiled to run natively on your PC: no JIT, FSR 3.1 + frame generation, experimental DLSS, 720p to 4K output, HDR10. Bring your own game files.",
     "version": "v0.2.8",
     "releasedAt": "2026-12-12",
@@ -1886,7 +1868,7 @@
     "platforms": [
       "Linux"
     ],
-    "stars": 121,
+    "stars": 122,
     "description": "Native port of Sonic Riders (GameCube) for Windows, Linux / Steam Deck, Nintendo Switch, Switch 2 (experimental alpha), Android and iPhone / iPad. Built from your own disc image; no game data included.",
     "version": "v0.14.4",
     "releasedAt": "2026-12-12",
@@ -1931,7 +1913,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 1750,
+    "stars": 1751,
     "description": "Static recompilation of Donkey Kong Bananza (Switch 2) to native Windows and Linux with Vulkan. 0.7.0 out: ambient occlusion, FXAA, XeSS, high-res and far shadows, NVIDIA Reflex, DLSS model choice, DLSS and AMD FSR 4 frame generation on Linux, RomFS straight from .nup. Requirements: docs/requirements.md. Roadmap: #10. No game files included.",
     "version": "v0.7.0",
     "releasedAt": "2026-12-12",
@@ -2102,7 +2084,7 @@
     "console": "Nintendo Switch",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 676,
+    "stars": 677,
     "description": "Unofficial static recompilation of Bayonetta 2 (Switch) for Windows. Builds the game on your PC from your own legally dumped copy. No game files, keys or SDK code included.",
     "version": "v0.3.5",
     "releasedAt": "2026-12-12",
@@ -2125,7 +2107,7 @@
       "Linux",
       "Android"
     ],
-    "stars": 688,
+    "stars": 687,
     "description": "Dragon's Crown Pro native PC port for Windows, with direct PS4 PKG installation, TRG launcher and modern graphics options",
     "version": "v2.0.0",
     "releasedAt": "2026-12-12",
@@ -2278,7 +2260,7 @@
     "console": "PlayStation 2",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 3984,
+    "stars": 3983,
     "description": "Playstation 2 Static Recompiler & Runtime Tool to make native PC ports",
     "version": null,
     "releasedAt": "2026-12-11",
@@ -2367,7 +2349,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 308,
+    "stars": 311,
     "description": "GTA San Andreas (PS2) statically recompiled into a native program, with mod support. Bring your own disc.",
     "version": "v0.1.1",
     "releasedAt": "2026-12-11",
@@ -2498,7 +2480,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 2014,
+    "stars": 2016,
     "description": "Zelda Wind Waker HD Recomp",
     "version": "v0.6.2",
     "releasedAt": "2026-12-10",
@@ -3234,7 +3216,7 @@
       "Linux"
     ],
     "stars": 79,
-    "description": "Transformers (PS2, 2004) as a native PC game: static recompilation from your own disc, native Direct3D 12 renderer, up to 4K / 240 fps / ultrawide. Bring your own disc.",
+    "description": "Transformers (PS2, 2004) on Windows and Linux: the static recompilation build of Project: Matrix. Direct3D 12 renderer, up to 4K / 240 fps / ultrawide. Bring your own disc.",
     "version": "setup-v1.0.7",
     "releasedAt": "2026-12-08",
     "sizeBytes": 6478400,
@@ -3487,7 +3469,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 6255,
+    "stars": 6256,
     "description": "Ship of Harkinian: a PC port of Ocarina of Time built from the decompilation, with widescreen, high framerate and mod support.",
     "version": "9.3.2",
     "releasedAt": "2026-12-07",
@@ -3778,7 +3760,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 299,
+    "stars": 298,
     "description": "A matching decompilation and PC port for the Ratchet & Clank series",
     "version": "launcher-v1.2.0",
     "releasedAt": "2026-12-06",
@@ -3968,7 +3950,7 @@
     "console": "Xbox 360",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 146,
+    "stars": 147,
     "description": "An unofficial PC port of Saints Row (2006) via static recompilation.",
     "version": "V1",
     "releasedAt": "2026-12-05",
@@ -5297,7 +5279,7 @@
       "Android",
       "iOS"
     ],
-    "stars": 303,
+    "stars": 304,
     "description": "A PC port of Downhill Domination (PS2), built on a matching decompilation. Bring your own disc.",
     "version": "v0.8.13",
     "releasedAt": "2026-11-25",
@@ -5444,7 +5426,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 123,
+    "stars": 124,
     "description": "This is a port for the 2019 MediEvil PS4 Remake for the PC & Steamdeck ( Linux / Windows ). The goal of this project is to optimize performance to the highest degree possible. The project can currently exceed 60 FPS on steam deck, and hold 60 in the heaviest areas. DLSS, custom Glyphs, Mouse input, HDR, native PC menus, and more.",
     "version": "v2.5.1",
     "releasedAt": "2026-11-25",
@@ -7157,7 +7139,7 @@
     "console": "Xbox",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 66,
+    "stars": 67,
     "description": "Red Dead Revolver (Xbox, PAL/Europe version) running natively on PC — static recompilation port",
     "version": "v1.5",
     "releasedAt": "2026-11-08",
@@ -7429,7 +7411,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 825,
+    "stars": 826,
     "description": "PC port of Dragon Ball Z: Budokai Tenkaichi 3, built on the BT3-Decompiled project.",
     "version": "v0.1.39.6",
     "releasedAt": "2026-11-03",
@@ -7754,7 +7736,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 34498,
+    "stars": 34499,
     "description": "PlayStation 4 emulator for Windows, Linux, macOS and FreeBSD written in C++",
     "version": "v.0.21.0",
     "releasedAt": "2026-10-30",
@@ -7798,7 +7780,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 551,
+    "stars": 552,
     "description": "An unofficial PC port of the Xbox 360 version of Spider-Man: Edge of Time created through the process of static recompilation.",
     "version": "v1.1",
     "releasedAt": "2026-10-30",
@@ -8924,7 +8906,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 3694,
+    "stars": 3695,
     "description": "Reviving the language that brought us the Jak & Daxter Series",
     "version": "v0.3.9",
     "releasedAt": "2026-10-15",
@@ -9137,7 +9119,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 51,
+    "stars": 52,
     "description": "A static recompilation of God of War 2 HD from ps3 to windows",
     "version": "v0.1.0",
     "releasedAt": "2026-10-12",
@@ -9553,7 +9535,7 @@
       "Android",
       "iOS"
     ],
-    "stars": 6682,
+    "stars": 6684,
     "description": "Dusklight brings a classic adventure to PC and mobile platforms with a variety of fixes and improvements.",
     "version": "v2.0.3",
     "releasedAt": "2026-09-30",
@@ -10044,7 +10026,7 @@
       "Android",
       "iOS"
     ],
-    "stars": 968,
+    "stars": 970,
     "description": "Multiplatform and Feature-rich Port based on PSX decompilation of Silent Hill 1 made with Claude and Psycross. Still in beta and is in active development.",
     "version": "crossplatform-beta",
     "releasedAt": "2026-09-04",
