@@ -45,7 +45,7 @@
     "console": "PlayStation",
     "mechanism": "native",
     "platforms": [],
-    "stars": 51,
+    "stars": 52,
     "description": "Recomp from International Superstar Soccer Deluxe from PS1",
     "version": "v0.1.6",
     "releasedAt": "2026-12-15",
@@ -125,10 +125,10 @@
     ],
     "stars": 53,
     "description": "AI-written static recompilation of Mario Party (N64, USA) for PC and the web. Bring your own ROM.",
-    "version": "v0.2.89",
+    "version": "v0.2.90",
     "releasedAt": "2026-12-15",
-    "sizeBytes": 89243648,
-    "releaseUrl": "https://github.com/n64hub/mario-party-recomp/releases/tag/v0.2.89",
+    "sizeBytes": 89313280,
+    "releaseUrl": "https://github.com/n64hub/mario-party-recomp/releases/tag/v0.2.90",
     "licenseId": "GPL-3.0",
     "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
     "curated": true
@@ -249,7 +249,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 1310,
+    "stars": 1309,
     "description": "A cozy life-simulation and sandbox builder with fantastical creatures (Switch 2), recompiled to run natively on Windows, Linux and macOS. Multiplayer, all events, modding, enhancements and more.",
     "version": "v0.25.5",
     "releasedAt": "2026-12-15",
@@ -392,7 +392,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 98,
+    "stars": 99,
     "description": "Native PC port of Resistance 2 (PS3) by static recompilation: no emulator. RPCS3-based Vulkan renderer with DLSS/FSR and Frame Generation, 60 fps and more, keyboard and mouse, controllers, optional PC remaster extras, launcher with auto-updates. Bring your own copy; Setup builds it on your PC.",
     "version": "v0.4.3-beta",
     "releasedAt": "2026-12-15",
@@ -412,7 +412,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 174,
+    "stars": 175,
     "description": "Native PC port of Resistance: Fall of Man (PS3) by static recompilation: no emulator. Own Direct3D 12 renderer with DLSS/DLAA, FSR 3.1 and XeSS, 60 fps and more, ultrawide, raw mouse, controllers, optional PC remaster extras, launcher with auto-updates. Bring your own copy; Setup builds it on your PC.",
     "version": "v0.4.4-beta",
     "releasedAt": "2026-12-15",
@@ -487,7 +487,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 51,
+    "stars": 53,
     "description": "Spyro 1/2/3 Recompilation",
     "version": "v0.5.0",
     "releasedAt": "2026-12-15",
@@ -526,18 +526,84 @@
     "mechanism": "recompiled",
     "platforms": [
       "Windows",
-      "Linux",
-      "Android"
+      "Linux"
     ],
     "stars": 111,
     "description": "Native Linux, Windows and Android port of Shadow of the Colossus (PS2 USA), based on Celosia/PS2Recomp; requires your own ROM.",
-    "version": "v1.2.34",
-    "releasedAt": "2026-12-14",
-    "sizeBytes": 279568051,
-    "releaseUrl": "https://github.com/GenissonEmilio/ShadowOfTheColossusPC/releases/tag/v1.2.34",
+    "version": "v1.2.35",
+    "releasedAt": "2026-12-15",
+    "sizeBytes": 279577162,
+    "releaseUrl": "https://github.com/GenissonEmilio/ShadowOfTheColossusPC/releases/tag/v1.2.35",
     "licenseId": "GPL-3.0",
     "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
     "curated": true
+  },
+  {
+    "id": "artemnikonov-hpengine",
+    "repo": "artemnikonov/hpengine",
+    "title": "Philosopher's / Sorcerer's Stone",
+    "game": null,
+    "author": "artemnikonov",
+    "console": "PC",
+    "mechanism": "native",
+    "platforms": [
+      "Windows",
+      "Linux",
+      "macOS"
+    ],
+    "stars": 86,
+    "description": "Open-source engine port of the Harry Potter PC games: Philosopher's / Sorcerer's Stone (2001) and Chamber of Secrets (2002), with Prisoner of Azkaban (2004) coming soon. Checked against the originals. Native on macOS, Windows and Linux. Requires your own game files.",
+    "version": "v1.2.3",
+    "releasedAt": "2026-12-15",
+    "sizeBytes": 101592878,
+    "releaseUrl": "https://github.com/artemnikonov/hpengine/releases/tag/v1.2.3",
+    "licenseId": "GPL-3.0",
+    "licenseUrl": "https://api.github.com/licenses/gpl-3.0"
+  },
+  {
+    "id": "nathanialf-ico-pc",
+    "repo": "nathanialf/ico-pc",
+    "title": "ICO",
+    "game": "ico",
+    "author": "nathanialf",
+    "console": "PlayStation 2",
+    "mechanism": "native",
+    "platforms": [
+      "Windows",
+      "Linux",
+      "macOS",
+      "Android",
+      "iOS"
+    ],
+    "stars": 647,
+    "description": "PC, Android, iOS and macOS port of the ICO (PS2) decompilation (nathanialf/ico): Windows, Linux, Steam Deck, Android, iPhone via LiveContainer and Apple-silicon Mac (contributed). Contains no game data.",
+    "version": "v0.12.5",
+    "releasedAt": "2026-12-15",
+    "sizeBytes": 45293463,
+    "releaseUrl": "https://github.com/nathanialf/ico-pc/releases/tag/v0.12.5",
+    "licenseId": "NOASSERTION",
+    "licenseUrl": null,
+    "curated": true
+  },
+  {
+    "id": "kensaiken-tvc-stars",
+    "repo": "kensaiken/TvC-Stars",
+    "title": "Tv C Stars",
+    "game": null,
+    "author": "kensaiken",
+    "console": "Wii",
+    "mechanism": "recompiled",
+    "platforms": [
+      "Windows"
+    ],
+    "stars": 93,
+    "description": "TvC Stars: port nativo para PC de Tatsunoko vs. Capcom (Wii) por recompilación estática. Sin archivos del juego.",
+    "version": "v0.5.0",
+    "releasedAt": "2026-12-15",
+    "sizeBytes": 274973269,
+    "releaseUrl": "https://github.com/kensaiken/TvC-Stars/releases/tag/v0.5.0",
+    "licenseId": "NOASSERTION",
+    "licenseUrl": null
   },
   {
     "id": "nlwstein-skullburglar",
@@ -548,7 +614,7 @@
     "console": "Xbox 360",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 83,
+    "stars": 84,
     "description": "Native PC, Mac and Steam Deck port of 50 Cent: Blood on the Sand (Xbox 360), statically recompiled with ReXGlue. Download: https://skullburglar.stz.sh",
     "version": null,
     "releasedAt": "2026-12-14",
@@ -1002,7 +1068,7 @@
     "console": "PC",
     "mechanism": "native",
     "platforms": [],
-    "stars": 643,
+    "stars": 642,
     "description": "Decompilation of 東方紅魔郷　～ the Embodiment of Scarlet Devil (1.02h)",
     "version": null,
     "releasedAt": "2026-12-14",
@@ -1326,28 +1392,6 @@
     "licenseId": "CC0-1.0",
     "licenseUrl": "https://api.github.com/licenses/cc0-1.0",
     "curated": true
-  },
-  {
-    "id": "artemnikonov-hpengine",
-    "repo": "artemnikonov/hpengine",
-    "title": "Philosopher's / Sorcerer's Stone",
-    "game": null,
-    "author": "artemnikonov",
-    "console": "PC",
-    "mechanism": "native",
-    "platforms": [
-      "Windows",
-      "Linux",
-      "macOS"
-    ],
-    "stars": 86,
-    "description": "Open-source engine port of the Harry Potter PC games: Philosopher's / Sorcerer's Stone (2001) and Chamber of Secrets (2002), with Prisoner of Azkaban (2004) coming soon. Checked against the originals. Native on macOS, Windows and Linux. Requires your own game files.",
-    "version": "v1.2.2",
-    "releasedAt": "2026-12-13",
-    "sizeBytes": 101589057,
-    "releaseUrl": "https://github.com/artemnikonov/hpengine/releases/tag/v1.2.2",
-    "licenseId": "GPL-3.0",
-    "licenseUrl": "https://api.github.com/licenses/gpl-3.0"
   },
   {
     "id": "mnkyarts-projectavalanche",
@@ -1978,7 +2022,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 167,
+    "stars": 168,
     "description": "Kid Icarus: Uprising Recompiled — Native self-bootstrapping AOT & Vulkan port for Windows, macOS (Apple Silicon), Linux/Steam Deck & Nintendo Switch. Compiles from your own decrypted USA/EU ROM.",
     "version": "v0.4.1",
     "releasedAt": "2026-12-12",
@@ -2029,31 +2073,6 @@
     "curated": true
   },
   {
-    "id": "nathanialf-ico-pc",
-    "repo": "nathanialf/ico-pc",
-    "title": "ICO",
-    "game": "ico",
-    "author": "nathanialf",
-    "console": "PlayStation 2",
-    "mechanism": "native",
-    "platforms": [
-      "Windows",
-      "Linux",
-      "macOS",
-      "Android",
-      "iOS"
-    ],
-    "stars": 647,
-    "description": "PC, Android, iOS and macOS port of the ICO (PS2) decompilation (nathanialf/ico): Windows, Linux, Steam Deck, Android, iPhone via LiveContainer and Apple-silicon Mac (contributed). Contains no game data.",
-    "version": "v0.12.4",
-    "releasedAt": "2026-12-12",
-    "sizeBytes": 44901626,
-    "releaseUrl": "https://github.com/nathanialf/ico-pc/releases/tag/v0.12.4",
-    "licenseId": "NOASSERTION",
-    "licenseUrl": null,
-    "curated": true
-  },
-  {
     "id": "k0nl-b2recomp",
     "repo": "K0NL/B2recomp",
     "title": "Bayonetta 2",
@@ -2062,7 +2081,7 @@
     "console": "Nintendo Switch",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 675,
+    "stars": 676,
     "description": "Unofficial static recompilation of Bayonetta 2 (Switch) for Windows. Builds the game on your PC from your own legally dumped copy. No game files, keys or SDK code included.",
     "version": "v0.3.5",
     "releasedAt": "2026-12-12",
@@ -2327,7 +2346,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 303,
+    "stars": 304,
     "description": "GTA San Andreas (PS2) statically recompiled into a native program, with mod support. Bring your own disc.",
     "version": "v0.1.1",
     "releasedAt": "2026-12-11",
@@ -2566,7 +2585,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 246,
+    "stars": 247,
     "description": "God of War: Ascension PC port: an unofficial, native Windows port of the PS3 game by static recompilation, no emulator. No game files included: you build it from your own copy.",
     "version": "v0.4.4",
     "releasedAt": "2026-12-10",
@@ -2668,7 +2687,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 439,
+    "stars": 438,
     "description": "Unoficial Native Windows PC port of The Last of Us Remastered (PS4, CUSA00552). Runs the game’s own x86-64 code on a custom runtime, with PS4 system libraries reimplemented and a Vulkan renderer based on shadPS4. Includes a launcher. No game files included: you need your own copy.",
     "version": "v0.6.6",
     "releasedAt": "2026-12-10",
@@ -2731,7 +2750,7 @@
     "console": "PC",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 202,
+    "stars": 219,
     "description": "Add ROMs and DLC, then install and update PS5 ports with RecompStore.",
     "version": null,
     "releasedAt": "2026-12-10",
@@ -3069,7 +3088,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 52,
+    "stars": 53,
     "description": "Catherine: Full Body native PC port for Windows and Linux/Steam Deck, with up to 240 FPS, online multiplayer, Brazilian Portuguese translation, TRG launcher and modern graphics options",
     "version": "v0.1.1",
     "releasedAt": "2026-12-09",
@@ -3646,26 +3665,6 @@
     "curated": true
   },
   {
-    "id": "kensaiken-tvc-stars",
-    "repo": "kensaiken/TvC-Stars",
-    "title": "Tv C Stars",
-    "game": null,
-    "author": "kensaiken",
-    "console": "Wii",
-    "mechanism": "recompiled",
-    "platforms": [
-      "Windows"
-    ],
-    "stars": 92,
-    "description": "TvC Stars: port nativo para PC de Tatsunoko vs. Capcom (Wii) por recompilación estática. Sin archivos del juego.",
-    "version": "v0.4.3",
-    "releasedAt": "2026-12-07",
-    "sizeBytes": 272935756,
-    "releaseUrl": "https://github.com/kensaiken/TvC-Stars/releases/tag/v0.4.3",
-    "licenseId": "NOASSERTION",
-    "licenseUrl": null
-  },
-  {
     "id": "mr-finster-miyoo64",
     "repo": "mr-finster/miyoo64",
     "title": "Miyoo 64",
@@ -4183,7 +4182,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 218,
+    "stars": 219,
     "description": "Conker's Bad Fur Day running natively on PC: an N64 recompilation with a Classic mode true to the N64 and a Modern mode (widescreen, smooth frame rate, free camera).",
     "version": "v1.4.8",
     "releasedAt": "2026-12-03",
@@ -4975,7 +4974,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 359,
+    "stars": 360,
     "description": "GoldenEye 007 (N64, 1997) as a native PC game for Windows, Linux, Steam Deck and macOS. Built from the open decompilation, with widescreen, mouse and keyboard or controller, and split-screen. Not an emulator.",
     "version": "v0.7.0",
     "releasedAt": "2026-11-28",
@@ -4996,7 +4995,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 57,
+    "stars": 58,
     "description": "Native port of the original Pokémon Stadium trilogy released as in a bundled application for Windows, Linux, Android and Switch. Bring your own ROMs.",
     "version": "v1.0.0",
     "releasedAt": "2026-11-28",
@@ -5992,7 +5991,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 360,
+    "stars": 361,
     "description": "Conker's Bad Fur Day Recompiled",
     "version": "V0.1.7",
     "releasedAt": "2026-11-19",
@@ -7032,7 +7031,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 179,
+    "stars": 180,
     "description": "13 Sentinels: Aegis Rim native PC port for Windows and Linux, with direct PS4 PKG installation, TRG launcher and modern graphics options",
     "version": "v0.1.0",
     "releasedAt": "2026-11-09",
@@ -7139,7 +7138,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 356,
+    "stars": 355,
     "description": "Zelda: Tears of the Kingdom (TotK) 1.0.0 recompiled to native Windows and Vulkan. Frame cap up to 240, DLSS option, mouse and keyboard. Open source, mostly written by AI agents. You build it from your own dump; no game files included. Measured on one PC so far.",
     "version": "v0.1.10.1",
     "releasedAt": "2026-11-08",
@@ -8068,7 +8067,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 4307,
+    "stars": 4308,
     "description": "Bloodborne (v1.09) running natively on Linux and Windows: the game's x86-64 code runs as is, GPU side translated to Vulkan; FSR 4 / DLSS, co-op (BBSC). Bring your own dump.",
     "version": "0.7",
     "releasedAt": "2026-10-28",
@@ -9577,7 +9576,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 611,
+    "stars": 612,
     "description": "",
     "version": "v1.0.3",
     "releasedAt": "2026-09-30",
@@ -9956,7 +9955,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 980,
+    "stars": 981,
     "description": "A PC port of Super Mario 64 with DirectX 11, OpenGL and Vulkan backends, fullscreen and controller support.",
     "version": "3.0.0",
     "releasedAt": "2026-09-07",
@@ -10454,7 +10453,7 @@
     "console": "Nintendo 64",
     "mechanism": "in-progress",
     "platforms": [],
-    "stars": 216,
+    "stars": 217,
     "description": "WIP Recompilation of a game about a special agent who saves the world from a traitor.",
     "version": null,
     "releasedAt": "2026-07-11",
@@ -10720,7 +10719,7 @@
     "console": "Xbox 360",
     "mechanism": "emulator",
     "platforms": [],
-    "stars": 9899,
+    "stars": 9900,
     "description": "Xbox 360 Emulator Research Project",
     "version": null,
     "releasedAt": "2026-02-18",
