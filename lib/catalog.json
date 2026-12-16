@@ -147,7 +147,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 40,
+    "stars": 41,
     "description": "Time Crisis 4 on Windows from your own System 256 arcade files. Two linked cabinets on one PC, LAN co-op, 16:9 Arcade Safe 2, 4K rendering, HD HUD, CRT shaders and dual light gun support.",
     "version": "v0.2.6",
     "releasedAt": "2026-12-16",
@@ -155,6 +155,90 @@
     "releaseUrl": "https://github.com/davidptrssvea/Time-Crisis-4-Recomp/releases/tag/v0.2.6",
     "licenseId": "GPL-3.0",
     "licenseUrl": "https://api.github.com/licenses/gpl-3.0"
+  },
+  {
+    "id": "mzzvxm-larecomp",
+    "repo": "mzzvxm/LARecomp",
+    "title": "Midnight Club: Los Angeles",
+    "game": "midnight-club-la",
+    "author": "mzzvxm",
+    "console": "Xbox 360",
+    "mechanism": "recompiled",
+    "platforms": [],
+    "stars": 414,
+    "description": "A static recompilation of Midnight Club: Los Angeles (Complete Edition) for Windows and Linux (x86-64), built on the ReXGlue SDK.",
+    "version": "code-493b6068d118",
+    "releasedAt": "2026-12-16",
+    "sizeBytes": 104051313,
+    "releaseUrl": "https://github.com/mzzvxm/LARecomp/releases",
+    "licenseId": "GPL-3.0",
+    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
+    "curated": true
+  },
+  {
+    "id": "simon3sarkis-super-odyssey-pc-recomp",
+    "repo": "Simon3Sarkis/super-odyssey-pc-recomp",
+    "title": "Super Mario Odyssey",
+    "game": "super-mario-odyssey",
+    "author": "Simon3Sarkis",
+    "console": "Nintendo Switch",
+    "mechanism": "recompiled",
+    "platforms": [
+      "Windows",
+      "Linux",
+      "macOS"
+    ],
+    "stars": 924,
+    "description": "A native Windows PC port of Super Mario Odyssey by static recompilation. Bring your own game: no game files included.",
+    "version": "v1.4.8",
+    "releasedAt": "2026-12-16",
+    "sizeBytes": 232065140,
+    "releaseUrl": "https://github.com/Simon3Sarkis/super-odyssey-pc-recomp/releases/tag/v1.4.8",
+    "licenseId": "NOASSERTION",
+    "licenseUrl": null,
+    "curated": true
+  },
+  {
+    "id": "undecuple-project-helghast",
+    "repo": "undecuple/project-helghast",
+    "title": "Killzone 3",
+    "game": "killzone-3",
+    "author": "undecuple",
+    "console": "PlayStation 3",
+    "mechanism": "in-progress",
+    "platforms": [],
+    "stars": 216,
+    "description": "Killzone 3 // Unofficial PC Port (static recompilation). Work in progress, partly playable. Builds on your PC from your own game.",
+    "version": null,
+    "releasedAt": "2026-12-16",
+    "sizeBytes": null,
+    "releaseUrl": "https://github.com/undecuple/project-helghast/releases",
+    "licenseId": "MIT",
+    "licenseUrl": "https://api.github.com/licenses/mit",
+    "curated": true
+  },
+  {
+    "id": "santiquiroz-gears-of-war-2-pc-port",
+    "repo": "santiquiroz/gears-of-war-2-pc-port",
+    "title": "Gears of War 2",
+    "game": "gears-of-war-2",
+    "author": "santiquiroz",
+    "console": "Xbox 360",
+    "mechanism": "recompiled",
+    "platforms": [
+      "Windows",
+      "Linux",
+      "Android"
+    ],
+    "stars": 219,
+    "description": "Gears of War 2 native PC port: the Xbox 360 game statically recompiled to x64 (not an emulator). 1440p/4K, FSR, 4K texture packs, keyboard & mouse, Android in progress. Bring your own copy.",
+    "version": "v0.4.20",
+    "releasedAt": "2026-12-16",
+    "sizeBytes": 125054666,
+    "releaseUrl": "https://github.com/santiquiroz/gears-of-war-2-pc-port/releases/tag/v0.4.20",
+    "licenseId": "BSD-3-Clause",
+    "licenseUrl": "https://api.github.com/licenses/bsd-3-clause",
+    "curated": true
   },
   {
     "id": "issdrecomp-issdrecomp",
@@ -208,25 +292,6 @@
     "releasedAt": "2026-12-15",
     "sizeBytes": null,
     "releaseUrl": "https://github.com/victor-takai/rogue-galaxy-recomp/releases",
-    "licenseId": "GPL-3.0",
-    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
-    "curated": true
-  },
-  {
-    "id": "mzzvxm-larecomp",
-    "repo": "mzzvxm/LARecomp",
-    "title": "Midnight Club: Los Angeles",
-    "game": "midnight-club-la",
-    "author": "mzzvxm",
-    "console": "Xbox 360",
-    "mechanism": "recompiled",
-    "platforms": [],
-    "stars": 414,
-    "description": "A static recompilation of Midnight Club: Los Angeles (Complete Edition) for Windows and Linux (x86-64), built on the ReXGlue SDK.",
-    "version": "code-493b6068d118",
-    "releasedAt": "2026-12-15",
-    "sizeBytes": 104051313,
-    "releaseUrl": "https://github.com/mzzvxm/LARecomp/releases",
     "licenseId": "GPL-3.0",
     "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
     "curated": true
@@ -381,29 +446,6 @@
     "curated": true
   },
   {
-    "id": "simon3sarkis-super-odyssey-pc-recomp",
-    "repo": "Simon3Sarkis/super-odyssey-pc-recomp",
-    "title": "Super Mario Odyssey",
-    "game": "super-mario-odyssey",
-    "author": "Simon3Sarkis",
-    "console": "Nintendo Switch",
-    "mechanism": "recompiled",
-    "platforms": [
-      "Windows",
-      "Linux",
-      "macOS"
-    ],
-    "stars": 922,
-    "description": "A native Windows PC port of Super Mario Odyssey by static recompilation. Bring your own game: no game files included.",
-    "version": "v1.4.7",
-    "releasedAt": "2026-12-15",
-    "sizeBytes": 232063122,
-    "releaseUrl": "https://github.com/Simon3Sarkis/super-odyssey-pc-recomp/releases/tag/v1.4.7",
-    "licenseId": "NOASSERTION",
-    "licenseUrl": null,
-    "curated": true
-  },
-  {
     "id": "ctr-tools-ctr-native",
     "repo": "CTR-tools/ctr-native",
     "title": "Crash Team Racing",
@@ -530,7 +572,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 70,
+    "stars": 71,
     "description": "Spyro 1/2/3 Recompilation",
     "version": "v0.5.1",
     "releasedAt": "2026-12-15",
@@ -639,7 +681,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 94,
+    "stars": 95,
     "description": "TvC Stars: port nativo para PC de Tatsunoko vs. Capcom (Wii) por recompilación estática. Sin archivos del juego.",
     "version": "v0.5.1",
     "releasedAt": "2026-12-15",
@@ -846,25 +888,6 @@
     "licenseUrl": "https://api.github.com/licenses/gpl-3.0"
   },
   {
-    "id": "undecuple-project-helghast",
-    "repo": "undecuple/project-helghast",
-    "title": "Killzone 3",
-    "game": "killzone-3",
-    "author": "undecuple",
-    "console": "PlayStation 3",
-    "mechanism": "in-progress",
-    "platforms": [],
-    "stars": 216,
-    "description": "Killzone 3 // Unofficial PC Port (static recompilation). Work in progress, partly playable. Builds on your PC from your own game.",
-    "version": null,
-    "releasedAt": "2026-12-15",
-    "sizeBytes": null,
-    "releaseUrl": "https://github.com/undecuple/project-helghast/releases",
-    "licenseId": "MIT",
-    "licenseUrl": "https://api.github.com/licenses/mit",
-    "curated": true
-  },
-  {
     "id": "nsmbu-recomp-nsmbu-recomp",
     "repo": "nsmbu-recomp/nsmbu-recomp",
     "title": "Nsmbu",
@@ -886,29 +909,6 @@
     "releaseUrl": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/tag/v0.15.1",
     "licenseId": "MPL-2.0",
     "licenseUrl": "https://api.github.com/licenses/mpl-2.0"
-  },
-  {
-    "id": "santiquiroz-gears-of-war-2-pc-port",
-    "repo": "santiquiroz/gears-of-war-2-pc-port",
-    "title": "Gears of War 2",
-    "game": "gears-of-war-2",
-    "author": "santiquiroz",
-    "console": "Xbox 360",
-    "mechanism": "recompiled",
-    "platforms": [
-      "Windows",
-      "Linux",
-      "Android"
-    ],
-    "stars": 219,
-    "description": "Gears of War 2 native PC port: the Xbox 360 game statically recompiled to x64 (not an emulator). 1440p/4K, FSR, 4K texture packs, keyboard & mouse, Android in progress. Bring your own copy.",
-    "version": "v0.4.19",
-    "releasedAt": "2026-12-15",
-    "sizeBytes": 125043091,
-    "releaseUrl": "https://github.com/santiquiroz/gears-of-war-2-pc-port/releases/tag/v0.4.19",
-    "licenseId": "BSD-3-Clause",
-    "licenseUrl": "https://api.github.com/licenses/bsd-3-clause",
-    "curated": true
   },
   {
     "id": "metroidret-mzm",
@@ -1246,7 +1246,7 @@
     "console": "PC",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 200,
+    "stars": 201,
     "description": "Port of Longshot targeting 0400486024****** rev 1.1.1 NS2 for Oberon APU optimized for RDNA2-class GPU (compute shaders) and a stable 30 (up to 60 with framegen) on PS5. Build on Linux/Windows(WSL) - No copyrighted files included ",
     "version": "v3.3.0-bugfix",
     "releasedAt": "2026-12-14",
@@ -1266,7 +1266,7 @@
     "platforms": [
       "PC"
     ],
-    "stars": 62,
+    "stars": 63,
     "description": "Unofficial native Windows PC port of Call of Duty 3 (Xbox 360) via static recompilation. Bring your own game. EN · RU · UK.",
     "version": "v2.2",
     "releasedAt": "2026-12-14",
@@ -1372,7 +1372,7 @@
     "platforms": [
       "Linux"
     ],
-    "stars": 2214,
+    "stars": 2213,
     "description": "Native Windows port of Shadow of the Colossus (PS4, CUSA08809) - bring your own game dump. Port nativo para PC.",
     "version": "v0.80.1",
     "releasedAt": "2026-12-14",
@@ -1413,7 +1413,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 9180,
+    "stars": 9183,
     "description": "Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64, with a Vulkan renderer. Game files not included.",
     "version": "v0.5.3",
     "releasedAt": "2026-12-14",
@@ -2450,7 +2450,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 321,
+    "stars": 322,
     "description": "GTA San Andreas (PS2) statically recompiled into a native program, with mod support. Bring your own disc.",
     "version": "v0.1.1",
     "releasedAt": "2026-12-11",
@@ -2982,7 +2982,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 97,
+    "stars": 98,
     "description": "Static recompilation of Skyward Sword HD for Windows, Linux and macOS (Vulkan / Metal). Unofficial, not affiliated with Nintendo",
     "version": "v0.9.0",
     "releasedAt": "2026-12-09",
@@ -3599,7 +3599,7 @@
       "Linux",
       "Android"
     ],
-    "stars": 1034,
+    "stars": 1035,
     "description": "Xbox 360 to PC port of Dante's Inferno using ReXGlue (static recompilation)",
     "version": "v0.8.8-beta",
     "releasedAt": "2026-12-07",
@@ -3996,7 +3996,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 311,
+    "stars": 312,
     "description": "Native Windows port of Demon's Souls (PS3, BLUS-30443) via ps3recomp static recompilation. Bring your own disc image; no game files included.",
     "version": "v2026.12.05",
     "releasedAt": "2026-12-05",
@@ -4405,7 +4405,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 405,
+    "stars": 406,
     "description": "inFAMOUS 2 (PS3) as a native PC program for Windows and Linux: Setup recompiles YOUR copy on your PC (static recompilation, Vulkan). No game files included.",
     "version": "v0.6.4",
     "releasedAt": "2026-12-02",
@@ -6178,7 +6178,7 @@
     "console": "Nintendo Switch",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 478,
+    "stars": 479,
     "description": "Experimental Windows x64 native porting toolkit for Super Smash Bros. Ultimate: static AArch64 recompilation, a D3D11 runtime, and Local Wireless relay netplay.",
     "version": null,
     "releasedAt": "2026-11-17",
@@ -6500,7 +6500,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 109,
+    "stars": 110,
     "description": "A native recompilation of Mario & Luigi: Brothership",
     "version": "Release1.0.1",
     "releasedAt": "2026-11-15",
@@ -6732,7 +6732,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 548,
+    "stars": 549,
     "description": "ReStreet: FIFA Street (2012) recompiled for Windows PC, with online play, a launcher with friends, chat and rooms. Bring your own game.",
     "version": "v2.1.5-online-beta",
     "releasedAt": "2026-11-14",
@@ -7944,7 +7944,7 @@
     "console": "Xbox",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 1063,
+    "stars": 1064,
     "description": "An unofficial original Xbox version PC port of BLACK (2006) via static recompilation.",
     "version": "V3",
     "releasedAt": "2026-10-29",
@@ -8087,7 +8087,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 4309,
+    "stars": 4308,
     "description": "Bloodborne (v1.09) running natively on Linux and Windows: the game's x86-64 code runs as is, GPU side translated to Vulkan; FSR 4 / DLSS, co-op (BBSC). Bring your own dump.",
     "version": "0.7",
     "releasedAt": "2026-10-28",
@@ -8291,7 +8291,7 @@
     "console": "Nintendo Switch",
     "mechanism": "native",
     "platforms": [],
-    "stars": 8724,
+    "stars": 8725,
     "description": "Play your own Tears of the Kingdom and Breath of the Wild natively on Apple silicon Mac, iPhone and iPad. Not an emulator: the game's ARM64 code runs directly, NVN rebuilt on Metal. Bring your own game.",
     "version": "v2026.10.25",
     "releasedAt": "2026-10-25",
@@ -8619,7 +8619,7 @@
     "console": "Xbox 360",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 468,
+    "stars": 469,
     "description": "Call of Duty 3 (Xbox 360) static recompilation: host runtime, tools and notes",
     "version": null,
     "releasedAt": "2026-10-21",
@@ -9975,7 +9975,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 983,
+    "stars": 984,
     "description": "A PC port of Super Mario 64 with DirectX 11, OpenGL and Vulkan backends, fullscreen and controller support.",
     "version": "3.0.0",
     "releasedAt": "2026-09-07",
@@ -10334,7 +10334,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 1686,
+    "stars": 1687,
     "description": "A free and open-source Touhou Project fangame",
     "version": "v1.4.6",
     "releasedAt": "2026-08-02",
@@ -10823,7 +10823,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 418,
+    "stars": 417,
     "description": "Starfox 64 for PC (Windows/Linux/MacOS)",
     "version": "1.0.3",
     "releasedAt": "2025-12-30",
@@ -10883,7 +10883,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 2167,
+    "stars": 2168,
     "description": "SF64 PC Port",
     "version": "v2.0.0",
     "releasedAt": "2025-05-25",
@@ -11090,7 +11090,7 @@
     "console": "SNES",
     "mechanism": "native",
     "platforms": [],
-    "stars": 5063,
+    "stars": 5064,
     "description": "",
     "version": "v0.3",
     "releasedAt": "2023-08-17",
@@ -11132,7 +11132,7 @@
     "console": "Nintendo 64",
     "mechanism": "native",
     "platforms": [],
-    "stars": 42,
+    "stars": 43,
     "description": "F-Zero X Decompilation",
     "version": null,
     "releasedAt": "2023-05-23",
