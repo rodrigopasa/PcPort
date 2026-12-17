@@ -65,7 +65,7 @@
     "console": "Xbox",
     "mechanism": "native",
     "platforms": [],
-    "stars": 189,
+    "stars": 190,
     "description": "Halo 2 decompilation (decomp) for the original Xbox: a matching decompilation of the retail game into C/C++ source, rebuilt byte for byte, toward native PC, Linux and handheld ports. Contributors welcome. Source only; bring your own disc.",
     "version": null,
     "releasedAt": "2026-12-17",
@@ -279,10 +279,10 @@
     ],
     "stars": 401,
     "description": "The iOS and MacOS port of Xenia, the Xbox 360 Emulator Research project.",
-    "version": "release-v2.4.0-build-12433",
+    "version": "release-v2.4.0-build-12434",
     "releasedAt": "2026-12-17",
-    "sizeBytes": 46117319,
-    "releaseUrl": "https://github.com/xenios-jp/XeniOS/releases/tag/release-v2.4.0-build-12433",
+    "sizeBytes": 46116535,
+    "releaseUrl": "https://github.com/xenios-jp/XeniOS/releases/tag/release-v2.4.0-build-12434",
     "licenseId": "BSD-3-Clause",
     "licenseUrl": "https://api.github.com/licenses/bsd-3-clause",
     "curated": true
@@ -434,6 +434,29 @@
     "releaseUrl": "https://github.com/Elie-0066/SPR-Recomp-Project/releases/tag/v0.3.1",
     "licenseId": "GPL-3.0",
     "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
+    "curated": true
+  },
+  {
+    "id": "theokyr-project8recomp",
+    "repo": "theokyr/Project8Native",
+    "title": "Tony Hawk's Project 8",
+    "game": "tony-hawk-project-8",
+    "author": "theokyr",
+    "console": "Xbox 360",
+    "mechanism": "recompiled",
+    "platforms": [
+      "Windows",
+      "Linux",
+      "macOS"
+    ],
+    "stars": 69,
+    "description": "Native PC port of Tony Hawk's Project 8 (Xbox 360) by static recompilation.",
+    "version": "v1.0.0",
+    "releasedAt": "2026-12-17",
+    "sizeBytes": 28504378,
+    "releaseUrl": "https://github.com/theokyr/Project8Native/releases/tag/v1.0.0",
+    "licenseId": "NOASSERTION",
+    "licenseUrl": null,
     "curated": true
   },
   {
@@ -745,7 +768,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 392,
+    "stars": 391,
     "description": "Experimental static recompilation of Mario Kart 8 Deluxe 4.0.1 for Windows x64 and Linux amd64. Native Vulkan runtime, Mii creator, online play via Nextendo and Steam rooms. Bring your own game files and keys: no ROMs, assets or keys included.",
     "version": "v0.8.0",
     "releasedAt": "2026-12-16",
@@ -1080,7 +1103,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 212,
+    "stars": 213,
     "description": "Killzone 2 // Unofficial PC Port (static recompilation). Work in progress, partly playable. Builds on your PC from your own game.",
     "version": "v0.1.17",
     "releasedAt": "2026-12-15",
@@ -1364,7 +1387,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 130,
+    "stars": 131,
     "description": "A fully playable (AI assisted) static recompilation of Star Wars: Rogue Squadron on N64 for Windows 10, Linux, MacOS & Android",
     "version": "v1.0.4",
     "releasedAt": "2026-12-15",
@@ -1508,7 +1531,7 @@
     "console": "Xbox Series X|S",
     "mechanism": "in-progress",
     "platforms": [],
-    "stars": 194,
+    "stars": 195,
     "description": "Project ReCity: GTA VI (Xbox Series) static recompilation for Windows, built on your PC from your own copy. No game files included.",
     "version": "v2026.12.14",
     "releasedAt": "2026-12-14",
@@ -1701,7 +1724,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 9237,
+    "stars": 9241,
     "description": "Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64, with a Vulkan renderer. Game files not included.",
     "version": "v0.5.3",
     "releasedAt": "2026-12-14",
@@ -2167,7 +2190,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 2729,
+    "stars": 2728,
     "description": "Static recompilation of Link's Awakening (Switch) to native macOS, Windows, Linux, iOS and Android.",
     "version": "v0.6.3",
     "releasedAt": "2026-12-12",
@@ -2310,29 +2333,6 @@
     "curated": true
   },
   {
-    "id": "theokyr-project8recomp",
-    "repo": "theokyr/Project8Native",
-    "title": "Tony Hawk's Project 8",
-    "game": "tony-hawk-project-8",
-    "author": "theokyr",
-    "console": "Xbox 360",
-    "mechanism": "recompiled",
-    "platforms": [
-      "Windows",
-      "Linux",
-      "macOS"
-    ],
-    "stars": 69,
-    "description": "Native PC port of Tony Hawk's Project 8 (Xbox 360) by static recompilation.",
-    "version": "v1.0.0-beta4",
-    "releasedAt": "2026-12-12",
-    "sizeBytes": 28486318,
-    "releaseUrl": "https://github.com/theokyr/Project8Native/releases/tag/v1.0.0-beta4",
-    "licenseId": "NOASSERTION",
-    "licenseUrl": null,
-    "curated": true
-  },
-  {
     "id": "angle-brackets-uprisingrecompiled",
     "repo": "Angle-Brackets/UprisingRecompiled",
     "title": "Kid Icarus: Uprising",
@@ -2428,7 +2428,7 @@
       "Linux",
       "Android"
     ],
-    "stars": 691,
+    "stars": 692,
     "description": "Dragon's Crown Pro native PC port for Windows, with direct PS4 PKG installation, TRG launcher and modern graphics options",
     "version": "v2.0.0",
     "releasedAt": "2026-12-12",
@@ -2604,7 +2604,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 348,
+    "stars": 349,
     "description": "GTA San Andreas (PS2) statically recompiled into a native program, with mod support. Bring your own disc.",
     "version": "v0.1.1",
     "releasedAt": "2026-12-11",
@@ -2737,7 +2737,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 2022,
+    "stars": 2021,
     "description": "Zelda Wind Waker HD Recomp",
     "version": "v0.6.2",
     "releasedAt": "2026-12-10",
@@ -3859,7 +3859,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 1359,
+    "stars": 1358,
     "description": "Native PC port (Linux/Windows) of inFAMOUS Second Son (PS4, CUSA00223) — in development, playable; runs your own game dump; no game or firmware files included. Motion sensor emulation. | Port nativo para PC de inFAMOUS Second Son (em desenvolvimento) — usa o seu próprio dump.",
     "version": "v2026.12.05-6eeab66",
     "releasedAt": "2026-12-05",
@@ -4851,7 +4851,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 2479,
+    "stars": 2478,
     "description": "Uncharted: The Nathan Drake Collection running natively on Windows - by SuperMedo",
     "version": "v0.3.16",
     "releasedAt": "2026-11-28",
@@ -5853,7 +5853,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 257,
+    "stars": 258,
     "description": "Odin Sphere Leifthrasir native PC port for Windows, with direct PS4 PKG installation, TRG launcher and modern graphics options",
     "version": "v0.3.0",
     "releasedAt": "2026-11-19",
@@ -5894,7 +5894,7 @@
       "Windows",
       "macOS"
     ],
-    "stars": 49,
+    "stars": 50,
     "description": "R4: Ridge Racer Type 4 (USA) statically recompiled with psxrecomp + recomp-ui",
     "version": "v0.2.4",
     "releasedAt": "2026-11-19",
@@ -8071,7 +8071,7 @@
     "console": "Nintendo Switch",
     "mechanism": "native",
     "platforms": [],
-    "stars": 8744,
+    "stars": 8747,
     "description": "Play your own Tears of the Kingdom and Breath of the Wild natively on Apple silicon Mac, iPhone and iPad. Not an emulator: the game's ARM64 code runs directly, NVN rebuilt on Metal. Bring your own game.",
     "version": "v2026.10.25",
     "releasedAt": "2026-10-25",
@@ -8278,7 +8278,7 @@
     "console": "Xbox 360",
     "mechanism": "native",
     "platforms": [],
-    "stars": 98,
+    "stars": 99,
     "description": "FIFA 09 PC Port based on Xbox 360 Version.",
     "version": "v1.4.0",
     "releasedAt": "2026-10-23",
