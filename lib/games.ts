@@ -3590,6 +3590,86 @@ export const GAMES: Record<string, GameMeta> = {
       en: "Sega's 1994 racing arcade game, re-released on the Xbox 360 with online play and a challenge mode.",
     },
   },
+  'star-fox-2026': {
+    releasedAt: '2026-06-25',
+    developer: 'Velan Studios',
+    publisher: 'Nintendo',
+    genres: ['Tiro'],
+    summary: {
+      pt: "Fox McCloud e a equipe Star Fox de volta ao combate aéreo, num jogo novo da série feito para o Switch 2.",
+      en: "Fox McCloud and the Star Fox team back in aerial combat, in a new entry in the series made for the Switch 2.",
+    },
+  },
+  'splatoon-raiders': {
+    releasedAt: '2026-07-23',
+    developer: 'Nintendo EPD',
+    publisher: 'Nintendo',
+    genres: ['Ação'],
+    summary: {
+      pt: "Um derivado da série Splatoon, com as armas de tinta dos Inklings, lançado para o Switch 2.",
+      en: "A spin-off of the Splatoon series, with the Inklings' ink weapons, released for the Switch 2.",
+    },
+  },
+  'tatsunoko-vs-capcom': {
+    releasedAt: '2010-01-26',
+    developer: 'Eighting',
+    publisher: 'Capcom',
+    genres: ['Luta'],
+    summary: {
+      pt: "Luta em duplas que junta heróis da Capcom e dos animes do estúdio Tatsunoko, na versão ampliada para o Wii.",
+      en: "Tag-team fighting that pits Capcom heroes against characters from Tatsunoko anime, in the expanded Wii release.",
+    },
+  },
+  'nfs-se': {
+    releasedAt: '1996-12-30',
+    developer: 'EA Seattle',
+    publisher: 'Electronic Arts',
+    genres: ['Corrida'],
+    summary: {
+      pt: "A edição para PC do primeiro Need for Speed, com pistas extras, versões para MS-DOS e Windows 95 e corridas em rede.",
+      en: "The PC edition of the first Need for Speed, with extra tracks, MS-DOS and Windows 95 versions and network racing.",
+    },
+  },
+  'nhl-legacy-edition': {
+    releasedAt: '2015-09-15',
+    developer: 'EA Canada',
+    publisher: 'EA Sports',
+    genres: ['Esporte'],
+    summary: {
+      pt: "Hóquei da EA para PS3 e Xbox 360, uma atualização do NHL 15 lançada no mesmo dia que o NHL 16.",
+      en: "EA's hockey for the PS3 and Xbox 360, an update of NHL 15 released the same day as NHL 16.",
+    },
+  },
+  'metal-slug-xx': {
+    releasedAt: '2010-05-19',
+    developer: 'SNK Playmore',
+    publisher: 'SNK Playmore',
+    genres: ['Ação', 'Tiro'],
+    summary: {
+      pt: "Metal Slug 7 refeito com uma personagem nova, Leona, e fases extras, lançado no Xbox Live Arcade.",
+      en: "Metal Slug 7 reworked with a new playable character, Leona, and extra stages, released on Xbox Live Arcade.",
+    },
+  },
+  'el-chavo-kart': {
+    releasedAt: '2014-02-21',
+    developer: 'Efecto Studios',
+    publisher: 'Televisa Home Entertainment',
+    genres: ['Corrida'],
+    summary: {
+      pt: "Kart com Chaves, Quico, Chiquinha e a turma da vila, em pistas baseadas no seriado.",
+      en: "Kart racing with El Chavo, Quico, La Chilindrina and the rest of the neighbourhood, on tracks drawn from the show.",
+    },
+  },
+  'breath-of-fire-3': {
+    releasedAt: '2001-05-24',
+    developer: 'Capcom',
+    publisher: 'Ubi Soft',
+    genres: ['RPG'],
+    summary: {
+      pt: "Ryu, um jovem que se transforma em dragão, cresce ao longo de uma jornada contra uma ordem que caçou sua espécie; versão de PC lançada na China.",
+      en: "Ryu, a boy who turns into a dragon, grows up on a journey against an order that hunted his kind; this is the PC version released in China.",
+    },
+  },
   wet: {
     releasedAt: '2009-09-15',
     developer: 'Artificial Mind and Movement',

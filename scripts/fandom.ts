@@ -171,6 +171,9 @@ const REJECTED: Record<string, string> = {
   'catherine-full-body': 'Fandom served the Catherine Classic store logo, not Full Body',
   'bleach-soul-resurreccion': 'Fandom served the box of Bleach: Heat the Soul 3, a different game',
   'daytona-usa': 'Fandom served the 1995 Saturn box, not the 2011 Xbox 360 release',
+  'star-fox-2026': 'Fandom served the box of the 1993 Super NES Star Fox, a different game',
+  'nhl-legacy-edition': 'Fandom served the box of NHL \'94, a different game',
+  'metal-slug-xx': 'Fandom served the box of the first Metal Slug, a different game',
   // Judged by eye on 2026-11-28.
   'hercules-ps1': 'Fandom served a British age-rating label, not the game',
   'dead-or-alive-2-ultimate': 'Fandom served the Dreamcast Dead or Alive 2 box, not Ultimate',
