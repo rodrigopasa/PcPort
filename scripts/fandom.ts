@@ -161,6 +161,16 @@ const WIKI: Record<string, string[]> = {
  * file anyway and the list stops mattering.
  */
 const REJECTED: Record<string, string> = {
+  // Judged by eye on 2026-12-17.
+  'medievil-2019': 'Fandom served a State of Play banner, not the game',
+  'alienation': 'Fandom served a flowchart, not the game',
+  'gow-sons-of-sparta': 'Fandom served the box of the 2018 God of War, a different game',
+  'halo-3': 'Fandom served the box of Halo 3: ODST, a different game',
+  'skyward-sword-hd': 'Fandom served the Wii box of Skyward Sword, not the HD remaster',
+  'yakuza-dead-souls': 'Fandom served the box of Demon\'s Souls, a different game',
+  'catherine-full-body': 'Fandom served the Catherine Classic store logo, not Full Body',
+  'bleach-soul-resurreccion': 'Fandom served the box of Bleach: Heat the Soul 3, a different game',
+  'daytona-usa': 'Fandom served the 1995 Saturn box, not the 2011 Xbox 360 release',
   // Judged by eye on 2026-11-28.
   'hercules-ps1': 'Fandom served a British age-rating label, not the game',
   'dead-or-alive-2-ultimate': 'Fandom served the Dreamcast Dead or Alive 2 box, not Ultimate',

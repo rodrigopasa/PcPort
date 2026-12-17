@@ -288,6 +288,10 @@ async function fetchRow(
   // distinct port: Bloodborne's Windows build exists only in one.
   const seeded = SEED.includes(path)
   if (!repo || repo.archived || (repo.fork && !seeded)) return null
+  // Discovery asks for MIN_STARS once, at the door. Four GTA VI "research"
+  // repositories came in that way and sat at 0 to 3 stars by 2026-12-17, so
+  // an uncurated entry that falls below the line leaves on the next run.
+  if (!seeded && !previous?.curated && repo.stargazers_count < MIN_STARS) return 'rejected'
 
   const release = await gh<Release>(`/repos/${path}/releases/latest`)
   const assets = (release?.assets ?? []).map((a) => ({

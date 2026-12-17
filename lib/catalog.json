@@ -57,27 +57,6 @@
     "curated": true
   },
   {
-    "id": "arthurreboulsalze-retrorecomp",
-    "repo": "ArthurReboulSalze/RetroRecomp",
-    "title": "Retro",
-    "game": null,
-    "author": "ArthurReboulSalze",
-    "console": "Nintendo 64",
-    "mechanism": "recompiled",
-    "platforms": [
-      "Windows",
-      "Linux"
-    ],
-    "stars": 129,
-    "description": "Static recompiler for 33 retro machines : your own dumps become standalone, native Windows & Linux executables, with a counted interpreter fallback. A gamepad-ready front-end for your collection, and online multiplayer for every game: rollback netplay, up to 4 players, handheld link cable.",
-    "version": "v1.15.2",
-    "releasedAt": "2026-12-17",
-    "sizeBytes": 365986854,
-    "releaseUrl": "https://github.com/ArthurReboulSalze/RetroRecomp/releases/tag/v1.15.2",
-    "licenseId": "MIT",
-    "licenseUrl": "https://api.github.com/licenses/mit"
-  },
-  {
     "id": "kirklandsig-halo2-decompiled",
     "repo": "kirklandsig/halo2-decompiled",
     "title": "Halo 2",
@@ -163,7 +142,7 @@
     "id": "gustavomorinaga-project-vekta",
     "repo": "gustavomorinaga/project-vekta",
     "title": "Killzone HD",
-    "game": null,
+    "game": "killzone",
     "author": "gustavomorinaga",
     "console": "PlayStation 3",
     "mechanism": "recompiled",
@@ -175,7 +154,8 @@
     "sizeBytes": null,
     "releaseUrl": "https://github.com/gustavomorinaga/project-vekta/releases",
     "licenseId": "MIT",
-    "licenseUrl": "https://api.github.com/licenses/mit"
+    "licenseUrl": "https://api.github.com/licenses/mit",
+    "curated": true
   },
   {
     "id": "tokatta007-opentm2",
@@ -266,8 +246,8 @@
   {
     "id": "beveltipdrip-medievil-dans-revival",
     "repo": "BevelTipDrip/medievil-dans-revival",
-    "title": "Medievil Dans Revival",
-    "game": null,
+    "title": "MediEvil (2019)",
+    "game": "medievil-2019",
     "author": "BevelTipDrip",
     "console": "PlayStation 4",
     "mechanism": "recompiled",
@@ -282,7 +262,8 @@
     "sizeBytes": 132876792,
     "releaseUrl": "https://github.com/BevelTipDrip/medievil-dans-revival/releases/tag/v2.5.3",
     "licenseId": "GPL-2.0",
-    "licenseUrl": "https://api.github.com/licenses/gpl-2.0"
+    "licenseUrl": "https://api.github.com/licenses/gpl-2.0",
+    "curated": true
   },
   {
     "id": "xenios-jp-xenios",
@@ -328,11 +309,11 @@
   {
     "id": "bytesnrust-spirited-drive",
     "repo": "BytesNRust/spirited-drive",
-    "title": "Spirited Drive",
+    "title": "The Need for Speed: Special Edition",
     "game": null,
     "author": "BytesNRust",
     "console": "PC",
-    "mechanism": "recompiled",
+    "mechanism": "native",
     "platforms": [
       "Windows",
       "Linux",
@@ -345,12 +326,13 @@
     "sizeBytes": 12433770,
     "releaseUrl": "https://github.com/BytesNRust/spirited-drive/releases/tag/v0.16.6",
     "licenseId": "GPL-3.0",
-    "licenseUrl": "https://api.github.com/licenses/gpl-3.0"
+    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
+    "curated": true
   },
   {
     "id": "artemnikonov-hpengine",
     "repo": "artemnikonov/hpengine",
-    "title": "Philosopher's / Sorcerer's Stone",
+    "title": "Harry Potter: Pedra Filosofal, Câmara Secreta e Prisioneiro de Azkaban",
     "game": null,
     "author": "artemnikonov",
     "console": "PC",
@@ -367,7 +349,8 @@
     "sizeBytes": 108415070,
     "releaseUrl": "https://github.com/artemnikonov/hpengine/releases/tag/v1.3.1",
     "licenseId": "GPL-3.0",
-    "licenseUrl": "https://api.github.com/licenses/gpl-3.0"
+    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
+    "curated": true
   },
   {
     "id": "kerokline-breathoffire3pcport",
@@ -385,7 +368,8 @@
     "sizeBytes": null,
     "releaseUrl": "https://github.com/kerokline/BreathOfFire3PCPort/releases",
     "licenseId": "NOASSERTION",
-    "licenseUrl": null
+    "licenseUrl": null,
+    "curated": true
   },
   {
     "id": "n64hub-mario-party-recomp",
@@ -413,7 +397,7 @@
     "id": "thebozos-vp2s-recomp",
     "repo": "TheBozos/VP2S_Recomp",
     "title": "Valkyrie Profile 2: Silmeria",
-    "game": null,
+    "game": "valkyrie-profile-2",
     "author": "TheBozos",
     "console": "PlayStation 2",
     "mechanism": "recompiled",
@@ -427,7 +411,8 @@
     "sizeBytes": 452279508,
     "releaseUrl": "https://github.com/TheBozos/VP2S_Recomp/releases/tag/v0.1.7",
     "licenseId": "NOASSERTION",
-    "licenseUrl": null
+    "licenseUrl": null,
+    "curated": true
   },
   {
     "id": "elie-0066-spr-recomp-project",
@@ -478,7 +463,7 @@
     "id": "dahsidiabdallah-dorgenark",
     "repo": "DahSidiAbdallah/dorgenark",
     "title": "Rogue Galaxy",
-    "game": null,
+    "game": "rogue-galaxy",
     "author": "DahSidiAbdallah",
     "console": "PlayStation 2",
     "mechanism": "native",
@@ -490,13 +475,14 @@
     "sizeBytes": null,
     "releaseUrl": "https://github.com/DahSidiAbdallah/dorgenark/releases",
     "licenseId": "GPL-3.0",
-    "licenseUrl": "https://api.github.com/licenses/gpl-3.0"
+    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
+    "curated": true
   },
   {
     "id": "davidptrssvea-time-crisis-4-recomp",
     "repo": "davidptrssvea/Time-Crisis-4-Recomp",
     "title": "Time Crisis 4",
-    "game": null,
+    "game": "time-crisis-4",
     "author": "davidptrssvea",
     "console": "Arcade",
     "mechanism": "native",
@@ -510,7 +496,8 @@
     "sizeBytes": 179045033,
     "releaseUrl": "https://github.com/davidptrssvea/Time-Crisis-4-Recomp/releases/tag/v0.2.15",
     "licenseId": "GPL-3.0",
-    "licenseUrl": "https://api.github.com/licenses/gpl-3.0"
+    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
+    "curated": true
   },
   {
     "id": "simon3sarkis-super-odyssey-pc-recomp",
@@ -621,24 +608,6 @@
     "curated": true
   },
   {
-    "id": "lolrd-gtav-nx",
-    "repo": "LoLrD/gtav-nx",
-    "title": "Gtav Nx",
-    "game": null,
-    "author": "LoLrD",
-    "console": "Xbox 360",
-    "mechanism": "recompiled",
-    "platforms": [],
-    "stars": 94,
-    "description": "GTA V (Xbox 360, TU27) static recompilation for the Nintendo Switch with ReXGlue",
-    "version": "v0.2.0",
-    "releasedAt": "2026-12-16",
-    "sizeBytes": null,
-    "releaseUrl": "https://github.com/LoLrD/gtav-nx/releases/tag/v0.2.0",
-    "licenseId": "GPL-3.0",
-    "licenseUrl": "https://api.github.com/licenses/gpl-3.0"
-  },
-  {
     "id": "kaikoclanworth1-wwe-svr2011-pc",
     "repo": "KaikoClanworth1/wwe-svr2011-pc",
     "title": "WWE SmackDown vs. Raw 2011",
@@ -684,11 +653,11 @@
   {
     "id": "virtualonno-lain",
     "repo": "virtualonno/lain",
-    "title": "Lain",
-    "game": null,
+    "title": "Serial Experiments Lain",
+    "game": "serial-experiments-lain",
     "author": "virtualonno",
     "console": "PlayStation",
-    "mechanism": "native",
+    "mechanism": "in-progress",
     "platforms": [],
     "stars": 204,
     "description": "Serial Experiments Lain (PS1/PSX) 100% matching decompilation: SLPS-01603 and SLPS-01604",
@@ -697,7 +666,8 @@
     "sizeBytes": null,
     "releaseUrl": "https://github.com/virtualonno/lain/releases",
     "licenseId": "NOASSERTION",
-    "licenseUrl": null
+    "licenseUrl": null,
+    "curated": true
   },
   {
     "id": "genissonemilio-shadowofthecolossuspc",
@@ -726,7 +696,7 @@
     "id": "elkiro1311-smrpg-recompiled",
     "repo": "ElKiro1311/smrpg-recompiled",
     "title": "Super Mario RPG",
-    "game": null,
+    "game": "super-mario-rpg-2023",
     "author": "ElKiro1311",
     "console": "Nintendo Switch",
     "mechanism": "recompiled",
@@ -741,13 +711,14 @@
     "sizeBytes": 179230707,
     "releaseUrl": "https://github.com/ElKiro1311/smrpg-recompiled/releases/tag/0.69.0-beta",
     "licenseId": "MIT",
-    "licenseUrl": "https://api.github.com/licenses/mit"
+    "licenseUrl": "https://api.github.com/licenses/mit",
+    "curated": true
   },
   {
     "id": "atlantean98-alien-trilogy-remastered",
     "repo": "Atlantean98/Alien-Trilogy-Enhanced-Version",
     "title": "Alien Trilogy",
-    "game": null,
+    "game": "alien-trilogy",
     "author": "Atlantean98",
     "console": "PlayStation",
     "mechanism": "native",
@@ -759,7 +730,8 @@
     "sizeBytes": null,
     "releaseUrl": "https://github.com/Atlantean98/Alien-Trilogy-Enhanced-Version/releases",
     "licenseId": "MIT",
-    "licenseUrl": "https://api.github.com/licenses/mit"
+    "licenseUrl": "https://api.github.com/licenses/mit",
+    "curated": true
   },
   {
     "id": "vnnc1-mk8-online",
@@ -808,9 +780,9 @@
     "id": "jonathandc64-ffcceot-recomp",
     "repo": "JonathanDC64/FFCCEOT-Recomp",
     "title": "Final Fantasy Crystal Chronicles: Echoes of Time",
-    "game": null,
+    "game": "ffcc-echoes-of-time",
     "author": "JonathanDC64",
-    "console": "PC",
+    "console": "Nintendo DS",
     "mechanism": "recompiled",
     "platforms": [],
     "stars": 41,
@@ -820,12 +792,13 @@
     "sizeBytes": null,
     "releaseUrl": "https://github.com/JonathanDC64/FFCCEOT-Recomp/releases",
     "licenseId": "GPL-3.0",
-    "licenseUrl": "https://api.github.com/licenses/gpl-3.0"
+    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
+    "curated": true
   },
   {
     "id": "xenosagaport-xenosaga-trilogy-port",
     "repo": "xenosagaport/xenosaga-trilogy-port",
-    "title": "Xenosaga trilogy",
+    "title": "Xenosaga (trilogia)",
     "game": null,
     "author": "xenosagaport",
     "console": "PlayStation 2",
@@ -840,7 +813,8 @@
     "sizeBytes": 100829688,
     "releaseUrl": "https://github.com/xenosagaport/xenosaga-trilogy-port/releases/tag/v0.1.9",
     "licenseId": "GPL-3.0",
-    "licenseUrl": "https://api.github.com/licenses/gpl-3.0"
+    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
+    "curated": true
   },
   {
     "id": "thebozos-tmb-recomp",
@@ -867,7 +841,7 @@
     "id": "tgp482-saintsrow-xexrecomp",
     "repo": "TGP482/SaintsRow-XEXRecomp",
     "title": "Saints Row",
-    "game": null,
+    "game": "saints-row",
     "author": "TGP482",
     "console": "Xbox 360",
     "mechanism": "recompiled",
@@ -879,7 +853,8 @@
     "sizeBytes": 117892427,
     "releaseUrl": "https://github.com/TGP482/SaintsRow-XEXRecomp/releases/tag/V2",
     "licenseId": "MIT",
-    "licenseUrl": "https://api.github.com/licenses/mit"
+    "licenseUrl": "https://api.github.com/licenses/mit",
+    "curated": true
   },
   {
     "id": "featurejosh-recompia",
@@ -928,7 +903,7 @@
   {
     "id": "kensaiken-tvc-stars",
     "repo": "kensaiken/TvC-Stars",
-    "title": "Tv C Stars",
+    "title": "Tatsunoko vs. Capcom",
     "game": null,
     "author": "kensaiken",
     "console": "Wii",
@@ -943,7 +918,8 @@
     "sizeBytes": 266046077,
     "releaseUrl": "https://github.com/kensaiken/TvC-Stars/releases/tag/v0.5.2",
     "licenseId": "NOASSERTION",
-    "licenseUrl": null
+    "licenseUrl": null,
+    "curated": true
   },
   {
     "id": "yuutatsubasa-free-riders-recompiled",
@@ -973,8 +949,8 @@
   {
     "id": "springah-daytona-recomp",
     "repo": "springah/daytona_recomp",
-    "title": "Daytona",
-    "game": null,
+    "title": "Daytona USA",
+    "game": "daytona-usa",
     "author": "springah",
     "console": "Xbox 360",
     "mechanism": "recompiled",
@@ -988,16 +964,17 @@
     "sizeBytes": 14617080,
     "releaseUrl": "https://github.com/springah/daytona_recomp/releases/tag/v1.2.12",
     "licenseId": "BSD-3-Clause",
-    "licenseUrl": "https://api.github.com/licenses/bsd-3-clause"
+    "licenseUrl": "https://api.github.com/licenses/bsd-3-clause",
+    "curated": true
   },
   {
     "id": "issdrecomp-issdrecomp",
     "repo": "issdrecomp/issdrecomp",
-    "title": "Issdrecomp",
-    "game": null,
+    "title": "International Superstar Soccer Deluxe",
+    "game": "iss-deluxe",
     "author": "issdrecomp",
     "console": "PlayStation",
-    "mechanism": "native",
+    "mechanism": "recompiled",
     "platforms": [],
     "stars": 57,
     "description": "Recomp from International Superstar Soccer Deluxe from PS1",
@@ -1006,7 +983,8 @@
     "sizeBytes": 40185146,
     "releaseUrl": "https://github.com/issdrecomp/issdrecomp/releases/tag/v0.1.6",
     "licenseId": null,
-    "licenseUrl": null
+    "licenseUrl": null,
+    "curated": true
   },
   {
     "id": "zolaware-reblue",
@@ -1116,7 +1094,7 @@
     "id": "miroslavdanutalexandru-alt-resistance3port",
     "repo": "miroslavdanutalexandru-alt/Resistance3Port",
     "title": "Resistance 3",
-    "game": null,
+    "game": "resistance-3",
     "author": "miroslavdanutalexandru-alt",
     "console": "PlayStation 3",
     "mechanism": "recompiled",
@@ -1130,13 +1108,14 @@
     "sizeBytes": 76078550,
     "releaseUrl": "https://github.com/miroslavdanutalexandru-alt/Resistance3Port/releases/tag/v0.4.3-beta",
     "licenseId": "NOASSERTION",
-    "licenseUrl": null
+    "licenseUrl": null,
+    "curated": true
   },
   {
     "id": "miroslavdanutalexandru-alt-resistance2port",
     "repo": "miroslavdanutalexandru-alt/Resistance2Port",
     "title": "Resistance 2",
-    "game": null,
+    "game": "resistance-2",
     "author": "miroslavdanutalexandru-alt",
     "console": "PlayStation 3",
     "mechanism": "recompiled",
@@ -1150,13 +1129,14 @@
     "sizeBytes": 76219771,
     "releaseUrl": "https://github.com/miroslavdanutalexandru-alt/Resistance2Port/releases/tag/v0.4.3-beta",
     "licenseId": "NOASSERTION",
-    "licenseUrl": null
+    "licenseUrl": null,
+    "curated": true
   },
   {
     "id": "miroslavdanutalexandru-alt-resistance-fall-of-man-recomp",
     "repo": "miroslavdanutalexandru-alt/Resistance-Fall-of-Man-Recomp",
     "title": "Resistance: Fall of Man",
-    "game": null,
+    "game": "resistance-fall-of-man",
     "author": "miroslavdanutalexandru-alt",
     "console": "PlayStation 3",
     "mechanism": "recompiled",
@@ -1170,51 +1150,16 @@
     "sizeBytes": 39380172,
     "releaseUrl": "https://github.com/miroslavdanutalexandru-alt/Resistance-Fall-of-Man-Recomp/releases/tag/v0.4.4-beta",
     "licenseId": "NOASSERTION",
-    "licenseUrl": null
-  },
-  {
-    "id": "yottaflamingo-gta6-vice-city-desktop-research",
-    "repo": "YottaFlamingo/GTA6-Vice-City-Desktop-Research",
-    "title": "GTA6 Vice City Desktop Research",
-    "game": null,
-    "author": "YottaFlamingo",
-    "console": "PC",
-    "mechanism": "in-progress",
-    "platforms": [],
-    "stars": 3,
-    "description": "An unofficial Windows-focused research project exploring GTA VI desktop graphics, performance, input, and runtime considerations.",
-    "version": null,
-    "releasedAt": "2026-12-15",
-    "sizeBytes": null,
-    "releaseUrl": "https://github.com/YottaFlamingo/GTA6-Vice-City-Desktop-Research/releases",
-    "licenseId": null,
-    "licenseUrl": null
-  },
-  {
-    "id": "unitearrowchaos-gta6-vice-city-pc-research",
-    "repo": "UniteArrowChaos/GTA6-Vice-City-PC-Research",
-    "title": "GTA6 Vice City Research",
-    "game": null,
-    "author": "UniteArrowChaos",
-    "console": "PC",
-    "mechanism": "in-progress",
-    "platforms": [],
-    "stars": 3,
-    "description": "GTA 6 Vice City PC Research explores unofficial Windows porting concepts, including graphics, performance, input and runtime compatibility.",
-    "version": null,
-    "releasedAt": "2026-12-15",
-    "sizeBytes": null,
-    "releaseUrl": "https://github.com/UniteArrowChaos/GTA6-Vice-City-PC-Research/releases",
-    "licenseId": null,
-    "licenseUrl": null
+    "licenseUrl": null,
+    "curated": true
   },
   {
     "id": "tyscorp-openpete",
     "repo": "tyscorp/openpete",
-    "title": "Openpete",
+    "title": "Spyro the Dragon (trilogia)",
     "game": null,
     "author": "tyscorp",
-    "console": "PC",
+    "console": "PlayStation",
     "mechanism": "recompiled",
     "platforms": [
       "Windows",
@@ -1227,7 +1172,8 @@
     "sizeBytes": 129945105,
     "releaseUrl": "https://github.com/tyscorp/openpete/releases/tag/v0.5.1",
     "licenseId": "MIT",
-    "licenseUrl": "https://api.github.com/licenses/mit"
+    "licenseUrl": "https://api.github.com/licenses/mit",
+    "curated": true
   },
   {
     "id": "nathanialf-ico-pc",
@@ -1342,10 +1288,10 @@
   {
     "id": "nsmbu-recomp-nsmbu-recomp",
     "repo": "nsmbu-recomp/nsmbu-recomp",
-    "title": "Nsmbu",
-    "game": null,
+    "title": "New Super Mario Bros. U",
+    "game": "nsmbu",
     "author": "nsmbu-recomp",
-    "console": "PC",
+    "console": "Wii U",
     "mechanism": "recompiled",
     "platforms": [
       "Windows",
@@ -1360,7 +1306,8 @@
     "sizeBytes": 141414947,
     "releaseUrl": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/tag/v0.15.1",
     "licenseId": "MPL-2.0",
-    "licenseUrl": "https://api.github.com/licenses/mpl-2.0"
+    "licenseUrl": "https://api.github.com/licenses/mpl-2.0",
+    "curated": true
   },
   {
     "id": "metroidret-mzm",
@@ -1447,24 +1394,6 @@
     "licenseId": "NOASSERTION",
     "licenseUrl": null,
     "curated": true
-  },
-  {
-    "id": "abhishekraj038252-byte-recompstore-ps5-homebrew-store",
-    "repo": "abhishekraj038252-byte/recompstore-ps5-homebrew-store",
-    "title": "Recompstore Ps 5 Homebrew Store",
-    "game": null,
-    "author": "abhishekraj038252-byte",
-    "console": "PC",
-    "mechanism": "recompiled",
-    "platforms": [],
-    "stars": 222,
-    "description": "Add ROMs and DLC, then install and update PS5 ports with RecompStore.",
-    "version": null,
-    "releasedAt": "2026-12-15",
-    "sizeBytes": null,
-    "releaseUrl": "https://github.com/abhishekraj038252-byte/recompstore-ps5-homebrew-store/releases",
-    "licenseId": null,
-    "licenseUrl": null
   },
   {
     "id": "jjmhalew-rampagere",
@@ -1657,10 +1586,10 @@
   {
     "id": "tazzkiller-pgr4-2026",
     "repo": "tazzkiller/PGR4_2026",
-    "title": "PGR4 2026",
-    "game": null,
+    "title": "Project Gotham Racing 4",
+    "game": "project-gotham-racing-4",
     "author": "tazzkiller",
-    "console": "PC",
+    "console": "Xbox 360",
     "mechanism": "recompiled",
     "platforms": [],
     "stars": 102,
@@ -1670,25 +1599,8 @@
     "sizeBytes": 217759209,
     "releaseUrl": "https://github.com/tazzkiller/PGR4_2026/releases/tag/v1.83",
     "licenseId": null,
-    "licenseUrl": null
-  },
-  {
-    "id": "rimidalv333-longshot-oberon",
-    "repo": "rimidalv333/longshot-oberon",
-    "title": "Longshot targeting 0400486024****** rev 1",
-    "game": null,
-    "author": "rimidalv333",
-    "console": "PC",
-    "mechanism": "recompiled",
-    "platforms": [],
-    "stars": 205,
-    "description": "Port of Longshot targeting 0400486024****** rev 1.1.1 NS2 for Oberon APU optimized for RDNA2-class GPU (compute shaders) and a stable 30 (up to 60 with framegen) on PS5. Build on Linux/Windows(WSL) - No copyrighted files included ",
-    "version": "v3.3.0-bugfix",
-    "releasedAt": "2026-12-14",
-    "sizeBytes": 454443569,
-    "releaseUrl": "https://github.com/rimidalv333/longshot-oberon/releases/tag/v3.3.0-bugfix",
-    "licenseId": "GPL-3.0",
-    "licenseUrl": "https://api.github.com/licenses/gpl-3.0"
+    "licenseUrl": null,
+    "curated": true
   },
   {
     "id": "thibautbus-top",
@@ -1717,10 +1629,10 @@
   {
     "id": "thebozos-soulcaliburiii-recomp",
     "repo": "TheBozos/SoulCaliburIII_Recomp",
-    "title": "Soul Calibur III",
-    "game": null,
+    "title": "Soulcalibur III",
+    "game": "soulcalibur-iii",
     "author": "TheBozos",
-    "console": "PC",
+    "console": "PlayStation 2",
     "mechanism": "recompiled",
     "platforms": [
       "Linux"
@@ -1732,7 +1644,8 @@
     "sizeBytes": 452280483,
     "releaseUrl": "https://github.com/TheBozos/SoulCaliburIII_Recomp/releases/tag/v0.5.0",
     "licenseId": "NOASSERTION",
-    "licenseUrl": null
+    "licenseUrl": null,
+    "curated": true
   },
   {
     "id": "mango77x-mhforever",
@@ -1843,7 +1756,7 @@
     "id": "8bitninja64-tenchuz-pc",
     "repo": "8bitninja64/TenchuZ-PC",
     "title": "Tenchu Z",
-    "game": null,
+    "game": "tenchu-z",
     "author": "8bitninja64",
     "console": "Xbox 360",
     "mechanism": "recompiled",
@@ -1859,7 +1772,8 @@
     "sizeBytes": 124772772,
     "releaseUrl": "https://github.com/8bitninja64/TenchuZ-PC/releases/tag/v0.5.3",
     "licenseId": "GPL-3.0",
-    "licenseUrl": "https://api.github.com/licenses/gpl-3.0"
+    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
+    "curated": true
   },
   {
     "id": "tmcleroy-cps2recomp",
@@ -2014,7 +1928,7 @@
     "id": "saulob-alienation-pc",
     "repo": "saulob/alienation-pc",
     "title": "Alienation",
-    "game": null,
+    "game": "alienation",
     "author": "saulob",
     "console": "PlayStation 4",
     "mechanism": "recompiled",
@@ -2029,7 +1943,8 @@
     "sizeBytes": 20079061,
     "releaseUrl": "https://github.com/saulob/alienation-pc/releases/tag/v0.3.0",
     "licenseId": "GPL-2.0",
-    "licenseUrl": "https://api.github.com/licenses/gpl-2.0"
+    "licenseUrl": "https://api.github.com/licenses/gpl-2.0",
+    "curated": true
   },
   {
     "id": "drummingbird1-gow-psp-recomp",
@@ -2054,7 +1969,7 @@
     "id": "bbelgg-rs-rearmed",
     "repo": "bbelgg/rs-rearmed",
     "title": "Rocksmith 2014",
-    "game": null,
+    "game": "rocksmith-2014",
     "author": "bbelgg",
     "console": "PC",
     "mechanism": "recompiled",
@@ -2068,13 +1983,14 @@
     "sizeBytes": 3303928,
     "releaseUrl": "https://github.com/bbelgg/rs-rearmed/releases/tag/v1.23.0",
     "licenseId": "MIT",
-    "licenseUrl": "https://api.github.com/licenses/mit"
+    "licenseUrl": "https://api.github.com/licenses/mit",
+    "curated": true
   },
   {
     "id": "chrissotraidis-kartpad",
     "repo": "chrissotraidis/kartpad",
-    "title": "Kartpad",
-    "game": null,
+    "title": "Mario Kart Wii",
+    "game": "mario-kart-wii",
     "author": "chrissotraidis",
     "console": "Wii",
     "mechanism": "recompiled",
@@ -2089,7 +2005,8 @@
     "sizeBytes": 72686389,
     "releaseUrl": "https://github.com/chrissotraidis/kartpad/releases/tag/v0.8.14",
     "licenseId": "GPL-3.0",
-    "licenseUrl": "https://api.github.com/licenses/gpl-3.0"
+    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
+    "curated": true
   },
   {
     "id": "yozander2009-stack-metroid-dread-recomp",
@@ -2152,24 +2069,6 @@
     "licenseId": "NOASSERTION",
     "licenseUrl": null,
     "curated": true
-  },
-  {
-    "id": "estebanpdn-dusklight-3ds",
-    "repo": "EstebanPdN/dusklight-3ds",
-    "title": "Twilight Princess",
-    "game": null,
-    "author": "EstebanPdN",
-    "console": "PC",
-    "mechanism": "native",
-    "platforms": [],
-    "stars": 60,
-    "description": "Experimental native New Nintendo 3DS port of Twilight Princess, based on Dusklight. Public betas are pre-releases; game data comes from your own disc.",
-    "version": null,
-    "releasedAt": "2026-12-13",
-    "sizeBytes": null,
-    "releaseUrl": "https://github.com/EstebanPdN/dusklight-3ds/releases",
-    "licenseId": "CC0-1.0",
-    "licenseUrl": "https://api.github.com/licenses/cc0-1.0"
   },
   {
     "id": "pc-porters-splatpc-splatoon-native-pc-port",
@@ -2238,10 +2137,10 @@
   {
     "id": "quietclubgames-rebusters2nd",
     "repo": "QuietClubGames/ReBusters2nd",
-    "title": "Busters 2nd",
+    "title": "Beast Busters: Second Nightmare",
     "game": null,
     "author": "QuietClubGames",
-    "console": "PC",
+    "console": "Arcade",
     "mechanism": "native",
     "platforms": [],
     "stars": 48,
@@ -2251,7 +2150,8 @@
     "sizeBytes": 82241056,
     "releaseUrl": "https://github.com/QuietClubGames/ReBusters2nd/releases/tag/v0.1.13",
     "licenseId": "NOASSERTION",
-    "licenseUrl": null
+    "licenseUrl": null,
+    "curated": true
   },
   {
     "id": "peiikai-lasrecomp",
@@ -2435,10 +2335,10 @@
   {
     "id": "angle-brackets-uprisingrecompiled",
     "repo": "Angle-Brackets/UprisingRecompiled",
-    "title": "Uprising",
-    "game": null,
+    "title": "Kid Icarus: Uprising",
+    "game": "kid-icarus-uprising",
     "author": "Angle-Brackets",
-    "console": "Nintendo Switch",
+    "console": "Nintendo 3DS",
     "mechanism": "recompiled",
     "platforms": [
       "Windows",
@@ -2452,7 +2352,8 @@
     "sizeBytes": 23679101,
     "releaseUrl": "https://github.com/Angle-Brackets/UprisingRecompiled/releases/tag/v0.4.1",
     "licenseId": "NOASSERTION",
-    "licenseUrl": null
+    "licenseUrl": null,
+    "curated": true
   },
   {
     "id": "petrishevgeorgii-debug-prototype-pc-slop",
@@ -2627,10 +2528,10 @@
   {
     "id": "rodoly-harvestmoonsnesdecomp",
     "repo": "RodoLy/HarvestMoonSnesDecomp",
-    "title": "Harvest Moon Snes",
-    "game": null,
+    "title": "Harvest Moon",
+    "game": "harvest-moon-snes",
     "author": "RodoLy",
-    "console": "PC",
+    "console": "SNES",
     "mechanism": "native",
     "platforms": [
       "Windows",
@@ -2645,7 +2546,8 @@
     "sizeBytes": 8114050,
     "releaseUrl": "https://github.com/RodoLy/HarvestMoonSnesDecomp/releases/tag/v1.5.2",
     "licenseId": "NOASSERTION",
-    "licenseUrl": null
+    "licenseUrl": null,
+    "curated": true
   },
   {
     "id": "ran-j-ps2recomp",
@@ -2691,8 +2593,8 @@
   {
     "id": "batinium-gta-sa-ps2-recompiled",
     "repo": "batinium/gta-sa-ps2-recompiled",
-    "title": "Gta Sa Ps 2",
-    "game": null,
+    "title": "Grand Theft Auto: San Andreas",
+    "game": "gta-san-andreas",
     "author": "batinium",
     "console": "PlayStation 2",
     "mechanism": "recompiled",
@@ -2709,13 +2611,14 @@
     "sizeBytes": 24573771,
     "releaseUrl": "https://github.com/batinium/gta-sa-ps2-recompiled/releases/tag/v0.1.1",
     "licenseId": "GPL-3.0",
-    "licenseUrl": "https://api.github.com/licenses/gpl-3.0"
+    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
+    "curated": true
   },
   {
     "id": "yassinsolim-mw3-recomp",
     "repo": "yassinsolim/mw3-recomp",
-    "title": "Mw 3",
-    "game": null,
+    "title": "Call of Duty: Modern Warfare 3",
+    "game": "cod-mw3",
     "author": "yassinsolim",
     "console": "Xbox 360",
     "mechanism": "recompiled",
@@ -2729,7 +2632,8 @@
     "sizeBytes": 19695988,
     "releaseUrl": "https://github.com/yassinsolim/mw3-recomp/releases/tag/v0.1.22",
     "licenseId": "GPL-3.0",
-    "licenseUrl": "https://api.github.com/licenses/gpl-3.0"
+    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
+    "curated": true
   },
   {
     "id": "bryantmh-rush2recompiled",
@@ -2912,11 +2816,11 @@
   {
     "id": "saulob-god-of-war-sons-of-sparta-pc",
     "repo": "saulob/god-of-war-sons-of-sparta-pc",
-    "title": "God Of War Sons Of Sparta",
-    "game": null,
+    "title": "God of War: Sons of Sparta",
+    "game": "gow-sons-of-sparta",
     "author": "saulob",
     "console": "PlayStation 4",
-    "mechanism": "native",
+    "mechanism": "recompiled",
     "platforms": [
       "Windows",
       "Linux"
@@ -2928,7 +2832,8 @@
     "sizeBytes": 20952920,
     "releaseUrl": "https://github.com/saulob/god-of-war-sons-of-sparta-pc/releases/tag/v0.2.0",
     "licenseId": "GPL-2.0",
-    "licenseUrl": "https://api.github.com/licenses/gpl-2.0"
+    "licenseUrl": "https://api.github.com/licenses/gpl-2.0",
+    "curated": true
   },
   {
     "id": "rigaz29-ascension-r",
@@ -2954,11 +2859,11 @@
   {
     "id": "leoncon99-spyro-recomp-trilogy",
     "repo": "leoncon99/Spyro-Recomp-Trilogy",
-    "title": "Spyro Trilogy",
+    "title": "Spyro the Dragon (trilogia)",
     "game": null,
     "author": "leoncon99",
     "console": "PlayStation",
-    "mechanism": "recompiled",
+    "mechanism": "in-progress",
     "platforms": [
       "Linux"
     ],
@@ -2969,16 +2874,17 @@
     "sizeBytes": 14369225,
     "releaseUrl": "https://github.com/leoncon99/Spyro-Recomp-Trilogy/releases/tag/v0.10.1",
     "licenseId": "NOASSERTION",
-    "licenseUrl": null
+    "licenseUrl": null,
+    "curated": true
   },
   {
     "id": "madebyjordan-halo-3-reloaded",
     "repo": "madebyjordan/halo-3-reloaded",
-    "title": "Halo 3 Reloaded",
-    "game": null,
+    "title": "Halo 3",
+    "game": "halo-3",
     "author": "madebyjordan",
     "console": "Xbox 360",
-    "mechanism": "native",
+    "mechanism": "recompiled",
     "platforms": [
       "Windows",
       "Linux"
@@ -2990,16 +2896,17 @@
     "sizeBytes": 11218923,
     "releaseUrl": "https://github.com/madebyjordan/halo-3-reloaded/releases/tag/v0.20.4",
     "licenseId": "NOASSERTION",
-    "licenseUrl": null
+    "licenseUrl": null,
+    "curated": true
   },
   {
     "id": "pepperbelly01-gr2-xberecomp",
     "repo": "PepperBelly01/GR2-XBERecomp",
-    "title": "Tom Clancy's Ghost Recon 2 and Ghost Recon 2: Summit Strike",
+    "title": "Tom Clancy's Ghost Recon 2 e Summit Strike",
     "game": null,
     "author": "PepperBelly01",
     "console": "Xbox",
-    "mechanism": "native",
+    "mechanism": "recompiled",
     "platforms": [],
     "stars": 60,
     "description": "Unofficial native PC port of Tom Clancy's Ghost Recon 2 and Ghost Recon 2: Summit Strike (Xbox), made with Xbox XBE Recomp. No game assets included.",
@@ -3008,15 +2915,16 @@
     "sizeBytes": 76200411,
     "releaseUrl": "https://github.com/PepperBelly01/GR2-XBERecomp/releases/tag/v1.5",
     "licenseId": "MIT",
-    "licenseUrl": "https://api.github.com/licenses/mit"
+    "licenseUrl": "https://api.github.com/licenses/mit",
+    "curated": true
   },
   {
     "id": "danisandoval-kamata",
     "repo": "danisandoval/Kamata",
-    "title": "Kamata",
-    "game": null,
+    "title": "Ridge Racer V",
+    "game": "ridge-racer-v",
     "author": "danisandoval",
-    "console": "PC",
+    "console": "PlayStation 2",
     "mechanism": "native",
     "platforms": [
       "Windows",
@@ -3029,7 +2937,8 @@
     "sizeBytes": 23857652,
     "releaseUrl": "https://github.com/danisandoval/Kamata/releases/tag/v1.3.1",
     "licenseId": "NOASSERTION",
-    "licenseUrl": null
+    "licenseUrl": null,
+    "curated": true
   },
   {
     "id": "ravencaio-tlou-remastered-pc",
@@ -3074,28 +2983,6 @@
     "licenseId": "GPL-3.0",
     "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
     "curated": true
-  },
-  {
-    "id": "n-delic-decompdecomp",
-    "repo": "n-delic/decompdecomp",
-    "title": "Decompdecomp",
-    "game": null,
-    "author": "n-delic",
-    "console": "PC",
-    "mechanism": "native",
-    "platforms": [
-      "Windows",
-      "Linux",
-      "macOS"
-    ],
-    "stars": 293,
-    "description": "A desktop app where AI agents decompile the games you own into C/C++ that rebuilds them byte for byte. ",
-    "version": "v1.0.11-alpha.3",
-    "releasedAt": "2026-12-10",
-    "sizeBytes": 75191548,
-    "releaseUrl": "https://github.com/n-delic/decompdecomp/releases/tag/v1.0.11-alpha.3",
-    "licenseId": "AGPL-3.0",
-    "licenseUrl": "https://api.github.com/licenses/agpl-3.0"
   },
   {
     "id": "mstan-zeldaalttpsnesrecomp",
@@ -3161,46 +3048,10 @@
     "curated": true
   },
   {
-    "id": "neutrondustpillage-gta6-leonida-pc-research",
-    "repo": "NeutronDustPillage/GTA6-Leonida-PC-Research",
-    "title": "GTA6 Leonida Research",
-    "game": null,
-    "author": "NeutronDustPillage",
-    "console": "PC",
-    "mechanism": "native",
-    "platforms": [],
-    "stars": 1,
-    "description": "GTA 6 Vice City PC Port explores Windows porting concepts, including graphics, performance, controllers, and runtime compatibility.",
-    "version": null,
-    "releasedAt": "2026-12-09",
-    "sizeBytes": null,
-    "releaseUrl": "https://github.com/NeutronDustPillage/GTA6-Leonida-PC-Research/releases",
-    "licenseId": null,
-    "licenseUrl": null
-  },
-  {
-    "id": "greenmaharajacount-gta6-vice-city-port-research",
-    "repo": "GreenMaharajaCount/GTA6-Vice-City-Port-Research",
-    "title": "GTA6 Vice City Research",
-    "game": null,
-    "author": "GreenMaharajaCount",
-    "console": "PC",
-    "mechanism": "in-progress",
-    "platforms": [],
-    "stars": 0,
-    "description": "GTA 6 Vice City PC Port explores Windows desktop porting concepts and research into graphics, input, performance, and runtime compatibility.",
-    "version": null,
-    "releasedAt": "2026-12-09",
-    "sizeBytes": null,
-    "releaseUrl": "https://github.com/GreenMaharajaCount/GTA6-Vice-City-Port-Research/releases",
-    "licenseId": null,
-    "licenseUrl": null
-  },
-  {
     "id": "ramasanjaya22-skywardrecomp",
     "repo": "Ramasanjaya22/SkywardRecomp",
-    "title": "Skyward Sword HD",
-    "game": null,
+    "title": "The Legend of Zelda: Skyward Sword HD",
+    "game": "skyward-sword-hd",
     "author": "Ramasanjaya22",
     "console": "Nintendo Switch",
     "mechanism": "recompiled",
@@ -3216,7 +3067,8 @@
     "sizeBytes": 168524516,
     "releaseUrl": "https://github.com/Ramasanjaya22/SkywardRecomp/releases/tag/v0.9.0",
     "licenseId": "NOASSERTION",
-    "licenseUrl": null
+    "licenseUrl": null,
+    "curated": true
   },
   {
     "id": "iexplosiverage-dbz-burst-limit-recompiled",
@@ -3371,8 +3223,8 @@
   {
     "id": "ivanbarbosafilho-yakuza-dead-souls-recomp",
     "repo": "IvanBarbosaFilho/Yakuza-Dead-Souls-Recomp",
-    "title": "Yakuza Dead Souls",
-    "game": null,
+    "title": "Yakuza: Dead Souls",
+    "game": "yakuza-dead-souls",
     "author": "IvanBarbosaFilho",
     "console": "PlayStation 3",
     "mechanism": "recompiled",
@@ -3387,13 +3239,14 @@
     "sizeBytes": 289470968,
     "releaseUrl": "https://github.com/IvanBarbosaFilho/Yakuza-Dead-Souls-Recomp/releases/tag/v0.3.2",
     "licenseId": null,
-    "licenseUrl": null
+    "licenseUrl": null,
+    "curated": true
   },
   {
     "id": "saulob-catherine-full-body-pc",
     "repo": "saulob/catherine-full-body-pc",
-    "title": "Catherine Full Body",
-    "game": null,
+    "title": "Catherine: Full Body",
+    "game": "catherine-full-body",
     "author": "saulob",
     "console": "PlayStation 4",
     "mechanism": "recompiled",
@@ -3408,13 +3261,14 @@
     "sizeBytes": 20225738,
     "releaseUrl": "https://github.com/saulob/catherine-full-body-pc/releases/tag/v0.1.1",
     "licenseId": "GPL-2.0",
-    "licenseUrl": "https://api.github.com/licenses/gpl-2.0"
+    "licenseUrl": "https://api.github.com/licenses/gpl-2.0",
+    "curated": true
   },
   {
     "id": "xpxavierx-bleach-soul-resurreccion-recomp",
     "repo": "xPXavierx/bleach-soul-resurreccion-recomp",
     "title": "Bleach: Soul Resurrección",
-    "game": null,
+    "game": "bleach-soul-resurreccion",
     "author": "xPXavierx",
     "console": "PlayStation 3",
     "mechanism": "recompiled",
@@ -3428,13 +3282,14 @@
     "sizeBytes": 122403250,
     "releaseUrl": "https://github.com/xPXavierx/bleach-soul-resurreccion-recomp/releases/tag/v1.4.1",
     "licenseId": null,
-    "licenseUrl": null
+    "licenseUrl": null,
+    "curated": true
   },
   {
     "id": "potatorecomp-tekken6-xexrecomp",
     "repo": "PotatoRecomp/Tekken6-XEXRecomp",
     "title": "Tekken 6",
-    "game": null,
+    "game": "tekken-6",
     "author": "PotatoRecomp",
     "console": "Xbox 360",
     "mechanism": "recompiled",
@@ -3446,7 +3301,8 @@
     "sizeBytes": 107452084,
     "releaseUrl": "https://github.com/PotatoRecomp/Tekken6-XEXRecomp/releases/tag/V4",
     "licenseId": null,
-    "licenseUrl": null
+    "licenseUrl": null,
+    "curated": true
   },
   {
     "id": "supermedo-bloodborne-pc",
@@ -3540,7 +3396,7 @@
     "id": "almost-drowned-rat-grand-theft-auto-2-recompiled",
     "repo": "almost-drowned-rat/Grand-Theft-Auto-2-Recompiled",
     "title": "Grand Theft Auto 2",
-    "game": null,
+    "game": "gta-2",
     "author": "almost-drowned-rat",
     "console": "PC",
     "mechanism": "recompiled",
@@ -3555,7 +3411,8 @@
     "sizeBytes": 136022520,
     "releaseUrl": "https://github.com/almost-drowned-rat/Grand-Theft-Auto-2-Recompiled/releases/tag/v1.3.5",
     "licenseId": "MIT",
-    "licenseUrl": "https://api.github.com/licenses/mit"
+    "licenseUrl": "https://api.github.com/licenses/mit",
+    "curated": true
   },
   {
     "id": "nikolaygorb-goldeneye007reloadedrecomp",
@@ -3880,24 +3737,6 @@
     "curated": true
   },
   {
-    "id": "mr-finster-miyoo64",
-    "repo": "mr-finster/miyoo64",
-    "title": "Miyoo 64",
-    "game": null,
-    "author": "mr-finster",
-    "console": "Nintendo 64",
-    "mechanism": "native",
-    "platforms": [],
-    "stars": 63,
-    "description": "N64 games for the Miyoo Mini, built from the decomp projects. Bring your own ROM.",
-    "version": "1.6.1",
-    "releasedAt": "2026-12-06",
-    "sizeBytes": 21001145,
-    "releaseUrl": "https://github.com/mr-finster/miyoo64/releases/tag/1.6.1",
-    "licenseId": "NOASSERTION",
-    "licenseUrl": null
-  },
-  {
     "id": "nikolaygorb-perfectdarkremasterrecomp",
     "repo": "nikolaygorb/PerfectDarkRemasterRecomp",
     "title": "Perfect Dark Remaster",
@@ -3919,30 +3758,10 @@
     "curated": true
   },
   {
-    "id": "mrbaazzman-asphalt5-native",
-    "repo": "mrbaazzman/Asphalt5-Native",
-    "title": "Asphalt 5",
-    "game": null,
-    "author": "mrbaazzman",
-    "console": "PC",
-    "mechanism": "recompiled",
-    "platforms": [
-      "Windows"
-    ],
-    "stars": 46,
-    "description": "Native x86-64 recompilation of Asphalt 5 ; APK-driven builder, no emulator.",
-    "version": "v3.0.4",
-    "releasedAt": "2026-12-06",
-    "sizeBytes": 98387968,
-    "releaseUrl": "https://github.com/mrbaazzman/Asphalt5-Native/releases/tag/v3.0.4",
-    "licenseId": "NOASSERTION",
-    "licenseUrl": null
-  },
-  {
     "id": "castlesea-infamous-second-son-pc-port",
     "repo": "Castlesea/infamous-second-son-pc-port",
-    "title": "Infamous Second Son",
-    "game": null,
+    "title": "inFAMOUS Second Son",
+    "game": "infamous-second-son",
     "author": "Castlesea",
     "console": "PlayStation 4",
     "mechanism": "native",
@@ -3956,7 +3775,8 @@
     "sizeBytes": 21911767,
     "releaseUrl": "https://github.com/Castlesea/infamous-second-son-pc-port/releases/tag/v0.3.1",
     "licenseId": null,
-    "licenseUrl": null
+    "licenseUrl": null,
+    "curated": true
   },
   {
     "id": "openrac-openrac",
@@ -3985,11 +3805,11 @@
   {
     "id": "azhvibes-reliberty",
     "repo": "azhvibes/reliberty",
-    "title": "Reliberty",
-    "game": null,
+    "title": "Grand Theft Auto IV",
+    "game": "gta-iv",
     "author": "azhvibes",
     "console": "Xbox 360",
-    "mechanism": "native",
+    "mechanism": "recompiled",
     "platforms": [
       "Windows",
       "Linux"
@@ -4001,7 +3821,8 @@
     "sizeBytes": 90409464,
     "releaseUrl": "https://github.com/azhvibes/reliberty/releases/tag/v0.9.0",
     "licenseId": "GPL-3.0",
-    "licenseUrl": "https://api.github.com/licenses/gpl-3.0"
+    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
+    "curated": true
   },
   {
     "id": "speedbreakerproject-speedbreaker-carbon",
@@ -4071,24 +3892,6 @@
     "curated": true
   },
   {
-    "id": "revive360-tube360",
-    "repo": "revive360/tube360",
-    "title": "Tube 360",
-    "game": null,
-    "author": "revive360",
-    "console": "Xbox 360",
-    "mechanism": "native",
-    "platforms": [],
-    "stars": 56,
-    "description": "Native YouTube app for the Xbox 360 with no PC needed. Your own account, live streams, 720p60 and sound on a Google Nest.",
-    "version": "v0.4.1",
-    "releasedAt": "2026-12-05",
-    "sizeBytes": 89198065,
-    "releaseUrl": "https://github.com/revive360/tube360/releases/tag/v0.4.1",
-    "licenseId": "MIT",
-    "licenseUrl": "https://api.github.com/licenses/mit"
-  },
-  {
     "id": "tyle-beep-haiku",
     "repo": "tyle-beep/Haiku",
     "title": "Fire Emblem Fates",
@@ -4133,11 +3936,11 @@
   {
     "id": "pdzrestored-perfectdarkzerorestored",
     "repo": "PDZRestored/PerfectDarkZeroRestored",
-    "title": "Perfect Dark Zero featuring a native Direct X 12 renderer",
-    "game": null,
+    "title": "Perfect Dark Zero",
+    "game": "perfect-dark-zero",
     "author": "PDZRestored",
-    "console": "PC",
-    "mechanism": "native",
+    "console": "Xbox 360",
+    "mechanism": "recompiled",
     "platforms": [],
     "stars": 104,
     "description": "A native PC port of Perfect Dark Zero featuring a native Direct X 12 renderer, optional graphics improvements and restored gameplay features. ",
@@ -4146,7 +3949,8 @@
     "sizeBytes": 51397807,
     "releaseUrl": "https://github.com/PDZRestored/PerfectDarkZeroRestored/releases/tag/v1.0.5",
     "licenseId": "MIT",
-    "licenseUrl": "https://api.github.com/licenses/mit"
+    "licenseUrl": "https://api.github.com/licenses/mit",
+    "curated": true
   },
   {
     "id": "henrykun55-celosia",
@@ -4543,24 +4347,6 @@
     "curated": true
   },
   {
-    "id": "gage-marshall-psx-bios-decomp",
-    "repo": "gage-marshall/psx-bios-decomp",
-    "title": "Psx Bios",
-    "game": null,
-    "author": "gage-marshall",
-    "console": "PlayStation",
-    "mechanism": "native",
-    "platforms": [],
-    "stars": 96,
-    "description": "Matching decompilation of every PlayStation (PS1) BIOS: 25 images built byte-exact from one source tree with Sony's own compiler",
-    "version": "v0.9.2",
-    "releasedAt": "2026-12-01",
-    "sizeBytes": 45093026,
-    "releaseUrl": "https://github.com/gage-marshall/psx-bios-decomp/releases/tag/v0.9.2",
-    "licenseId": null,
-    "licenseUrl": null
-  },
-  {
     "id": "tekrantgaming-king-kong-recompiled",
     "repo": "TekRantGaming/king-kong-recompiled",
     "title": "Peter Jackson's King Kong",
@@ -4673,7 +4459,7 @@
   {
     "id": "nfgodin-shadow-hearts-nocturne",
     "repo": "NfgOdin/Shadow-Hearts-Nocturne",
-    "title": "Shadow Hearts Nocturne",
+    "title": "Koudelka e Shadow Hearts (coleção)",
     "game": null,
     "author": "NfgOdin",
     "console": "PlayStation 2",
@@ -4688,7 +4474,8 @@
     "sizeBytes": 18344439,
     "releaseUrl": "https://github.com/NfgOdin/Shadow-Hearts-Nocturne/releases/tag/v1.0.0",
     "licenseId": "NOASSERTION",
-    "licenseUrl": null
+    "licenseUrl": null,
+    "curated": true
   },
   {
     "id": "pascalpixel-alchemy",
@@ -4864,8 +4651,8 @@
   {
     "id": "openreliant-openreliant",
     "repo": "OpenReliant/openreliant",
-    "title": "StarLancer's engine",
-    "game": null,
+    "title": "Starlancer",
+    "game": "starlancer",
     "author": "OpenReliant",
     "console": "PC",
     "mechanism": "native",
@@ -4881,7 +4668,8 @@
     "sizeBytes": 10448693,
     "releaseUrl": "https://github.com/OpenReliant/openreliant/releases/tag/v1.0.2",
     "licenseId": "MPL-2.0",
-    "licenseUrl": "https://api.github.com/licenses/mpl-2.0"
+    "licenseUrl": "https://api.github.com/licenses/mpl-2.0",
+    "curated": true
   },
   {
     "id": "mr-finster-vf3-recomp",
@@ -5013,24 +4801,6 @@
     "curated": true
   },
   {
-    "id": "kernel64-harissacube",
-    "repo": "kernel64/HarissaCube",
-    "title": "Harissa Cube",
-    "game": null,
-    "author": "kernel64",
-    "console": "Xbox 360",
-    "mechanism": "emulator",
-    "platforms": [],
-    "stars": 52,
-    "description": "GameCube and Wii emulator for the Xbox 360 (RGH / JTAG), written from scratch.",
-    "version": "v0.1.0-beta",
-    "releasedAt": "2026-11-29",
-    "sizeBytes": 40135824,
-    "releaseUrl": "https://github.com/kernel64/HarissaCube/releases/tag/v0.1.0-beta",
-    "licenseId": "GPL-2.0",
-    "licenseUrl": "https://api.github.com/licenses/gpl-2.0"
-  },
-  {
     "id": "raycarrot-rayman3readvanced",
     "repo": "RayCarrot/Rayman3Readvanced",
     "title": "Rayman 3: Hoodlum Havoc",
@@ -5117,10 +4887,10 @@
   {
     "id": "clearmoon247-kyujo-trilogy",
     "repo": "clearmoon247/kyujo-trilogy",
-    "title": "Kyujo Trilogy",
+    "title": "Pokémon Stadium (trilogia)",
     "game": null,
     "author": "clearmoon247",
-    "console": "Nintendo Switch",
+    "console": "Nintendo 64",
     "mechanism": "native",
     "platforms": [
       "Windows"
@@ -5132,7 +4902,8 @@
     "sizeBytes": 5172301,
     "releaseUrl": "https://github.com/clearmoon247/kyujo-trilogy/releases/tag/v1.0.0",
     "licenseId": "GPL-3.0",
-    "licenseUrl": "https://api.github.com/licenses/gpl-3.0"
+    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
+    "curated": true
   },
   {
     "id": "andrewnakas-gtav-recomp",
@@ -5161,8 +4932,8 @@
   {
     "id": "elguslml-ghworrecomp",
     "repo": "ElGuslml/GHWoRRecomp",
-    "title": "GHWo R",
-    "game": null,
+    "title": "Guitar Hero: Warriors of Rock",
+    "game": "gh-warriors-of-rock",
     "author": "ElGuslml",
     "console": "Xbox 360",
     "mechanism": "recompiled",
@@ -5176,7 +4947,8 @@
     "sizeBytes": 60352256,
     "releaseUrl": "https://github.com/ElGuslml/GHWoRRecomp/releases/tag/v1.2.0",
     "licenseId": "NOASSERTION",
-    "licenseUrl": null
+    "licenseUrl": null,
+    "curated": true
   },
   {
     "id": "norain211-doaxvb-re",
@@ -5501,8 +5273,8 @@
   {
     "id": "almost-drowned-rat-thps2x-recompiled",
     "repo": "almost-drowned-rat/THPS2X-Recompiled",
-    "title": "Tony Hawk's Pro Skater 2X",
-    "game": null,
+    "title": "Tony Hawk's Pro Skater 2x",
+    "game": "thps2x",
     "author": "almost-drowned-rat",
     "console": "Xbox",
     "mechanism": "recompiled",
@@ -5517,7 +5289,8 @@
     "sizeBytes": 97148600,
     "releaseUrl": "https://github.com/almost-drowned-rat/THPS2X-Recompiled/releases/tag/v2.0.2",
     "licenseId": "GPL-3.0",
-    "licenseUrl": "https://api.github.com/licenses/gpl-3.0"
+    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
+    "curated": true
   },
   {
     "id": "smokedoggy044-cod2-bro-native-loader",
@@ -5841,11 +5614,11 @@
   {
     "id": "erutoruru-battlefield-bad-company-recomp-project",
     "repo": "erutoruru/Battlefield-Bad-Company-Recomp-Project",
-    "title": "Bad Company",
-    "game": null,
+    "title": "Battlefield: Bad Company",
+    "game": "battlefield-bad-company",
     "author": "erutoruru",
     "console": "Xbox 360",
-    "mechanism": "native",
+    "mechanism": "recompiled",
     "platforms": [],
     "stars": 122,
     "description": "This project is a PC port of the game Battlefield: Bad Company, which was released for the Xbox 360.",
@@ -5854,7 +5627,8 @@
     "sizeBytes": null,
     "releaseUrl": "https://github.com/erutoruru/Battlefield-Bad-Company-Recomp-Project/releases/tag/v1.4.0",
     "licenseId": null,
-    "licenseUrl": null
+    "licenseUrl": null,
+    "curated": true
   },
   {
     "id": "bigdaddyjrich-hctp-recomp",
@@ -6028,8 +5802,8 @@
   {
     "id": "chrissotraidis-bellpad",
     "repo": "chrissotraidis/bellpad",
-    "title": "Bellpad",
-    "game": null,
+    "title": "Animal Crossing",
+    "game": "animal-crossing",
     "author": "chrissotraidis",
     "console": "GameCube",
     "mechanism": "native",
@@ -6041,7 +5815,8 @@
     "sizeBytes": 3421,
     "releaseUrl": "https://github.com/chrissotraidis/bellpad/releases/tag/v0.2.5",
     "licenseId": "NOASSERTION",
-    "licenseUrl": null
+    "licenseUrl": null,
+    "curated": true
   },
   {
     "id": "sciaschi-cbfd-recompiled",
@@ -6110,10 +5885,10 @@
   {
     "id": "ridgeracerforever-ridgeracertype4modernized",
     "repo": "RidgeRacerForever/RidgeRacerType4Modernized",
-    "title": "Ridge Racer Type 4Modernized",
-    "game": null,
+    "title": "R4: Ridge Racer Type 4",
+    "game": "ridge-racer-type-4",
     "author": "RidgeRacerForever",
-    "console": "PC",
+    "console": "PlayStation",
     "mechanism": "recompiled",
     "platforms": [
       "Windows",
@@ -6126,7 +5901,8 @@
     "sizeBytes": 17142250,
     "releaseUrl": "https://github.com/RidgeRacerForever/RidgeRacerType4Modernized/releases/tag/v0.2.4",
     "licenseId": "NOASSERTION",
-    "licenseUrl": null
+    "licenseUrl": null,
+    "curated": true
   },
   {
     "id": "guimaraf-plusalpha-recomp",
@@ -6230,10 +6006,10 @@
   {
     "id": "yanm1103-war-of-the-monsters-recomp",
     "repo": "yanm1103/War_of_the_Monsters_recomp",
-    "title": "War of the Monsters focused on QoL and new features",
-    "game": null,
+    "title": "War of the Monsters",
+    "game": "war-of-the-monsters",
     "author": "yanm1103",
-    "console": "PlayStation",
+    "console": "PlayStation 2",
     "mechanism": "recompiled",
     "platforms": [
       "Windows",
@@ -6246,7 +6022,8 @@
     "sizeBytes": 92277366,
     "releaseUrl": "https://github.com/yanm1103/War_of_the_Monsters_recomp/releases/tag/v0.3.0",
     "licenseId": "GPL-3.0",
-    "licenseUrl": "https://api.github.com/licenses/gpl-3.0"
+    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
+    "curated": true
   },
   {
     "id": "mabec-games-conker-recomped-and-reloaded",
@@ -6594,24 +6371,6 @@
     "licenseId": "NOASSERTION",
     "licenseUrl": null,
     "curated": true
-  },
-  {
-    "id": "frankischilling-snes360-enhanced",
-    "repo": "frankischilling/snes360-enhanced",
-    "title": "Snes 360 Enhanced",
-    "game": null,
-    "author": "frankischilling",
-    "console": "Xbox 360",
-    "mechanism": "emulator",
-    "platforms": [],
-    "stars": 40,
-    "description": "Enhanced Snes9x 1.51 SNES emulator for Xbox 360 (RGH/JTAG), featuring ROM search, favorites, Game Genie cheats, FPS display, and achievement-free builds.",
-    "version": "0.40",
-    "releasedAt": "2026-11-15",
-    "sizeBytes": 11748757,
-    "releaseUrl": "https://github.com/frankischilling/snes360-enhanced/releases/tag/0.40",
-    "licenseId": "GPL-3.0",
-    "licenseUrl": "https://api.github.com/licenses/gpl-3.0"
   },
   {
     "id": "vnnc1-gow-native-pc",
@@ -7747,11 +7506,11 @@
   {
     "id": "c-gbl-p3fes-decompilation",
     "repo": "C-GBL/P3FES-Decompilation",
-    "title": "P3FES",
-    "game": null,
+    "title": "Persona 3 FES",
+    "game": "persona-3-fes",
     "author": "C-GBL",
-    "console": "PC",
-    "mechanism": "native",
+    "console": "PlayStation 2",
+    "mechanism": "recompiled",
     "platforms": [],
     "stars": 41,
     "description": "A native Windows port of P3FES, rewritten from the source code.",
@@ -7760,7 +7519,8 @@
     "sizeBytes": null,
     "releaseUrl": "https://github.com/C-GBL/P3FES-Decompilation/releases",
     "licenseId": null,
-    "licenseUrl": null
+    "licenseUrl": null,
+    "curated": true
   },
   {
     "id": "kirby64ret-kirby64",
@@ -8593,7 +8353,7 @@
     "id": "iandrewjj-enchantedarmsrecomp",
     "repo": "IAndrewJJ/EnchantedArmsRecomp",
     "title": "Enchanted Arms",
-    "game": null,
+    "game": "enchanted-arms",
     "author": "IAndrewJJ",
     "console": "Xbox 360",
     "mechanism": "recompiled",
@@ -8605,7 +8365,8 @@
     "sizeBytes": null,
     "releaseUrl": "https://github.com/IAndrewJJ/EnchantedArmsRecomp/releases",
     "licenseId": "NOASSERTION",
-    "licenseUrl": null
+    "licenseUrl": null,
+    "curated": true
   },
   {
     "id": "sp00nznet-redalert2-recomp",
@@ -8790,11 +8551,11 @@
   {
     "id": "recomp-code-street-recomp-v3",
     "repo": "recomp-code/street-recomp-v3",
-    "title": "Street V 3",
-    "game": null,
+    "title": "NBA Street V3",
+    "game": "nba-street-v3",
     "author": "recomp-code",
-    "console": "PC",
-    "mechanism": "native",
+    "console": "PlayStation 2",
+    "mechanism": "recompiled",
     "platforms": [
       "macOS"
     ],
@@ -8805,7 +8566,8 @@
     "sizeBytes": 84687308,
     "releaseUrl": "https://github.com/recomp-code/street-recomp-v3/releases/tag/v1.4.1",
     "licenseId": "GPL-3.0",
-    "licenseUrl": "https://api.github.com/licenses/gpl-3.0"
+    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
+    "curated": true
   },
   {
     "id": "blacklineinteractive-driveclub-port",
@@ -9169,8 +8931,8 @@
   {
     "id": "sethlikepie-gow2hd-windows",
     "repo": "sethlikepie/Gow2HD-Windows",
-    "title": "God of War 2 HD from ps3",
-    "game": null,
+    "title": "God of War II",
+    "game": "god-of-war-2",
     "author": "sethlikepie",
     "console": "PlayStation 3",
     "mechanism": "recompiled",
@@ -9184,7 +8946,8 @@
     "sizeBytes": 7162368,
     "releaseUrl": "https://github.com/sethlikepie/Gow2HD-Windows/releases/tag/v0.1.0",
     "licenseId": "MIT",
-    "licenseUrl": "https://api.github.com/licenses/mit"
+    "licenseUrl": "https://api.github.com/licenses/mit",
+    "curated": true
   },
   {
     "id": "pret-pokediamond",
@@ -9292,7 +9055,7 @@
   {
     "id": "tekrantgaming-simpsons-wrestling-recompiled",
     "repo": "TekRantGaming/simpsons-wrestling-recompiled",
-    "title": "Simpsons Wrestling",
+    "title": "The Simpsons Wrestling",
     "game": null,
     "author": "TekRantGaming",
     "console": "PlayStation",
@@ -9308,7 +9071,8 @@
     "sizeBytes": 15585082,
     "releaseUrl": "https://github.com/TekRantGaming/simpsons-wrestling-recompiled/releases/tag/v1.0.0",
     "licenseId": "GPL-3.0",
-    "licenseUrl": "https://api.github.com/licenses/gpl-3.0"
+    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
+    "curated": true
   },
   {
     "id": "projectpiki-pikmin",
@@ -10410,7 +10174,7 @@
     "id": "subarasheese-daytona-xbla-recomp",
     "repo": "Subarasheese/daytona-xbla-recomp",
     "title": "Daytona USA",
-    "game": null,
+    "game": "daytona-usa",
     "author": "Subarasheese",
     "console": "Xbox 360",
     "mechanism": "recompiled",

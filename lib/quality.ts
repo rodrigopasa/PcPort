@@ -49,6 +49,39 @@ export type Candidate = {
  * catches nothing.
  */
 const DENIED: Record<string, string> = {
+  // Judged on 2026-12-17.
+  "YottaFlamingo/GTA6-Vice-City-Desktop-Research":
+    "no code: a README about a GTA VI PC port, from a three-star account, the shape of malware bait",
+  "UniteArrowChaos/GTA6-Vice-City-PC-Research":
+    "no code: a README about a GTA VI PC port, from a three-star account, the shape of malware bait",
+  "NeutronDustPillage/GTA6-Leonida-PC-Research":
+    "no code: a README about a GTA VI PC port, from a one-star account, the shape of malware bait",
+  "GreenMaharajaCount/GTA6-Vice-City-Port-Research":
+    "no code: a README about a GTA VI PC port, from a zero-star account, the shape of malware bait",
+  "abhishekraj038252-byte/recompstore-ps5-homebrew-store":
+    "no code, and it offers ROMs and DLC: a store page, not a port",
+  "rimidalv333/longshot-oberon":
+    "not a PC port: Ocarina of Time recompiled to run on a PlayStation 5",
+  "LoLrD/gtav-nx":
+    "not a PC port: GTA V recompiled to run on a Nintendo Switch",
+  "EstebanPdN/dusklight-3ds":
+    "not a PC port: Twilight Princess for the New Nintendo 3DS",
+  "mr-finster/miyoo64":
+    "not a PC port: Nintendo 64 decompilations built for the Miyoo Mini handheld",
+  "revive360/tube360":
+    "not a game: a YouTube app for the Xbox 360",
+  "kernel64/HarissaCube":
+    "not a PC port: a GameCube and Wii emulator that runs on an Xbox 360",
+  "frankischilling/snes360-enhanced":
+    "not a PC port: a SNES emulator that runs on an Xbox 360",
+  "gage-marshall/psx-bios-decomp":
+    "not a game: a decompilation of the PlayStation BIOS",
+  "mrbaazzman/Asphalt5-Native":
+    "a mobile game: the catalog covers games made for consoles",
+  "n-delic/decompdecomp":
+    "not a port: a workbench for decompiling any game, with no console of its own",
+  "ArthurReboulSalze/RetroRecomp":
+    "not a port: a recompiler for 33 systems, with no console of its own",
   // Judged on 2026-11-28.
   "aashiqkhan9568-ctrl/project-leonida-gta-vi-port":
     "no source code: a PowerShell installer fetched from a website, the shape of malware bait",

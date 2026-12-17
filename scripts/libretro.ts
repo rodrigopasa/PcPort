@@ -118,6 +118,8 @@ const ALIAS: Record<string, string> = {
   'jak-and-daxter': 'Jak and Daxter - The Precursor Legacy',
   'crash-team-racing': 'CTR - Crash Team Racing',
   'splinter-cell-double-agent': "Tom Clancy's - Splinter Cell - Double Agent",
+  // Redump writes the ampersand as an underscore.
+  'conker-live-reloaded': 'Conker - Live _ Reloaded',
   'pokemon-ruby': 'Pokemon - Ruby Version',
   'pokemon-firered': 'Pokemon - FireRed Version',
   'pokemon-emerald': 'Pokemon - Emerald Version',
@@ -143,7 +145,9 @@ const REJECTED: Record<string, string> = {
   'dead-or-alive-2-ultimate': 'the archive has only the Disc 1 scan, the Dead or Alive 1 Ultimate box',
 }
 
-const NOT_RETAIL = /\((beta|demo|proto|sample|program|kiosk|debug)\b/i
+// The tag can lead with other words: the Redump names that the Xbox archive
+// moved to on 2026-12-16 include "Halo 2 (USA) (Multiplayer Alpha)".
+const NOT_RETAIL = /\((?:[^)]*\s)?(alpha|beta|demo|proto|sample|program|kiosk|debug)\b/i
 
 type Entry = { file: string; name: string; rank: number }
 
@@ -219,6 +223,21 @@ async function listing(system: string): Promise<Map<string, Entry>> {
 
 type Shot = { url: string; w: number; h: number; source: string; matched: string }
 
+/**
+ * Whether a stored cover is still in the archive. On 2026-12-16 the Xbox
+ * archive renamed every file to the Redump names, and the fifteen Xbox covers
+ * stored before then answered 404 on the site until they were looked up again.
+ * The raw host is asked directly, which costs nothing against the API limit.
+ */
+async function alive(url: string): Promise<boolean> {
+  try {
+    const res = await fetch(url, { method: 'HEAD', signal: AbortSignal.timeout(40_000) })
+    return res.status !== 404
+  } catch {
+    return true // a network hiccup is not evidence that the file is gone
+  }
+}
+
 async function measure(url: string, matched: string, hops = 0): Promise<Shot | null> {
   try {
     const res = await fetch(url, { signal: AbortSignal.timeout(40_000) })
@@ -280,7 +299,12 @@ async function main() {
       delete existing[gameKey]
       continue
     }
-    if (existing[gameKey] && !force) continue
+    let dead = false
+    if (existing[gameKey] && !force) {
+      if (await alive(existing[gameKey].url)) continue
+      dead = true
+      console.log(`↻  ${gameKey} — a capa salva sumiu do arquivo, buscando de novo`)
+    }
     const console_ = COVER_CONSOLE[gameKey] ?? byConsole.get(gameKey)
     const system = console_ ? SYSTEM[console_] : undefined
     if (!system) continue
@@ -290,6 +314,7 @@ async function main() {
     const hit = index.get(key(title))
 
     if (!hit) {
+      if (dead) delete existing[gameKey]
       missed++
       misses.push(`${gameKey} (${console_}) "${title}"`)
       continue
@@ -298,6 +323,7 @@ async function main() {
     const url = `${RAW}/${encodeURIComponent(repoOf(system))}/master/Named_Boxarts/${encodeURIComponent(hit.file)}`
     const shot = await measure(url, hit.name)
     if (!shot) {
+      if (dead) delete existing[gameKey]
       missed++
       misses.push(`${gameKey} — achou "${hit.name}" mas a imagem falhou`)
       continue

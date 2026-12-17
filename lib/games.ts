@@ -3230,6 +3230,366 @@ export const GAMES: Record<string, GameMeta> = {
       en: "Reimu and Marisa face a scarlet mist covering Gensokyo, in the first Touhou for Windows.",
     },
   },
+  'medievil-2019': {
+    releasedAt: '2019-10-25',
+    developer: 'Other Ocean Emeryville',
+    publisher: 'Sony Interactive Entertainment',
+    genres: ['Ação', 'Aventura'],
+    summary: {
+      pt: "A refilmagem de MediEvil para o PS4: Sir Daniel Fortesque volta do túmulo para deter o feiticeiro Zarok.",
+      en: "The PS4 remake of MediEvil: Sir Daniel Fortesque rises from the grave to stop the sorcerer Zarok.",
+    },
+  },
+  'time-crisis-4': {
+    releasedAt: '2006-06-20',
+    developer: 'Nex Entertainment',
+    publisher: 'Namco Bandai Games',
+    genres: ['Tiro', 'Arcade'],
+    summary: {
+      pt: "Tiro com pistola de luz e um pedal para se proteger atrás das coberturas, com troca entre quatro armas.",
+      en: "A light-gun shooter with a pedal to duck behind cover, switching between four weapons.",
+    },
+  },
+  'serial-experiments-lain': {
+    releasedAt: '1998-11-26',
+    developer: 'Pioneer LDC',
+    publisher: 'Pioneer LDC',
+    genres: ['Aventura'],
+    summary: {
+      pt: "Arquivos de áudio, vídeo e diário sobre Lain, uma garota ligada à rede Wired, lançado só no Japão.",
+      en: "Audio, video and diary files about Lain, a girl drawn into the Wired network, released only in Japan.",
+    },
+  },
+  'super-mario-rpg-2023': {
+    releasedAt: '2023-11-17',
+    developer: 'ArtePiazza',
+    publisher: 'Nintendo',
+    genres: ['RPG'],
+    summary: {
+      pt: "A refilmagem do RPG de 1996: Mario, Mallow e Geno juntam as estrelas da Estrela dos Desejos contra Smithy.",
+      en: "The remake of the 1996 RPG: Mario, Mallow and Geno gather the Star Road pieces against Smithy.",
+    },
+  },
+  'alien-trilogy': {
+    releasedAt: '1996-02-29',
+    developer: 'Probe Entertainment',
+    publisher: 'Acclaim Entertainment',
+    genres: ['Tiro em primeira pessoa'],
+    summary: {
+      pt: "Ripley enfrenta xenomorfos em fases baseadas nos três primeiros filmes de Alien.",
+      en: "Ripley takes on xenomorphs in levels drawn from the first three Alien films.",
+    },
+  },
+  'ffcc-echoes-of-time': {
+    releasedAt: '2009-01-29',
+    developer: 'Square Enix',
+    publisher: 'Square Enix',
+    genres: ['RPG de ação'],
+    summary: {
+      pt: "Um jovem de uma aldeia na floresta sai em busca da cura para uma garota, com cooperativo entre DS e Wii.",
+      en: "A youngster from a forest village sets out to cure a girl, with co-op between the DS and the Wii.",
+    },
+  },
+  'iss-deluxe': {
+    releasedAt: '1997-02-14',
+    developer: 'Konami',
+    publisher: 'Konami',
+    genres: ['Esporte', 'Futebol'],
+    summary: {
+      pt: "Futebol da Konami com seleções do mundo inteiro, na versão de PlayStation lançada só na Europa.",
+      en: "Konami football with national teams from around the world, in the PlayStation version released only in Europe.",
+    },
+  },
+  'resistance-fall-of-man': {
+    releasedAt: '2006-11-11',
+    developer: 'Insomniac Games',
+    publisher: 'Sony Computer Entertainment',
+    genres: ['Tiro em primeira pessoa'],
+    summary: {
+      pt: "Uma Grã-Bretanha alternativa de 1951, tomada pelos Quimera, e o sargento Nathan Hale contra eles.",
+      en: "An alternate 1951 Britain overrun by the Chimera, and Sergeant Nathan Hale against them.",
+    },
+  },
+  'resistance-2': {
+    releasedAt: '2008-11-04',
+    developer: 'Insomniac Games',
+    publisher: 'Sony Computer Entertainment',
+    genres: ['Tiro em primeira pessoa'],
+    summary: {
+      pt: "Nathan Hale leva a guerra contra os Quimera aos Estados Unidos, com cooperativo online para oito.",
+      en: "Nathan Hale takes the war against the Chimera to the United States, with eight-player online co-op.",
+    },
+  },
+  'resistance-3': {
+    releasedAt: '2011-09-06',
+    developer: 'Insomniac Games',
+    publisher: 'Sony Computer Entertainment',
+    genres: ['Tiro em primeira pessoa'],
+    summary: {
+      pt: "Joseph Capelli cruza uns Estados Unidos devastados até Nova York para fechar a torre dos Quimera.",
+      en: "Joseph Capelli crosses a ravaged United States to New York to shut down the Chimera tower.",
+    },
+  },
+  'nsmbu': {
+    releasedAt: '2012-11-18',
+    developer: 'Nintendo EAD',
+    publisher: 'Nintendo',
+    genres: ['Plataforma'],
+    summary: {
+      pt: "Mario em 2D para até cinco jogadores, com o GamePad do Wii U colocando blocos na fase.",
+      en: "2D Mario for up to five players, with the Wii U GamePad placing blocks in the level.",
+    },
+  },
+  'valkyrie-profile-2': {
+    releasedAt: '2006-06-22',
+    developer: 'tri-Ace',
+    publisher: 'Square Enix',
+    genres: ['RPG'],
+    summary: {
+      pt: "A princesa Alicia divide o corpo com a valquíria Silmeria, séculos antes do primeiro Valkyrie Profile.",
+      en: "Princess Alicia shares her body with the valkyrie Silmeria, centuries before the first Valkyrie Profile.",
+    },
+  },
+  'soulcalibur-iii': {
+    releasedAt: '2005-10-25',
+    developer: 'Project Soul',
+    publisher: 'Namco',
+    genres: ['Luta'],
+    summary: {
+      pt: "Luta 3D com armas, criação de personagens e o modo de estratégia Chronicles of the Sword.",
+      en: "Weapon-based 3D fighting, with character creation and the Chronicles of the Sword strategy mode.",
+    },
+  },
+  'tenchu-z': {
+    releasedAt: '2006-10-05',
+    developer: 'K2',
+    publisher: 'FromSoftware',
+    genres: ['Ação', 'Furtividade'],
+    summary: {
+      pt: "Um ninja criado pelo jogador cumpre missões de assassinato para o clã Azuma, com cooperativo online.",
+      en: "A player-made ninja carries out assassinations for the Azuma clan, with online co-op.",
+    },
+  },
+  'alienation': {
+    releasedAt: '2016-04-26',
+    developer: 'Housemarque',
+    publisher: 'Sony Interactive Entertainment',
+    genres: ['Tiro', 'Ação'],
+    summary: {
+      pt: "Tiro com visão de cima contra uma invasão alienígena, para até quatro jogadores.",
+      en: "A top-down shooter against an alien invasion, for up to four players.",
+    },
+  },
+  'rocksmith-2014': {
+    releasedAt: '2013-10-22',
+    developer: 'Ubisoft San Francisco',
+    publisher: 'Ubisoft',
+    genres: ['Ritmo'],
+    summary: {
+      pt: "Uma guitarra ou baixo de verdade ligado ao computador, com músicas e aulas que se ajustam ao jogador.",
+      en: "A real guitar or bass plugged into the computer, with songs and lessons that adapt to the player.",
+    },
+  },
+  'mario-kart-wii': {
+    releasedAt: '2008-04-10',
+    developer: 'Nintendo EAD',
+    publisher: 'Nintendo',
+    genres: ['Corrida'],
+    summary: {
+      pt: "Kart com motos pela primeira vez, o volante Wii Wheel e corridas online para doze.",
+      en: "Kart racing with bikes for the first time, the Wii Wheel and twelve-player online races.",
+    },
+  },
+  'kid-icarus-uprising': {
+    releasedAt: '2012-03-22',
+    developer: 'Project Sora',
+    publisher: 'Nintendo',
+    genres: ['Tiro', 'Ação'],
+    summary: {
+      pt: "Pit enfrenta a volta de Medusa, entre voos de tiro sobre trilhos e combate em terra.",
+      en: "Pit faces the return of Medusa, between on-rails flight shooting and ground combat.",
+    },
+  },
+  'harvest-moon-snes': {
+    releasedAt: '1996-08-09',
+    developer: 'Amccus',
+    publisher: 'Pack-In-Video',
+    genres: ['Simulação'],
+    summary: {
+      pt: "O primeiro Harvest Moon: um jovem recupera uma fazenda abandonada em dois anos e meio.",
+      en: "The first Harvest Moon: a young man restores an abandoned farm in two and a half years.",
+    },
+  },
+  'gta-san-andreas': {
+    releasedAt: '2004-10-26',
+    developer: 'Rockstar North',
+    publisher: 'Rockstar Games',
+    genres: ['Ação e aventura', 'Mundo aberto'],
+    summary: {
+      pt: "CJ volta a Los Santos em 1992 e cruza um estado inteiro de cidades, desertos e campos.",
+      en: "CJ returns to Los Santos in 1992 and crosses a whole state of cities, desert and countryside.",
+    },
+  },
+  'cod-mw3': {
+    releasedAt: '2011-11-08',
+    developer: 'Infinity Ward e Sledgehammer Games',
+    publisher: 'Activision',
+    genres: ['Tiro em primeira pessoa'],
+    summary: {
+      pt: "O fim da trilogia Modern Warfare, com a Terceira Guerra Mundial chegando à Europa.",
+      en: "The end of the Modern Warfare trilogy, with World War III reaching Europe.",
+    },
+  },
+  'gow-sons-of-sparta': {
+    releasedAt: '2026-11-16',
+    developer: 'Mega Cat Studios',
+    publisher: 'Sony Interactive Entertainment',
+    genres: ['Ação', 'Plataforma'],
+    summary: {
+      pt: "Kratos e o irmão Deimos ainda jovens, em Esparta, num God of War em 2D.",
+      en: "Kratos and his brother Deimos as young Spartans, in a 2D God of War.",
+    },
+  },
+  'halo-3': {
+    releasedAt: '2007-09-25',
+    developer: 'Bungie',
+    publisher: 'Microsoft Game Studios',
+    genres: ['Tiro em primeira pessoa'],
+    summary: {
+      pt: "Master Chief volta à Terra para encerrar a guerra contra os Covenant e o Flood.",
+      en: "Master Chief returns to Earth to end the war against the Covenant and the Flood.",
+    },
+  },
+  'skyward-sword-hd': {
+    releasedAt: '2021-07-16',
+    developer: 'Tantalus Media',
+    publisher: 'Nintendo',
+    genres: ['Ação e aventura'],
+    summary: {
+      pt: "A origem da Master Sword, com Link e Zelda em Skyloft, refeita em alta definição com controles por botão.",
+      en: "The origin of the Master Sword, with Link and Zelda in Skyloft, remade in HD with button controls.",
+    },
+  },
+  'yakuza-dead-souls': {
+    releasedAt: '2011-06-09',
+    developer: 'Sega',
+    publisher: 'Sega',
+    genres: ['Tiro em terceira pessoa', 'Ação'],
+    summary: {
+      pt: "Kamurocho tomada por zumbis, e Kiryu, Majima, Akiyama e Ryuji com armas em vez de punhos.",
+      en: "Kamurocho overrun by zombies, and Kiryu, Majima, Akiyama and Ryuji with guns instead of fists.",
+    },
+  },
+  'catherine-full-body': {
+    releasedAt: '2019-02-14',
+    developer: 'Atlus',
+    publisher: 'Atlus',
+    genres: ['Quebra-cabeça', 'Aventura'],
+    summary: {
+      pt: "Vincent escala torres de blocos em pesadelos, dividido entre Katherine, Catherine e a nova Rin.",
+      en: "Vincent climbs block towers in nightmares, torn between Katherine, Catherine and the new Rin.",
+    },
+  },
+  'bleach-soul-resurreccion': {
+    releasedAt: '2011-06-23',
+    developer: 'Racjin',
+    publisher: 'Sony Computer Entertainment',
+    genres: ['Ação', 'Hack and slash'],
+    summary: {
+      pt: "Os ceifeiros de Bleach contra hordas de Hollows, do arco de Hueco Mundo até a luta com Aizen.",
+      en: "The Bleach soul reapers against hordes of Hollows, from the Hueco Mundo arc to the fight with Aizen.",
+    },
+  },
+  'gta-2': {
+    releasedAt: '1999-10-22',
+    developer: 'DMA Design',
+    publisher: 'Rockstar Games',
+    genres: ['Ação', 'Mundo aberto'],
+    summary: {
+      pt: "GTA com visão de cima numa cidade do futuro, onde gangues rivais disputam o jogador.",
+      en: "Top-down GTA in a city of the future, where rival gangs compete for the player.",
+    },
+  },
+  'persona-3-fes': {
+    releasedAt: '2007-04-19',
+    developer: 'Atlus',
+    publisher: 'Atlus',
+    genres: ['RPG'],
+    summary: {
+      pt: "Persona 3 com o epílogo The Answer: estudantes enfrentam sombras na hora secreta da meia-noite.",
+      en: "Persona 3 with The Answer epilogue: students fight shadows in the hidden hour at midnight.",
+    },
+  },
+  'starlancer': {
+    releasedAt: '2000-04-28',
+    developer: 'Warthog Games e Digital Anvil',
+    publisher: 'Microsoft',
+    genres: ['Simulação de voo', 'Ação'],
+    summary: {
+      pt: "Combate espacial em 2160, com um esquadrão de voluntários na guerra entre a Aliança e a Coalizão.",
+      en: "Space combat in 2160, with a volunteer squadron in the war between the Alliance and the Coalition.",
+    },
+  },
+  'thps2x': {
+    releasedAt: '2001-11-15',
+    developer: 'Treyarch',
+    publisher: 'Activision',
+    genres: ['Esporte'],
+    summary: {
+      pt: "Tony Hawk's Pro Skater 2 para o Xbox, com as pistas do primeiro jogo e fases novas.",
+      en: "Tony Hawk's Pro Skater 2 for the Xbox, with the first game's parks and new levels.",
+    },
+  },
+  'battlefield-bad-company': {
+    releasedAt: '2008-06-23',
+    developer: 'DICE',
+    publisher: 'Electronic Arts',
+    genres: ['Tiro em primeira pessoa'],
+    summary: {
+      pt: "Quatro soldados de um pelotão descartável desertam atrás de ouro, em cenários que desmoronam.",
+      en: "Four soldiers from an expendable squad go AWOL after gold, in levels that crumble.",
+    },
+  },
+  'war-of-the-monsters': {
+    releasedAt: '2003-01-14',
+    developer: 'Incognito Entertainment',
+    publisher: 'Sony Computer Entertainment',
+    genres: ['Luta', 'Ação'],
+    summary: {
+      pt: "Monstros gigantes de filmes B se enfrentam em cidades que podem ser destruídas e usadas como arma.",
+      en: "Giant B-movie monsters fight in cities that can be wrecked and used as weapons.",
+    },
+  },
+  'enchanted-arms': {
+    releasedAt: '2006-01-12',
+    developer: 'FromSoftware',
+    publisher: 'FromSoftware',
+    genres: ['RPG'],
+    summary: {
+      pt: "Atsuma, estudante com um braço misterioso, enfrenta golens fora de controle depois de uma catástrofe.",
+      en: "Atsuma, a student with a mysterious arm, takes on golems gone out of control after a catastrophe.",
+    },
+  },
+  'nba-street-v3': {
+    releasedAt: '2005-02-08',
+    developer: 'EA Canada',
+    publisher: 'EA Sports BIG',
+    genres: ['Esporte'],
+    summary: {
+      pt: "Basquete de rua com enterradas exageradas, quadras famosas e um modo para criar a própria quadra.",
+      en: "Street basketball with outrageous dunks, famous courts and a mode to build your own court.",
+    },
+  },
+  'daytona-usa': {
+    releasedAt: '2011-10-26',
+    developer: 'Sega AM2',
+    publisher: 'Sega',
+    genres: ['Corrida', 'Arcade'],
+    summary: {
+      pt: "O fliperama de corrida de 1994 da Sega, relançado no Xbox 360 com online e modo de desafios.",
+      en: "Sega's 1994 racing arcade game, re-released on the Xbox 360 with online play and a challenge mode.",
+    },
+  },
   wet: {
     releasedAt: '2009-09-15',
     developer: 'Artificial Mind and Movement',
