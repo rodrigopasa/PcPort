@@ -111,10 +111,10 @@
     ],
     "stars": 87,
     "description": "Static recompilation of the Sega 32X game Knuckles' Chaotix into native C++ (Windows/Linux/macOS/Android), with true widescreen. Bring your own ROM; no game data included.",
-    "version": "v0.18.1",
+    "version": "v0.18.2",
     "releasedAt": "2026-12-17",
-    "sizeBytes": 34734012,
-    "releaseUrl": "https://github.com/YuutaTsubasa/ChaotixRecompiled/releases/tag/v0.18.1",
+    "sizeBytes": 34734812,
+    "releaseUrl": "https://github.com/YuutaTsubasa/ChaotixRecompiled/releases/tag/v0.18.2",
     "licenseId": "MIT",
     "licenseUrl": "https://api.github.com/licenses/mit",
     "curated": true
@@ -191,7 +191,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 179,
+    "stars": 181,
     "description": "Unofficial PC port of Gran Turismo 5 on ps3recomp. Needs your own GT5 disc, EBOOT v1.00, no update: Europe BCES00569 (tested) or US BCUS98114 (untested). Code and tools only: no game files, keys or firmware.",
     "version": "v0.1.250",
     "releasedAt": "2026-12-17",
@@ -343,7 +343,7 @@
       "macOS"
     ],
     "stars": 91,
-    "description": "Open-source engine port of the Harry Potter PC games: Philosopher's / Sorcerer's Stone (2001), Chamber of Secrets (2002) and Prisoner of Azkaban (2004). Checked against the originals. Native on macOS, Windows and Linux. Requires your own game files.",
+    "description": "Unofficial, open-source engine port of the Harry Potter PC games: Philosopher's / Sorcerer's Stone (2001), Chamber of Secrets (2002) and Prisoner of Azkaban (2004). Native on macOS, Windows and Linux. Requires your own game files. Fan project, not affiliated with Warner Bros. or EA.",
     "version": "v1.3.2",
     "releasedAt": "2026-12-17",
     "sizeBytes": 108596767,
@@ -619,7 +619,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 85,
+    "stars": 84,
     "description": "GoldenEye007: Reloaded 2011 [Xbox360] game static recompilation project based on RexGlue-SDK",
     "version": "2.0",
     "releasedAt": "2026-12-17",
@@ -686,7 +686,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 767,
+    "stars": 769,
     "description": "",
     "version": "1.7.0",
     "releasedAt": "2026-12-17",
@@ -716,6 +716,48 @@
     "releaseUrl": "https://github.com/monscriser/UFC3MONS/releases/tag/1.0.18-UFC3MONS",
     "licenseId": "MIT",
     "licenseUrl": "https://api.github.com/licenses/mit"
+  },
+  {
+    "id": "gamboozino-ngbrecomp",
+    "repo": "gamboozino/ngbrecomp",
+    "title": "Ninja Gaiden Black",
+    "game": "ninja-gaiden-black",
+    "author": "gamboozino",
+    "console": "Xbox",
+    "mechanism": "recompiled",
+    "platforms": [
+      "Windows",
+      "Linux",
+      "Android"
+    ],
+    "stars": 457,
+    "description": "Ninja Gaiden Black (Xbox, 2005) statically recompiled into native Linux, Windows and Android, drawn by its own Vulkan renderer. A steady 60 fps, widescreen and ultrawide, keyboard and mouse, touch controls on Android, Steam Deck ready. Bring your own copy of the game.",
+    "version": "v1.1.10",
+    "releasedAt": "2026-12-17",
+    "sizeBytes": 42285560,
+    "releaseUrl": "https://github.com/gamboozino/ngbrecomp/releases/tag/v1.1.10",
+    "licenseId": "GPL-3.0",
+    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
+    "curated": true
+  },
+  {
+    "id": "russophone-tomodachi-ltd-recomp",
+    "repo": "RussoPhone/tomodachi-ltd-recomp",
+    "title": "Tomodachi Life: Living the Dream",
+    "game": "tomodachi-life-ltd",
+    "author": "RussoPhone",
+    "console": "Nintendo Switch",
+    "mechanism": "in-progress",
+    "platforms": [],
+    "stars": 79,
+    "description": "Unofficial native PC port (alpha) of Tomodachi Life: Living the Dream, built on your computer from your own copy. Linux first. NO game files, firmware or keys included.",
+    "version": null,
+    "releasedAt": "2026-12-17",
+    "sizeBytes": null,
+    "releaseUrl": "https://github.com/RussoPhone/tomodachi-ltd-recomp/releases",
+    "licenseId": "GPL-3.0",
+    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
+    "curated": true
   },
   {
     "id": "james2doyle-ffta-recomp",
@@ -770,7 +812,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 51,
+    "stars": 52,
     "description": "Time Crisis 4 on Windows from your own System 256 arcade files. Two linked cabinets on one PC, LAN co-op, 16:9 Arcade Safe 2, 4K rendering, HD HUD, CRT shaders and dual light gun support.",
     "version": "v0.2.15",
     "releasedAt": "2026-12-16",
@@ -793,7 +835,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 940,
+    "stars": 943,
     "description": "A native Windows PC port of Super Mario Odyssey by static recompilation. Bring your own game: no game files included.",
     "version": "v1.4.10",
     "releasedAt": "2026-12-16",
@@ -1446,7 +1488,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 92,
+    "stars": 93,
     "description": "Spyro 1/2/3 Recompilation",
     "version": "v0.5.1",
     "releasedAt": "2026-12-15",
@@ -1518,29 +1560,6 @@
     "releasedAt": "2026-12-15",
     "sizeBytes": 126261752,
     "releaseUrl": "https://github.com/TekRantGaming/Battlefield-1943-Reborn/releases/tag/v0.4.8.11",
-    "licenseId": "GPL-3.0",
-    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
-    "curated": true
-  },
-  {
-    "id": "gamboozino-ngbrecomp",
-    "repo": "gamboozino/ngbrecomp",
-    "title": "Ninja Gaiden Black",
-    "game": "ninja-gaiden-black",
-    "author": "gamboozino",
-    "console": "Xbox",
-    "mechanism": "recompiled",
-    "platforms": [
-      "Windows",
-      "Linux",
-      "Android"
-    ],
-    "stars": 457,
-    "description": "Ninja Gaiden Black (Xbox, 2005) statically recompiled into native Linux, Windows and Android, drawn by its own Vulkan renderer. A steady 60 fps, widescreen and ultrawide, keyboard and mouse, touch controls on Android, Steam Deck ready. Bring your own copy of the game.",
-    "version": "v1.1.9",
-    "releasedAt": "2026-12-15",
-    "sizeBytes": 42252792,
-    "releaseUrl": "https://github.com/gamboozino/ngbrecomp/releases/tag/v1.1.9",
     "licenseId": "GPL-3.0",
     "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
     "curated": true
@@ -1624,7 +1643,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 132,
+    "stars": 133,
     "description": "A fully playable (AI assisted) static recompilation of Star Wars: Rogue Squadron on N64 for Windows 10, Linux, MacOS & Android",
     "version": "v1.0.4",
     "releasedAt": "2026-12-15",
@@ -1749,7 +1768,7 @@
     "console": "Xbox Series X|S",
     "mechanism": "in-progress",
     "platforms": [],
-    "stars": 266,
+    "stars": 272,
     "description": "Project ReCity: GTA VI (Xbox Series) static recompilation for Windows, built on your PC from your own copy. No game files included.",
     "version": "v2026.12.14",
     "releasedAt": "2026-12-14",
@@ -1942,7 +1961,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 9246,
+    "stars": 9247,
     "description": "Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64, with a Vulkan renderer. Game files not included.",
     "version": "v0.5.3",
     "releasedAt": "2026-12-14",
@@ -3169,7 +3188,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 214,
+    "stars": 215,
     "description": "Super Mario World recompiled for the Super Nintendo using snesrecomp · Part of the R.A.I.D. community",
     "version": "v0.15.17",
     "releasedAt": "2026-12-09",
@@ -3278,7 +3297,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 272,
+    "stars": 271,
     "description": "Native PC port of Diablo III: Reaper of Souls – Ultimate Evil Edition (PS4). Local co-op for 4.",
     "version": "v0.7.9",
     "releasedAt": "2026-12-09",
@@ -3426,7 +3445,7 @@
     "console": "Xbox 360",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 55,
+    "stars": 56,
     "description": "Unofficial native PC port of Tekken 6 (Xbox 360) via static recompilation.",
     "version": "V4",
     "releasedAt": "2026-12-09",
@@ -3755,7 +3774,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 459,
+    "stars": 460,
     "description": "WipEout Omega Collection (PS4) native PC port for Windows and Linux: the game's own x86-64 code on the CPU, a PS4 runtime and the shadPS4 Vulkan video core. Playable, in active development. No game files included. ⭐ Star it if you like it! 💙 Donate: PayPal a.deghbouche@esi-sba.dz or ko-fi.com/abd_dbh",
     "version": "windows-v0.2.81",
     "releasedAt": "2026-12-07",
@@ -4236,25 +4255,6 @@
     "releaseUrl": "https://github.com/papand7/Battlefield-1943-BC-Recompilation/releases/tag/v0.4.5",
     "licenseId": null,
     "licenseUrl": null,
-    "curated": true
-  },
-  {
-    "id": "russophone-tomodachi-ltd-recomp",
-    "repo": "RussoPhone/tomodachi-ltd-recomp",
-    "title": "Tomodachi Life: Living the Dream",
-    "game": "tomodachi-life-ltd",
-    "author": "RussoPhone",
-    "console": "Nintendo Switch",
-    "mechanism": "in-progress",
-    "platforms": [],
-    "stars": 79,
-    "description": "Unofficial native PC port (alpha) of Tomodachi Life: Living the Dream, built on your computer from your own copy. Linux first. NO game files, firmware or keys included.",
-    "version": null,
-    "releasedAt": "2026-12-03",
-    "sizeBytes": null,
-    "releaseUrl": "https://github.com/RussoPhone/tomodachi-ltd-recomp/releases",
-    "licenseId": "GPL-3.0",
-    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
     "curated": true
   },
   {
@@ -7474,7 +7474,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 414,
+    "stars": 413,
     "description": "Breath of the Wild (Wii U, v1.5.0) statically recompiled to a native Windows program with a Vulkan renderer. ",
     "version": "v0.1.2",
     "releasedAt": "2026-10-31",
@@ -7728,7 +7728,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 135,
+    "stars": 136,
     "description": "Marvel Ultimate Alliance 1, Gold Edition and 2 native PC ports via static recompilation, in one bundle with high frame rates, 4K rendering, ultrawide, HD Text, TRG launcher, and experimental Linux/Steam Deck support",
     "version": "v0.2.0",
     "releasedAt": "2026-10-29",
@@ -9086,7 +9086,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 139,
+    "stars": 140,
     "description": "",
     "version": "v1.0",
     "releasedAt": "2026-10-07",
@@ -9803,7 +9803,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 986,
+    "stars": 987,
     "description": "A PC port of Super Mario 64 with DirectX 11, OpenGL and Vulkan backends, fullscreen and controller support.",
     "version": "3.0.0",
     "releasedAt": "2026-09-07",
@@ -10063,7 +10063,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 61,
+    "stars": 62,
     "description": "Destroy all humans Path of the Furon Recompiled with Rexglue-SDK",
     "version": "new",
     "releasedAt": "2026-08-24",
