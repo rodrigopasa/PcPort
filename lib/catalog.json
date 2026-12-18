@@ -89,7 +89,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 362,
+    "stars": 363,
     "description": "CPS-2 Recomp: unofficial native PC ports of Capcom CPS-2 arcade games (Street Fighter Alpha 2, Super Puzzle Fighter II Turbo, Vampire Savior) via static recompilation, with training modes, in one launcher: macOS, Linux, Steam Deck, Windows. Requires your own ROM sets. Beta.",
     "version": "v2.7.0",
     "releasedAt": "2026-12-18",
@@ -152,7 +152,7 @@
     "console": "Xbox",
     "mechanism": "native",
     "platforms": [],
-    "stars": 191,
+    "stars": 192,
     "description": "Halo 2 decompilation (decomp) for the original Xbox: a matching decompilation of the retail game into C/C++ source, rebuilt byte for byte, toward native PC, Linux and handheld ports. Contributors welcome. Source only; bring your own disc.",
     "version": null,
     "releasedAt": "2026-12-18",
@@ -428,7 +428,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 323,
+    "stars": 324,
     "description": "Project ReCity: GTA VI (Xbox Series) static recompilation for Windows, built on your PC from your own copy. No game files included.",
     "version": "recity-2026.12.18.2",
     "releasedAt": "2026-12-18",
@@ -452,7 +452,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 1325,
+    "stars": 1326,
     "description": "A cozy life-simulation and sandbox builder with fantastical creatures (Switch 2), recompiled to run natively on Windows, Linux and macOS. Multiplayer, all events, modding, enhancements and more.",
     "version": "v0.25.7",
     "releasedAt": "2026-12-18",
@@ -636,6 +636,66 @@
     "curated": true
   },
   {
+    "id": "xenios-jp-xenios",
+    "repo": "xenios-jp/XeniOS",
+    "title": "XeniOS",
+    "game": null,
+    "author": "xenios-jp",
+    "console": "Xbox 360",
+    "mechanism": "emulator",
+    "platforms": [
+      "macOS",
+      "iOS"
+    ],
+    "stars": 403,
+    "description": "The iOS and MacOS port of Xenia, the Xbox 360 Emulator Research project.",
+    "version": "release-v2.4.1-build-12502",
+    "releasedAt": "2026-12-18",
+    "sizeBytes": 46291771,
+    "releaseUrl": "https://github.com/xenios-jp/XeniOS/releases/tag/release-v2.4.1-build-12502",
+    "licenseId": "BSD-3-Clause",
+    "licenseUrl": "https://api.github.com/licenses/bsd-3-clause",
+    "curated": true
+  },
+  {
+    "id": "scarletnx-scarletnx",
+    "repo": "scarletnx/ScarletNX",
+    "title": "ScarletNX",
+    "game": null,
+    "author": "scarletnx",
+    "console": "Nintendo Switch",
+    "mechanism": "emulator",
+    "platforms": [],
+    "stars": 421,
+    "description": "Static ARM64 to x86 recompiler (GPLv3)",
+    "version": null,
+    "releasedAt": "2026-12-18",
+    "sizeBytes": null,
+    "releaseUrl": "https://github.com/scarletnx/ScarletNX/releases",
+    "licenseId": "GPL-3.0",
+    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
+    "curated": true
+  },
+  {
+    "id": "sat-r-sa2",
+    "repo": "SAT-R/sa2",
+    "title": "Sonic Advance",
+    "game": "sonic-advance",
+    "author": "SAT-R",
+    "console": "Game Boy Advance",
+    "mechanism": "native",
+    "platforms": [],
+    "stars": 714,
+    "description": "A decompilation and port of Sonic Advance 1 & 2 - GameBoy Advance game's written in C",
+    "version": null,
+    "releasedAt": "2026-12-18",
+    "sizeBytes": null,
+    "releaseUrl": "https://github.com/SAT-R/sa2/releases",
+    "licenseId": null,
+    "licenseUrl": null,
+    "curated": true
+  },
+  {
     "id": "yharnam-hunters-paleblood",
     "repo": "Yharnam-Hunters/Paleblood",
     "title": "Bloodborne",
@@ -758,28 +818,6 @@
     "releaseUrl": "https://github.com/BevelTipDrip/medievil-dans-revival/releases/tag/v2.5.3",
     "licenseId": "GPL-2.0",
     "licenseUrl": "https://api.github.com/licenses/gpl-2.0",
-    "curated": true
-  },
-  {
-    "id": "xenios-jp-xenios",
-    "repo": "xenios-jp/XeniOS",
-    "title": "XeniOS",
-    "game": null,
-    "author": "xenios-jp",
-    "console": "Xbox 360",
-    "mechanism": "emulator",
-    "platforms": [
-      "macOS",
-      "iOS"
-    ],
-    "stars": 403,
-    "description": "The iOS and MacOS port of Xenia, the Xbox 360 Emulator Research project.",
-    "version": "release-v2.4.0-build-12434",
-    "releasedAt": "2026-12-17",
-    "sizeBytes": 46116535,
-    "releaseUrl": "https://github.com/xenios-jp/XeniOS/releases/tag/release-v2.4.0-build-12434",
-    "licenseId": "BSD-3-Clause",
-    "licenseUrl": "https://api.github.com/licenses/bsd-3-clause",
     "curated": true
   },
   {
@@ -1318,7 +1356,7 @@
     "console": "Xbox 360",
     "mechanism": "in-progress",
     "platforms": [],
-    "stars": 54,
+    "stars": 55,
     "description": "Ninja Blade (Xbox 360) running natively on Windows: modern graphics, high frame rates, keyboard and mouse. Work in progress, testers welcome. Needs your own disc image.",
     "version": "v2.0",
     "releasedAt": "2026-12-17",
@@ -1425,7 +1463,7 @@
     "platforms": [
       "Linux"
     ],
-    "stars": 2235,
+    "stars": 2236,
     "description": "Native Windows port of Shadow of the Colossus (PS4, CUSA08809) - bring your own game dump. Port nativo para PC.",
     "version": "v0.80.2",
     "releasedAt": "2026-12-16",
@@ -1737,7 +1775,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 967,
+    "stars": 968,
     "description": "Recompilation of Blue Dragon",
     "version": "v1.6.0",
     "releasedAt": "2026-12-15",
@@ -2178,25 +2216,6 @@
     "curated": true
   },
   {
-    "id": "scarletnx-scarletnx",
-    "repo": "scarletnx/ScarletNX",
-    "title": "ScarletNX",
-    "game": null,
-    "author": "scarletnx",
-    "console": "Nintendo Switch",
-    "mechanism": "emulator",
-    "platforms": [],
-    "stars": 421,
-    "description": "Static ARM64 to x86 recompiler (GPLv3)",
-    "version": null,
-    "releasedAt": "2026-12-14",
-    "sizeBytes": null,
-    "releaseUrl": "https://github.com/scarletnx/ScarletNX/releases",
-    "licenseId": "GPL-3.0",
-    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
-    "curated": true
-  },
-  {
     "id": "tazzkiller-pgr4-2026",
     "repo": "tazzkiller/PGR4_2026",
     "title": "Project Gotham Racing 4",
@@ -2291,7 +2310,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 9266,
+    "stars": 9269,
     "description": "Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64, with a Vulkan renderer. Game files not included.",
     "version": "v0.5.3",
     "releasedAt": "2026-12-14",
@@ -2542,7 +2561,7 @@
     "platforms": [
       "Linux"
     ],
-    "stars": 52,
+    "stars": 53,
     "description": "Native Apple Silicon port of Rocksmith 2014, recompiled from your own copy of the game. Mac and Learn & Play editions, offline, no game files included.",
     "version": "v1.23.0",
     "releasedAt": "2026-12-13",
@@ -3660,7 +3679,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 5990,
+    "stars": 5991,
     "description": "Bloodborne running natively on Windows 10/11: launcher in 13 languages, DLSS, FSR 3.1/4, unlocked FPS, cheats, mods, one-click updates.",
     "version": "windows-v1.9.9",
     "releasedAt": "2026-12-08",
@@ -3750,7 +3769,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 1881,
+    "stars": 1882,
     "description": "A native recompilation of Skate 3 for Windows, Linux, and macOS.",
     "version": "v2.1.1",
     "releasedAt": "2026-12-08",
@@ -4179,7 +4198,7 @@
     "console": "Xbox 360",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 104,
+    "stars": 105,
     "description": "A native PC port of Perfect Dark Zero featuring a native Direct X 12 renderer, optional graphics improvements and restored gameplay features. ",
     "version": "v1.0.5",
     "releasedAt": "2026-12-05",
@@ -6203,25 +6222,6 @@
     "curated": true
   },
   {
-    "id": "sat-r-sa2",
-    "repo": "SAT-R/sa2",
-    "title": "Sonic Advance",
-    "game": "sonic-advance",
-    "author": "SAT-R",
-    "console": "Game Boy Advance",
-    "mechanism": "native",
-    "platforms": [],
-    "stars": 714,
-    "description": "A decompilation and port of Sonic Advance 1 & 2 - GameBoy Advance game's written in C",
-    "version": null,
-    "releasedAt": "2026-11-17",
-    "sizeBytes": null,
-    "releaseUrl": "https://github.com/SAT-R/sa2/releases",
-    "licenseId": null,
-    "licenseUrl": null,
-    "curated": true
-  },
-  {
     "id": "yanm1103-war-of-the-monsters-recomp",
     "repo": "yanm1103/War_of_the_Monsters_recomp",
     "title": "War of the Monsters",
@@ -8064,7 +8064,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 4312,
+    "stars": 4313,
     "description": "Bloodborne (v1.09) running natively on Linux and Windows: the game's x86-64 code runs as is, GPU side translated to Vulkan; FSR 4 / DLSS, co-op (BBSC). Bring your own dump.",
     "version": "0.7",
     "releasedAt": "2026-10-28",
@@ -9533,7 +9533,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 611,
+    "stars": 612,
     "description": "",
     "version": "v1.0.3",
     "releasedAt": "2026-09-30",
@@ -9954,7 +9954,7 @@
     "console": "Sega 32X",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 192,
+    "stars": 193,
     "description": "Complete static recompilation of Virtua Racing for the Sega 32X (optimization in progress)",
     "version": null,
     "releasedAt": "2026-09-05",
@@ -10271,7 +10271,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 1687,
+    "stars": 1688,
     "description": "A free and open-source Touhou Project fangame",
     "version": "v1.4.6",
     "releasedAt": "2026-08-02",
