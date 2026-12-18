@@ -200,10 +200,10 @@
     ],
     "stars": 53,
     "description": "Time Crisis 4 on Windows from your own System 256 arcade files. Two linked cabinets on one PC, LAN co-op, 16:9 Arcade Safe 2, 4K rendering, HD HUD, CRT shaders and dual light gun support.",
-    "version": "v0.2.17",
+    "version": "v0.2.18",
     "releasedAt": "2026-12-18",
-    "sizeBytes": 179047507,
-    "releaseUrl": "https://github.com/davidptrssvea/Time-Crisis-4-Recomp/releases/tag/v0.2.17",
+    "sizeBytes": 179049448,
+    "releaseUrl": "https://github.com/davidptrssvea/Time-Crisis-4-Recomp/releases/tag/v0.2.18",
     "licenseId": "GPL-3.0",
     "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
     "curated": true
@@ -266,7 +266,7 @@
       "Android"
     ],
     "stars": 172,
-    "description": "Kid Icarus: Uprising Recompiled — Native self-bootstrapping AOT & Vulkan port for Windows, macOS (Apple Silicon), Linux/Steam Deck & Nintendo Switch. Compiles from your own decrypted USA/EU ROM.",
+    "description": "Kid Icarus: Uprising Recompiled — Native self-bootstrapping AOT & Vulkan port for Windows, macOS (Apple Silicon), Linux/Steam Deck & Nintendo Switch. Compiles from your own decrypted USA/EU/JP ROM.",
     "version": "v0.4.2",
     "releasedAt": "2026-12-18",
     "sizeBytes": 42391517,
@@ -428,7 +428,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 314,
+    "stars": 316,
     "description": "Project ReCity: GTA VI (Xbox Series) static recompilation for Windows, built on your PC from your own copy. No game files included.",
     "version": "recity-2026.12.18.2",
     "releasedAt": "2026-12-18",
@@ -448,7 +448,9 @@
     "mechanism": "recompiled",
     "platforms": [
       "Windows",
-      "Linux"
+      "Linux",
+      "macOS",
+      "Android"
     ],
     "stars": 1325,
     "description": "A cozy life-simulation and sandbox builder with fantastical creatures (Switch 2), recompiled to run natively on Windows, Linux and macOS. Multiplayer, all events, modding, enhancements and more.",
@@ -471,7 +473,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 120,
+    "stars": 119,
     "description": "Army of Two (Army of 2) 2008 [Xbox360] game static recompilation project based on RexGlue-SDK",
     "version": "1.8",
     "releasedAt": "2026-12-18",
@@ -500,6 +502,73 @@
     "releaseUrl": "https://github.com/fabiangreffrath/taradino/releases/tag/20261218",
     "licenseId": "GPL-2.0",
     "licenseUrl": "https://api.github.com/licenses/gpl-2.0"
+  },
+  {
+    "id": "mango77x-mhforever",
+    "repo": "Mango77x/MHForever",
+    "title": "Monster Hunter Freedom Unite",
+    "game": "monster-hunter-freedom-unite",
+    "author": "Mango77x",
+    "console": "PSP",
+    "mechanism": "recompiled",
+    "platforms": [
+      "Windows",
+      "Linux",
+      "Android"
+    ],
+    "stars": 124,
+    "description": "Unofficial native ports of the classic Monster Hunter games for Windows, Linux and Android, via static recompilation. Freedom, Freedom 2, Freedom Unite and Portable 3rd (PSP), plus 4 Ultimate and 4G (3DS) in preview. No emulator. Bring your own copy.",
+    "version": "v0.18.0",
+    "releasedAt": "2026-12-18",
+    "sizeBytes": 751705613,
+    "releaseUrl": "https://github.com/Mango77x/MHForever/releases/tag/v0.18.0",
+    "licenseId": "GPL-3.0",
+    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
+    "curated": true
+  },
+  {
+    "id": "chrissotraidis-kartpad",
+    "repo": "chrissotraidis/kartpad",
+    "title": "Mario Kart Wii",
+    "game": "mario-kart-wii",
+    "author": "chrissotraidis",
+    "console": "Wii",
+    "mechanism": "recompiled",
+    "platforms": [
+      "Android",
+      "iOS"
+    ],
+    "stars": 791,
+    "description": "Mario Kart Wii and Retro Rewind, native for Android, iOS, iPadOS and macOS, with an experimental tvOS preview.",
+    "version": "v0.8.15",
+    "releasedAt": "2026-12-18",
+    "sizeBytes": 76471093,
+    "releaseUrl": "https://github.com/chrissotraidis/kartpad/releases/tag/v0.8.15",
+    "licenseId": "GPL-3.0",
+    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
+    "curated": true
+  },
+  {
+    "id": "kayliox-transformers-armada-recomp",
+    "repo": "kayliox/transformers-armada-recomp",
+    "title": "Transformers",
+    "game": "transformers-armada",
+    "author": "kayliox",
+    "console": "PlayStation 2",
+    "mechanism": "recompiled",
+    "platforms": [
+      "Windows",
+      "Linux"
+    ],
+    "stars": 81,
+    "description": "Transformers (PS2, 2004) on Windows and Linux: the static recompilation build of Project: Matrix. Direct3D 12 renderer, up to 4K / 240 fps / ultrawide. Bring your own disc.",
+    "version": "setup-v1.0.8",
+    "releasedAt": "2026-12-18",
+    "sizeBytes": 6478400,
+    "releaseUrl": "https://github.com/kayliox/transformers-armada-recomp/releases/tag/setup-v1.0.8",
+    "licenseId": "GPL-3.0",
+    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
+    "curated": true
   },
   {
     "id": "victor-takai-rogue-galaxy-recomp",
@@ -571,7 +640,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 78,
+    "stars": 77,
     "description": "A PC port of Twisted Metal 2 (PlayStation, 1996)",
     "version": "v1.1.26",
     "releasedAt": "2026-12-17",
@@ -657,7 +726,7 @@
       "macOS",
       "iOS"
     ],
-    "stars": 402,
+    "stars": 403,
     "description": "The iOS and MacOS port of Xenia, the Xbox 360 Emulator Research project.",
     "version": "release-v2.4.0-build-12434",
     "releasedAt": "2026-12-17",
@@ -987,7 +1056,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 773,
+    "stars": 774,
     "description": "",
     "version": "1.7.0",
     "releasedAt": "2026-12-17",
@@ -1138,7 +1207,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 355,
+    "stars": 356,
     "description": "GTA San Andreas (PS2) statically recompiled into a native program, with mod support. Bring your own disc.",
     "version": "v0.1.2",
     "releasedAt": "2026-12-17",
@@ -1207,7 +1276,7 @@
       "Linux",
       "Android"
     ],
-    "stars": 205,
+    "stars": 206,
     "description": "Recomp of Asura's Wrath using RexGlue for PC. Supported on Windows, Linux and Android (dlc support, wip)",
     "version": "v0.4.11",
     "releasedAt": "2026-12-17",
@@ -2174,29 +2243,6 @@
     "curated": true
   },
   {
-    "id": "mango77x-mhforever",
-    "repo": "Mango77x/MHForever",
-    "title": "Monster Hunter Freedom Unite",
-    "game": "monster-hunter-freedom-unite",
-    "author": "Mango77x",
-    "console": "PSP",
-    "mechanism": "recompiled",
-    "platforms": [
-      "Windows",
-      "Linux",
-      "Android"
-    ],
-    "stars": 124,
-    "description": "Unofficial native ports of the classic Monster Hunter games for Windows, Linux and Android, via static recompilation. Freedom, Freedom 2, Freedom Unite and Portable 3rd (PSP), plus 4 Ultimate and 4G (3DS) in preview. No emulator. Bring your own copy.",
-    "version": "v0.17.1",
-    "releasedAt": "2026-12-14",
-    "sizeBytes": 640814070,
-    "releaseUrl": "https://github.com/Mango77x/MHForever/releases/tag/v0.17.1",
-    "licenseId": "GPL-3.0",
-    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
-    "curated": true
-  },
-  {
     "id": "gensokyoclub-th06",
     "repo": "GensokyoClub/th06",
     "title": "Touhou 6: The Embodiment of Scarlet Devil",
@@ -2227,7 +2273,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 9261,
+    "stars": 9263,
     "description": "Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64, with a Vulkan renderer. Game files not included.",
     "version": "v0.5.3",
     "releasedAt": "2026-12-14",
@@ -2394,7 +2440,7 @@
     "console": "Nintendo 64",
     "mechanism": "in-progress",
     "platforms": [],
-    "stars": 72,
+    "stars": 73,
     "description": "WIP Space Station Silicon Valley N64 Decomp",
     "version": null,
     "releasedAt": "2026-12-13",
@@ -2489,28 +2535,6 @@
     "curated": true
   },
   {
-    "id": "chrissotraidis-kartpad",
-    "repo": "chrissotraidis/kartpad",
-    "title": "Mario Kart Wii",
-    "game": "mario-kart-wii",
-    "author": "chrissotraidis",
-    "console": "Wii",
-    "mechanism": "recompiled",
-    "platforms": [
-      "Android",
-      "iOS"
-    ],
-    "stars": 791,
-    "description": "Mario Kart Wii and Retro Rewind, native for Android, iOS, iPadOS and macOS, with an experimental tvOS preview.",
-    "version": "v0.8.14",
-    "releasedAt": "2026-12-13",
-    "sizeBytes": 72686389,
-    "releaseUrl": "https://github.com/chrissotraidis/kartpad/releases/tag/v0.8.14",
-    "licenseId": "GPL-3.0",
-    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
-    "curated": true
-  },
-  {
     "id": "yozander2009-stack-metroid-dread-recomp",
     "repo": "yozander2009-stack/Metroid-Dread-Recomp",
     "title": "Metroid Dread",
@@ -2586,7 +2610,7 @@
     "platforms": [
       "Linux"
     ],
-    "stars": 42,
+    "stars": 45,
     "description": "Native Windows PC recompilation of OutRun Online Arcade (Xbox 360/XBLA) using ReXGlue. Requires your own copy.",
     "version": "v0.9.3a",
     "releasedAt": "2026-12-13",
@@ -3101,7 +3125,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 2029,
+    "stars": 2028,
     "description": "Zelda Wind Waker HD Recomp",
     "version": "v0.6.2",
     "releasedAt": "2026-12-10",
@@ -3468,7 +3492,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 271,
+    "stars": 270,
     "description": "Native PC port of Diablo III: Reaper of Souls – Ultimate Evil Edition (PS4). Local co-op for 4.",
     "version": "v0.7.9",
     "releasedAt": "2026-12-09",
@@ -3626,28 +3650,6 @@
     "releaseUrl": "https://github.com/Supermedo/bloodborne_pc/releases/tag/windows-v1.9.9",
     "licenseId": "GPL-2.0",
     "licenseUrl": "https://api.github.com/licenses/gpl-2.0",
-    "curated": true
-  },
-  {
-    "id": "kayliox-transformers-armada-recomp",
-    "repo": "kayliox/transformers-armada-recomp",
-    "title": "Transformers",
-    "game": "transformers-armada",
-    "author": "kayliox",
-    "console": "PlayStation 2",
-    "mechanism": "recompiled",
-    "platforms": [
-      "Windows",
-      "Linux"
-    ],
-    "stars": 81,
-    "description": "Transformers (PS2, 2004) on Windows and Linux: the static recompilation build of Project: Matrix. Direct3D 12 renderer, up to 4K / 240 fps / ultrawide. Bring your own disc.",
-    "version": "setup-v1.0.7",
-    "releasedAt": "2026-12-08",
-    "sizeBytes": 6478400,
-    "releaseUrl": "https://github.com/kayliox/transformers-armada-recomp/releases/tag/setup-v1.0.7",
-    "licenseId": "GPL-3.0",
-    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
     "curated": true
   },
   {
@@ -3964,7 +3966,7 @@
     "console": "Game Boy Advance",
     "mechanism": "native",
     "platforms": [],
-    "stars": 3764,
+    "stars": 3765,
     "description": "Decompilation of Pokémon Emerald",
     "version": null,
     "releasedAt": "2026-12-07",
@@ -5096,7 +5098,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 465,
+    "stars": 466,
     "description": "GTA V (Xbox 360, TU27) static recompilation with ReXGlue",
     "version": "v0.5.0",
     "releasedAt": "2026-11-28",
@@ -7708,7 +7710,7 @@
     "console": "Nintendo 64",
     "mechanism": "native",
     "platforms": [],
-    "stars": 240,
+    "stars": 241,
     "description": "A work-in-progress decompilation of Kirby 64: The Crystal Shards, brought to you.",
     "version": null,
     "releasedAt": "2026-10-30",
@@ -7961,7 +7963,7 @@
       "Windows",
       "macOS"
     ],
-    "stars": 78,
+    "stars": 79,
     "description": "BlastCorps for PC (Windows/Linux/MacOS)",
     "version": "1.1.1",
     "releasedAt": "2026-10-29",
@@ -8248,7 +8250,7 @@
     "console": "Nintendo Switch",
     "mechanism": "native",
     "platforms": [],
-    "stars": 8763,
+    "stars": 8765,
     "description": "Play your own Tears of the Kingdom and Breath of the Wild natively on Apple silicon Mac, iPhone and iPad. Not an emulator: the game's ARM64 code runs directly, NVN rebuilt on Metal. Bring your own game.",
     "version": "v2026.10.25",
     "releasedAt": "2026-10-25",
@@ -8270,7 +8272,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 82,
+    "stars": 83,
     "description": "Geometry Wars: Retro Evolved 2 native PC port via static recompilation, with TRG launcher, high frame rates, local achievements and offline leaderboards",
     "version": "v0.6.1",
     "releasedAt": "2026-10-25",
@@ -10536,7 +10538,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 110,
+    "stars": 111,
     "description": "Space Station Silicon Valley Recompilation Project",
     "version": "v0.2.0",
     "releasedAt": "2026-03-13",
@@ -10679,7 +10681,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 348,
+    "stars": 349,
     "description": "An unofficial PC port of Mystical Ninja Starring Goemon achieved via static recompilation.",
     "version": "v0.2.0-dev",
     "releasedAt": "2026-01-31",
