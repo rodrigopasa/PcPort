@@ -198,7 +198,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 53,
+    "stars": 54,
     "description": "Time Crisis 4 on Windows from your own System 256 arcade files. Two linked cabinets on one PC, LAN co-op, 16:9 Arcade Safe 2, 4K rendering, HD HUD, CRT shaders and dual light gun support.",
     "version": "v0.2.18",
     "releasedAt": "2026-12-18",
@@ -265,7 +265,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 174,
+    "stars": 175,
     "description": "Kid Icarus: Uprising Recompiled — Native self-bootstrapping AOT & Vulkan port for Windows, macOS (Apple Silicon), Linux/Steam Deck & Nintendo Switch. Compiles from your own decrypted USA/EU/JP ROM.",
     "version": "v0.4.2",
     "releasedAt": "2026-12-18",
@@ -385,7 +385,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 958,
+    "stars": 960,
     "description": "A native Windows PC port of Super Mario Odyssey by static recompilation. Bring your own game: no game files included.",
     "version": "v1.4.11",
     "releasedAt": "2026-12-18",
@@ -428,7 +428,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 324,
+    "stars": 325,
     "description": "Project ReCity: GTA VI (Xbox Series) static recompilation for Windows, built on your PC from your own copy. No game files included.",
     "version": "recity-2026.12.18.2",
     "releasedAt": "2026-12-18",
@@ -516,7 +516,7 @@
       "Linux",
       "Android"
     ],
-    "stars": 124,
+    "stars": 125,
     "description": "Unofficial native ports of the classic Monster Hunter games for Windows, Linux and Android, via static recompilation. Freedom, Freedom 2, Freedom Unite and Portable 3rd (PSP), plus 4 Ultimate and 4G (3DS) in preview. No emulator. Bring your own copy.",
     "version": "v0.18.0",
     "releasedAt": "2026-12-18",
@@ -685,7 +685,7 @@
     "console": "Game Boy Advance",
     "mechanism": "native",
     "platforms": [],
-    "stars": 714,
+    "stars": 715,
     "description": "A decompilation and port of Sonic Advance 1 & 2 - GameBoy Advance game's written in C",
     "version": null,
     "releasedAt": "2026-12-18",
@@ -728,7 +728,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 60,
+    "stars": 61,
     "description": "Unofficial native recompilation of Super Robot Wars 64 for Windows, macOS, Linux/Steam Deck, Android and Switch: Japanese, English, Simplified and Traditional Chinese, Korean, widescreen, optional HD art, mods and bug fixes. Requires your own ROM.",
     "version": "v0.5.5",
     "releasedAt": "2026-12-18",
@@ -736,6 +736,48 @@
     "releaseUrl": "https://github.com/dyzz/srw64-recomp/releases/tag/v0.5.5",
     "licenseId": "GPL-3.0",
     "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
+    "curated": true
+  },
+  {
+    "id": "gustavomorinaga-project-vekta",
+    "repo": "gustavomorinaga/project-vekta",
+    "title": "Killzone HD",
+    "game": "killzone",
+    "author": "gustavomorinaga",
+    "console": "PlayStation 3",
+    "mechanism": "recompiled",
+    "platforms": [],
+    "stars": 175,
+    "description": "Unofficial native PC port of Killzone HD (PS3) by static recompilation. Builds on your PC from your own game.",
+    "version": null,
+    "releasedAt": "2026-12-18",
+    "sizeBytes": null,
+    "releaseUrl": "https://github.com/gustavomorinaga/project-vekta/releases",
+    "licenseId": "MIT",
+    "licenseUrl": "https://api.github.com/licenses/mit",
+    "curated": true
+  },
+  {
+    "id": "theokyr-project8recomp",
+    "repo": "theokyr/Project8Native",
+    "title": "Tony Hawk's Project 8",
+    "game": "tony-hawk-project-8",
+    "author": "theokyr",
+    "console": "Xbox 360",
+    "mechanism": "recompiled",
+    "platforms": [
+      "Windows",
+      "Linux",
+      "macOS"
+    ],
+    "stars": 69,
+    "description": "Native PC port of Tony Hawk's Project 8 (Xbox 360) by static recompilation.",
+    "version": "v1.0.1",
+    "releasedAt": "2026-12-18",
+    "sizeBytes": 28505284,
+    "releaseUrl": "https://github.com/theokyr/Project8Native/releases/tag/v1.0.1",
+    "licenseId": "NOASSERTION",
+    "licenseUrl": null,
     "curated": true
   },
   {
@@ -755,25 +797,6 @@
     "releaseUrl": "https://github.com/Yharnam-Hunters/Paleblood/releases",
     "licenseId": "GPL-2.0",
     "licenseUrl": "https://api.github.com/licenses/gpl-2.0",
-    "curated": true
-  },
-  {
-    "id": "gustavomorinaga-project-vekta",
-    "repo": "gustavomorinaga/project-vekta",
-    "title": "Killzone HD",
-    "game": "killzone",
-    "author": "gustavomorinaga",
-    "console": "PlayStation 3",
-    "mechanism": "recompiled",
-    "platforms": [],
-    "stars": 175,
-    "description": "Unofficial native PC port of Killzone HD (PS3) by static recompilation. Builds on your PC from your own game.",
-    "version": null,
-    "releasedAt": "2026-12-17",
-    "sizeBytes": null,
-    "releaseUrl": "https://github.com/gustavomorinaga/project-vekta/releases",
-    "licenseId": "MIT",
-    "licenseUrl": "https://api.github.com/licenses/mit",
     "curated": true
   },
   {
@@ -969,29 +992,6 @@
     "releaseUrl": "https://github.com/Elie-0066/SPR-Recomp-Project/releases/tag/v0.3.1",
     "licenseId": "GPL-3.0",
     "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
-    "curated": true
-  },
-  {
-    "id": "theokyr-project8recomp",
-    "repo": "theokyr/Project8Native",
-    "title": "Tony Hawk's Project 8",
-    "game": "tony-hawk-project-8",
-    "author": "theokyr",
-    "console": "Xbox 360",
-    "mechanism": "recompiled",
-    "platforms": [
-      "Windows",
-      "Linux",
-      "macOS"
-    ],
-    "stars": 69,
-    "description": "Native PC port of Tony Hawk's Project 8 (Xbox 360) by static recompilation.",
-    "version": "v1.0.0",
-    "releasedAt": "2026-12-17",
-    "sizeBytes": 28504378,
-    "releaseUrl": "https://github.com/theokyr/Project8Native/releases/tag/v1.0.0",
-    "licenseId": "NOASSERTION",
-    "licenseUrl": null,
     "curated": true
   },
   {
@@ -1311,7 +1311,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 358,
+    "stars": 359,
     "description": "GTA San Andreas (PS2) statically recompiled into a native program, with mod support. Bring your own disc.",
     "version": "v0.1.2",
     "releasedAt": "2026-12-17",
@@ -1332,7 +1332,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 2483,
+    "stars": 2482,
     "description": "Uncharted: The Nathan Drake Collection running natively on Windows - by SuperMedo",
     "version": "v0.3.17",
     "releasedAt": "2026-12-17",
@@ -1965,7 +1965,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 96,
+    "stars": 97,
     "description": "Spyro 1/2/3 Recompilation",
     "version": "v0.5.1",
     "releasedAt": "2026-12-15",
@@ -2334,7 +2334,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 9272,
+    "stars": 9276,
     "description": "Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64, with a Vulkan renderer. Game files not included.",
     "version": "v0.5.3",
     "releasedAt": "2026-12-14",
@@ -2797,7 +2797,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 140,
+    "stars": 141,
     "description": "Native Windows PC recompilation of the unreleased GoldenEye 007 Xbox 360/XBLA remaster using ReXGlue. Requires your own copy.",
     "version": "v0.9.8d",
     "releasedAt": "2026-12-12",
@@ -3336,7 +3336,7 @@
     "console": "Xbox",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 63,
+    "stars": 64,
     "description": "Unofficial native PC port of Tom Clancy's Ghost Recon 2 and Ghost Recon 2: Summit Strike (Xbox), made with Xbox XBE Recomp. No game assets included.",
     "version": "v1.5",
     "releasedAt": "2026-12-10",
@@ -3682,7 +3682,7 @@
     "console": "Xbox 360",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 57,
+    "stars": 58,
     "description": "Unofficial native PC port of Tekken 6 (Xbox 360) via static recompilation.",
     "version": "V4",
     "releasedAt": "2026-12-09",
@@ -3703,7 +3703,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 5994,
+    "stars": 5995,
     "description": "Bloodborne running natively on Windows 10/11: launcher in 13 languages, DLSS, FSR 3.1/4, unlocked FPS, cheats, mods, one-click updates.",
     "version": "windows-v1.9.9",
     "releasedAt": "2026-12-08",
@@ -3880,7 +3880,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 6260,
+    "stars": 6261,
     "description": "Ship of Harkinian: a PC port of Ocarina of Time built from the decompilation, with widescreen, high framerate and mod support.",
     "version": "9.3.2",
     "releasedAt": "2026-12-07",
@@ -4117,7 +4117,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 53,
+    "stars": 54,
     "description": "Native PC port of Xbox 360 version of Grand Theft Autio IV",
     "version": "v0.9.0",
     "releasedAt": "2026-12-06",
@@ -4162,7 +4162,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 1359,
+    "stars": 1360,
     "description": "Native PC port (Linux/Windows) of inFAMOUS Second Son (PS4, CUSA00223) — in development, playable; runs your own game dump; no game or firmware files included. Motion sensor emulation. | Port nativo para PC de inFAMOUS Second Son (em desenvolvimento) — usa o seu próprio dump.",
     "version": "v2026.12.05-6eeab66",
     "releasedAt": "2026-12-05",
@@ -5135,7 +5135,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 58,
+    "stars": 59,
     "description": "Native port of the original Pokémon Stadium trilogy released as in a bundled application for Windows, Linux, Android and Switch. Bring your own ROMs.",
     "version": "v1.0.0",
     "releasedAt": "2026-11-28",
@@ -5749,7 +5749,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 213,
+    "stars": 214,
     "description": "A native PC port of Call of Duty: Finest Hour (original Xbox) with a remastered renderer",
     "version": "update",
     "releasedAt": "2026-11-23",
@@ -10294,7 +10294,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 2170,
+    "stars": 2171,
     "description": "PC Port of Banjo-Kazooie made using N64: Recompiled (Windows/Linux/Mac) ",
     "version": "v1.0.2",
     "releasedAt": "2026-07-31",
@@ -10617,7 +10617,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 2527,
+    "stars": 2528,
     "description": "I have spaghetti, now i just need a kart",
     "version": "1.0.0",
     "releasedAt": "2026-02-25",
@@ -10820,7 +10820,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 2169,
+    "stars": 2170,
     "description": "SF64 PC Port",
     "version": "v2.0.0",
     "releasedAt": "2025-05-25",
