@@ -234,10 +234,10 @@
     ],
     "stars": 192,
     "description": "Unofficial native PC port of Gran Turismo 5 (PS3), made by static recompilation: not an emulator. Windows and Linux. Needs your own GT5 disc: Europe, North America or Asia, version 1.00 up to 2.17. Code and tools only: no game files, keys or firmware.",
-    "version": "v0.1.265",
+    "version": "v0.1.266",
     "releasedAt": "2026-12-19",
-    "sizeBytes": 7428859,
-    "releaseUrl": "https://github.com/MormonFTP-hub/gt5-recomp/releases/tag/v0.1.265",
+    "sizeBytes": 7432357,
+    "releaseUrl": "https://github.com/MormonFTP-hub/gt5-recomp/releases/tag/v0.1.266",
     "licenseId": "MIT",
     "licenseUrl": "https://api.github.com/licenses/mit",
     "curated": true
@@ -485,7 +485,7 @@
     "mechanism": "recompiled",
     "platforms": [],
     "stars": 40,
-    "description": "One iPhone library for your own games: 56 native Xbox 360 ports recompiled to ARM64 with Metal, Nintendo Switch games, built-in Xbox 360, PS2, GameCube, Wii and Wii U emulators, and Xbox Cloud Gaming and PlayStation Remote Play.",
+    "description": "One iPhone library for your own games: 60 native Xbox 360 ports recompiled to ARM64 with Metal, Nintendo Switch games, built-in Xbox 360, PS2, GameCube, Wii and Wii U emulators, and Xbox Cloud Gaming and PlayStation Remote Play.",
     "version": null,
     "releasedAt": "2026-12-19",
     "sizeBytes": null,
@@ -765,7 +765,7 @@
       "macOS",
       "iOS"
     ],
-    "stars": 407,
+    "stars": 408,
     "description": "The iOS and MacOS port of Xenia, the Xbox 360 Emulator Research project.",
     "version": "release-v2.4.2-build-12542",
     "releasedAt": "2026-12-19",
@@ -970,6 +970,54 @@
     "curated": true
   },
   {
+    "id": "yuutatsubasa-chaotixrecompiled",
+    "repo": "YuutaTsubasa/ChaotixRecompiled",
+    "title": "Knuckles' Chaotix",
+    "game": "knuckles-chaotix",
+    "author": "YuutaTsubasa",
+    "console": "Sega 32X",
+    "mechanism": "recompiled",
+    "platforms": [
+      "Windows",
+      "Linux",
+      "macOS",
+      "Android",
+      "iOS"
+    ],
+    "stars": 87,
+    "description": "Static recompilation of the Sega 32X game Knuckles' Chaotix into native C++ (Windows/Linux/macOS/Android), with true widescreen. Bring your own ROM; no game data included.",
+    "version": "v0.19.0",
+    "releasedAt": "2026-12-19",
+    "sizeBytes": 34951036,
+    "releaseUrl": "https://github.com/YuutaTsubasa/ChaotixRecompiled/releases/tag/v0.19.0",
+    "licenseId": "MIT",
+    "licenseUrl": "https://api.github.com/licenses/mit",
+    "curated": true
+  },
+  {
+    "id": "harbourmasters-shipwright",
+    "repo": "HarbourMasters/Shipwright",
+    "title": "The Legend of Zelda: Ocarina of Time",
+    "game": "ocarina-of-time",
+    "author": "HarbourMasters",
+    "console": "Nintendo 64",
+    "mechanism": "native",
+    "platforms": [
+      "Windows",
+      "Linux",
+      "macOS"
+    ],
+    "stars": 6266,
+    "description": "Ship of Harkinian: a PC port of Ocarina of Time built from the decompilation, with widescreen, high framerate and mod support.",
+    "version": "9.3.3",
+    "releasedAt": "2026-12-19",
+    "sizeBytes": 73312487,
+    "releaseUrl": "https://github.com/HarbourMasters/Shipwright/releases/tag/9.3.3",
+    "licenseId": "NOASSERTION",
+    "licenseUrl": null,
+    "curated": true
+  },
+  {
     "id": "tmcleroy-cps2recomp",
     "repo": "tmcleroy/cps2recomp",
     "title": "CPS-2 Recomp",
@@ -1008,7 +1056,7 @@
       "Android",
       "iOS"
     ],
-    "stars": 6700,
+    "stars": 6701,
     "description": "Dusklight brings a classic adventure to PC and mobile platforms with a variety of fixes and improvements.",
     "version": "v2.0.4",
     "releasedAt": "2026-12-18",
@@ -1016,31 +1064,6 @@
     "releaseUrl": "https://github.com/TwilitRealm/dusklight/releases/tag/v2.0.4",
     "licenseId": "CC0-1.0",
     "licenseUrl": "https://api.github.com/licenses/cc0-1.0",
-    "curated": true
-  },
-  {
-    "id": "yuutatsubasa-chaotixrecompiled",
-    "repo": "YuutaTsubasa/ChaotixRecompiled",
-    "title": "Knuckles' Chaotix",
-    "game": "knuckles-chaotix",
-    "author": "YuutaTsubasa",
-    "console": "Sega 32X",
-    "mechanism": "recompiled",
-    "platforms": [
-      "Windows",
-      "Linux",
-      "macOS",
-      "Android",
-      "iOS"
-    ],
-    "stars": 87,
-    "description": "Static recompilation of the Sega 32X game Knuckles' Chaotix into native C++ (Windows/Linux/macOS/Android), with true widescreen. Bring your own ROM; no game data included.",
-    "version": "v0.18.3",
-    "releasedAt": "2026-12-18",
-    "sizeBytes": 34736028,
-    "releaseUrl": "https://github.com/YuutaTsubasa/ChaotixRecompiled/releases/tag/v0.18.3",
-    "licenseId": "MIT",
-    "licenseUrl": "https://api.github.com/licenses/mit",
     "curated": true
   },
   {
@@ -1160,7 +1183,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 973,
+    "stars": 974,
     "description": "A native Windows PC port of Super Mario Odyssey by static recompilation. Bring your own game: no game files included.",
     "version": "v1.4.11",
     "releasedAt": "2026-12-18",
@@ -1332,7 +1355,7 @@
     "console": "Nintendo Switch",
     "mechanism": "emulator",
     "platforms": [],
-    "stars": 423,
+    "stars": 424,
     "description": "Static ARM64 to x86 recompiler (GPLv3)",
     "version": null,
     "releasedAt": "2026-12-18",
@@ -1655,7 +1678,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 90,
+    "stars": 91,
     "description": "Guitar Hero: Warriors of Rock (Xbox 360) recompiled to run natively on PC. Xbox 360 guitars, up to 240 FPS, ultrawide, achievements, DLC read from your own folder, and a launcher that installs the game from your own ISO.",
     "version": "v2.0.0",
     "releasedAt": "2026-12-18",
@@ -1767,7 +1790,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 316,
+    "stars": 317,
     "description": "Def Jam: Fight for NY PC port — static recompilation of the original Xbox game for native Windows and macOS (Direct3D 11 / Vulkan). Bring your own game dump.",
     "version": "v1.3.3",
     "releasedAt": "2026-12-17",
@@ -2028,7 +2051,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 2492,
+    "stars": 2493,
     "description": "Uncharted: The Nathan Drake Collection running natively on Windows - by SuperMedo",
     "version": "v0.3.17",
     "releasedAt": "2026-12-17",
@@ -2070,7 +2093,7 @@
     "console": "Xbox 360",
     "mechanism": "in-progress",
     "platforms": [],
-    "stars": 67,
+    "stars": 68,
     "description": "Ninja Blade (Xbox 360) running natively on Windows: modern graphics, high frame rates, keyboard and mouse. Work in progress, testers welcome. Needs your own disc image.",
     "version": "v2.0",
     "releasedAt": "2026-12-17",
@@ -2746,7 +2769,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 9296,
+    "stars": 9297,
     "description": "Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64, with a Vulkan renderer. Game files not included.",
     "version": "v0.5.3",
     "releasedAt": "2026-12-14",
@@ -3855,7 +3878,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 272,
+    "stars": 273,
     "description": "Native PC port of Diablo III: Reaper of Souls – Ultimate Evil Edition (PS4). Local co-op for 4.",
     "version": "v0.7.9",
     "releasedAt": "2026-12-09",
@@ -3983,7 +4006,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 6009,
+    "stars": 6011,
     "description": "Bloodborne running natively on Windows 10/11: launcher in 13 languages, DLSS, FSR 3.1/4, unlocked FPS, cheats, mods, one-click updates.",
     "version": "windows-v1.9.9",
     "releasedAt": "2026-12-08",
@@ -4028,7 +4051,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 127,
+    "stars": 128,
     "description": "Play Midtown Madness 3 natively on Windows 10/11 and Linux: your resolution, widescreen, up to 120 fps, controller or keyboard, and optional mods. Get the installer from Releases; you need your own copy of the Xbox game.",
     "version": "v2.8.9",
     "releasedAt": "2026-12-08",
@@ -4121,29 +4144,6 @@
     "releasedAt": "2026-12-07",
     "sizeBytes": 128776748,
     "releaseUrl": "https://github.com/rages4calm/earthbound-companion/releases/tag/v1.0.44",
-    "licenseId": "NOASSERTION",
-    "licenseUrl": null,
-    "curated": true
-  },
-  {
-    "id": "harbourmasters-shipwright",
-    "repo": "HarbourMasters/Shipwright",
-    "title": "The Legend of Zelda: Ocarina of Time",
-    "game": "ocarina-of-time",
-    "author": "HarbourMasters",
-    "console": "Nintendo 64",
-    "mechanism": "native",
-    "platforms": [
-      "Windows",
-      "Linux",
-      "macOS"
-    ],
-    "stars": 6265,
-    "description": "Ship of Harkinian: a PC port of Ocarina of Time built from the decompilation, with widescreen, high framerate and mod support.",
-    "version": "9.3.2",
-    "releasedAt": "2026-12-07",
-    "sizeBytes": 72997223,
-    "releaseUrl": "https://github.com/HarbourMasters/Shipwright/releases/tag/9.3.2",
     "licenseId": "NOASSERTION",
     "licenseUrl": null,
     "curated": true
@@ -4376,7 +4376,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 1364,
+    "stars": 1366,
     "description": "Native PC port (Linux/Windows) of inFAMOUS Second Son (PS4, CUSA00223) — in development, playable; runs your own game dump; no game or firmware files included. Motion sensor emulation. | Port nativo para PC de inFAMOUS Second Son (em desenvolvimento) — usa o seu próprio dump.",
     "version": "v2026.12.05-6eeab66",
     "releasedAt": "2026-12-05",
@@ -4482,7 +4482,7 @@
       "Linux",
       "Android"
     ],
-    "stars": 86,
+    "stars": 87,
     "description": "AI Driven Project to Port Monster Hunter Freedom Unite Natively on Windows and Android, Multiplayer Supports across Platform and Regions.",
     "version": "v0.5.2",
     "releasedAt": "2026-12-04",
@@ -4752,7 +4752,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 420,
+    "stars": 421,
     "description": "inFAMOUS 2 (PS3) as a native PC program for Windows and Linux: Setup recompiles YOUR copy on your PC (static recompilation, Vulkan). No game files included.",
     "version": "v0.6.4",
     "releasedAt": "2026-12-02",
@@ -5551,7 +5551,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 1114,
+    "stars": 1115,
     "description": "Experimental native PC port of Lost Odyssey using static recompilation. No game assets included.",
     "version": "v1.2.0",
     "releasedAt": "2026-11-25",
@@ -7123,7 +7123,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 181,
+    "stars": 182,
     "description": "13 Sentinels: Aegis Rim native PC port for Windows and Linux, with direct PS4 PKG installation, TRG launcher and modern graphics options",
     "version": "v0.1.0",
     "releasedAt": "2026-11-09",
@@ -7521,7 +7521,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 830,
+    "stars": 831,
     "description": "PC port of Dragon Ball Z: Budokai Tenkaichi 3, built on the BT3-Decompiled project.",
     "version": "v0.1.39.6",
     "releasedAt": "2026-11-03",
@@ -9290,7 +9290,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 110,
+    "stars": 111,
     "description": "",
     "version": "v0.9.6",
     "releasedAt": "2026-10-08",
@@ -10003,7 +10003,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 991,
+    "stars": 992,
     "description": "A PC port of Super Mario 64 with DirectX 11, OpenGL and Vulkan backends, fullscreen and controller support.",
     "version": "3.0.0",
     "releasedAt": "2026-09-07",
