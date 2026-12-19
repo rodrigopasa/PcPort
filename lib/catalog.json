@@ -49,7 +49,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 53,
+    "stars": 54,
     "description": "AI-written static recompilation of Mario Party (N64, USA) for PC and the web. Bring your own ROM.",
     "version": "v0.2.100",
     "releasedAt": "2026-12-19",
@@ -211,7 +211,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 461,
+    "stars": 462,
     "description": "WipEout Omega Collection (PS4) native PC port for Windows and Linux: the game's own x86-64 code on the CPU, a PS4 runtime and the shadPS4 Vulkan video core. Playable, in active development. No game files included. ⭐ Star it if you like it! 💙 Donate: PayPal a.deghbouche@esi-sba.dz or ko-fi.com/abd_dbh",
     "version": "windows-v0.2.82",
     "releasedAt": "2026-12-19",
@@ -254,7 +254,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 125,
+    "stars": 126,
     "description": "Native port of Sonic Riders (GameCube) for Windows, Linux / Steam Deck, Mac, Android, iPhone / iPad, Nintendo Switch and Switch 2 (experimental). Up to eight players online (beta). Built from your own disc image; no game data included.",
     "version": "v0.15.1",
     "releasedAt": "2026-12-19",
@@ -382,7 +382,7 @@
       "Android",
       "iOS"
     ],
-    "stars": 650,
+    "stars": 651,
     "description": "PC, Android, iOS and macOS port of the ICO (PS2) decompilation (nathanialf/ico): Windows, Linux, Steam Deck, Android, iPhone via LiveContainer and Apple-silicon Mac (contributed). Contains no game data.",
     "version": "v0.12.6",
     "releasedAt": "2026-12-19",
@@ -443,7 +443,7 @@
     "console": "PlayStation 2",
     "mechanism": "native",
     "platforms": [],
-    "stars": 182,
+    "stars": 183,
     "description": "In-progress matching decompilation of Silent Hill 3",
     "version": null,
     "releasedAt": "2026-12-19",
@@ -494,6 +494,46 @@
     "licenseUrl": null
   },
   {
+    "id": "zeldaret-botw",
+    "repo": "zeldaret/botw",
+    "title": "The Legend of Zelda: Breath of the Wild",
+    "game": "breath-of-the-wild",
+    "author": "zeldaret",
+    "console": "Nintendo Switch",
+    "mechanism": "native",
+    "platforms": [],
+    "stars": 2534,
+    "description": "Decompilation of The Legend of Zelda: Breath of the Wild (Switch 1.5.0)",
+    "version": null,
+    "releasedAt": "2026-12-19",
+    "sizeBytes": null,
+    "releaseUrl": "https://github.com/zeldaret/botw/releases",
+    "licenseId": null,
+    "licenseUrl": null,
+    "curated": true
+  },
+  {
+    "id": "n64hub-mario-party-2-recomp",
+    "repo": "n64hub/mario-party-2-recomp",
+    "title": "Mario Party 2",
+    "game": null,
+    "author": "n64hub",
+    "console": "Nintendo 64",
+    "mechanism": "recompiled",
+    "platforms": [
+      "Windows",
+      "Linux"
+    ],
+    "stars": 40,
+    "description": "AI-written static recompilation of Mario Party 2 (N64, USA) for PC and the web. Bring your own ROM.",
+    "version": "v0.2.92",
+    "releasedAt": "2026-12-19",
+    "sizeBytes": 92184576,
+    "releaseUrl": "https://github.com/n64hub/mario-party-2-recomp/releases/tag/v0.2.92",
+    "licenseId": "GPL-3.0",
+    "licenseUrl": "https://api.github.com/licenses/gpl-3.0"
+  },
+  {
     "id": "kerokline-breathoffire3pcport",
     "repo": "kerokline/BreathOfFire3PCPort",
     "title": "Breath of Fire III",
@@ -521,7 +561,7 @@
     "console": "PlayStation 3",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 423,
+    "stars": 422,
     "description": "Drakengard 3 (PS3) static recompilation using ps3recomp",
     "version": null,
     "releasedAt": "2026-12-18",
@@ -941,7 +981,7 @@
       "Linux",
       "Android"
     ],
-    "stars": 116,
+    "stars": 117,
     "description": "Native Linux, Windows and Android port of Shadow of the Colossus (PS2 USA), based on Celosia/PS2Recomp; requires your own ROM.",
     "version": "v1.2.39",
     "releasedAt": "2026-12-18",
@@ -1349,7 +1389,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 80,
+    "stars": 82,
     "description": "Guitar Hero: Warriors of Rock (Xbox 360) recompiled to run natively on PC. Xbox 360 guitars, up to 240 FPS, ultrawide, achievements, DLC read from your own folder, and a launcher that installs the game from your own ISO.",
     "version": "v2.0.0",
     "releasedAt": "2026-12-18",
@@ -1736,25 +1776,6 @@
     "curated": true
   },
   {
-    "id": "zeldaret-botw",
-    "repo": "zeldaret/botw",
-    "title": "The Legend of Zelda: Breath of the Wild",
-    "game": "breath-of-the-wild",
-    "author": "zeldaret",
-    "console": "Nintendo Switch",
-    "mechanism": "native",
-    "platforms": [],
-    "stars": 2534,
-    "description": "Decompilation of The Legend of Zelda: Breath of the Wild (Switch 1.5.0)",
-    "version": null,
-    "releasedAt": "2026-12-17",
-    "sizeBytes": null,
-    "releaseUrl": "https://github.com/zeldaret/botw/releases",
-    "licenseId": null,
-    "licenseUrl": null,
-    "curated": true
-  },
-  {
     "id": "nsmbu-recomp-nsmbu-recomp",
     "repo": "nsmbu-recomp/nsmbu-recomp",
     "title": "New Super Mario Bros. U",
@@ -1874,7 +1895,7 @@
     "console": "Xbox 360",
     "mechanism": "in-progress",
     "platforms": [],
-    "stars": 67,
+    "stars": 68,
     "description": "Ninja Blade (Xbox 360) running natively on Windows: modern graphics, high frame rates, keyboard and mouse. Work in progress, testers welcome. Needs your own disc image.",
     "version": "v2.0",
     "releasedAt": "2026-12-17",
@@ -1981,7 +2002,7 @@
     "platforms": [
       "Linux"
     ],
-    "stars": 2238,
+    "stars": 2240,
     "description": "Native Windows port of Shadow of the Colossus (PS4, CUSA08809) - bring your own game dump. Port nativo para PC.",
     "version": "v0.80.2",
     "releasedAt": "2026-12-16",
@@ -2616,7 +2637,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 9292,
+    "stars": 9291,
     "description": "Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64, with a Vulkan renderer. Game files not included.",
     "version": "v0.5.3",
     "releasedAt": "2026-12-14",
@@ -2953,7 +2974,7 @@
     "platforms": [
       "Linux"
     ],
-    "stars": 54,
+    "stars": 55,
     "description": "Native Windows PC recompilation of OutRun Online Arcade (Xbox 360/XBLA) using ReXGlue. Requires your own copy.",
     "version": "v0.9.3a",
     "releasedAt": "2026-12-13",
@@ -3311,7 +3332,7 @@
     "platforms": [
       "Android"
     ],
-    "stars": 73,
+    "stars": 74,
     "description": "Call of Duty: Modern Warfare 3 natively on Android (ARM64) and PC, statically recompiled from your own Xbox 360 disc. No game files included.",
     "version": "v0.1.22",
     "releasedAt": "2026-12-11",
@@ -3897,7 +3918,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 6003,
+    "stars": 6004,
     "description": "Bloodborne running natively on Windows 10/11: launcher in 13 languages, DLSS, FSR 3.1/4, unlocked FPS, cheats, mods, one-click updates.",
     "version": "windows-v1.9.9",
     "releasedAt": "2026-12-08",
@@ -5484,7 +5505,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 1115,
+    "stars": 1114,
     "description": "Experimental native PC port of Lost Odyssey using static recompilation. No game assets included.",
     "version": "v1.2.0",
     "releasedAt": "2026-11-25",
@@ -6647,7 +6668,7 @@
     "console": "PlayStation 3",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 128,
+    "stars": 127,
     "description": "Unofficial native Windows port of ARMORED CORE for Answer (PS3), built from your own copy of the game. Part of Project Glintburn.",
     "version": "v0.7.6",
     "releasedAt": "2026-11-14",
@@ -6666,7 +6687,7 @@
     "console": "PlayStation 3",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 97,
+    "stars": 96,
     "description": "Unofficial native Windows port of ARMORED CORE 4 (PS3), built from your own copy of the game. Part of Project Glintburn.",
     "version": "v0.7.0",
     "releasedAt": "2026-11-14",
@@ -6777,7 +6798,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 633,
+    "stars": 634,
     "description": "Native PC port (Linux/Windows) of The Last Guardian (PS4, CUSA03627) — runs your own game dump; no game or firmware files included. Mouse/keyboard, optional 60 FPS, SMAA/CAS filters. | Port nativo para PC de The Last Guardian — usa o seu próprio dump.",
     "version": "v2026.11.14-ee3327d",
     "releasedAt": "2026-11-14",
@@ -7120,7 +7141,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 323,
+    "stars": 322,
     "description": "Native Windows port of Tekken Tag Tournament 2 (Xbox 360) by static recompilation. Not an emulator. Ships no game data - the installer builds the game from your own disc image and Title Update 3.",
     "version": "v0.2.0",
     "releasedAt": "2026-11-09",
@@ -8089,7 +8110,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 272,
+    "stars": 273,
     "description": "A static native recompilation of Need for Speed: Most Wanted (2005) Xbox 360",
     "version": "v1.0.2",
     "releasedAt": "2026-10-28",
@@ -8928,7 +8949,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 3698,
+    "stars": 3699,
     "description": "Reviving the language that brought us the Jak & Daxter Series",
     "version": "v0.3.9",
     "releasedAt": "2026-10-15",
@@ -10253,7 +10274,7 @@
     "console": "Xbox 360",
     "mechanism": "native",
     "platforms": [],
-    "stars": 55,
+    "stars": 54,
     "description": "",
     "version": null,
     "releasedAt": "2026-08-08",
@@ -10599,7 +10620,7 @@
     "console": "Xbox 360",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 59,
+    "stars": 58,
     "description": "Native recompilation of Guitar Hero: Warriors of Rock (Xbox 360) for PC",
     "version": "v1.1.0",
     "releasedAt": "2026-03-03",
