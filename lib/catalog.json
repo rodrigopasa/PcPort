@@ -88,7 +88,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 978,
+    "stars": 979,
     "description": "A native Windows PC port of Super Mario Odyssey by static recompilation. Bring your own game: no game files included.",
     "version": "v1.5.0",
     "releasedAt": "2026-12-20",
@@ -109,7 +109,7 @@
     "platforms": [
       "Linux"
     ],
-    "stars": 50,
+    "stars": 51,
     "description": "Soulcalibur III (USA) static recompilation with PS2Recomp - configs, overrides, notes (no game data)",
     "version": "v0.8.0",
     "releasedAt": "2026-12-20",
@@ -442,7 +442,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 163,
+    "stars": 164,
     "description": "Unofficial native PC port of The Order: 1886 for Windows and Linux. Vulkan, native mouse, DLSS/FSR, adaptive memory and smoother warm-cache gameplay. Own game copy required.",
     "version": "v0.2.81",
     "releasedAt": "2026-12-20",
@@ -558,7 +558,7 @@
     "console": "Xbox 360",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 104,
+    "stars": 105,
     "description": "Project Gotham Racing 4 recompiled for PC (Windows)",
     "version": "v1.90",
     "releasedAt": "2026-12-20",
@@ -795,11 +795,51 @@
     "stars": 67,
     "description": "Matching decompilation of Shadow of the Colossus (PS2, NTSC-U) aiming for a native PC port",
     "version": null,
-    "releasedAt": "2026-12-19",
+    "releasedAt": "2026-12-20",
     "sizeBytes": null,
     "releaseUrl": "https://github.com/TheRealestNwah/sotc-decomp/releases",
     "licenseId": "CC0-1.0",
     "licenseUrl": "https://api.github.com/licenses/cc0-1.0",
+    "curated": true
+  },
+  {
+    "id": "yharnam-hunters-paleblood",
+    "repo": "Yharnam-Hunters/Paleblood",
+    "title": "Bloodborne",
+    "game": "bloodborne",
+    "author": "Yharnam-Hunters",
+    "console": "PlayStation 4",
+    "mechanism": "native",
+    "platforms": [],
+    "stars": 246,
+    "description": "A decompilation of Bloodborne (CUSA03173 v1.09) with its own runtime: the game's code rewritten as readable C++, one verified function at a time. The game doesn't run on it yet; 21 functions verified. No game files included.",
+    "version": null,
+    "releasedAt": "2026-12-20",
+    "sizeBytes": null,
+    "releaseUrl": "https://github.com/Yharnam-Hunters/Paleblood/releases",
+    "licenseId": "GPL-2.0",
+    "licenseUrl": "https://api.github.com/licenses/gpl-2.0",
+    "curated": true
+  },
+  {
+    "id": "roz1077-true-crime-new-york-city-recomp",
+    "repo": "roz1077/true-crime-new-york-city-recomp",
+    "title": "True Crime: New York City",
+    "game": "true-crime-nyc",
+    "author": "roz1077",
+    "console": "Xbox",
+    "mechanism": "recompiled",
+    "platforms": [
+      "Linux"
+    ],
+    "stars": 109,
+    "description": "Beta Windows/Linux recompilation port of True Crime: New York City (Xbox US & PAL)",
+    "version": "v1.0.5",
+    "releasedAt": "2026-12-20",
+    "sizeBytes": 196789888,
+    "releaseUrl": "https://github.com/roz1077/true-crime-new-york-city-recomp/releases/tag/v1.0.5",
+    "licenseId": "NOASSERTION",
+    "licenseUrl": null,
     "curated": true
   },
   {
@@ -949,25 +989,6 @@
     "releaseUrl": "https://github.com/monscriser/UFC3MONS/releases/tag/1.0.20-UFC3MONS",
     "licenseId": "MIT",
     "licenseUrl": "https://api.github.com/licenses/mit"
-  },
-  {
-    "id": "yharnam-hunters-paleblood",
-    "repo": "Yharnam-Hunters/Paleblood",
-    "title": "Bloodborne",
-    "game": "bloodborne",
-    "author": "Yharnam-Hunters",
-    "console": "PlayStation 4",
-    "mechanism": "native",
-    "platforms": [],
-    "stars": 246,
-    "description": "A decompilation of Bloodborne (CUSA03173 v1.09) with its own runtime: the game's code rewritten as readable C++, one verified function at a time. The game doesn't run on it yet; 21 functions verified. No game files included.",
-    "version": null,
-    "releasedAt": "2026-12-19",
-    "sizeBytes": null,
-    "releaseUrl": "https://github.com/Yharnam-Hunters/Paleblood/releases",
-    "licenseId": "GPL-2.0",
-    "licenseUrl": "https://api.github.com/licenses/gpl-2.0",
-    "curated": true
   },
   {
     "id": "mstan-megamanxsnesrecomp",
@@ -1334,7 +1355,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 84,
+    "stars": 85,
     "description": "GoldenEye007: Reloaded 2011 [Xbox360] game static recompilation project based on RexGlue-SDK",
     "version": "2.2",
     "releasedAt": "2026-12-19",
@@ -1391,27 +1412,6 @@
     "curated": true
   },
   {
-    "id": "roz1077-true-crime-new-york-city-recomp",
-    "repo": "roz1077/true-crime-new-york-city-recomp",
-    "title": "True Crime: New York City",
-    "game": "true-crime-nyc",
-    "author": "roz1077",
-    "console": "Xbox",
-    "mechanism": "recompiled",
-    "platforms": [
-      "Linux"
-    ],
-    "stars": 109,
-    "description": "Beta Windows/Linux recompilation port of True Crime: New York City (Xbox US & PAL)",
-    "version": "v1.0.4",
-    "releasedAt": "2026-12-19",
-    "sizeBytes": 196780736,
-    "releaseUrl": "https://github.com/roz1077/true-crime-new-york-city-recomp/releases/tag/v1.0.4",
-    "licenseId": "NOASSERTION",
-    "licenseUrl": null,
-    "curated": true
-  },
-  {
     "id": "harbourmasters-shipwright",
     "repo": "HarbourMasters/Shipwright",
     "title": "The Legend of Zelda: Ocarina of Time",
@@ -1424,7 +1424,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 6265,
+    "stars": 6266,
     "description": "Ship of Harkinian: a PC port of Ocarina of Time built from the decompilation, with widescreen, high framerate and mod support.",
     "version": "9.3.3",
     "releasedAt": "2026-12-19",
@@ -2234,7 +2234,7 @@
       "Linux",
       "Android"
     ],
-    "stars": 699,
+    "stars": 700,
     "description": "Dragon's Crown Pro native PC port for Windows, with direct PS4 PKG installation, TRG launcher and modern graphics options",
     "version": "v2.1.0",
     "releasedAt": "2026-12-17",
@@ -2258,7 +2258,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 320,
+    "stars": 321,
     "description": "Native Windows port of Demon's Souls (PS3, BLUS-30443) via ps3recomp static recompilation. Bring your own disc image; no game files included.",
     "version": "v2026.12.17",
     "releasedAt": "2026-12-17",
@@ -2492,7 +2492,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 408,
+    "stars": 409,
     "description": "StarFox Remake [recompiled]: static recompilation of Star Fox (Nintendo Switch 2) into a native Windows app, built on your PC from your own copy. No game files included.",
     "version": "v1.3.1",
     "releasedAt": "2026-12-16",
@@ -2513,7 +2513,7 @@
     "platforms": [
       "Linux"
     ],
-    "stars": 2244,
+    "stars": 2245,
     "description": "Native Windows port of Shadow of the Colossus (PS4, CUSA08809) - bring your own game dump. Port nativo para PC.",
     "version": "v0.80.2",
     "releasedAt": "2026-12-16",
@@ -3044,7 +3044,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 9314,
+    "stars": 9313,
     "description": "Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64, with a Vulkan renderer. Game files not included.",
     "version": "v0.5.3",
     "releasedAt": "2026-12-14",
@@ -3502,7 +3502,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 209,
+    "stars": 210,
     "description": "Fan mod of Dino Crisis (PS1). It brings a modern Resident evil Remakes like over-the-shoulder camera, updated controls, visual/gameplay improvements, and plenty of Quality of Life settings to customize the experience to your liking.",
     "version": "v1.08",
     "releasedAt": "2026-12-12",
@@ -3701,7 +3701,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 153,
+    "stars": 154,
     "description": "Native Windows port of an Xbox game, built by static recompilation with a hand-written runtime. Requires your own copy of the game.",
     "version": "v0.7.6",
     "releasedAt": "2026-12-10",
@@ -4005,7 +4005,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 113,
+    "stars": 114,
     "description": "Static recompilation of Skyward Sword HD for Windows, Linux and macOS (Vulkan / Metal). Unofficial, not affiliated with Nintendo",
     "version": "v0.9.0",
     "releasedAt": "2026-12-09",
@@ -4412,7 +4412,7 @@
     "console": "Game Boy Advance",
     "mechanism": "native",
     "platforms": [],
-    "stars": 3774,
+    "stars": 3775,
     "description": "Decompilation of Pokémon Emerald",
     "version": null,
     "releasedAt": "2026-12-07",
@@ -4698,7 +4698,7 @@
       "macOS",
       "iOS"
     ],
-    "stars": 777,
+    "stars": 778,
     "description": "Unofficial static recompilation of the Xbox 360 version of Need for Speed: Most Wanted (2005): a native port for Steam Deck, Steam Machine, Steam Frame, Linux and Mac (iPhone/iPad: sideload the experimental IPA or build it yourself). Bring your own disc: no game files included. Not affiliated with EA or Valve.",
     "version": "v0.2.8",
     "releasedAt": "2026-12-04",
@@ -5572,7 +5572,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 81,
+    "stars": 82,
     "description": "Native Windows port of an Xbox game, built by static recompilation with a hand-written runtime. Requires your own copy of the game.",
     "version": "v0.8.2",
     "releasedAt": "2026-11-28",
@@ -5910,7 +5910,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 96,
+    "stars": 97,
     "description": "Runtime for ports or recompilations of 3DS games.",
     "version": "v0.2.33",
     "releasedAt": "2026-11-24",
@@ -6312,7 +6312,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 1131,
+    "stars": 1132,
     "description": "A playable preview of Forza Horizon static recompilation",
     "version": "v0.9.5",
     "releasedAt": "2026-11-20",
@@ -6884,7 +6884,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 875,
+    "stars": 876,
     "description": "A native Windows and Linux port of Grand Theft Auto: Vice City Stories (PS2, USA, SLUS-21590), made by recompiling the game's PS2 executable into C++",
     "version": "v0.3.0",
     "releasedAt": "2026-11-14",
@@ -7780,7 +7780,7 @@
       "Android",
       "iOS"
     ],
-    "stars": 1645,
+    "stars": 1646,
     "description": "Unofficial Windows/Linux/macOS/Android/iOS Port of Animal Crossing Gamecube",
     "version": "v1.0.0",
     "releasedAt": "2026-11-02",
@@ -7846,7 +7846,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 413,
+    "stars": 414,
     "description": "Breath of the Wild (Wii U, v1.5.0) statically recompiled to a native Windows program with a Vulkan renderer. ",
     "version": "v0.1.2",
     "releasedAt": "2026-10-31",
@@ -8140,7 +8140,7 @@
     "console": "Xbox",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 1070,
+    "stars": 1071,
     "description": "An unofficial original Xbox version PC port of BLACK (2006) via static recompilation.",
     "version": "V3",
     "releasedAt": "2026-10-29",
@@ -9459,7 +9459,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 45,
+    "stars": 46,
     "description": "The Simpsons Wrestling (PS1, USA) recompiled for Windows and Linux with psxrecomp and the TRG Launcher: 16:9, HD, 60 FPS, skip intro, everything unlocked. Bring your own disc.",
     "version": "v1.0.0",
     "releasedAt": "2026-10-07",
@@ -10129,7 +10129,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 993,
+    "stars": 994,
     "description": "A PC port of Super Mario 64 with DirectX 11, OpenGL and Vulkan backends, fullscreen and controller support.",
     "version": "3.0.0",
     "releasedAt": "2026-09-07",
@@ -11322,7 +11322,7 @@
     "console": "Arcade",
     "mechanism": "native",
     "platforms": [],
-    "stars": 902,
+    "stars": 903,
     "description": "Cannonball: An Enhanced OutRun Engine",
     "version": "v0.34",
     "releasedAt": "2021-04-26",
