@@ -27,7 +27,7 @@
     "console": "Xbox 360",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 423,
+    "stars": 424,
     "description": "A static recompilation of Midnight Club: Los Angeles (Complete Edition) for Windows and Linux (x86-64), built on the ReXGlue SDK.",
     "version": "code-493b6068d118",
     "releasedAt": "2026-12-20",
@@ -88,7 +88,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 977,
+    "stars": 978,
     "description": "A native Windows PC port of Super Mario Odyssey by static recompilation. Bring your own game: no game files included.",
     "version": "v1.5.0",
     "releasedAt": "2026-12-20",
@@ -129,7 +129,7 @@
     "mechanism": "recompiled",
     "platforms": [],
     "stars": 44,
-    "description": "One iPhone library for your own games: 65 native Xbox 360 ports recompiled to ARM64 with Metal, Nintendo Switch games, built-in Xbox 360, PS2, GameCube, Wii and Wii U emulators, and Xbox Cloud Gaming and PlayStation Remote Play.",
+    "description": "One iPhone library for your own games: 71 native Xbox 360 ports recompiled to ARM64 with Metal, Nintendo Switch games, built-in Xbox 360, PS2, GameCube, Wii and Wii U emulators, and Xbox Cloud Gaming and PlayStation Remote Play.",
     "version": null,
     "releasedAt": "2026-12-20",
     "sizeBytes": null,
@@ -338,10 +338,10 @@
     ],
     "stars": 408,
     "description": "The iOS and MacOS port of Xenia, the Xbox 360 Emulator Research project.",
-    "version": "release-v2.4.4-build-12561",
+    "version": "release-v2.4.5-build-12570",
     "releasedAt": "2026-12-20",
-    "sizeBytes": 46424308,
-    "releaseUrl": "https://github.com/xenios-jp/XeniOS/releases/tag/release-v2.4.4-build-12561",
+    "sizeBytes": 46836401,
+    "releaseUrl": "https://github.com/xenios-jp/XeniOS/releases/tag/release-v2.4.5-build-12570",
     "licenseId": "BSD-3-Clause",
     "licenseUrl": "https://api.github.com/licenses/bsd-3-clause",
     "curated": true
@@ -589,6 +589,30 @@
     "releaseUrl": "https://github.com/meathax/gauntletdarkleg/releases/tag/v2.5",
     "licenseId": null,
     "licenseUrl": null
+  },
+  {
+    "id": "freefrank-lostodysseyrecomp",
+    "repo": "freefrank/LostOdysseyRecomp",
+    "title": "Lost Odyssey",
+    "game": "lost-odyssey",
+    "author": "freefrank",
+    "console": "Xbox 360",
+    "mechanism": "recompiled",
+    "platforms": [
+      "Windows",
+      "Linux",
+      "macOS",
+      "Android"
+    ],
+    "stars": 1118,
+    "description": "Experimental native PC port of Lost Odyssey using static recompilation. No game assets included.",
+    "version": "v1.2.3",
+    "releasedAt": "2026-12-20",
+    "sizeBytes": 154746193,
+    "releaseUrl": "https://github.com/freefrank/LostOdysseyRecomp/releases/tag/v1.2.3",
+    "licenseId": "GPL-3.0",
+    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
+    "curated": true
   },
   {
     "id": "therealestnwah-sotc-decomp",
@@ -941,7 +965,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 972,
+    "stars": 973,
     "description": "Definitive Bloodborne PC Experience",
     "version": "v0.2.39",
     "releasedAt": "2026-12-19",
@@ -1271,7 +1295,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 6266,
+    "stars": 6265,
     "description": "Ship of Harkinian: a PC port of Ocarina of Time built from the decompilation, with widescreen, high framerate and mod support.",
     "version": "9.3.3",
     "releasedAt": "2026-12-19",
@@ -1316,7 +1340,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 104,
+    "stars": 105,
     "description": "Recompilation project for the game \"Ogre Battle 64: Person of Lordly Caliber\"",
     "version": "v0.10.0",
     "releasedAt": "2026-12-19",
@@ -1882,7 +1906,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 93,
+    "stars": 94,
     "description": "Guitar Hero: Warriors of Rock (Xbox 360) recompiled to run natively on PC. Xbox 360 guitars, up to 240 FPS, ultrawide, achievements, DLC read from your own folder, and a launcher that installs the game from your own ISO.",
     "version": "v2.0.0",
     "releasedAt": "2026-12-18",
@@ -2035,7 +2059,7 @@
     "platforms": [
       "Linux"
     ],
-    "stars": 61,
+    "stars": 62,
     "description": "Native PC port of Valkyrie Profile 2: Silmeria (USA, SLUS-21452) by static recompilation with PS2Recomp: native renderer and audio, no GS/VU1/SPU2 emulation. No game data or keys included.",
     "version": "v0.1.7",
     "releasedAt": "2026-12-17",
@@ -2101,7 +2125,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 1789,
+    "stars": 1791,
     "description": "Static recompilation of Donkey Kong Bananza (Switch 2) to native Windows and Linux with Vulkan. 0.7.0 out: ambient occlusion, FXAA, XeSS, high-res and far shadows, NVIDIA Reflex, DLSS model choice, DLSS and AMD FSR 4 frame generation on Linux, RomFS straight from .nup. Requirements: docs/requirements.md. Roadmap: #10. No game files included.",
     "version": "v0.7.1",
     "releasedAt": "2026-12-17",
@@ -2298,7 +2322,7 @@
       "Linux",
       "Android"
     ],
-    "stars": 71,
+    "stars": 72,
     "description": "Native recompilation of Final Fantasy Tactics Advance with shaders, post-processing, haptics/rumble, and native Android support",
     "version": "v2.4.1",
     "releasedAt": "2026-12-16",
@@ -2914,7 +2938,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 9305,
+    "stars": 9308,
     "description": "Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64, with a Vulkan renderer. Game files not included.",
     "version": "v0.5.3",
     "releasedAt": "2026-12-14",
@@ -2955,7 +2979,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 104,
+    "stars": 105,
     "description": "Native Windows/Linux build of your own Hyrule Warriors: Age of Imprisonment (Switch 2): static recompilation, step-by-step setup, full settings, native controllers, RecompLauncher-ready. No game files included.",
     "version": "v0.4.5",
     "releasedAt": "2026-12-14",
@@ -3525,7 +3549,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 123,
+    "stars": 124,
     "description": "Native PC port of Crash Bandicoot: The Wrath of Cortex, built on its decompilation",
     "version": "v0.11.3",
     "releasedAt": "2026-12-11",
@@ -4178,7 +4202,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 1887,
+    "stars": 1886,
     "description": "A native recompilation of Skate 3 for Windows, Linux, and macOS.",
     "version": "v2.1.1",
     "releasedAt": "2026-12-08",
@@ -4853,7 +4877,7 @@
     "console": "PC",
     "mechanism": "native",
     "platforms": [],
-    "stars": 190,
+    "stars": 191,
     "description": "Matching decompilation of Red Alert 2: Yuri's Revenge (gamemd.exe 1.001). Not affiliated with EA.",
     "version": "names-2026-12-03",
     "releasedAt": "2026-12-03",
@@ -5661,30 +5685,6 @@
     "releaseUrl": "https://github.com/otavix010/gow-ascension-pc/releases/tag/v2026.11.25",
     "licenseId": "MIT",
     "licenseUrl": "https://api.github.com/licenses/mit",
-    "curated": true
-  },
-  {
-    "id": "freefrank-lostodysseyrecomp",
-    "repo": "freefrank/LostOdysseyRecomp",
-    "title": "Lost Odyssey",
-    "game": "lost-odyssey",
-    "author": "freefrank",
-    "console": "Xbox 360",
-    "mechanism": "recompiled",
-    "platforms": [
-      "Windows",
-      "Linux",
-      "macOS",
-      "Android"
-    ],
-    "stars": 1118,
-    "description": "Experimental native PC port of Lost Odyssey using static recompilation. No game assets included.",
-    "version": "v1.2.0",
-    "releasedAt": "2026-11-25",
-    "sizeBytes": 154716116,
-    "releaseUrl": "https://github.com/freefrank/LostOdysseyRecomp/releases/tag/v1.2.0",
-    "licenseId": "GPL-3.0",
-    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
     "curated": true
   },
   {
@@ -6802,7 +6802,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 311,
+    "stars": 312,
     "description": "Native Windows PC port of God of War (PS2), built by statically recompiling MIPS R5900 code to C++ with PS2Recomp. Includes an installer launcher, one-click build, fan-translation support and a 60 fps target. No game files included: you need your own copy.",
     "version": "v0.6.1",
     "releasedAt": "2026-11-14",
@@ -7993,7 +7993,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 555,
+    "stars": 556,
     "description": "An unofficial PC port of the Xbox 360 version of Spider-Man: Edge of Time created through the process of static recompilation.",
     "version": "v1.1",
     "releasedAt": "2026-10-30",
@@ -8466,7 +8466,7 @@
     "console": "Nintendo Switch",
     "mechanism": "native",
     "platforms": [],
-    "stars": 8775,
+    "stars": 8776,
     "description": "Play your own Tears of the Kingdom and Breath of the Wild natively on Apple silicon Mac, iPhone and iPad. Not an emulator: the game's ARM64 code runs directly, NVN rebuilt on Metal. Bring your own game.",
     "version": "v2026.10.25",
     "releasedAt": "2026-10-25",
@@ -8834,7 +8834,7 @@
     "console": "Game Boy Advance",
     "mechanism": "native",
     "platforms": [],
-    "stars": 1751,
+    "stars": 1752,
     "description": "Decompilation of Pokémon FireRed/LeafGreen",
     "version": null,
     "releasedAt": "2026-10-20",
