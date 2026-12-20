@@ -214,7 +214,7 @@
       "Linux",
       "Android"
     ],
-    "stars": 118,
+    "stars": 119,
     "description": "Native Linux, Windows and Android port of Shadow of the Colossus (PS2 USA), based on Celosia/PS2Recomp; requires your own ROM.",
     "version": "v1.2.40",
     "releasedAt": "2026-12-20",
@@ -252,7 +252,7 @@
     "console": "Arcade",
     "mechanism": "in-progress",
     "platforms": [],
-    "stars": 91,
+    "stars": 92,
     "description": "Decompiled Ultimate Mortal Kombat 3 (iOS v1.2.59) with a playable native PC port featuring DirectX, Vulkan, OpenGL, widescreen support, HD textures, and multiplayer. Original game assets required.",
     "version": "v1.0.5",
     "releasedAt": "2026-12-20",
@@ -314,7 +314,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 1338,
+    "stars": 1339,
     "description": "A cozy life-simulation and sandbox builder with fantastical creatures (Switch 2), recompiled to run natively on Windows, Linux and macOS. Multiplayer, all events, modding, enhancements and more.",
     "version": "v0.25.9",
     "releasedAt": "2026-12-20",
@@ -634,6 +634,94 @@
     "curated": true
   },
   {
+    "id": "fabiangreffrath-taradino",
+    "repo": "fabiangreffrath/taradino",
+    "title": "Rise of the Triad",
+    "game": null,
+    "author": "fabiangreffrath",
+    "console": "PC",
+    "mechanism": "native",
+    "platforms": [
+      "Windows"
+    ],
+    "stars": 63,
+    "description": "SDL3 Port of Rise of the Triad",
+    "version": "20261220",
+    "releasedAt": "2026-12-20",
+    "sizeBytes": 3071231,
+    "releaseUrl": "https://github.com/fabiangreffrath/taradino/releases/tag/20261220",
+    "licenseId": "GPL-2.0",
+    "licenseUrl": "https://api.github.com/licenses/gpl-2.0"
+  },
+  {
+    "id": "mango77x-mhforever",
+    "repo": "Mango77x/MHForever",
+    "title": "Monster Hunter Freedom Unite",
+    "game": "monster-hunter-freedom-unite",
+    "author": "Mango77x",
+    "console": "PSP",
+    "mechanism": "recompiled",
+    "platforms": [
+      "Windows",
+      "Linux",
+      "Android"
+    ],
+    "stars": 128,
+    "description": "Unofficial native ports of the classic Monster Hunter games for Windows, Linux and Android, via static recompilation. Freedom, Freedom 2, Freedom Unite and Portable 3rd (PSP), plus 4 Ultimate and 4G (3DS) in preview. No emulator. Bring your own copy.",
+    "version": "v0.19.0",
+    "releasedAt": "2026-12-20",
+    "sizeBytes": 734947594,
+    "releaseUrl": "https://github.com/Mango77x/MHForever/releases/tag/v0.19.0",
+    "licenseId": "GPL-3.0",
+    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
+    "curated": true
+  },
+  {
+    "id": "destinity13-timesplitters-2-native-recomp-windows-linux-steamdeck",
+    "repo": "Destinity13/TimeSplitters-2-Native-Recomp-Windows-Linux-SteamDeck",
+    "title": "TimeSplitters 2",
+    "game": "timesplitters-2",
+    "author": "Destinity13",
+    "console": "PlayStation 2",
+    "mechanism": "recompiled",
+    "platforms": [
+      "Windows",
+      "Linux"
+    ],
+    "stars": 110,
+    "description": "Crystal Cut: a native PC port of TimeSplitters 2 (PS2, USA and PAL) with cut content restored from your own disc. Windows, Linux and Steam Deck, 60 FPS, true 16:9, up to 8x resolution, online play. Statically recompiled and checked against PCSX2. No game files included.",
+    "version": "v1.6.0",
+    "releasedAt": "2026-12-20",
+    "sizeBytes": 169398404,
+    "releaseUrl": "https://github.com/Destinity13/TimeSplitters-2-Native-Recomp-Windows-Linux-SteamDeck/releases/tag/v1.6.0",
+    "licenseId": "GPL-3.0",
+    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
+    "curated": true
+  },
+  {
+    "id": "i2kiselev-fm4-static-recomp",
+    "repo": "i2kiselev/fm4-static-recomp",
+    "title": "Forza Motorsport 4",
+    "game": "forza-motorsport-4",
+    "author": "i2kiselev",
+    "console": "Xbox 360",
+    "mechanism": "recompiled",
+    "platforms": [
+      "Windows",
+      "Linux",
+      "macOS"
+    ],
+    "stars": 247,
+    "description": "Forza Motorsport 4 recompilation based on ShiftGlue",
+    "version": "v0.4.0",
+    "releasedAt": "2026-12-20",
+    "sizeBytes": 81803504,
+    "releaseUrl": "https://github.com/i2kiselev/fm4-static-recomp/releases/tag/v0.4.0",
+    "licenseId": "BSD-3-Clause",
+    "licenseUrl": "https://api.github.com/licenses/bsd-3-clause",
+    "curated": true
+  },
+  {
     "id": "therealestnwah-sotc-decomp",
     "repo": "TheRealestNwah/sotc-decomp",
     "title": "Shadow of the Colossus",
@@ -702,7 +790,7 @@
     "console": "Xbox",
     "mechanism": "native",
     "platforms": [],
-    "stars": 197,
+    "stars": 198,
     "description": "Halo 2 decompilation (decomp) for the original Xbox: a matching decompilation of the retail game into C/C++ source, rebuilt byte for byte, toward native PC, Linux and handheld ports. Contributors welcome. Source only; bring your own disc.",
     "version": null,
     "releasedAt": "2026-12-19",
@@ -919,7 +1007,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 89,
+    "stars": 90,
     "description": "The Need for Speed SE (1996) on a new open-source engine, written from scratch in C: not an emulator, not a recompiled executable. Race it as it shipped, or with night, weather, new layouts and mods. macOS, Windows, Linux. Bring your own CD.",
     "version": "v0.17.0",
     "releasedAt": "2026-12-19",
@@ -1450,7 +1538,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 59,
+    "stars": 60,
     "description": "Time Crisis 4 on Windows from your own System 256 arcade files. Two linked cabinets on one PC, LAN co-op, 16:9 Arcade Safe 2, 4K rendering, HD HUD, CRT shaders and dual light gun support.",
     "version": "v0.2.18",
     "releasedAt": "2026-12-18",
@@ -1474,7 +1562,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 176,
+    "stars": 177,
     "description": "Kid Icarus: Uprising Recompiled — Native self-bootstrapping AOT & Vulkan port for Windows, macOS (Apple Silicon), Linux/Steam Deck & Nintendo Switch. Compiles from your own decrypted USA/EU/JP ROM.",
     "version": "v0.4.2",
     "releasedAt": "2026-12-18",
@@ -1563,49 +1651,6 @@
     "releaseUrl": "https://github.com/nikolaygorb/ArmyOfTwoRecomp/releases/tag/1.9",
     "licenseId": "MIT",
     "licenseUrl": "https://api.github.com/licenses/mit",
-    "curated": true
-  },
-  {
-    "id": "fabiangreffrath-taradino",
-    "repo": "fabiangreffrath/taradino",
-    "title": "Rise of the Triad",
-    "game": null,
-    "author": "fabiangreffrath",
-    "console": "PC",
-    "mechanism": "native",
-    "platforms": [
-      "Windows"
-    ],
-    "stars": 63,
-    "description": "SDL3 Port of Rise of the Triad",
-    "version": "20261218",
-    "releasedAt": "2026-12-18",
-    "sizeBytes": 3070615,
-    "releaseUrl": "https://github.com/fabiangreffrath/taradino/releases/tag/20261218",
-    "licenseId": "GPL-2.0",
-    "licenseUrl": "https://api.github.com/licenses/gpl-2.0"
-  },
-  {
-    "id": "mango77x-mhforever",
-    "repo": "Mango77x/MHForever",
-    "title": "Monster Hunter Freedom Unite",
-    "game": "monster-hunter-freedom-unite",
-    "author": "Mango77x",
-    "console": "PSP",
-    "mechanism": "recompiled",
-    "platforms": [
-      "Windows",
-      "Linux",
-      "Android"
-    ],
-    "stars": 128,
-    "description": "Unofficial native ports of the classic Monster Hunter games for Windows, Linux and Android, via static recompilation. Freedom, Freedom 2, Freedom Unite and Portable 3rd (PSP), plus 4 Ultimate and 4G (3DS) in preview. No emulator. Bring your own copy.",
-    "version": "v0.18.0",
-    "releasedAt": "2026-12-18",
-    "sizeBytes": 751705613,
-    "releaseUrl": "https://github.com/Mango77x/MHForever/releases/tag/v0.18.0",
-    "licenseId": "GPL-3.0",
-    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
     "curated": true
   },
   {
@@ -1993,7 +2038,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 2740,
+    "stars": 2741,
     "description": "Static recompilation of Link's Awakening (Switch) to native macOS, Windows, Linux, iOS and Android.",
     "version": "v0.6.4",
     "releasedAt": "2026-12-18",
@@ -2016,7 +2061,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 318,
+    "stars": 319,
     "description": "Def Jam: Fight for NY PC port — static recompilation of the original Xbox game for native Windows and macOS (Direct3D 11 / Vulkan). Bring your own game dump.",
     "version": "v1.3.3",
     "releasedAt": "2026-12-17",
@@ -2144,7 +2189,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 1792,
+    "stars": 1793,
     "description": "Static recompilation of Donkey Kong Bananza (Switch 2) to native Windows and Linux with Vulkan. 0.7.0 out: ambient occlusion, FXAA, XeSS, high-res and far shadows, NVIDIA Reflex, DLSS model choice, DLSS and AMD FSR 4 frame generation on Linux, RomFS straight from .nup. Requirements: docs/requirements.md. Roadmap: #10. No game files included.",
     "version": "v0.7.1",
     "releasedAt": "2026-12-17",
@@ -2256,7 +2301,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 372,
+    "stars": 373,
     "description": "GTA San Andreas (PS2) statically recompiled into a native program, with mod support. Bring your own disc.",
     "version": "v0.1.2",
     "releasedAt": "2026-12-17",
@@ -2936,7 +2981,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 183,
+    "stars": 184,
     "description": "The Oracles Project - A faithful, moddable port of Oracle of Ages and Oracle of Seasons for Windows, macOS, Linux and Android: your own ROM runs unmodified in SameBoy or mGBA, with a widescreen Enhanced mode, European languages, item hotkeys, Lua mods and fan games.",
     "version": "v1.6.0",
     "releasedAt": "2026-12-14",
@@ -2977,7 +3022,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 9310,
+    "stars": 9313,
     "description": "Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64, with a Vulkan renderer. Game files not included.",
     "version": "v0.5.3",
     "releasedAt": "2026-12-14",
@@ -3106,7 +3151,7 @@
       "Linux",
       "iOS"
     ],
-    "stars": 740,
+    "stars": 741,
     "description": "The Legend of Zelda: The Wind Waker Recompiled. Native for macOS, iOS, Windows, Linux, and Android.",
     "version": "v0.14.0",
     "releasedAt": "2026-12-13",
@@ -3273,7 +3318,7 @@
     "platforms": [
       "Linux"
     ],
-    "stars": 60,
+    "stars": 62,
     "description": "Native Windows PC recompilation of OutRun Online Arcade (Xbox 360/XBLA) using ReXGlue. Requires your own copy.",
     "version": "v0.9.3a",
     "releasedAt": "2026-12-13",
@@ -3724,7 +3769,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 2043,
+    "stars": 2045,
     "description": "Zelda Wind Waker HD Recomp",
     "version": "v0.6.2",
     "releasedAt": "2026-12-10",
@@ -3732,28 +3777,6 @@
     "releaseUrl": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/tag/v0.6.2",
     "licenseId": "MPL-2.0",
     "licenseUrl": "https://api.github.com/licenses/mpl-2.0",
-    "curated": true
-  },
-  {
-    "id": "destinity13-timesplitters-2-native-recomp-windows-linux-steamdeck",
-    "repo": "Destinity13/TimeSplitters-2-Native-Recomp-Windows-Linux-SteamDeck",
-    "title": "TimeSplitters 2",
-    "game": "timesplitters-2",
-    "author": "Destinity13",
-    "console": "PlayStation 2",
-    "mechanism": "recompiled",
-    "platforms": [
-      "Windows",
-      "Linux"
-    ],
-    "stars": 110,
-    "description": "Crystal Cut: a native PC port of TimeSplitters 2 (PS2, USA and PAL) with cut content restored from your own disc. Windows, Linux and Steam Deck, 60 FPS, true 16:9, up to 8x resolution, online play. Statically recompiled and checked against PCSX2. No game files included.",
-    "version": "v1.5.5",
-    "releasedAt": "2026-12-10",
-    "sizeBytes": 231838606,
-    "releaseUrl": "https://github.com/Destinity13/TimeSplitters-2-Native-Recomp-Windows-Linux-SteamDeck/releases/tag/v1.5.5",
-    "licenseId": "GPL-3.0",
-    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
     "curated": true
   },
   {
@@ -3812,7 +3835,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 259,
+    "stars": 260,
     "description": "God of War: Ascension PC port: an unofficial, native Windows port of the PS3 game by static recompilation, no emulator. No game files included: you build it from your own copy.",
     "version": "v0.4.4",
     "releasedAt": "2026-12-10",
@@ -4026,7 +4049,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 274,
+    "stars": 275,
     "description": "Native PC port of Diablo III: Reaper of Souls – Ultimate Evil Edition (PS4). Local co-op for 4.",
     "version": "v0.7.9",
     "releasedAt": "2026-12-09",
@@ -4154,7 +4177,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 6017,
+    "stars": 6018,
     "description": "Bloodborne running natively on Windows 10/11: launcher in 13 languages, DLSS, FSR 3.1/4, unlocked FPS, cheats, mods, one-click updates.",
     "version": "windows-v1.9.9",
     "releasedAt": "2026-12-08",
@@ -4897,7 +4920,7 @@
     "console": "PC",
     "mechanism": "native",
     "platforms": [],
-    "stars": 191,
+    "stars": 194,
     "description": "Matching decompilation of Red Alert 2: Yuri's Revenge (gamemd.exe 1.001). Not affiliated with EA.",
     "version": "names-2026-12-03",
     "releasedAt": "2026-12-03",
@@ -6658,28 +6681,6 @@
     "curated": true
   },
   {
-    "id": "i2kiselev-fm4-static-recomp",
-    "repo": "i2kiselev/fm4-static-recomp",
-    "title": "Forza Motorsport 4",
-    "game": "forza-motorsport-4",
-    "author": "i2kiselev",
-    "console": "Xbox 360",
-    "mechanism": "recompiled",
-    "platforms": [
-      "Windows",
-      "macOS"
-    ],
-    "stars": 247,
-    "description": "Forza Motorsport 4 recompilation based on ShiftGlue",
-    "version": "v0.3.3",
-    "releasedAt": "2026-11-15",
-    "sizeBytes": 45273655,
-    "releaseUrl": "https://github.com/i2kiselev/fm4-static-recomp/releases/tag/v0.3.3",
-    "licenseId": "BSD-3-Clause",
-    "licenseUrl": "https://api.github.com/licenses/bsd-3-clause",
-    "curated": true
-  },
-  {
     "id": "hk21x-nightfire-recomp",
     "repo": "hk21x/nightfire-recomp",
     "title": "007: Nightfire",
@@ -6949,7 +6950,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 555,
+    "stars": 556,
     "description": "ReStreet: FIFA Street (2012) recompiled for Windows PC, with online play, a launcher with friends, chat and rooms. Bring your own game.",
     "version": "v2.1.5-online-beta",
     "releasedAt": "2026-11-14",
@@ -7648,7 +7649,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 834,
+    "stars": 835,
     "description": "PC port of Dragon Ball Z: Budokai Tenkaichi 3, built on the BT3-Decompiled project.",
     "version": "v0.1.39.6",
     "releasedAt": "2026-11-03",
@@ -7969,7 +7970,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 34529,
+    "stars": 34531,
     "description": "PlayStation 4 emulator for Windows, Linux, macOS and FreeBSD written in C++",
     "version": "v.0.21.0",
     "releasedAt": "2026-10-30",
@@ -8099,7 +8100,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 138,
+    "stars": 139,
     "description": "Marvel Ultimate Alliance 1, Gold Edition and 2 native PC ports via static recompilation, in one bundle with high frame rates, 4K rendering, ultrawide, HD Text, TRG launcher, and experimental Linux/Steam Deck support",
     "version": "v0.2.0",
     "releasedAt": "2026-10-29",
@@ -8282,7 +8283,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 4327,
+    "stars": 4328,
     "description": "Bloodborne (v1.09) running natively on Linux and Windows: the game's x86-64 code runs as is, GPU side translated to Vulkan; FSR 4 / DLSS, co-op (BBSC). Bring your own dump.",
     "version": "0.7",
     "releasedAt": "2026-10-28",
@@ -11280,7 +11281,7 @@
     "console": "PlayStation",
     "mechanism": "native",
     "platforms": [],
-    "stars": 1270,
+    "stars": 1269,
     "description": "Decompilation of Castlevania: Symphony of the Night (PSX, PSP, Saturn)",
     "version": "cc1-psx-26",
     "releasedAt": "2023-04-05",
