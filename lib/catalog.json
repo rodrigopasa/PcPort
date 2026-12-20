@@ -928,6 +928,52 @@
     "curated": true
   },
   {
+    "id": "bytesnrust-spirited-drive",
+    "repo": "BytesNRust/spirited-drive",
+    "title": "The Need for Speed: Special Edition",
+    "game": "nfs-se",
+    "author": "BytesNRust",
+    "console": "PC",
+    "mechanism": "native",
+    "platforms": [
+      "Windows",
+      "Linux",
+      "macOS"
+    ],
+    "stars": 90,
+    "description": "The Need for Speed SE (1996) on a new open-source engine, written from scratch in C: not an emulator, not a recompiled executable. Race it as it shipped, or with night, weather, new layouts and mods. macOS, Windows, Linux. Bring your own CD.",
+    "version": "v0.18.0",
+    "releasedAt": "2026-12-20",
+    "sizeBytes": 31940988,
+    "releaseUrl": "https://github.com/BytesNRust/spirited-drive/releases/tag/v0.18.0",
+    "licenseId": "GPL-3.0",
+    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
+    "curated": true
+  },
+  {
+    "id": "artemnikonov-hpengine",
+    "repo": "artemnikonov/hpengine",
+    "title": "Harry Potter: Pedra Filosofal, Câmara Secreta e Prisioneiro de Azkaban",
+    "game": null,
+    "author": "artemnikonov",
+    "console": "PC",
+    "mechanism": "native",
+    "platforms": [
+      "Windows",
+      "Linux",
+      "macOS"
+    ],
+    "stars": 99,
+    "description": "Unofficial, open-source engine port of the Harry Potter PC games: Philosopher's / Sorcerer's Stone (2001), Chamber of Secrets (2002) and Prisoner of Azkaban (2004). Native on macOS, Windows and Linux. Requires your own game files. Fan project, not affiliated with Warner Bros. or EA.",
+    "version": "v1.4.1",
+    "releasedAt": "2026-12-20",
+    "sizeBytes": 119675160,
+    "releaseUrl": "https://github.com/artemnikonov/hpengine/releases/tag/v1.4.1",
+    "licenseId": "GPL-3.0",
+    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
+    "curated": true
+  },
+  {
     "id": "n64hub-mario-party-recomp",
     "repo": "n64hub/mario-party-recomp",
     "title": "Mario Party",
@@ -1081,29 +1127,6 @@
     "curated": true
   },
   {
-    "id": "bytesnrust-spirited-drive",
-    "repo": "BytesNRust/spirited-drive",
-    "title": "The Need for Speed: Special Edition",
-    "game": "nfs-se",
-    "author": "BytesNRust",
-    "console": "PC",
-    "mechanism": "native",
-    "platforms": [
-      "Windows",
-      "Linux",
-      "macOS"
-    ],
-    "stars": 90,
-    "description": "The Need for Speed SE (1996) on a new open-source engine, written from scratch in C: not an emulator, not a recompiled executable. Race it as it shipped, or with night, weather, new layouts and mods. macOS, Windows, Linux. Bring your own CD.",
-    "version": "v0.17.0",
-    "releasedAt": "2026-12-19",
-    "sizeBytes": 31909234,
-    "releaseUrl": "https://github.com/BytesNRust/spirited-drive/releases/tag/v0.17.0",
-    "licenseId": "GPL-3.0",
-    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
-    "curated": true
-  },
-  {
     "id": "amarillonl-ssx-recomp",
     "repo": "AmarilloNL/ssx-recomp",
     "title": "SSX",
@@ -1211,29 +1234,6 @@
     "releaseUrl": "https://github.com/soyjxck/dod3-recomp/releases",
     "licenseId": "NOASSERTION",
     "licenseUrl": null,
-    "curated": true
-  },
-  {
-    "id": "artemnikonov-hpengine",
-    "repo": "artemnikonov/hpengine",
-    "title": "Harry Potter: Pedra Filosofal, Câmara Secreta e Prisioneiro de Azkaban",
-    "game": null,
-    "author": "artemnikonov",
-    "console": "PC",
-    "mechanism": "native",
-    "platforms": [
-      "Windows",
-      "Linux",
-      "macOS"
-    ],
-    "stars": 98,
-    "description": "Unofficial, open-source engine port of the Harry Potter PC games: Philosopher's / Sorcerer's Stone (2001), Chamber of Secrets (2002) and Prisoner of Azkaban (2004). Native on macOS, Windows and Linux. Requires your own game files. Fan project, not affiliated with Warner Bros. or EA.",
-    "version": "v1.4.0",
-    "releasedAt": "2026-12-19",
-    "sizeBytes": 119652668,
-    "releaseUrl": "https://github.com/artemnikonov/hpengine/releases/tag/v1.4.0",
-    "licenseId": "GPL-3.0",
-    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
     "curated": true
   },
   {
@@ -1535,7 +1535,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 371,
+    "stars": 372,
     "description": "CPS-2 Recomp: unofficial native PC ports of Capcom CPS-2 arcade games (Street Fighter Alpha 2, Super Puzzle Fighter II Turbo, Vampire Savior) via static recompilation, with training modes, in one launcher: macOS, Linux, Steam Deck, Windows. Requires your own ROM sets. Beta.",
     "version": "v2.7.0",
     "releasedAt": "2026-12-18",
@@ -1969,7 +1969,7 @@
       "Windows",
       "macOS"
     ],
-    "stars": 94,
+    "stars": 95,
     "description": "Ridge Racer V native PC version, high framerate, high screen res",
     "version": "v1.4.0",
     "releasedAt": "2026-12-18",
@@ -2232,7 +2232,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 1795,
+    "stars": 1796,
     "description": "Static recompilation of Donkey Kong Bananza (Switch 2) to native Windows and Linux with Vulkan. 0.7.0 out: ambient occlusion, FXAA, XeSS, high-res and far shadows, NVIDIA Reflex, DLSS model choice, DLSS and AMD FSR 4 frame generation on Linux, RomFS straight from .nup. Requirements: docs/requirements.md. Roadmap: #10. No game files included.",
     "version": "v0.7.1",
     "releasedAt": "2026-12-17",
@@ -2344,7 +2344,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 376,
+    "stars": 377,
     "description": "GTA San Andreas (PS2) statically recompiled into a native program, with mod support. Bring your own disc.",
     "version": "v0.1.2",
     "releasedAt": "2026-12-17",
@@ -3065,7 +3065,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 9318,
+    "stars": 9320,
     "description": "Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64, with a Vulkan renderer. Game files not included.",
     "version": "v0.5.3",
     "releasedAt": "2026-12-14",
@@ -3319,7 +3319,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 548,
+    "stars": 549,
     "description": "Static recompilation of Metroid Dread (Switch, 2.1.0) for Windows, Linux and Steam Deck. Bring your own dump: no game files, keys or dumping tools included.",
     "version": "v0.7.0",
     "releasedAt": "2026-12-13",
@@ -3790,7 +3790,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 2048,
+    "stars": 2049,
     "description": "Zelda Wind Waker HD Recomp",
     "version": "v0.6.2",
     "releasedAt": "2026-12-10",
@@ -3897,7 +3897,7 @@
     "console": "Xbox",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 66,
+    "stars": 67,
     "description": "Unofficial native PC port of Tom Clancy's Ghost Recon 2 and Ghost Recon 2: Summit Strike (Xbox), made with Xbox XBE Recomp. No game assets included.",
     "version": "v1.5",
     "releasedAt": "2026-12-10",
@@ -4920,7 +4920,7 @@
     "console": "PC",
     "mechanism": "native",
     "platforms": [],
-    "stars": 204,
+    "stars": 206,
     "description": "Matching decompilation of Red Alert 2: Yuri's Revenge (gamemd.exe 1.001). Not affiliated with EA.",
     "version": "names-2026-12-03",
     "releasedAt": "2026-12-03",
@@ -5199,7 +5199,7 @@
     "console": "Xbox",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 559,
+    "stars": 558,
     "description": "An unofficial original Xbox version PC port of Splinter Cell: Double Agent via static recompilation.",
     "version": "V4",
     "releasedAt": "2026-11-30",
@@ -5849,7 +5849,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 269,
+    "stars": 270,
     "description": "Native SDL3 port of Colin McRae Rally 2.0 built from the CMR2Decomp decompilation. No game data included.",
     "version": "v1.9.1",
     "releasedAt": "2026-11-24",
@@ -10171,7 +10171,7 @@
     "console": "Sega 32X",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 193,
+    "stars": 194,
     "description": "Complete static recompilation of Virtua Racing for the Sega 32X (optimization in progress)",
     "version": null,
     "releasedAt": "2026-09-05",
