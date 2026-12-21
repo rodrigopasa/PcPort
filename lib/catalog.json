@@ -170,7 +170,7 @@
     "mechanism": "in-progress",
     "platforms": [],
     "stars": 204,
-    "description": "Serial Experiments Lain (PS1/PSX) 100% matching decompilation: SLPS-01603 and SLPS-01604",
+    "description": "Serial Experiments Lain (PS1/PSX) 100% matching decompilation and disassembly: SLPS-01603 and SLPS-01604",
     "version": null,
     "releasedAt": "2026-12-21",
     "sizeBytes": null,
@@ -316,10 +316,10 @@
     ],
     "stars": 461,
     "description": "Ninja Gaiden Black (Xbox, 2005) statically recompiled into native Linux, Windows and Android, drawn by its own Vulkan renderer. A steady 60 fps, widescreen and ultrawide, keyboard and mouse, touch controls on Android, Steam Deck ready. Bring your own copy of the game.",
-    "version": "v1.2.1",
+    "version": "v1.2.2",
     "releasedAt": "2026-12-21",
-    "sizeBytes": 42244600,
-    "releaseUrl": "https://github.com/gamboozino/ngbrecomp/releases/tag/v1.2.1",
+    "sizeBytes": 42248696,
+    "releaseUrl": "https://github.com/gamboozino/ngbrecomp/releases/tag/v1.2.2",
     "licenseId": "GPL-3.0",
     "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
     "curated": true
@@ -510,7 +510,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 1346,
+    "stars": 1347,
     "description": "A cozy life-simulation and sandbox builder with fantastical creatures (Switch 2), recompiled to run natively on Windows, Linux and macOS. Multiplayer, all events, modding, enhancements and more.",
     "version": "v0.25.10",
     "releasedAt": "2026-12-21",
@@ -780,7 +780,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 106,
+    "stars": 107,
     "description": "Unofficial, open-source engine port of the Harry Potter PC games: Philosopher's / Sorcerer's Stone (2001), Chamber of Secrets (2002) and Prisoner of Azkaban (2004). Native on macOS, Windows and Linux. Requires your own game files. Fan project, not affiliated with Warner Bros. or EA.",
     "version": "v1.4.2",
     "releasedAt": "2026-12-21",
@@ -823,7 +823,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 167,
+    "stars": 168,
     "description": "Unofficial native PC port of The Order: 1886 for Windows and Linux. Vulkan, native mouse, DLSS/FSR, adaptive memory and smoother warm-cache gameplay. Own game copy required.",
     "version": "v0.2.82",
     "releasedAt": "2026-12-21",
@@ -872,6 +872,92 @@
     "releasedAt": "2026-12-21",
     "sizeBytes": 421252912,
     "releaseUrl": "https://github.com/TekRantGaming/king-kong-recompiled/releases/tag/v2.1.5",
+    "licenseId": "GPL-3.0",
+    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
+    "curated": true
+  },
+  {
+    "id": "xenios-jp-xenios",
+    "repo": "xenios-jp/XeniOS",
+    "title": "XeniOS",
+    "game": null,
+    "author": "xenios-jp",
+    "console": "Xbox 360",
+    "mechanism": "emulator",
+    "platforms": [
+      "macOS",
+      "iOS"
+    ],
+    "stars": 409,
+    "description": "The iOS and MacOS port of Xenia, the Xbox 360 Emulator Research project.",
+    "version": "release-v2.4.6-build-12579",
+    "releasedAt": "2026-12-21",
+    "sizeBytes": 46913181,
+    "releaseUrl": "https://github.com/xenios-jp/XeniOS/releases/tag/release-v2.4.6-build-12579",
+    "licenseId": "BSD-3-Clause",
+    "licenseUrl": "https://api.github.com/licenses/bsd-3-clause",
+    "curated": true
+  },
+  {
+    "id": "tazzkiller-pgr4-2026",
+    "repo": "tazzkiller/PGR4_2026",
+    "title": "Project Gotham Racing 4",
+    "game": "project-gotham-racing-4",
+    "author": "tazzkiller",
+    "console": "Xbox 360",
+    "mechanism": "recompiled",
+    "platforms": [],
+    "stars": 106,
+    "description": "Project Gotham Racing 4 recompiled for PC (Windows)",
+    "version": "v1.95",
+    "releasedAt": "2026-12-21",
+    "sizeBytes": 218196388,
+    "releaseUrl": "https://github.com/tazzkiller/PGR4_2026/releases/tag/v1.95",
+    "licenseId": null,
+    "licenseUrl": null,
+    "curated": true
+  },
+  {
+    "id": "tokatta007-opentm2",
+    "repo": "Tokatta007/OpenTM2",
+    "title": "Twisted Metal 2",
+    "game": "twisted-metal-2",
+    "author": "Tokatta007",
+    "console": "PlayStation",
+    "mechanism": "recompiled",
+    "platforms": [
+      "Windows",
+      "Linux",
+      "macOS"
+    ],
+    "stars": 77,
+    "description": "A PC port of Twisted Metal 2 (PlayStation, 1996)",
+    "version": "v1.1.29",
+    "releasedAt": "2026-12-21",
+    "sizeBytes": 19174409,
+    "releaseUrl": "https://github.com/Tokatta007/OpenTM2/releases/tag/v1.1.29",
+    "licenseId": "NOASSERTION",
+    "licenseUrl": null,
+    "curated": true
+  },
+  {
+    "id": "n64hub-mario-party-recomp",
+    "repo": "n64hub/mario-party-recomp",
+    "title": "Mario Party",
+    "game": "mario-party",
+    "author": "n64hub",
+    "console": "Nintendo 64",
+    "mechanism": "recompiled",
+    "platforms": [
+      "Windows",
+      "Linux"
+    ],
+    "stars": 54,
+    "description": "AI-written static recompilation of Mario Party (N64, USA) for PC and the web. Bring your own ROM.",
+    "version": "v0.2.102",
+    "releasedAt": "2026-12-21",
+    "sizeBytes": 93736960,
+    "releaseUrl": "https://github.com/n64hub/mario-party-recomp/releases/tag/v0.2.102",
     "licenseId": "GPL-3.0",
     "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
     "curated": true
@@ -1012,28 +1098,6 @@
     "releaseUrl": "https://github.com/DahSidiAbdallah/dorgenark/releases",
     "licenseId": "GPL-3.0",
     "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
-    "curated": true
-  },
-  {
-    "id": "xenios-jp-xenios",
-    "repo": "xenios-jp/XeniOS",
-    "title": "XeniOS",
-    "game": null,
-    "author": "xenios-jp",
-    "console": "Xbox 360",
-    "mechanism": "emulator",
-    "platforms": [
-      "macOS",
-      "iOS"
-    ],
-    "stars": 409,
-    "description": "The iOS and MacOS port of Xenia, the Xbox 360 Emulator Research project.",
-    "version": "release-v2.4.5-build-12570",
-    "releasedAt": "2026-12-20",
-    "sizeBytes": 46836401,
-    "releaseUrl": "https://github.com/xenios-jp/XeniOS/releases/tag/release-v2.4.5-build-12570",
-    "licenseId": "BSD-3-Clause",
-    "licenseUrl": "https://api.github.com/licenses/bsd-3-clause",
     "curated": true
   },
   {
@@ -1181,25 +1245,6 @@
     "curated": true
   },
   {
-    "id": "tazzkiller-pgr4-2026",
-    "repo": "tazzkiller/PGR4_2026",
-    "title": "Project Gotham Racing 4",
-    "game": "project-gotham-racing-4",
-    "author": "tazzkiller",
-    "console": "Xbox 360",
-    "mechanism": "recompiled",
-    "platforms": [],
-    "stars": 106,
-    "description": "Project Gotham Racing 4 recompiled for PC (Windows)",
-    "version": "v1.90",
-    "releasedAt": "2026-12-20",
-    "sizeBytes": 217969073,
-    "releaseUrl": "https://github.com/tazzkiller/PGR4_2026/releases/tag/v1.90",
-    "licenseId": null,
-    "licenseUrl": null,
-    "curated": true
-  },
-  {
     "id": "freefrank-lostodysseyrecomp",
     "repo": "freefrank/LostOdysseyRecomp",
     "title": "Lost Odyssey",
@@ -1275,7 +1320,7 @@
       "Linux",
       "Android"
     ],
-    "stars": 130,
+    "stars": 131,
     "description": "Unofficial native ports of the classic Monster Hunter games for Windows, Linux and Android, via static recompilation. Freedom, Freedom 2, Freedom Unite and Portable 3rd (PSP), plus 4 Ultimate and 4G (3DS) in preview. No emulator. Bring your own copy.",
     "version": "v0.19.0",
     "releasedAt": "2026-12-20",
@@ -1298,7 +1343,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 250,
+    "stars": 251,
     "description": "Forza Motorsport 4 recompilation based on ShiftGlue",
     "version": "v0.4.0",
     "releasedAt": "2026-12-20",
@@ -1422,7 +1467,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 976,
+    "stars": 977,
     "description": "Definitive Bloodborne PC Experience",
     "version": "v0.2.40",
     "releasedAt": "2026-12-20",
@@ -1430,29 +1475,6 @@
     "releaseUrl": "https://github.com/droogie/bbhost/releases/tag/v0.2.40",
     "licenseId": "GPL-3.0",
     "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
-    "curated": true
-  },
-  {
-    "id": "tokatta007-opentm2",
-    "repo": "Tokatta007/OpenTM2",
-    "title": "Twisted Metal 2",
-    "game": "twisted-metal-2",
-    "author": "Tokatta007",
-    "console": "PlayStation",
-    "mechanism": "recompiled",
-    "platforms": [
-      "Windows",
-      "Linux",
-      "macOS"
-    ],
-    "stars": 77,
-    "description": "A PC port of Twisted Metal 2 (PlayStation, 1996)",
-    "version": "v1.1.28",
-    "releasedAt": "2026-12-20",
-    "sizeBytes": 19127364,
-    "releaseUrl": "https://github.com/Tokatta007/OpenTM2/releases/tag/v1.1.28",
-    "licenseId": "NOASSERTION",
-    "licenseUrl": null,
     "curated": true
   },
   {
@@ -1584,28 +1606,6 @@
     "licenseUrl": null
   },
   {
-    "id": "n64hub-mario-party-recomp",
-    "repo": "n64hub/mario-party-recomp",
-    "title": "Mario Party",
-    "game": "mario-party",
-    "author": "n64hub",
-    "console": "Nintendo 64",
-    "mechanism": "recompiled",
-    "platforms": [
-      "Windows",
-      "Linux"
-    ],
-    "stars": 54,
-    "description": "AI-written static recompilation of Mario Party (N64, USA) for PC and the web. Bring your own ROM.",
-    "version": "v0.2.101",
-    "releasedAt": "2026-12-19",
-    "sizeBytes": 93630464,
-    "releaseUrl": "https://github.com/n64hub/mario-party-recomp/releases/tag/v0.2.101",
-    "licenseId": "GPL-3.0",
-    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
-    "curated": true
-  },
-  {
     "id": "abdelmoumendeghbouche-knack-pc",
     "repo": "AbdelmoumenDeghbouche/knack_pc",
     "title": "Knack",
@@ -1701,7 +1701,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 263,
+    "stars": 264,
     "description": "Mega Man X recompiled for the Super Nintendo using snesrecomp · Part of the R.A.I.D. community",
     "version": "v2.4.19",
     "releasedAt": "2026-12-19",
@@ -2062,7 +2062,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 41,
+    "stars": 42,
     "description": "PC port of War of the Monsters focused on QoL and new features",
     "version": "v0.4.1",
     "releasedAt": "2026-12-19",
@@ -2111,7 +2111,7 @@
       "Android",
       "iOS"
     ],
-    "stars": 6710,
+    "stars": 6713,
     "description": "Dusklight brings a classic adventure to PC and mobile platforms with a variety of fixes and improvements.",
     "version": "v2.0.4",
     "releasedAt": "2026-12-18",
@@ -2477,7 +2477,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 218,
+    "stars": 219,
     "description": "Battlefield 1943 Reborn: the Xbox 360 game running natively on PC, with its online multiplayer restored. Releases and server packages.",
     "version": "v0.4.8.12",
     "releasedAt": "2026-12-18",
@@ -3277,7 +3277,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 102,
+    "stars": 103,
     "description": "Spyro 1/2/3 Recompilation",
     "version": "v0.5.1",
     "releasedAt": "2026-12-15",
@@ -3321,7 +3321,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 436,
+    "stars": 437,
     "description": "Ninja Gaiden II (Xbox 360, 2008) statically recompiled into native Linux and Windows builds, drawn by its own Vulkan renderer. A steady 60 fps, up to 8x render scale, widescreen and ultrawide, keyboard and mouse, mods, Steam Deck ready. Bring your own copy of the game.",
     "version": "v0.9.12",
     "releasedAt": "2026-12-15",
@@ -3413,7 +3413,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 9346,
+    "stars": 9347,
     "description": "Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64, with a Vulkan renderer. Game files not included.",
     "version": "v0.5.3",
     "releasedAt": "2026-12-14",
@@ -3792,7 +3792,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 605,
+    "stars": 606,
     "description": "The 2012 Forza Horizon, native on Windows and Linux, and online again: Horizon World, leaderboards and Rivals on a public server you can also self-host. Bring your own copy.",
     "version": "v0.5.0",
     "releasedAt": "2026-12-11",
@@ -4125,7 +4125,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 48,
+    "stars": 49,
     "description": "Halo 3 Reloaded also referred to as OpenH3 is the original Halo 3 (2007), rebuilt for PC",
     "version": "v0.20.4",
     "releasedAt": "2026-12-10",
@@ -4424,7 +4424,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 6025,
+    "stars": 6026,
     "description": "Bloodborne running natively on Windows 10/11: launcher in 13 languages, DLSS, FSR 3.1/4, unlocked FPS, cheats, mods, one-click updates.",
     "version": "windows-v1.9.9",
     "releasedAt": "2026-12-08",
@@ -4557,7 +4557,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 159,
+    "stars": 160,
     "description": "Recompilation of Dragon Quest VIII (PS2) to run natively on PC and Mac.",
     "version": "9042b5c",
     "releasedAt": "2026-12-07",
@@ -4599,7 +4599,7 @@
       "Linux",
       "Android"
     ],
-    "stars": 1045,
+    "stars": 1046,
     "description": "Xbox 360 to PC port of Dante's Inferno using ReXGlue (static recompilation)",
     "version": "v0.8.8-beta",
     "releasedAt": "2026-12-07",
@@ -5595,7 +5595,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 480,
+    "stars": 481,
     "description": "GTA V (Xbox 360, TU27) static recompilation with ReXGlue",
     "version": "v0.5.0",
     "releasedAt": "2026-11-28",
@@ -5743,7 +5743,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 68,
+    "stars": 69,
     "description": "A recomp of Guitar Hero II (PS2) that runs natively on PC and Mac, and loads content from GH1, GH80s and the 360 port of GH2.",
     "version": "v0.9.2",
     "releasedAt": "2026-11-26",
@@ -7846,7 +7846,7 @@
       "Linux",
       "Android"
     ],
-    "stars": 248,
+    "stars": 249,
     "description": "Native Windows port of Final Fantasy Tactics Advance with widescreen, video/audio options and a one-click installer.",
     "version": "3.1",
     "releasedAt": "2026-11-01",
@@ -8361,7 +8361,7 @@
     "console": "Xbox",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 45,
+    "stars": 46,
     "description": "Colin McRae Rally 2005 Native Port for Windows",
     "version": "v0.1.0-beta",
     "releasedAt": "2026-10-28",
@@ -8527,7 +8527,7 @@
     "console": "Nintendo Switch",
     "mechanism": "native",
     "platforms": [],
-    "stars": 8789,
+    "stars": 8788,
     "description": "Play your own Tears of the Kingdom and Breath of the Wild natively on Apple silicon Mac, iPhone and iPad. Not an emulator: the game's ARM64 code runs directly, NVN rebuilt on Metal. Bring your own game.",
     "version": "v2026.10.25",
     "releasedAt": "2026-10-25",
@@ -8916,7 +8916,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 139,
+    "stars": 140,
     "description": "Forza Motorsport 2 native on PC",
     "version": "v0.3.1",
     "releasedAt": "2026-10-20",
@@ -9117,7 +9117,7 @@
     "console": "Xbox 360",
     "mechanism": "native",
     "platforms": [],
-    "stars": 124,
+    "stars": 125,
     "description": "Forza Motorsport 3 native on PC",
     "version": "0.1.3",
     "releasedAt": "2026-10-17",
