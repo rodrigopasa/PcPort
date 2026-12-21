@@ -337,10 +337,10 @@
     ],
     "stars": 196,
     "description": "Unofficial native PC port of Gran Turismo 5 (PS3), made by static recompilation: not an emulator. Windows and Linux. Needs your own GT5 disc: Europe, North America or Asia, version 1.00 up to 2.17. Code and tools only: no game files, keys or firmware.",
-    "version": "v0.1.270",
+    "version": "v0.1.271",
     "releasedAt": "2026-12-21",
-    "sizeBytes": 7455063,
-    "releaseUrl": "https://github.com/MormonFTP-hub/gt5-recomp/releases/tag/v0.1.270",
+    "sizeBytes": 7470938,
+    "releaseUrl": "https://github.com/MormonFTP-hub/gt5-recomp/releases/tag/v0.1.271",
     "licenseId": "MIT",
     "licenseUrl": "https://api.github.com/licenses/mit",
     "curated": true
@@ -842,13 +842,14 @@
     "mechanism": "recompiled",
     "platforms": [
       "Windows",
-      "Linux"
+      "Linux",
+      "Android"
     ],
     "stars": 154,
     "description": "Native PC port of Earthworm Jim HD (Xbox Live Arcade) via static recompilation, with the TRG launcher",
     "version": "v2.1.0",
     "releasedAt": "2026-12-21",
-    "sizeBytes": 34413048,
+    "sizeBytes": 39878563,
     "releaseUrl": "https://github.com/TekRantGaming/earthworm-jim-hd-recompiled/releases/tag/v2.1.0",
     "licenseId": "GPL-3.0",
     "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
@@ -1000,6 +1001,47 @@
     "releaseUrl": "https://github.com/mstan/ZeldaAlttPSNESRecomp/releases/tag/v0.6.9",
     "licenseId": "NOASSERTION",
     "licenseUrl": null,
+    "curated": true
+  },
+  {
+    "id": "yharnam-hunters-paleblood",
+    "repo": "Yharnam-Hunters/Paleblood",
+    "title": "Bloodborne",
+    "game": "bloodborne",
+    "author": "Yharnam-Hunters",
+    "console": "PlayStation 4",
+    "mechanism": "native",
+    "platforms": [],
+    "stars": 246,
+    "description": "A decompilation of Bloodborne (CUSA03173 v1.09) with its own runtime: the game's code rewritten as readable C++, one verified function at a time. The game doesn't run on it yet; 21 functions verified. No game files included.",
+    "version": null,
+    "releasedAt": "2026-12-21",
+    "sizeBytes": null,
+    "releaseUrl": "https://github.com/Yharnam-Hunters/Paleblood/releases",
+    "licenseId": "GPL-2.0",
+    "licenseUrl": "https://api.github.com/licenses/gpl-2.0",
+    "curated": true
+  },
+  {
+    "id": "gamboozino-ng2recomp",
+    "repo": "gamboozino/ng2recomp",
+    "title": "Ninja Gaiden II",
+    "game": "ninja-gaiden-2",
+    "author": "gamboozino",
+    "console": "Xbox 360",
+    "mechanism": "recompiled",
+    "platforms": [
+      "Windows",
+      "Linux"
+    ],
+    "stars": 437,
+    "description": "Ninja Gaiden II (Xbox 360, 2008) statically recompiled into native Linux and Windows builds, drawn by its own Vulkan renderer. A steady 60 fps, up to 8x render scale, widescreen and ultrawide, keyboard and mouse, mods, Steam Deck ready. Bring your own copy of the game.",
+    "version": "v0.9.13",
+    "releasedAt": "2026-12-21",
+    "sizeBytes": 141788074,
+    "releaseUrl": "https://github.com/gamboozino/ng2recomp/releases/tag/v0.9.13",
+    "licenseId": "GPL-3.0",
+    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
     "curated": true
   },
   {
@@ -1397,25 +1439,6 @@
     "curated": true
   },
   {
-    "id": "yharnam-hunters-paleblood",
-    "repo": "Yharnam-Hunters/Paleblood",
-    "title": "Bloodborne",
-    "game": "bloodborne",
-    "author": "Yharnam-Hunters",
-    "console": "PlayStation 4",
-    "mechanism": "native",
-    "platforms": [],
-    "stars": 246,
-    "description": "A decompilation of Bloodborne (CUSA03173 v1.09) with its own runtime: the game's code rewritten as readable C++, one verified function at a time. The game doesn't run on it yet; 21 functions verified. No game files included.",
-    "version": null,
-    "releasedAt": "2026-12-20",
-    "sizeBytes": null,
-    "releaseUrl": "https://github.com/Yharnam-Hunters/Paleblood/releases",
-    "licenseId": "GPL-2.0",
-    "licenseUrl": "https://api.github.com/licenses/gpl-2.0",
-    "curated": true
-  },
-  {
     "id": "roz1077-true-crime-new-york-city-recomp",
     "repo": "roz1077/true-crime-new-york-city-recomp",
     "title": "True Crime: New York City",
@@ -1701,7 +1724,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 42,
+    "stars": 43,
     "description": "Native PC version of UFC Undisputed 3 for Windows and Linux, built with ReXGlue static recompilation and Vulkan. Our main focus is the community Reborn mod. Career and Exhibition are playable at 60 FPS, with walkouts and other scenes at 60 FPS. You need your own copy of the game.",
     "version": "1.0.20-UFC3MONS",
     "releasedAt": "2026-12-19",
@@ -2156,7 +2179,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 185,
+    "stars": 186,
     "description": "Kid Icarus: Uprising Recompiled — Native self-bootstrapping AOT & Vulkan port for Windows, macOS (Apple Silicon), Linux/Steam Deck & Nintendo Switch. Compiles from your own decrypted USA/EU/JP ROM.",
     "version": "v0.4.2",
     "releasedAt": "2026-12-18",
@@ -2612,7 +2635,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 319,
+    "stars": 320,
     "description": "Def Jam: Fight for NY PC port — static recompilation of the original Xbox game for native Windows and macOS (Direct3D 11 / Vulkan). Bring your own game dump.",
     "version": "v1.3.3",
     "releasedAt": "2026-12-17",
@@ -2810,7 +2833,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 382,
+    "stars": 383,
     "description": "GTA San Andreas (PS2) statically recompiled into a native program, with mod support. Bring your own disc.",
     "version": "v0.1.2",
     "releasedAt": "2026-12-17",
@@ -3213,7 +3236,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 227,
+    "stars": 226,
     "description": "Killzone 2 // Unofficial PC Port (static recompilation). Work in progress, partly playable. Builds on your PC from your own game.",
     "version": "v0.1.17",
     "releasedAt": "2026-12-15",
@@ -3326,28 +3349,6 @@
     "releasedAt": "2026-12-15",
     "sizeBytes": 3290287,
     "releaseUrl": "https://github.com/jjmhalew/RampageRE/releases/tag/v1.2.9",
-    "licenseId": "GPL-3.0",
-    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
-    "curated": true
-  },
-  {
-    "id": "gamboozino-ng2recomp",
-    "repo": "gamboozino/ng2recomp",
-    "title": "Ninja Gaiden II",
-    "game": "ninja-gaiden-2",
-    "author": "gamboozino",
-    "console": "Xbox 360",
-    "mechanism": "recompiled",
-    "platforms": [
-      "Windows",
-      "Linux"
-    ],
-    "stars": 437,
-    "description": "Ninja Gaiden II (Xbox 360, 2008) statically recompiled into native Linux and Windows builds, drawn by its own Vulkan renderer. A steady 60 fps, up to 8x render scale, widescreen and ultrawide, keyboard and mouse, mods, Steam Deck ready. Bring your own copy of the game.",
-    "version": "v0.9.12",
-    "releasedAt": "2026-12-15",
-    "sizeBytes": 142096123,
-    "releaseUrl": "https://github.com/gamboozino/ng2recomp/releases/tag/v0.9.12",
     "licenseId": "GPL-3.0",
     "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
     "curated": true
@@ -3813,7 +3814,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 606,
+    "stars": 607,
     "description": "The 2012 Forza Horizon, native on Windows and Linux, and online again: Horizon World, leaderboards and Rivals on a public server you can also self-host. Bring your own copy.",
     "version": "v0.5.0",
     "releasedAt": "2026-12-11",
@@ -5076,7 +5077,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 429,
+    "stars": 430,
     "description": "inFAMOUS 2 (PS3) as a native PC program for Windows and Linux: Setup recompiles YOUR copy on your PC (static recompilation, Vulkan). No game files included.",
     "version": "v0.6.4",
     "releasedAt": "2026-12-02",
@@ -5595,7 +5596,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 481,
+    "stars": 482,
     "description": "GTA V (Xbox 360, TU27) static recompilation with ReXGlue",
     "version": "v0.5.0",
     "releasedAt": "2026-11-28",
@@ -5679,7 +5680,7 @@
     "console": "Xbox 360",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 125,
+    "stars": 126,
     "description": "An unofficial PC port of Far Cry Instincts: Predator via static recompilation.",
     "version": "V2",
     "releasedAt": "2026-11-27",
@@ -5698,7 +5699,7 @@
     "console": "Nintendo 64",
     "mechanism": "native",
     "platforms": [],
-    "stars": 1815,
+    "stars": 1814,
     "description": "Decompilation of The Legend of Zelda: Majora's Mask",
     "version": null,
     "releasedAt": "2026-11-27",
@@ -5768,7 +5769,7 @@
       "Android",
       "iOS"
     ],
-    "stars": 325,
+    "stars": 326,
     "description": "A PC port of Downhill Domination (PS2), built on a matching decompilation. Bring your own disc.",
     "version": "v0.8.13",
     "releasedAt": "2026-11-25",
@@ -6481,7 +6482,7 @@
     "console": "Xbox 360",
     "mechanism": "native",
     "platforms": [],
-    "stars": 634,
+    "stars": 635,
     "description": "11.217% - Decompilation of Minecraft: Legacy Console Edition",
     "version": null,
     "releasedAt": "2026-11-19",
@@ -6905,7 +6906,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 878,
+    "stars": 879,
     "description": "A native Windows and Linux port of Grand Theft Auto: Vice City Stories (PS2, USA, SLUS-21590), made by recompiling the game's PS2 executable into C++",
     "version": "v0.3.0",
     "releasedAt": "2026-11-14",
@@ -7867,7 +7868,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 414,
+    "stars": 415,
     "description": "Breath of the Wild (Wii U, v1.5.0) statically recompiled to a native Windows program with a Vulkan renderer. ",
     "version": "v0.1.2",
     "releasedAt": "2026-10-31",
@@ -7991,7 +7992,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 34542,
+    "stars": 34543,
     "description": "PlayStation 4 emulator for Windows, Linux, macOS and FreeBSD written in C++",
     "version": "v.0.21.0",
     "releasedAt": "2026-10-30",
@@ -8323,7 +8324,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 4332,
+    "stars": 4333,
     "description": "Bloodborne (v1.09) running natively on Linux and Windows: the game's x86-64 code runs as is, GPU side translated to Vulkan; FSR 4 / DLSS, co-op (BBSC). Bring your own dump.",
     "version": "0.7",
     "releasedAt": "2026-10-28",
@@ -8527,7 +8528,7 @@
     "console": "Nintendo Switch",
     "mechanism": "native",
     "platforms": [],
-    "stars": 8788,
+    "stars": 8789,
     "description": "Play your own Tears of the Kingdom and Breath of the Wild natively on Apple silicon Mac, iPhone and iPad. Not an emulator: the game's ARM64 code runs directly, NVN rebuilt on Metal. Bring your own game.",
     "version": "v2026.10.25",
     "releasedAt": "2026-10-25",
