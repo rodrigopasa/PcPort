@@ -335,7 +335,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 195,
+    "stars": 196,
     "description": "Unofficial native PC port of Gran Turismo 5 (PS3), made by static recompilation: not an emulator. Windows and Linux. Needs your own GT5 disc: Europe, North America or Asia, version 1.00 up to 2.17. Code and tools only: no game files, keys or firmware.",
     "version": "v0.1.268",
     "releasedAt": "2026-12-21",
@@ -354,7 +354,7 @@
     "console": "Xbox 360",
     "mechanism": "in-progress",
     "platforms": [],
-    "stars": 70,
+    "stars": 69,
     "description": "Ninja Blade (Xbox 360) running natively on Windows: modern graphics, high frame rates, keyboard and mouse. Work in progress, testers welcome. Needs your own disc image.",
     "version": "v2.1.3",
     "releasedAt": "2026-12-21",
@@ -479,6 +479,67 @@
     "curated": true
   },
   {
+    "id": "ibuhs-xenith",
+    "repo": "ibuhs/Xenith",
+    "title": "Xenith",
+    "game": null,
+    "author": "ibuhs",
+    "console": "Xbox 360",
+    "mechanism": "recompiled",
+    "platforms": [],
+    "stars": 46,
+    "description": "One iPhone library for your own games: 74 native Xbox 360 ports recompiled to ARM64 with Metal, Nintendo Switch games, built-in Xbox 360, PS2, GameCube, Wii and Wii U emulators, and Xbox Cloud Gaming and PlayStation Remote Play.",
+    "version": null,
+    "releasedAt": "2026-12-21",
+    "sizeBytes": null,
+    "releaseUrl": "https://github.com/ibuhs/Xenith/releases",
+    "licenseId": null,
+    "licenseUrl": null
+  },
+  {
+    "id": "featurejosh-recompia",
+    "repo": "Dittobyte/Recompia",
+    "title": "Pokémon Pokopia",
+    "game": "pokemon-pokopia",
+    "author": "Dittobyte",
+    "console": "Nintendo Switch 2",
+    "mechanism": "recompiled",
+    "platforms": [
+      "Windows",
+      "Linux",
+      "macOS",
+      "Android"
+    ],
+    "stars": 1343,
+    "description": "A cozy life-simulation and sandbox builder with fantastical creatures (Switch 2), recompiled to run natively on Windows, Linux and macOS. Multiplayer, all events, modding, enhancements and more.",
+    "version": "v0.25.10",
+    "releasedAt": "2026-12-21",
+    "sizeBytes": 207955670,
+    "releaseUrl": "https://github.com/Dittobyte/Recompia/releases/tag/v0.25.10",
+    "licenseId": "GPL-3.0",
+    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
+    "curated": true
+  },
+  {
+    "id": "tangosdev-sm64ds-decomp",
+    "repo": "tangosdev/sm64ds-decomp",
+    "title": "Super Mario 64 DS",
+    "game": "super-mario-64-ds",
+    "author": "tangosdev",
+    "console": "Nintendo DS",
+    "mechanism": "native",
+    "platforms": [],
+    "stars": 295,
+    "description": "From-scratch, byte-matching decompilation of Super Mario 64 DS into C/C++, with a live progress atlas and matching tools.",
+    "version": null,
+    "releasedAt": "2026-12-21",
+    "sizeBytes": null,
+    "releaseUrl": "https://github.com/tangosdev/sm64ds-decomp/releases",
+    "licenseId": "MIT",
+    "licenseUrl": "https://api.github.com/licenses/mit",
+    "curated": true
+  },
+  {
     "id": "gustavomorinaga-project-vekta",
     "repo": "gustavomorinaga/project-vekta",
     "title": "Killzone HD",
@@ -536,24 +597,6 @@
     "licenseId": "NOASSERTION",
     "licenseUrl": null,
     "curated": true
-  },
-  {
-    "id": "ibuhs-xenith",
-    "repo": "ibuhs/Xenith",
-    "title": "Xenith",
-    "game": null,
-    "author": "ibuhs",
-    "console": "Xbox 360",
-    "mechanism": "recompiled",
-    "platforms": [],
-    "stars": 46,
-    "description": "One iPhone library for your own games: 74 native Xbox 360 ports recompiled to ARM64 with Metal, Nintendo Switch games, built-in Xbox 360, PS2, GameCube, Wii and Wii U emulators, and Xbox Cloud Gaming and PlayStation Remote Play.",
-    "version": null,
-    "releasedAt": "2026-12-20",
-    "sizeBytes": null,
-    "releaseUrl": "https://github.com/ibuhs/Xenith/releases",
-    "licenseId": null,
-    "licenseUrl": null
   },
   {
     "id": "issdrecomp-issdrecomp",
@@ -658,30 +701,6 @@
     "curated": true
   },
   {
-    "id": "featurejosh-recompia",
-    "repo": "Dittobyte/Recompia",
-    "title": "Pokémon Pokopia",
-    "game": "pokemon-pokopia",
-    "author": "Dittobyte",
-    "console": "Nintendo Switch 2",
-    "mechanism": "recompiled",
-    "platforms": [
-      "Windows",
-      "Linux",
-      "macOS",
-      "Android"
-    ],
-    "stars": 1343,
-    "description": "A cozy life-simulation and sandbox builder with fantastical creatures (Switch 2), recompiled to run natively on Windows, Linux and macOS. Multiplayer, all events, modding, enhancements and more.",
-    "version": "v0.25.9",
-    "releasedAt": "2026-12-20",
-    "sizeBytes": 207734653,
-    "releaseUrl": "https://github.com/Dittobyte/Recompia/releases/tag/v0.25.9",
-    "licenseId": "GPL-3.0",
-    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
-    "curated": true
-  },
-  {
     "id": "xenios-jp-xenios",
     "repo": "xenios-jp/XeniOS",
     "title": "XeniOS",
@@ -701,25 +720,6 @@
     "releaseUrl": "https://github.com/xenios-jp/XeniOS/releases/tag/release-v2.4.5-build-12570",
     "licenseId": "BSD-3-Clause",
     "licenseUrl": "https://api.github.com/licenses/bsd-3-clause",
-    "curated": true
-  },
-  {
-    "id": "tangosdev-sm64ds-decomp",
-    "repo": "tangosdev/sm64ds-decomp",
-    "title": "Super Mario 64 DS",
-    "game": "super-mario-64-ds",
-    "author": "tangosdev",
-    "console": "Nintendo DS",
-    "mechanism": "native",
-    "platforms": [],
-    "stars": 295,
-    "description": "From-scratch, byte-matching decompilation of Super Mario 64 DS into C/C++, with a live progress atlas and matching tools.",
-    "version": null,
-    "releasedAt": "2026-12-20",
-    "sizeBytes": null,
-    "releaseUrl": "https://github.com/tangosdev/sm64ds-decomp/releases",
-    "licenseId": "MIT",
-    "licenseUrl": "https://api.github.com/licenses/mit",
     "curated": true
   },
   {
@@ -799,7 +799,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 165,
+    "stars": 166,
     "description": "Unofficial native PC port of The Order: 1886 for Windows and Linux. Vulkan, native mouse, DLSS/FSR, adaptive memory and smoother warm-cache gameplay. Own game copy required.",
     "version": "v0.2.81",
     "releasedAt": "2026-12-20",
@@ -1280,7 +1280,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 179,
+    "stars": 180,
     "description": "Crackdown native PC port via static recompilation, with high frame rates, 4K rendering, ultrawide support, offline achievements, language selection, TRG launcher, and experimental Linux/Steam Deck support",
     "version": "v1.1.0",
     "releasedAt": "2026-12-20",
@@ -1301,7 +1301,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 61,
+    "stars": 62,
     "description": "Time Crisis 4 on Windows from your own System 256 arcade files. Two linked cabinets on one PC, LAN co-op, 16:9 Arcade Safe 2, 4K rendering, HD HUD, CRT shaders and dual light gun support.",
     "version": "v0.2.19",
     "releasedAt": "2026-12-20",
@@ -1385,7 +1385,7 @@
     "platforms": [
       "Linux"
     ],
-    "stars": 64,
+    "stars": 65,
     "description": "Native Windows PC recompilation of OutRun Online Arcade (Xbox 360/XBLA) using ReXGlue. Requires your own copy.",
     "version": "v0.9.3b",
     "releasedAt": "2026-12-20",
@@ -1450,7 +1450,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 464,
+    "stars": 465,
     "description": "WipEout Omega Collection (PS4) native PC port for Windows and Linux: the game's own x86-64 code on the CPU, a PS4 runtime and the shadPS4 Vulkan video core. Playable, in active development. No game files included. ⭐ Star it if you like it! 💙 Donate: PayPal a.deghbouche@esi-sba.dz or ko-fi.com/abd_dbh",
     "version": "windows-v0.2.82",
     "releasedAt": "2026-12-19",
@@ -1807,7 +1807,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 6269,
+    "stars": 6270,
     "description": "Ship of Harkinian: a PC port of Ocarina of Time built from the decompilation, with widescreen, high framerate and mod support.",
     "version": "9.3.3",
     "releasedAt": "2026-12-19",
@@ -2354,7 +2354,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 97,
+    "stars": 99,
     "description": "Guitar Hero: Warriors of Rock (Xbox 360) recompiled to run natively on PC. Xbox 360 guitars, up to 240 FPS, ultrawide, achievements, DLC read from your own folder, and a launcher that installs the game from your own ISO.",
     "version": "v2.0.0",
     "releasedAt": "2026-12-18",
@@ -2398,7 +2398,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 403,
+    "stars": 404,
     "description": "Experimental static recompilation of Mario Kart 8 Deluxe 4.0.1 for Windows x64 and Linux amd64. Native Vulkan runtime, Mii creator, online play and Steam rooms. Bring your own game files and keys: no ROMs, assets or keys included.",
     "version": "v0.8.1",
     "releasedAt": "2026-12-18",
@@ -2573,7 +2573,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 1796,
+    "stars": 1797,
     "description": "Static recompilation of Donkey Kong Bananza (Switch 2) to native Windows and Linux with Vulkan. 0.7.0 out: ambient occlusion, FXAA, XeSS, high-res and far shadows, NVIDIA Reflex, DLSS model choice, DLSS and AMD FSR 4 frame generation on Linux, RomFS straight from .nup. Requirements: docs/requirements.md. Roadmap: #10. No game files included.",
     "version": "v0.7.1",
     "releasedAt": "2026-12-17",
@@ -2683,7 +2683,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 2496,
+    "stars": 2497,
     "description": "Uncharted: The Nathan Drake Collection running natively on Windows - by SuperMedo",
     "version": "v0.3.17",
     "releasedAt": "2026-12-17",
@@ -2772,7 +2772,7 @@
       "Linux",
       "Android"
     ],
-    "stars": 223,
+    "stars": 224,
     "description": "Gears of War 2 native PC port: the Xbox 360 game statically recompiled to x64 (not an emulator). 1440p/4K, FSR, 4K texture packs, keyboard & mouse, Android in progress. Bring your own copy.",
     "version": "v0.4.21",
     "releasedAt": "2026-12-16",
@@ -3217,7 +3217,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 2665,
+    "stars": 2664,
     "description": "Native PC port of P.T. (runs from your own PS4 game files)",
     "version": "v1.1.3",
     "releasedAt": "2026-12-14",
@@ -3286,7 +3286,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 9325,
+    "stars": 9326,
     "description": "Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64, with a Vulkan renderer. Game files not included.",
     "version": "v0.5.3",
     "releasedAt": "2026-12-14",
@@ -3559,7 +3559,7 @@
     "console": "Xbox 360",
     "mechanism": "native",
     "platforms": [],
-    "stars": 463,
+    "stars": 464,
     "description": "A native PC port of The Darkness (Xbox 360) for Windows, featuring DirectX 11 graphics, mouse and keyboard controls, and customizable settings.",
     "version": null,
     "releasedAt": "2026-12-12",
@@ -3747,7 +3747,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 156,
+    "stars": 157,
     "description": "Amateur Pokémon Legends: Arceus recompilation project. Requires your own game files. More optimizations and size reductions are coming in future updates!",
     "version": "v1.2.4",
     "releasedAt": "2026-12-11",
@@ -4163,7 +4163,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 114,
+    "stars": 115,
     "description": "Static recompilation of Skyward Sword HD for Windows, Linux and macOS (Vulkan / Metal). Unofficial, not affiliated with Nintendo",
     "version": "v0.9.0",
     "releasedAt": "2026-12-09",
@@ -4335,7 +4335,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 6021,
+    "stars": 6022,
     "description": "Bloodborne running natively on Windows 10/11: launcher in 13 languages, DLSS, FSR 3.1/4, unlocked FPS, cheats, mods, one-click updates.",
     "version": "windows-v1.9.9",
     "releasedAt": "2026-12-08",
@@ -4591,7 +4591,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 207,
+    "stars": 208,
     "description": "Native Windows port of inFAMOUS Second Son (PS4): custom runtime + Vulkan renderer derived from shadPS4. Bring your own game.",
     "version": "v0.3.1",
     "releasedAt": "2026-12-06",
@@ -4682,7 +4682,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 1372,
+    "stars": 1373,
     "description": "Native PC port (Linux/Windows) of inFAMOUS Second Son (PS4, CUSA00223) — in development, playable; runs your own game dump; no game or firmware files included. Motion sensor emulation. | Port nativo para PC de inFAMOUS Second Son (em desenvolvimento) — usa o seu próprio dump.",
     "version": "v2026.12.05-6eeab66",
     "releasedAt": "2026-12-05",
@@ -5033,7 +5033,7 @@
     "console": "PC",
     "mechanism": "native",
     "platforms": [],
-    "stars": 215,
+    "stars": 216,
     "description": "Matching decompilation of Red Alert 2: Yuri's Revenge (gamemd.exe 1.001). Not affiliated with EA.",
     "version": "names-2026-12-03",
     "releasedAt": "2026-12-03",
@@ -6379,7 +6379,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 1133,
+    "stars": 1134,
     "description": "A playable preview of Forza Horizon static recompilation",
     "version": "v0.9.5",
     "releasedAt": "2026-11-20",
@@ -6440,7 +6440,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 370,
+    "stars": 371,
     "description": "Conker's Bad Fur Day Recompiled",
     "version": "V0.1.7",
     "releasedAt": "2026-11-19",
@@ -6607,7 +6607,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 324,
+    "stars": 325,
     "description": "A static recompilation of Condemned 2: Bloodshot done with RexGlue.",
     "version": "0.6.1",
     "releasedAt": "2026-11-16",
@@ -7295,7 +7295,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 451,
+    "stars": 452,
     "description": "Super Mario Strikers for PC, Mac, Linux & Nintendo Switch. Ported from decompiled code. Not a recompilation.",
     "version": "v2.0.0",
     "releasedAt": "2026-11-09",
@@ -8852,7 +8852,7 @@
     "console": "Xbox 360",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 465,
+    "stars": 466,
     "description": "Call of Duty 3 (Xbox 360) static recompilation: host runtime, tools and notes",
     "version": null,
     "releasedAt": "2026-10-21",
