@@ -2,10 +2,11 @@ import type { Metadata } from 'next'
 import { Ad } from '@/components/Ads'
 import { notFound } from 'next/navigation'
 import { getEntries, getCounts } from '@/lib/data'
-import { isLang, SITE, SITE_NAME, DICT } from '@/lib/i18n'
+import { isLang, SITE, SITE_NAME, DICT, entryPath } from '@/lib/i18n'
 import { SiteHeader } from '@/components/SiteHeader'
 import { SiteFooter } from '@/components/SiteFooter'
 import { Matrix } from '@/components/Matrix'
+import { toMatrixRows } from '@/lib/matrix'
 
 export const revalidate = 300
 
@@ -58,8 +59,23 @@ export default async function RadarPage({ params }: { params: Params }) {
   const [entries, counts] = await Promise.all([getEntries(lang), getCounts()])
   const t = DICT[lang]
 
+  // The newest thirty, as on the home page: the list is long and changes hourly.
+  const ld = {
+    '@context': 'https://schema.org',
+    '@type': 'ItemList',
+    name: SEO[lang].title,
+    numberOfItems: entries.length,
+    itemListElement: entries.slice(0, 30).map((e, i) => ({
+      '@type': 'ListItem',
+      position: i + 1,
+      url: `${SITE}${entryPath(lang, e.slug)}`,
+      name: e.title,
+    })),
+  }
+
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(ld) }} />
       <SiteHeader lang={lang} counts={counts} />
       <section className="border-b border-hairline">
         <div className="mx-auto max-w-[1400px] px-5 py-10">
@@ -71,7 +87,7 @@ export default async function RadarPage({ params }: { params: Params }) {
       </section>
       <main>
         <Ad unit={1} className="my-8" />
-        <Matrix entries={entries} lang={lang} />
+        <Matrix entries={toMatrixRows(entries)} lang={lang} />
         <Ad unit={8} className="my-10" />
       </main>
       <SiteFooter lang={lang} />

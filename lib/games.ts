@@ -3670,6 +3670,96 @@ export const GAMES: Record<string, GameMeta> = {
       en: "Ryu, a boy who turns into a dragon, grows up on a journey against an order that hunted his kind; this is the PC version released in China.",
     },
   },
+  'mario-party-2': {
+    releasedAt: '1999-12-17',
+    developer: 'Hudson Soft',
+    publisher: 'Nintendo',
+    genres: ['Festa'],
+    summary: {
+      pt: "Tabuleiro e minijogos para quatro, agora com fantasias temáticas para cada mapa e itens comprados na loja.",
+      en: "A board game with minigames for four, now with themed costumes for each map and items bought at the shop.",
+    },
+  },
+  'mario-party-3': {
+    releasedAt: '2000-12-07',
+    developer: 'Hudson Soft',
+    publisher: 'Nintendo',
+    genres: ['Festa'],
+    summary: {
+      pt: "O último Mario Party do Nintendo 64, com um modo de duelo e um modo história para um jogador.",
+      en: "The last Mario Party on the Nintendo 64, with a duel mode and a single-player story mode.",
+    },
+  },
+  'snowboard-kids': {
+    releasedAt: '1997-12-12',
+    developer: 'Racdym',
+    publisher: 'Atlus',
+    genres: ['Corrida', 'Esporte'],
+    summary: {
+      pt: "Corrida de snowboard com itens e pistas de fantasia, de crianças descendo montanhas, parques e até uma cidade.",
+      en: "Snowboard racing with items and fanciful courses, with kids riding down mountains, theme parks and even a town.",
+    },
+  },
+  'the-order-1886': {
+    releasedAt: '2015-02-20',
+    developer: 'Ready at Dawn',
+    publisher: 'Sony Computer Entertainment',
+    genres: ['Tiro em terceira pessoa', 'Ação e aventura'],
+    summary: {
+      pt: "Uma Londres vitoriana alternativa, onde os Cavaleiros da Távola Redonda enfrentam meio-homens com armas de época.",
+      en: "An alternate Victorian London, where the Knights of the Round Table fight half-breeds with period weapons.",
+    },
+  },
+  'shining-force-3': {
+    releasedAt: '1997-12-11',
+    developer: 'Sonic! Software Planning',
+    publisher: 'Sega',
+    genres: ['RPG tático'],
+    summary: {
+      pt: "Batalhas táticas em turnos numa guerra entre a República de Aspinia e o Império de Destonia, contada em três cenários.",
+      en: "Turn-based tactical battles in a war between the Republic of Aspinia and the Empire of Destonia, told in three scenarios.",
+    },
+  },
+  'ninja-blade': {
+    releasedAt: '2009-01-29',
+    developer: 'FromSoftware',
+    publisher: 'Microsoft Game Studios',
+    genres: ['Ação', 'Hack and slash'],
+    summary: {
+      pt: "Um ninja contra uma infestação de parasitas que transforma Tóquio, com lutas contra chefes gigantes.",
+      en: "A ninja against a parasite outbreak that is transforming Tokyo, with fights against giant bosses.",
+    },
+  },
+  'outrun-online-arcade': {
+    releasedAt: '2009-04-15',
+    developer: 'Sumo Digital',
+    publisher: 'Sega',
+    genres: ['Corrida', 'Arcade'],
+    summary: {
+      pt: "OutRun 2006 refeito para download, com as Ferraris e as estradas que se dividem, agora com corridas online.",
+      en: "OutRun 2006 reworked as a download, with the Ferraris and branching roads, now with online races.",
+    },
+  },
+  'ufc-undisputed-3': {
+    releasedAt: '2012-02-14',
+    developer: 'Yuke\'s',
+    publisher: 'THQ',
+    genres: ['Luta', 'Esporte'],
+    summary: {
+      pt: "Luta de MMA licenciada pelo UFC, com as regras do Pride e um modo carreira.",
+      en: "UFC-licensed MMA fighting, with Pride rules and a career mode.",
+    },
+  },
+  'afro-samurai': {
+    releasedAt: '2009-01-27',
+    developer: 'Namco Bandai Games',
+    publisher: 'Namco Bandai Games',
+    genres: ['Ação', 'Hack and slash'],
+    summary: {
+      pt: "Afro busca vingança pela morte do pai, com cortes que fatiam os inimigos e o estilo do anime.",
+      en: "Afro seeks revenge for his father's death, with sword cuts that slice enemies apart and the anime's style.",
+    },
+  },
   wet: {
     releasedAt: '2009-09-15',
     developer: 'Artificial Mind and Movement',

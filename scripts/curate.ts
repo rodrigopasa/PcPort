@@ -22,10 +22,13 @@ type Curation = { game?: string; title: string; console?: string; mechanism?: st
 
 const CURATED: Record<string, Curation> = {
   'OpenDriver2/REDRIVER2': { game: 'driver-2', title: 'Driver 2', console: 'PlayStation' },
+  // Decompilations whose own install guide says they build no playable PC game
+  // carry 'in-progress' ("no playable build yet"), not 'native', since 2026-12-22.
   'Xeeynamo/sotn-decomp': {
     game: 'castlevania-sotn',
     title: 'Castlevania: Symphony of the Night',
     console: 'PlayStation',
+    mechanism: 'in-progress',
   },
   'wipeout-phantom-edition/wipeout-phantom-edition': {
     game: 'wipeout',
@@ -104,7 +107,7 @@ const CURATED: Record<string, Curation> = {
   // ports of PC games, tooling, or ports targeting phones and other consoles,
   // and the quality filter now rejects those at ingestion.
   'projectPiki/pikmin': { game: 'pikmin', title: 'Pikmin', console: 'GameCube' },
-  'projectPiki/pikmin2': { game: 'pikmin-2', title: 'Pikmin 2', console: 'GameCube' },
+  'projectPiki/pikmin2': { game: 'pikmin-2', title: 'Pikmin 2', console: 'GameCube', mechanism: 'in-progress' },
   'adonis-singh/re4': { game: 'resident-evil-4', title: 'Resident Evil 4', console: 'GameCube' },
   // Transferred: the project moved from SNO2207 to the OpenSmash-Ultimate
   // organisation, so the old path vanished from the catalog and the curation
@@ -209,11 +212,13 @@ const CURATED: Record<string, Curation> = {
     game: 'majoras-mask',
     title: "The Legend of Zelda: Majora's Mask",
     console: 'Nintendo 64',
+    mechanism: 'in-progress',
   },
   'zeldaret/botw': {
     game: 'breath-of-the-wild',
     title: 'The Legend of Zelda: Breath of the Wild',
     console: 'Nintendo Switch',
+    mechanism: 'in-progress',
   },
   'AbdelmoumenDeghbouche/wipeout_pc': {
     game: 'wipeout-omega-collection',
@@ -248,6 +253,7 @@ const CURATED: Record<string, Curation> = {
     game: 'minecraft-lce',
     title: 'Minecraft: Legacy Console Edition',
     console: 'Xbox 360',
+    mechanism: 'in-progress',
   },
   'pret/pokeruby': {
     game: 'pokemon-ruby',
@@ -268,11 +274,13 @@ const CURATED: Record<string, Curation> = {
     game: 'pokemon-diamond',
     title: 'Pokémon Diamond',
     console: 'Nintendo DS',
+    mechanism: 'in-progress',
   },
   'pret/pokeplatinum': {
     game: 'pokemon-platinum',
     title: 'Pokémon Platinum',
     console: 'Nintendo DS',
+    mechanism: 'in-progress',
   },
   'pret/pokeheartgold': {
     game: 'pokemon-heartgold',
@@ -482,7 +490,7 @@ const CURATED: Record<string, Curation> = {
     console: 'Xbox 360',
   },
   'GiZcesi/OpenTricky': { game: 'ssx-tricky', title: 'SSX Tricky', console: 'PlayStation 2' },
-  'kirklandsig/halo2-decompiled': { game: 'halo-2', title: 'Halo 2', console: 'Xbox' },
+  'kirklandsig/halo2-decompiled': { game: 'halo-2', title: 'Halo 2', console: 'Xbox', mechanism: 'in-progress' },
   'wivi514/Dead_Rising_2_Case_Zero_Xenon_Recomp': {
     game: 'dead-rising-2-case-zero',
     title: 'Dead Rising 2: Case Zero',
@@ -946,6 +954,21 @@ const CURATED: Record<string, Curation> = {
   "Guuzzeji/otogi-xunchain": { game: "otogi", title: "Otogi: Myth of Demons", console: "Xbox", mechanism: "recompiled" },
   "efm-games/scarface-recomp": { game: "scarface-twiy", title: "Scarface: The World Is Yours", console: "Xbox", mechanism: "recompiled" },
 
+  // Twentieth batch, 22 December. Gauntlet: Dark Legacy and the Budokai Tenkaichi 4
+  // mod go without a game record: the arcade release has no known day, and a fan
+  // mod is not the game it was made from.
+  "n64hub/mario-party-2-recomp": { game: "mario-party-2", title: "Mario Party 2", console: "Nintendo 64", mechanism: "recompiled" },
+  "n64hub/mario-party-3-recomp": { game: "mario-party-3", title: "Mario Party 3", console: "Nintendo 64", mechanism: "recompiled" },
+  "cdlewis/snowboardkids-recomp": { game: "snowboard-kids", title: "Snowboard Kids", console: "Nintendo 64", mechanism: "recompiled" },
+  "DivinusX/a-port-of-the-order-1886-thats-actually-alive": { game: "the-order-1886", title: "The Order: 1886", console: "PlayStation 4" },
+  "mattkuhnQAAI/sfiii-native": { game: "shining-force-3", title: "Shining Force III", console: "Sega Saturn", mechanism: "recompiled" },
+  "meathax/gauntletdarkleg": { title: "Gauntlet: Dark Legacy", console: "Arcade", mechanism: "recompiled" },
+  "OriginalSwayze/ninja-blade-enhanced-edition-recomp": { game: "ninja-blade", title: "Ninja Blade", console: "Xbox 360", mechanism: "recompiled" },
+  "CaiusCodes/Outrun-Online-Arcade-XBLA-PC-Recomp": { game: "outrun-online-arcade", title: "OutRun Online Arcade", console: "Xbox 360", mechanism: "recompiled" },
+  "monscriser/UFC3MONS": { game: "ufc-undisputed-3", title: "UFC Undisputed 3", console: "Xbox 360", mechanism: "recompiled" },
+  "LomoXSoft/AfroSamuraiRecomp": { game: "afro-samurai", title: "Afro Samurai", console: "Xbox 360", mechanism: "recompiled" },
+  "visibou/htrecomp": { game: "hydro-thunder-hurricane", title: "Hydro Thunder Hurricane", console: "Xbox 360", mechanism: "recompiled" },
+  "recomp-code/dbz-bt4-recomp": { title: "Dragon Ball Z: Budokai Tenkaichi 4 (mod de Budokai Tenkaichi 3)", console: "PlayStation 2", mechanism: "recompiled" },
   // Nineteenth batch, 17 December: what discovery added since 28 November. Ridge
   // Racer V, Tekken 6 and Perfect Dark Zero have new ports; Resistance arrives whole.
   "springah/daytona_recomp": { game: "daytona-usa", title: "Daytona USA", console: "Xbox 360", mechanism: "recompiled" },
@@ -998,7 +1021,6 @@ const CURATED: Record<string, Curation> = {
   "IAndrewJJ/EnchantedArmsRecomp": { game: "enchanted-arms", title: "Enchanted Arms", console: "Xbox 360", mechanism: "recompiled" },
   "recomp-code/street-recomp-v3": { game: "nba-street-v3", title: "NBA Street V3", console: "PlayStation 2", mechanism: "recompiled" },
   "BytesNRust/spirited-drive": { game: "nfs-se", title: "The Need for Speed: Special Edition", console: "PC", mechanism: "native" },
-  "artemnikonov/hpengine": { title: "Harry Potter: Pedra Filosofal, Câmara Secreta e Prisioneiro de Azkaban", console: "PC", mechanism: "native" },
   "kerokline/BreathOfFire3PCPort": { game: "breath-of-fire-3", title: "Breath of Fire III", console: "PC", mechanism: "native" },
   "xenosagaport/xenosaga-trilogy-port": { title: "Xenosaga (trilogia)", console: "PlayStation 2", mechanism: "native" },
   "kensaiken/TvC-Stars": { game: "tatsunoko-vs-capcom", title: "Tatsunoko vs. Capcom: Ultimate All-Stars", console: "Wii", mechanism: "recompiled" },

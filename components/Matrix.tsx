@@ -3,8 +3,8 @@
 import { Fragment, useMemo, useState, useId } from 'react'
 import Link from 'next/link'
 import type { Lang, Mechanism } from '@/lib/db/schema'
-import type { Entry } from '@/lib/data'
-import { formatDate, gameYear } from '@/lib/format'
+import type { MatrixRow } from '@/lib/matrix'
+import { formatDate } from '@/lib/format'
 import { DICT, contributePath, entryPath } from '@/lib/i18n'
 import { ArrowRight } from './Icon'
 import { StatusChip } from './StatusChip'
@@ -26,7 +26,7 @@ const TONE: Record<Mechanism, string> = {
   'in-progress': 'text-progress',
 }
 
-export function Matrix({ entries, lang }: { entries: Entry[]; lang: Lang }) {
+export function Matrix({ entries, lang }: { entries: MatrixRow[]; lang: Lang }) {
   const t = DICT[lang]
   const [q, setQ] = useState('')
   const [consoleFilter, setConsoleFilter] = useState('')
@@ -38,7 +38,7 @@ export function Matrix({ entries, lang }: { entries: Entry[]; lang: Lang }) {
   const consoles = useMemo(() => [...new Set(entries.map((e) => e.console))].sort(), [entries])
 
   const needle = q.trim().toLowerCase()
-  const matchesText = (e: Entry) =>
+  const matchesText = (e: MatrixRow) =>
     !needle ||
     e.title.toLowerCase().includes(needle) ||
     e.console.toLowerCase().includes(needle) ||
@@ -189,7 +189,7 @@ export function Matrix({ entries, lang }: { entries: Entry[]; lang: Lang }) {
                   </td>
                   <td className={`${CELL} text-[13px] text-muted`}>{e.console}</td>
                   <td className={`${CELL} tabular hidden text-[13px] text-muted xl:table-cell`}>
-                    {gameYear(e.gameMeta) ?? '—'}
+                    {e.year ?? '—'}
                   </td>
                   <td
                     className={`${CELL} hidden whitespace-nowrap text-[13px] text-muted md:table-cell`}
@@ -216,10 +216,10 @@ export function Matrix({ entries, lang }: { entries: Entry[]; lang: Lang }) {
                       <div className="expand grid gap-6 lg:grid-cols-[1.2fr_1fr]">
                         <div>
                           <p className="max-w-[68ch] text-[14px] leading-relaxed text-muted">
-                            {e.gameMeta?.summary ?? e.repoDescription}
+                            {e.summary}
                           </p>
                           <ol className="mt-4 space-y-1.5">
-                            {e.installSteps.slice(0, 4).map((s, i) => (
+                            {e.steps.map((s, i) => (
                               <li key={i} className="flex gap-3 text-[13px] leading-relaxed">
                                 <span className="tabular shrink-0 text-faint">
                                   {String(i + 1).padStart(2, '0')}

@@ -49,6 +49,23 @@ export type Candidate = {
  * catches nothing.
  */
 const DENIED: Record<string, string> = {
+  // Judged on 2026-12-22.
+  "IvanBarbosaFilho/Yakuza-Pc-Port":
+    "the repository holds files from the game disc (SLUS_213.48, MAIN.BIN, OGRE4.CVM)",
+  "ibuhs/Xenith":
+    "runs on iOS only, not on a PC",
+  "dfdx047/Bonfire":
+    "runs on Android only, not on a PC",
+  "rages4calm/pcenginerecomp":
+    "not a game port: recompiler or decompilation tooling the ports are built with",
+  "fabiangreffrath/taradino":
+    "a PC game, not a console game brought to the PC",
+  "gibbo101/ra2-decomp":
+    "a PC game, not a console game brought to the PC",
+  "marinohardin/AwayTeamEF":
+    "a PC game, not a console game brought to the PC",
+  "artemnikonov/hpengine":
+    "PC games: the PC Harry Potter titles were made for the PC, not brought from a console",
   // Judged on 2026-12-17.
   "YottaFlamingo/GTA6-Vice-City-Desktop-Research":
     "no code: a README about a GTA VI PC port, from a three-star account, the shape of malware bait",

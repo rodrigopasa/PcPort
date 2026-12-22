@@ -17,6 +17,7 @@ import { SiteFooter } from '@/components/SiteFooter'
 import { Ad } from '@/components/Ads'
 import { LeadBand } from '@/components/LeadBand'
 import { Matrix } from '@/components/Matrix'
+import { toMatrixRows } from '@/lib/matrix'
 import { ArrowRight } from '@/components/Icon'
 
 export const revalidate = 300
@@ -191,7 +192,7 @@ export default async function Home({ params }: { params: Promise<{ lang: string 
       <main id="conteudo">
         <h2 className="sr-only">{lang === 'pt' ? 'Todos os ports' : 'Every port'}</h2>
         <Ad unit={1} className="my-8" />
-        <Matrix entries={entries} lang={lang} />
+        <Matrix entries={toMatrixRows(entries)} lang={lang} />
         <Ad unit={8} className="my-10" />
       </main>
       <SiteFooter lang={lang} />

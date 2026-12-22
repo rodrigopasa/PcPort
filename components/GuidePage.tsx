@@ -9,6 +9,7 @@ import type { Lang, Mechanism } from '@/lib/db/schema'
 import { SiteHeader } from './SiteHeader'
 import { SiteFooter } from './SiteFooter'
 import { Matrix } from './Matrix'
+import { toMatrixRows } from '@/lib/matrix'
 import { ArrowRight } from './Icon'
 
 const h2 = 'text-[11px] tracking-[0.16em] uppercase text-faint'
@@ -132,7 +133,7 @@ export async function GuidePage({ lang, slug }: { lang: Lang; slug: string }) {
       <main id="conteudo">
         <Ad unit={1} className="my-8" />
         {guide.kind === 'list' ? (
-          <Matrix entries={entries} lang={lang} />
+          <Matrix entries={toMatrixRows(entries)} lang={lang} />
         ) : (
           <DecompArticle lang={lang} all={all} />
         )}
@@ -170,8 +171,22 @@ export async function GuidesIndex({ lang }: { lang: Lang }) {
   const live = liveGuides(all)
   const t = DICT[lang]
 
+  const ld = {
+    '@context': 'https://schema.org',
+    '@type': 'ItemList',
+    name: t.guides,
+    numberOfItems: live.length,
+    itemListElement: live.map(({ guide }, i) => ({
+      '@type': 'ListItem',
+      position: i + 1,
+      url: `${SITE}${guidePath(lang, guide.slug[lang])}`,
+      name: guide.h1[lang],
+    })),
+  }
+
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(ld) }} />
       <SiteHeader lang={lang} counts={counts} />
       <section className="border-b border-hairline">
         <div className="mx-auto max-w-[1400px] px-5 py-10">

@@ -128,7 +128,7 @@
     "game": "breath-of-the-wild",
     "author": "zeldaret",
     "console": "Nintendo Switch",
-    "mechanism": "native",
+    "mechanism": "in-progress",
     "platforms": [],
     "stars": 2537,
     "description": "Decompilation of The Legend of Zelda: Breath of the Wild (Switch 1.5.0)",
@@ -144,7 +144,7 @@
     "id": "n64hub-mario-party-3-recomp",
     "repo": "n64hub/mario-party-3-recomp",
     "title": "Mario Party 3",
-    "game": null,
+    "game": "mario-party-3",
     "author": "n64hub",
     "console": "Nintendo 64",
     "mechanism": "recompiled",
@@ -159,7 +159,8 @@
     "sizeBytes": 100794368,
     "releaseUrl": "https://github.com/n64hub/mario-party-3-recomp/releases/tag/v0.2.123",
     "licenseId": "GPL-3.0",
-    "licenseUrl": "https://api.github.com/licenses/gpl-3.0"
+    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
+    "curated": true
   },
   {
     "id": "genissonemilio-shadowofthecolossuspc",
@@ -237,7 +238,7 @@
     "game": "halo-2",
     "author": "kirklandsig",
     "console": "Xbox",
-    "mechanism": "native",
+    "mechanism": "in-progress",
     "platforms": [],
     "stars": 198,
     "description": "Halo 2 decompilation (decomp) for the original Xbox: a matching decompilation of the retail game into C/C++ source, rebuilt byte for byte, toward native PC, Linux and handheld ports. Contributors welcome. Source only; bring your own disc.",
@@ -336,7 +337,7 @@
     "id": "n64hub-mario-party-2-recomp",
     "repo": "n64hub/mario-party-2-recomp",
     "title": "Mario Party 2",
-    "game": null,
+    "game": "mario-party-2",
     "author": "n64hub",
     "console": "Nintendo 64",
     "mechanism": "recompiled",
@@ -351,7 +352,8 @@
     "sizeBytes": 96448512,
     "releaseUrl": "https://github.com/n64hub/mario-party-2-recomp/releases/tag/v0.2.101",
     "licenseId": "GPL-3.0",
-    "licenseUrl": "https://api.github.com/licenses/gpl-3.0"
+    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
+    "curated": true
   },
   {
     "id": "tangosdev-sm64ds-decomp",
@@ -460,24 +462,6 @@
     "curated": true
   },
   {
-    "id": "ibuhs-xenith",
-    "repo": "ibuhs/Xenith",
-    "title": "Xenith",
-    "game": null,
-    "author": "ibuhs",
-    "console": "Xbox 360",
-    "mechanism": "recompiled",
-    "platforms": [],
-    "stars": 50,
-    "description": "One iPhone library for your own games: 74 native Xbox 360 ports recompiled to ARM64 with Metal, Nintendo Switch games, built-in Xbox 360, PS2, GameCube, Wii and Wii U emulators, and Xbox Cloud Gaming and PlayStation Remote Play.",
-    "version": null,
-    "releasedAt": "2026-12-22",
-    "sizeBytes": null,
-    "releaseUrl": "https://github.com/ibuhs/Xenith/releases",
-    "licenseId": null,
-    "licenseUrl": null
-  },
-  {
     "id": "mzzvxm-larecomp",
     "repo": "mzzvxm/LARecomp",
     "title": "Midnight Club: Los Angeles",
@@ -499,10 +483,10 @@
   {
     "id": "divinusx-a-port-of-the-order-1886-thats-actually-alive",
     "repo": "DivinusX/a-port-of-the-order-1886-thats-actually-alive",
-    "title": "Order: 1886",
-    "game": null,
+    "title": "The Order: 1886",
+    "game": "the-order-1886",
     "author": "DivinusX",
-    "console": "PC",
+    "console": "PlayStation 4",
     "mechanism": "native",
     "platforms": [
       "Windows",
@@ -515,7 +499,8 @@
     "sizeBytes": 202691302,
     "releaseUrl": "https://github.com/DivinusX/a-port-of-the-order-1886-thats-actually-alive/releases/tag/v0.2.84",
     "licenseId": "GPL-2.0",
-    "licenseUrl": "https://api.github.com/licenses/gpl-2.0"
+    "licenseUrl": "https://api.github.com/licenses/gpl-2.0",
+    "curated": true
   },
   {
     "id": "guuzzeji-otogi-xunchain",
@@ -587,10 +572,10 @@
   {
     "id": "mattkuhnqaai-sfiii-native",
     "repo": "mattkuhnQAAI/sfiii-native",
-    "title": "Sfiii",
-    "game": null,
+    "title": "Shining Force III",
+    "game": "shining-force-3",
     "author": "mattkuhnQAAI",
-    "console": "PC",
+    "console": "Sega Saturn",
     "mechanism": "recompiled",
     "platforms": [
       "Windows",
@@ -604,16 +589,17 @@
     "sizeBytes": 420497115,
     "releaseUrl": "https://github.com/mattkuhnQAAI/sfiii-native/releases/tag/v0.9.7",
     "licenseId": "MIT",
-    "licenseUrl": "https://api.github.com/licenses/mit"
+    "licenseUrl": "https://api.github.com/licenses/mit",
+    "curated": true
   },
   {
     "id": "meathax-gauntletdarkleg",
     "repo": "meathax/gauntletdarkleg",
-    "title": "Gauntlet Dark Legacy for the retail DL 2",
+    "title": "Gauntlet: Dark Legacy",
     "game": null,
     "author": "meathax",
-    "console": "PC",
-    "mechanism": "native",
+    "console": "Arcade",
+    "mechanism": "recompiled",
     "platforms": [
       "Windows",
       "Linux",
@@ -626,7 +612,8 @@
     "sizeBytes": 993000287,
     "releaseUrl": "https://github.com/meathax/gauntletdarkleg/releases/tag/v2.6",
     "licenseId": null,
-    "licenseUrl": null
+    "licenseUrl": null,
+    "curated": true
   },
   {
     "id": "virtualonno-lain",
@@ -732,11 +719,11 @@
   {
     "id": "originalswayze-ninja-blade-enhanced-edition-recomp",
     "repo": "OriginalSwayze/ninja-blade-enhanced-edition-recomp",
-    "title": "Ninja Blade Enhanced Edition",
-    "game": null,
+    "title": "Ninja Blade",
+    "game": "ninja-blade",
     "author": "OriginalSwayze",
     "console": "Xbox 360",
-    "mechanism": "in-progress",
+    "mechanism": "recompiled",
     "platforms": [],
     "stars": 70,
     "description": "Ninja Blade (Xbox 360) running natively on Windows: modern graphics, high frame rates, keyboard and mouse. Work in progress, testers welcome. Needs your own disc image.",
@@ -745,7 +732,8 @@
     "sizeBytes": 235234323,
     "releaseUrl": "https://github.com/OriginalSwayze/ninja-blade-enhanced-edition-recomp/releases/tag/v2.1.3",
     "licenseId": null,
-    "licenseUrl": null
+    "licenseUrl": null,
+    "curated": true
   },
   {
     "id": "mr-finster-vf2-recomp",
@@ -1044,29 +1032,6 @@
     "releasedAt": "2026-12-21",
     "sizeBytes": 92070964,
     "releaseUrl": "https://github.com/lakshya16157/midtown-madness-3-PC-Native/releases/tag/v2.8.11",
-    "licenseId": "GPL-3.0",
-    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
-    "curated": true
-  },
-  {
-    "id": "artemnikonov-hpengine",
-    "repo": "artemnikonov/hpengine",
-    "title": "Harry Potter: Pedra Filosofal, Câmara Secreta e Prisioneiro de Azkaban",
-    "game": null,
-    "author": "artemnikonov",
-    "console": "PC",
-    "mechanism": "native",
-    "platforms": [
-      "Windows",
-      "Linux",
-      "macOS"
-    ],
-    "stars": 107,
-    "description": "Unofficial, open-source engine port of the Harry Potter PC games: Philosopher's / Sorcerer's Stone (2001), Chamber of Secrets (2002) and Prisoner of Azkaban (2004). Native on macOS, Windows and Linux. Requires your own game files. Fan project, not affiliated with Warner Bros. or EA.",
-    "version": "v1.4.4",
-    "releasedAt": "2026-12-21",
-    "sizeBytes": 119870501,
-    "releaseUrl": "https://github.com/artemnikonov/hpengine/releases/tag/v1.4.4",
     "licenseId": "GPL-3.0",
     "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
     "curated": true
@@ -1452,7 +1417,7 @@
     "game": "pokemon-platinum",
     "author": "pret",
     "console": "Nintendo DS",
-    "mechanism": "native",
+    "mechanism": "in-progress",
     "platforms": [],
     "stars": 636,
     "description": "Decompilation of Pokémon Platinum",
@@ -1566,26 +1531,6 @@
     "licenseId": "GPL-3.0",
     "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
     "curated": true
-  },
-  {
-    "id": "fabiangreffrath-taradino",
-    "repo": "fabiangreffrath/taradino",
-    "title": "Rise of the Triad",
-    "game": null,
-    "author": "fabiangreffrath",
-    "console": "PC",
-    "mechanism": "native",
-    "platforms": [
-      "Windows"
-    ],
-    "stars": 63,
-    "description": "SDL3 Port of Rise of the Triad",
-    "version": "20261220",
-    "releasedAt": "2026-12-20",
-    "sizeBytes": 3071231,
-    "releaseUrl": "https://github.com/fabiangreffrath/taradino/releases/tag/20261220",
-    "licenseId": "GPL-2.0",
-    "licenseUrl": "https://api.github.com/licenses/gpl-2.0"
   },
   {
     "id": "mango77x-mhforever",
@@ -1829,7 +1774,7 @@
     "id": "caiuscodes-outrun-online-arcade-xbla-pc-recomp",
     "repo": "CaiusCodes/Outrun-Online-Arcade-XBLA-PC-Recomp",
     "title": "OutRun Online Arcade",
-    "game": null,
+    "game": "outrun-online-arcade",
     "author": "CaiusCodes",
     "console": "Xbox 360",
     "mechanism": "recompiled",
@@ -1843,7 +1788,8 @@
     "sizeBytes": 26255396,
     "releaseUrl": "https://github.com/CaiusCodes/Outrun-Online-Arcade-XBLA-PC-Recomp/releases/tag/v0.9.3b",
     "licenseId": "NOASSERTION",
-    "licenseUrl": null
+    "licenseUrl": null,
+    "curated": true
   },
   {
     "id": "abdelmoumendeghbouche-knack-pc",
@@ -1912,7 +1858,7 @@
     "id": "monscriser-ufc3mons",
     "repo": "monscriser/UFC3MONS",
     "title": "UFC Undisputed 3",
-    "game": null,
+    "game": "ufc-undisputed-3",
     "author": "monscriser",
     "console": "Xbox 360",
     "mechanism": "recompiled",
@@ -1927,7 +1873,8 @@
     "sizeBytes": 304252080,
     "releaseUrl": "https://github.com/monscriser/UFC3MONS/releases/tag/1.0.20-UFC3MONS",
     "licenseId": "MIT",
-    "licenseUrl": "https://api.github.com/licenses/mit"
+    "licenseUrl": "https://api.github.com/licenses/mit",
+    "curated": true
   },
   {
     "id": "mstan-megamanxsnesrecomp",
@@ -3021,26 +2968,6 @@
     "curated": true
   },
   {
-    "id": "dfdx047-bonfire",
-    "repo": "dfdx047/Bonfire",
-    "title": "Bonfire",
-    "game": null,
-    "author": "dfdx047",
-    "console": "Xbox 360",
-    "mechanism": "recompiled",
-    "platforms": [
-      "Android"
-    ],
-    "stars": 43,
-    "description": "Bonfire: native Android ports of DS1 and DS2 SotFS (Xbox 360 static recompilation, ReXGlue, Vulkan). Bring your own disc. · Nativo no Android · Nativo en Android",
-    "version": "v0.6.2",
-    "releasedAt": "2026-12-17",
-    "sizeBytes": 183770965,
-    "releaseUrl": "https://github.com/dfdx047/Bonfire/releases/tag/v0.6.2",
-    "licenseId": "GPL-3.0",
-    "licenseUrl": "https://api.github.com/licenses/gpl-3.0"
-  },
-  {
     "id": "james2doyle-ffta-recomp",
     "repo": "james2doyle/ffta-recomp",
     "title": "Final Fantasy Tactics Advance",
@@ -3254,7 +3181,7 @@
     "id": "lomoxsoft-afrosamurairecomp",
     "repo": "LomoXSoft/AfroSamuraiRecomp",
     "title": "Afro Samurai",
-    "game": null,
+    "game": "afro-samurai",
     "author": "LomoXSoft",
     "console": "Xbox 360",
     "mechanism": "recompiled",
@@ -3269,7 +3196,8 @@
     "sizeBytes": 1954606,
     "releaseUrl": "https://github.com/LomoXSoft/AfroSamuraiRecomp/releases/tag/v0.4.0",
     "licenseId": "GPL-3.0",
-    "licenseUrl": "https://api.github.com/licenses/gpl-3.0"
+    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
+    "curated": true
   },
   {
     "id": "zolaware-reblue",
@@ -3543,7 +3471,7 @@
     "game": "pikmin-2",
     "author": "projectPiki",
     "console": "GameCube",
-    "mechanism": "native",
+    "mechanism": "in-progress",
     "platforms": [],
     "stars": 397,
     "description": "A decompilation of Pikmin 2 (USA) brought to you by fans of the series.",
@@ -3770,24 +3698,6 @@
     "licenseId": "GPL-3.0",
     "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
     "curated": true
-  },
-  {
-    "id": "rages4calm-pcenginerecomp",
-    "repo": "rages4calm/pcenginerecomp",
-    "title": "Pcenginerecomp",
-    "game": null,
-    "author": "rages4calm",
-    "console": "PC",
-    "mechanism": "recompiled",
-    "platforms": [],
-    "stars": 40,
-    "description": "Static recompilation toolkit for native PC Engine and TurboGrafx-16/CD-ROM² ports, with C++20 code generation, CD overlay discovery, a shared runtime and development tools.",
-    "version": null,
-    "releasedAt": "2026-12-13",
-    "sizeBytes": null,
-    "releaseUrl": "https://github.com/rages4calm/pcenginerecomp/releases",
-    "licenseId": "MIT",
-    "licenseUrl": "https://api.github.com/licenses/mit"
   },
   {
     "id": "portingpete-the-darkness-recomp",
@@ -4935,11 +4845,11 @@
   {
     "id": "cdlewis-snowboardkids-recomp",
     "repo": "cdlewis/snowboardkids-recomp",
-    "title": "Snowboardkids",
-    "game": null,
+    "title": "Snowboard Kids",
+    "game": "snowboard-kids",
     "author": "cdlewis",
-    "console": "PC",
-    "mechanism": "native",
+    "console": "Nintendo 64",
+    "mechanism": "recompiled",
     "platforms": [
       "Windows",
       "Linux",
@@ -4952,7 +4862,8 @@
     "sizeBytes": 105648128,
     "releaseUrl": "https://github.com/cdlewis/snowboardkids-recomp/releases/tag/v1.0.10",
     "licenseId": "GPL-3.0",
-    "licenseUrl": "https://api.github.com/licenses/gpl-3.0"
+    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
+    "curated": true
   },
   {
     "id": "sonicnext-dev-marathonrecomp",
@@ -5091,24 +5002,6 @@
     "curated": true
   },
   {
-    "id": "gibbo101-ra2-decomp",
-    "repo": "gibbo101/ra2-decomp",
-    "title": "Red Alert 2: Yuri's Revenge",
-    "game": null,
-    "author": "gibbo101",
-    "console": "PC",
-    "mechanism": "native",
-    "platforms": [],
-    "stars": 226,
-    "description": "Matching decompilation of Red Alert 2: Yuri's Revenge (gamemd.exe 1.001). Not affiliated with EA.",
-    "version": "names-2026-12-03",
-    "releasedAt": "2026-12-03",
-    "sizeBytes": 2519918,
-    "releaseUrl": "https://github.com/gibbo101/ra2-decomp/releases/tag/names-2026-12-03",
-    "licenseId": "NOASSERTION",
-    "licenseUrl": null
-  },
-  {
     "id": "samienazi-infamous2-port",
     "repo": "SamiEnazi/infamous2-port",
     "title": "inFAMOUS 2",
@@ -5240,29 +5133,6 @@
     "licenseId": "NOASSERTION",
     "licenseUrl": null,
     "curated": true
-  },
-  {
-    "id": "marinohardin-awayteamef",
-    "repo": "marinohardin/AwayTeamEF",
-    "title": "Away Team EF",
-    "game": null,
-    "author": "marinohardin",
-    "console": "PC",
-    "mechanism": "native",
-    "platforms": [
-      "Windows",
-      "Linux",
-      "macOS",
-      "Android"
-    ],
-    "stars": 41,
-    "description": "Star Trek: Voyager - Elite Force, AwayTeam Edition: Single player, Co-Op Campaign, and Holomatch multiplayer in one app on Mac/Windows/Linux, with native feel and modern networking. Unofficial; fork of VoyagerSP-Android. Requires the retail game data.",
-    "version": "macos-v1.5.1",
-    "releasedAt": "2026-12-01",
-    "sizeBytes": 18139640,
-    "releaseUrl": "https://github.com/marinohardin/AwayTeamEF/releases/tag/macos-v1.5.1",
-    "licenseId": "GPL-2.0",
-    "licenseUrl": "https://api.github.com/licenses/gpl-2.0"
   },
   {
     "id": "pascalpixel-alchemy",
@@ -5740,7 +5610,7 @@
     "game": "majoras-mask",
     "author": "zeldaret",
     "console": "Nintendo 64",
-    "mechanism": "native",
+    "mechanism": "in-progress",
     "platforms": [],
     "stars": 1815,
     "description": "Decompilation of The Legend of Zelda: Majora's Mask",
@@ -6365,27 +6235,6 @@
     "curated": true
   },
   {
-    "id": "ivanbarbosafilho-yakuza-pc-port",
-    "repo": "IvanBarbosaFilho/Yakuza-Pc-Port",
-    "title": "Yakuza",
-    "game": null,
-    "author": "IvanBarbosaFilho",
-    "console": "PC",
-    "mechanism": "native",
-    "platforms": [
-      "Windows",
-      "Linux"
-    ],
-    "stars": 40,
-    "description": "",
-    "version": "V2.0.0",
-    "releasedAt": "2026-11-21",
-    "sizeBytes": 124832248,
-    "releaseUrl": "https://github.com/IvanBarbosaFilho/Yakuza-Pc-Port/releases/tag/V2.0.0",
-    "licenseId": null,
-    "licenseUrl": null
-  },
-  {
     "id": "arcanite24-pinyon-shift",
     "repo": "arcanite24/pinyon-shift",
     "title": "Forza Horizon",
@@ -6498,7 +6347,7 @@
     "game": "minecraft-lce",
     "author": "GRAnimated",
     "console": "Xbox 360",
-    "mechanism": "native",
+    "mechanism": "in-progress",
     "platforms": [],
     "stars": 635,
     "description": "11.217% - Decompilation of Minecraft: Legacy Console Edition",
@@ -8131,8 +7980,8 @@
   {
     "id": "visibou-htrecomp",
     "repo": "visibou/htrecomp",
-    "title": "Htrecomp",
-    "game": null,
+    "title": "Hydro Thunder Hurricane",
+    "game": "hydro-thunder-hurricane",
     "author": "visibou",
     "console": "Xbox 360",
     "mechanism": "recompiled",
@@ -8144,7 +7993,8 @@
     "sizeBytes": 17875120,
     "releaseUrl": "https://github.com/visibou/htrecomp/releases/tag/2.2.0",
     "licenseId": null,
-    "licenseUrl": null
+    "licenseUrl": null,
+    "curated": true
   },
   {
     "id": "saulob-marvel-ultimate-alliance-bundle-recompiled",
@@ -8603,10 +8453,10 @@
   {
     "id": "recomp-code-dbz-bt4-recomp",
     "repo": "recomp-code/dbz-bt4-recomp",
-    "title": "Dbz Bt 4",
+    "title": "Dragon Ball Z: Budokai Tenkaichi 4 (mod de Budokai Tenkaichi 3)",
     "game": null,
     "author": "recomp-code",
-    "console": "PC",
+    "console": "PlayStation 2",
     "mechanism": "recompiled",
     "platforms": [
       "Windows",
@@ -8619,7 +8469,8 @@
     "sizeBytes": 86651907,
     "releaseUrl": "https://github.com/recomp-code/dbz-bt4-recomp/releases/tag/v2.5.6",
     "licenseId": "GPL-3.0",
-    "licenseUrl": "https://api.github.com/licenses/gpl-3.0"
+    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
+    "curated": true
   },
   {
     "id": "parkerallan-doa3-recomp",
@@ -9410,7 +9261,7 @@
     "game": "pokemon-diamond",
     "author": "pret",
     "console": "Nintendo DS",
-    "mechanism": "native",
+    "mechanism": "in-progress",
     "platforms": [],
     "stars": 563,
     "description": "Decompilation of Pokémon Diamond/Pearl",
@@ -11338,7 +11189,7 @@
     "game": "castlevania-sotn",
     "author": "Xeeynamo",
     "console": "PlayStation",
-    "mechanism": "native",
+    "mechanism": "in-progress",
     "platforms": [],
     "stars": 1270,
     "description": "Decompilation of Castlevania: Symphony of the Night (PSX, PSP, Saturn)",

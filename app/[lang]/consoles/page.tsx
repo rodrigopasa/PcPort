@@ -58,8 +58,22 @@ export default async function ConsolesPage({ params }: { params: Params }) {
   const [consoles, counts] = await Promise.all([getConsoles(lang), getCounts()])
   const t = DICT[lang]
 
+  const ld = {
+    '@context': 'https://schema.org',
+    '@type': 'ItemList',
+    name: t.consoles,
+    numberOfItems: consoles.length,
+    itemListElement: consoles.map((c, i) => ({
+      '@type': 'ListItem',
+      position: i + 1,
+      url: `${SITE}/${lang}/console/${c.slug}`,
+      name: c.name,
+    })),
+  }
+
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(ld) }} />
       <SiteHeader lang={lang} counts={counts} />
       <main className="mx-auto max-w-[1400px] px-5 pb-20">
         <div className="py-10">
