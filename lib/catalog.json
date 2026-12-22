@@ -304,7 +304,7 @@
       "macOS",
       "iOS"
     ],
-    "stars": 410,
+    "stars": 411,
     "description": "The iOS and MacOS port of Xenia, the Xbox 360 Emulator Research project.",
     "version": "release-v2.4.7-build-12582",
     "releasedAt": "2026-12-22",
@@ -432,10 +432,10 @@
     ],
     "stars": 64,
     "description": "Native PC port of Valkyrie Profile 2: Silmeria (USA, SLUS-21452) by static recompilation with PS2Recomp: native renderer and audio, no GS/VU1/SPU2 emulation. No game data or keys included.",
-    "version": "v0.1.8",
+    "version": "v0.1.9",
     "releasedAt": "2026-12-22",
     "sizeBytes": 452279508,
-    "releaseUrl": "https://github.com/TheBozos/VP2S_Recomp/releases/tag/v0.1.8",
+    "releaseUrl": "https://github.com/TheBozos/VP2S_Recomp/releases/tag/v0.1.9",
     "licenseId": "NOASSERTION",
     "licenseUrl": null,
     "curated": true
@@ -470,7 +470,7 @@
     "console": "Xbox 360",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 425,
+    "stars": 426,
     "description": "A static recompilation of Midnight Club: Los Angeles (Complete Edition) for Windows and Linux (x86-64), built on the ReXGlue SDK.",
     "version": "code-493b6068d118",
     "releasedAt": "2026-12-22",
@@ -537,7 +537,7 @@
       "Linux",
       "Android"
     ],
-    "stars": 1349,
+    "stars": 1350,
     "description": "A cozy life-simulation and sandbox builder with fantastical creatures (Switch 2), recompiled to run natively on Windows, Linux and macOS. Multiplayer, all events, modding, enhancements and more.",
     "version": "v0.25.11",
     "releasedAt": "2026-12-22",
@@ -756,6 +756,63 @@
     "licenseUrl": "https://api.github.com/licenses/cc-by-4.0"
   },
   {
+    "id": "soyjxck-dod3-recomp",
+    "repo": "soyjxck/dod3-recomp",
+    "title": "Drakengard 3",
+    "game": "drakengard-3",
+    "author": "soyjxck",
+    "console": "PlayStation 3",
+    "mechanism": "recompiled",
+    "platforms": [],
+    "stars": 426,
+    "description": "Drakengard 3 (PS3) static recompilation using ps3recomp",
+    "version": null,
+    "releasedAt": "2026-12-22",
+    "sizeBytes": null,
+    "releaseUrl": "https://github.com/soyjxck/dod3-recomp/releases",
+    "licenseId": "NOASSERTION",
+    "licenseUrl": null,
+    "curated": true
+  },
+  {
+    "id": "pepperbelly01-gr2-xberecomp",
+    "repo": "PepperBelly01/GR2-XBERecomp",
+    "title": "Tom Clancy's Ghost Recon 2 e Summit Strike",
+    "game": null,
+    "author": "PepperBelly01",
+    "console": "Xbox",
+    "mechanism": "recompiled",
+    "platforms": [],
+    "stars": 71,
+    "description": "Unofficial native PC port of Tom Clancy's Ghost Recon 2 and Ghost Recon 2: Summit Strike (Xbox), made with Xbox XBE Recomp. No game assets included.",
+    "version": "v1.6",
+    "releasedAt": "2026-12-22",
+    "sizeBytes": 76204312,
+    "releaseUrl": "https://github.com/PepperBelly01/GR2-XBERecomp/releases/tag/v1.6",
+    "licenseId": "MIT",
+    "licenseUrl": "https://api.github.com/licenses/mit",
+    "curated": true
+  },
+  {
+    "id": "pmret-papermario",
+    "repo": "pmret/papermario",
+    "title": "Paper Mario",
+    "game": "paper-mario",
+    "author": "pmret",
+    "console": "Nintendo 64",
+    "mechanism": "native",
+    "platforms": [],
+    "stars": 1638,
+    "description": "Decompilation of Paper Mario (Nintendo 64)",
+    "version": null,
+    "releasedAt": "2026-12-22",
+    "sizeBytes": null,
+    "releaseUrl": "https://github.com/pmret/papermario/releases",
+    "licenseId": null,
+    "licenseUrl": null,
+    "curated": true
+  },
+  {
     "id": "mattkuhnqaai-sfiii-native",
     "repo": "mattkuhnQAAI/sfiii-native",
     "title": "Shining Force III",
@@ -873,7 +930,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 198,
+    "stars": 199,
     "description": "Unofficial native PC port of Gran Turismo 5 (PS3), made by static recompilation: not an emulator. Windows and Linux. Needs your own GT5 disc: Europe, North America or Asia, version 1.00 up to 2.17. Code and tools only: no game files, keys or firmware.",
     "version": "v0.1.272",
     "releasedAt": "2026-12-21",
@@ -1318,7 +1375,7 @@
     "platforms": [
       "Linux"
     ],
-    "stars": 2253,
+    "stars": 2252,
     "description": "Native Windows port of Shadow of the Colossus (PS4, CUSA08809) - bring your own game dump. Port nativo para PC.",
     "version": "v0.81",
     "releasedAt": "2026-12-21",
@@ -1766,25 +1823,6 @@
     "releaseUrl": "https://github.com/BytesNRust/spirited-drive/releases/tag/v0.18.0",
     "licenseId": "GPL-3.0",
     "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
-    "curated": true
-  },
-  {
-    "id": "soyjxck-dod3-recomp",
-    "repo": "soyjxck/dod3-recomp",
-    "title": "Drakengard 3",
-    "game": "drakengard-3",
-    "author": "soyjxck",
-    "console": "PlayStation 3",
-    "mechanism": "recompiled",
-    "platforms": [],
-    "stars": 426,
-    "description": "Drakengard 3 (PS3) static recompilation using ps3recomp",
-    "version": null,
-    "releasedAt": "2026-12-20",
-    "sizeBytes": null,
-    "releaseUrl": "https://github.com/soyjxck/dod3-recomp/releases",
-    "licenseId": "NOASSERTION",
-    "licenseUrl": null,
     "curated": true
   },
   {
@@ -2819,7 +2857,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 2749,
+    "stars": 2750,
     "description": "Static recompilation of Link's Awakening (Switch) to native macOS, Windows, Linux, iOS and Android.",
     "version": "v0.6.4",
     "releasedAt": "2026-12-18",
@@ -2907,7 +2945,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 1798,
+    "stars": 1799,
     "description": "Static recompilation of Donkey Kong Bananza (Switch 2) to native Windows and Linux with Vulkan. 0.7.0 out: ambient occlusion, FXAA, XeSS, high-res and far shadows, NVIDIA Reflex, DLSS model choice, DLSS and AMD FSR 4 frame generation on Linux, RomFS straight from .nup. Requirements: docs/requirements.md. Roadmap: #10. No game files included.",
     "version": "v0.7.1",
     "releasedAt": "2026-12-17",
@@ -2953,7 +2991,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 787,
+    "stars": 788,
     "description": "",
     "version": "1.7.0",
     "releasedAt": "2026-12-17",
@@ -3017,7 +3055,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 2503,
+    "stars": 2502,
     "description": "Uncharted: The Nathan Drake Collection running natively on Windows - by SuperMedo",
     "version": "v0.3.17",
     "releasedAt": "2026-12-17",
@@ -3229,7 +3267,7 @@
     "console": "Xbox 360",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 165,
+    "stars": 166,
     "description": "An unofficial PC port of Saints Row (2006) via static recompilation.",
     "version": "V2",
     "releasedAt": "2026-12-16",
@@ -3401,7 +3439,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 103,
+    "stars": 104,
     "description": "Spyro 1/2/3 Recompilation",
     "version": "v0.5.1",
     "releasedAt": "2026-12-15",
@@ -3769,7 +3807,7 @@
     "console": "Xbox 360",
     "mechanism": "native",
     "platforms": [],
-    "stars": 464,
+    "stars": 463,
     "description": "A native PC port of The Darkness (Xbox 360) for Windows, featuring DirectX 11 graphics, mouse and keyboard controls, and customizable settings.",
     "version": null,
     "releasedAt": "2026-12-12",
@@ -3872,7 +3910,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 609,
+    "stars": 610,
     "description": "The 2012 Forza Horizon, native on Windows and Linux, and online again: Horizon World, leaderboards and Rivals on a public server you can also self-host. Bring your own copy.",
     "version": "v0.5.0",
     "releasedAt": "2026-12-11",
@@ -4194,25 +4232,6 @@
     "curated": true
   },
   {
-    "id": "pepperbelly01-gr2-xberecomp",
-    "repo": "PepperBelly01/GR2-XBERecomp",
-    "title": "Tom Clancy's Ghost Recon 2 e Summit Strike",
-    "game": null,
-    "author": "PepperBelly01",
-    "console": "Xbox",
-    "mechanism": "recompiled",
-    "platforms": [],
-    "stars": 71,
-    "description": "Unofficial native PC port of Tom Clancy's Ghost Recon 2 and Ghost Recon 2: Summit Strike (Xbox), made with Xbox XBE Recomp. No game assets included.",
-    "version": "v1.5",
-    "releasedAt": "2026-12-10",
-    "sizeBytes": 76200411,
-    "releaseUrl": "https://github.com/PepperBelly01/GR2-XBERecomp/releases/tag/v1.5",
-    "licenseId": "MIT",
-    "licenseUrl": "https://api.github.com/licenses/mit",
-    "curated": true
-  },
-  {
     "id": "ravencaio-tlou-remastered-pc",
     "repo": "ravencaio/tlou-remastered-pc",
     "title": "The Last of Us Remastered",
@@ -4289,7 +4308,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 121,
+    "stars": 123,
     "description": "Static recompilation of Skyward Sword HD for Windows, Linux and macOS (Vulkan / Metal). Unofficial, not affiliated with Nintendo",
     "version": "v0.9.0",
     "releasedAt": "2026-12-09",
@@ -4461,7 +4480,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 6027,
+    "stars": 6028,
     "description": "Bloodborne running natively on Windows 10/11: launcher in 13 languages, DLSS, FSR 3.1/4, unlocked FPS, cheats, mods, one-click updates.",
     "version": "windows-v1.9.9",
     "releasedAt": "2026-12-08",
@@ -4673,7 +4692,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 207,
+    "stars": 206,
     "description": "Native Windows port of inFAMOUS Second Son (PS4): custom runtime + Vulkan renderer derived from shadPS4. Bring your own game.",
     "version": "v0.3.1",
     "releasedAt": "2026-12-06",
@@ -4742,7 +4761,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 1377,
+    "stars": 1376,
     "description": "Native PC port (Linux/Windows) of inFAMOUS Second Son (PS4, CUSA00223) — in development, playable; runs your own game dump; no game or firmware files included. Motion sensor emulation. | Port nativo para PC de inFAMOUS Second Son (em desenvolvimento) — usa o seu próprio dump.",
     "version": "v2026.12.05-6eeab66",
     "releasedAt": "2026-12-05",
@@ -5052,7 +5071,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 434,
+    "stars": 435,
     "description": "inFAMOUS 2 (PS3) as a native PC program for Windows and Linux: Setup recompiles YOUR copy on your PC (static recompilation, Vulkan). No game files included.",
     "version": "v0.6.4",
     "releasedAt": "2026-12-02",
@@ -5265,7 +5284,7 @@
     "console": "Xbox",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 559,
+    "stars": 560,
     "description": "An unofficial original Xbox version PC port of Splinter Cell: Double Agent via static recompilation.",
     "version": "V4",
     "releasedAt": "2026-11-30",
@@ -5632,7 +5651,7 @@
     "console": "Xbox 360",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 126,
+    "stars": 127,
     "description": "An unofficial PC port of Far Cry Instincts: Predator via static recompilation.",
     "version": "V2",
     "releasedAt": "2026-11-27",
@@ -7898,7 +7917,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 34550,
+    "stars": 34549,
     "description": "PlayStation 4 emulator for Windows, Linux, macOS and FreeBSD written in C++",
     "version": "v.0.21.0",
     "releasedAt": "2026-10-30",
@@ -8694,25 +8713,6 @@
     "curated": true
   },
   {
-    "id": "pmret-papermario",
-    "repo": "pmret/papermario",
-    "title": "Paper Mario",
-    "game": "paper-mario",
-    "author": "pmret",
-    "console": "Nintendo 64",
-    "mechanism": "native",
-    "platforms": [],
-    "stars": 1638,
-    "description": "Decompilation of Paper Mario (Nintendo 64)",
-    "version": null,
-    "releasedAt": "2026-10-23",
-    "sizeBytes": null,
-    "releaseUrl": "https://github.com/pmret/papermario/releases",
-    "licenseId": null,
-    "licenseUrl": null,
-    "curated": true
-  },
-  {
     "id": "sp00nznet-redalert2-recomp",
     "repo": "sp00nznet/redalert2-recomp",
     "title": "Command & Conquer: Red Alert 2",
@@ -9488,7 +9488,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 126,
+    "stars": 125,
     "description": "Fan PC port of WET (Xbox 360) using ReXGlue. Does not include game files.",
     "version": "v0.6.0",
     "releasedAt": "2026-10-05",
@@ -9549,7 +9549,7 @@
     "console": "GameCube",
     "mechanism": "native",
     "platforms": [],
-    "stars": 421,
+    "stars": 422,
     "description": "Resident Evil 4 (GameCube, G4BE08 debug build) — complete byte-identical decompilation to C/C++",
     "version": null,
     "releasedAt": "2026-10-02",
