@@ -1,20 +1,30 @@
 import assert from 'node:assert/strict'
 import test from 'node:test'
 import vm from 'node:vm'
-import { CONSENT_KEY, googleSignals, gtagBootstrap, readConsent } from './consent'
+import { CONSENT_KEY, consentBootstrap, googleSignals, readConsent } from './consent'
 
 const DAY = 24 * 60 * 60 * 1000
 
-/** Runs the Google tag bootstrap against a stored value and returns what it queued. */
-function boot(stored: string | null) {
+/** Runs the consent bootstrap against a stored value: what it queued for gtag and for GPT. */
+function run(stored: string | null) {
   const ctx: Record<string, unknown> = {
     localStorage: { getItem: (k: string) => (k === CONSENT_KEY ? stored : null) },
   }
   ctx.window = ctx
   vm.createContext(ctx)
-  vm.runInContext(gtagBootstrap('G-TEST'), ctx)
+  vm.runInContext(consentBootstrap(), ctx)
   // Through JSON: objects made inside the vm have another realm's prototypes.
-  return JSON.parse(JSON.stringify((ctx.dataLayer as IArguments[]).map((a) => Array.from(a)))) as unknown[][]
+  const gtag = JSON.parse(JSON.stringify((ctx.dataLayer as IArguments[]).map((a) => Array.from(a)))) as unknown[][]
+  // Run GPT's queue against a stub that records the privacy setting.
+  let privacy: unknown = null
+  const g = ctx.googletag as { cmd: (() => void)[] }
+  ;(ctx.googletag as Record<string, unknown>).pubads = () => ({ setPrivacySettings: (p: unknown) => (privacy = p) })
+  g.cmd.forEach((f) => f())
+  return { gtag, privacy: JSON.parse(JSON.stringify(privacy)) as { nonPersonalizedAds: boolean } }
+}
+
+function boot(stored: string | null) {
+  return run(stored).gtag
 }
 
 function withStorage<T>(stored: string | null, fn: () => T): T {
@@ -31,12 +41,21 @@ function withStorage<T>(stored: string | null, fn: () => T): T {
 const saved = (over: Record<string, unknown>) =>
   JSON.stringify({ v: 1, analytics: true, ads: false, at: new Date().toISOString(), ...over })
 
-test('with no choice, consent mode starts with every signal denied, before the config', () => {
-  const q = boot(null)
-  const iDefault = q.findIndex((a) => a[0] === 'consent' && a[1] === 'default')
-  const iConfig = q.findIndex((a) => a[0] === 'config')
-  assert.ok(iDefault >= 0 && iDefault < iConfig)
-  assert.deepEqual(q[iDefault][2], googleSignals(null))
+test('with no choice, every consent signal starts denied and ads non-personalised', () => {
+  const { gtag, privacy } = run(null)
+  const d = gtag.find((a) => a[0] === 'consent' && a[1] === 'default')
+  assert.deepEqual(d?.[2], googleSignals(null))
+  assert.deepEqual(privacy, { nonPersonalizedAds: true })
+  // Analytics itself is configured by the JoinAds script, never twice.
+  assert.equal(
+    gtag.some((a) => a[0] === 'config'),
+    false,
+  )
+})
+
+test('agreeing to ads lifts the non-personalised flag, and only that does', () => {
+  assert.deepEqual(run(saved({ ads: true })).privacy, { nonPersonalizedAds: false })
+  assert.deepEqual(run(saved({ ads: false })).privacy, { nonPersonalizedAds: true })
 })
 
 test('the bootstrap and readConsent read a stored choice the same way', () => {

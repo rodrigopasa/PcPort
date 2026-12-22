@@ -60,11 +60,13 @@ export function googleSignals(c: Consent | null) {
 }
 
 /**
- * The Google tag's bootstrap. It reads the stored choice itself, with the same
- * rules as readConsent, because it must set consent mode's default before the
- * tag's first command and runs before any React code.
+ * Consent defaults for Google, set before any Google code loads. It reads the
+ * stored choice itself, with the same rules as readConsent, because it runs
+ * ahead of React: the JoinAds script loads Analytics and Ad Manager on its
+ * own, and consent mode needs its default before the tag's first command,
+ * and Ad Manager its privacy setting before the first slot.
  */
-export function gtagBootstrap(gaId: string) {
+export function consentBootstrap() {
   return [
     'window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}',
     'var c=null;try{c=JSON.parse(localStorage.getItem(' + JSON.stringify(CONSENT_KEY) + '))}catch(e){}',
@@ -72,6 +74,7 @@ export function gtagBootstrap(gaId: string) {
     "var a=ok&&c.analytics===true?'granted':'denied',d=ok&&c.ads===true?'granted':'denied';",
     "gtag('consent','default',{analytics_storage:a,ad_storage:d,ad_user_data:d,ad_personalization:d});",
     "gtag('set','ads_data_redaction',d==='denied');",
-    `gtag('js',new Date());gtag('config',${JSON.stringify(gaId)});`,
+    'window.googletag=window.googletag||{cmd:[]};',
+    "googletag.cmd.push(function(){googletag.pubads().setPrivacySettings({nonPersonalizedAds:d!=='granted'})});",
   ].join('')
 }

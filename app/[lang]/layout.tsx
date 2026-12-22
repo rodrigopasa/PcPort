@@ -3,7 +3,9 @@ import { notFound } from 'next/navigation'
 import { Archivo, Spline_Sans_Mono } from 'next/font/google'
 import { isLang, SITE, SITE_NAME, DICT } from '@/lib/i18n'
 import { ServiceWorker } from '@/components/ServiceWorker'
+import Script from 'next/script'
 import { AdsRuntime } from '@/components/Ads'
+import { consentBootstrap } from '@/lib/consent'
 import '../globals.css'
 
 // Self-hosted at build time by next/font — no render-blocking request to Google.
@@ -83,6 +85,11 @@ export default async function LangLayout({
         </a>
         {children}
         <ServiceWorker />
+        {/* Before any Google code: the JoinAds script loads Analytics and Ad
+            Manager itself, and both read their consent defaults from here. */}
+        <Script id="consent-defaults" strategy="beforeInteractive">
+          {consentBootstrap()}
+        </Script>
         <AdsRuntime lang={lang} />
       </body>
     </html>

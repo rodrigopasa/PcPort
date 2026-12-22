@@ -51,14 +51,14 @@ type Row = [string, string, string, string]
 const STORAGE: Record<Lang, Row[]> = {
   pt: [
     ['pcport-consent', 'PCPort, no seu aparelho', 'Guarda a sua escolha de cookies', '12 meses'],
-    ['utm_*', 'PCPort, no seu aparelho', 'De onde veio a visita, para os anúncios', 'Até fechar a aba'],
+    ['navegation, _idpg', 'JoinAds', 'Quantas páginas você viu hoje e qual é a atual, para o preço dos anúncios', 'navegation: 24 horas'],
     ['Cache do app', 'PCPort, no seu aparelho', 'Abrir páginas já vistas sem internet', 'Até limpar o navegador'],
     ['_ga, _ga_*', 'Google Analytics', 'Medição de audiência (só com permissão)', 'Até 2 anos'],
     ['Cookies de anúncio', 'Google', 'Entregar, limitar repetição e medir anúncios', 'Definido pelo Google'],
   ],
   en: [
     ['pcport-consent', 'PCPort, on your device', 'Keeps your cookie choice', '12 months'],
-    ['utm_*', 'PCPort, on your device', 'Where the visit came from, for the ads', 'Until the tab closes'],
+    ['navegation, _idpg', 'JoinAds', 'How many pages you saw today and which one is current, to price the ads', 'navegation: 24 hours'],
     ['App cache', 'PCPort, on your device', 'Open pages already seen without a connection', 'Until you clear the browser'],
     ['_ga, _ga_*', 'Google Analytics', 'Audience measurement (only with permission)', 'Up to 2 years'],
     ['Ad cookies', 'Google', 'Serve ads, cap repetition and measure them', 'Set by Google'],
@@ -129,8 +129,8 @@ export async function PrivacyPage({ lang }: { lang: Lang }) {
           <h3 className="mt-8 text-[15px] font-semibold text-ink">{pt ? 'Anúncios' : 'Ads'}</h3>
           <p className={p}>
             {pt
-              ? 'Os anúncios mantêm o site grátis. São vendidos pela JoinAds e servidos pelo Google Ad Manager, e aparecem com ou sem a sua permissão:'
-              : 'Ads keep the site free. They are sold by JoinAds and served by Google Ad Manager, and they appear with or without your permission:'}
+              ? 'Os anúncios mantêm o site grátis. São vendidos pela JoinAds, cujo script carrega o Google Ad Manager e o Google Analytics, e aparecem com ou sem a sua permissão:'
+              : 'Ads keep the site free. They are sold by JoinAds, whose script loads Google Ad Manager and Google Analytics, and they appear with or without your permission:'}
           </p>
           <ul className={ul}>
             <li>
@@ -140,13 +140,13 @@ export async function PrivacyPage({ lang }: { lang: Lang }) {
             </li>
             <li>
               {pt
-                ? 'Com permissão (LGPD, art. 7º, I), o Google pode escolher o anúncio pelo seu histórico de navegação, e carregamos o script de segmentação da JoinAds.'
-                : 'With permission (LGPD art. 7, I), Google may choose the ad from your browsing history, and we load JoinAds’ targeting script.'}
+                ? 'Com permissão (LGPD, art. 7º, I), o Google pode escolher o anúncio pelo seu histórico de navegação.'
+                : 'With permission (LGPD art. 7, I), Google may choose the ad from your browsing history.'}
             </li>
             <li>
               {pt
-                ? 'Em toda página, depois de 10 segundos, contamos a visualização para a JoinAds: o endereço da página e o endereço de onde você veio. Isso é a contagem que a rede de anúncios usa para pagar o site, por interesse legítimo, e não leva nome nem e-mail.'
-                : 'On every page, after 10 seconds, the view is counted for JoinAds: the page address and the address you came from. That is the count the ad network uses to pay the site, on the basis of legitimate interest, and it carries no name or email.'}
+                ? 'O script da JoinAds registra, em toda página, o endereço dela, de onde você veio, o país e como cada anúncio foi exibido, e guarda no navegador quantas páginas você viu no dia. É a contagem que a rede usa para precificar e pagar os anúncios, por interesse legítimo, e não leva nome nem e-mail.'
+                : 'On every page, the JoinAds script records its address, where you came from, the country and how each ad was shown, and keeps in the browser how many pages you saw that day. That is the count the network uses to price and pay for the ads, on the basis of legitimate interest, and it carries no name or email.'}
             </li>
           </ul>
           <p className={p}>
@@ -209,7 +209,7 @@ export async function PrivacyPage({ lang }: { lang: Lang }) {
           <h2 className={h2}>{pt ? 'Com quem os dados são compartilhados' : 'Who the data is shared with'}</h2>
           <ul className={ul}>
             <li>{pt ? 'Google: anúncios (Ad Manager) e medição (Analytics).' : 'Google: ads (Ad Manager) and measurement (Analytics).'}</li>
-            <li>{pt ? 'JoinAds: venda dos anúncios e contagem de visualizações.' : 'JoinAds: ad sales and view counting.'}</li>
+            <li>{pt ? 'JoinAds: venda e exibição dos anúncios, e contagem de visualizações.' : 'JoinAds: ad sales and serving, and view counting.'}</li>
             <li>{pt ? 'Cloudflare: entrega e proteção do site, e contagem de visitas sem cookies.' : 'Cloudflare: delivery and protection of the site, and cookieless visit counts.'}</li>
             <li>{pt ? 'GitHub: só o conteúdo técnico dos envios do formulário, sem nome nem e-mail.' : 'GitHub: only the technical content of form submissions, without name or email.'}</li>
           </ul>

@@ -1,48 +1,41 @@
 'use client'
 
 /**
- * Google Ad Manager (via JoinAds) and Google Analytics.
+ * Ads through the JoinAds header script, which runs the whole stack itself:
+ * it loads Google Ad Manager and Google Analytics, defines the interstitial
+ * and the top anchor, and turns every `<div joinadscode="…">` on the page into
+ * an ad slot. This file only places those blocks and adapts the script to a
+ * site whose pages change without a reload.
  *
- * The tags came written for WordPress, and three things in them do not carry
- * over to this site:
+ * Three things the script does not do here on its own, so this file does:
  *
- *  - `id_post_wp` was a WordPress post id. Here it is the page path, which is
- *    what identifies a page on this site.
- *  - The JoinAds pageview read the id from `<link rel="shortlink">`, which only
- *    WordPress prints. With none on the page it threw, so the path is sent.
- *  - Pages here change without a reload. Every page change is a new pageview
- *    for JoinAds, a new page path for targeting, and the content slots of the
- *    page that left are destroyed so the next page can define its own.
+ *  - It replaces each `[joinadscode]` element with one of its own. React must
+ *    never own that element, or the next page change would try to remove a
+ *    node that is no longer there: each block is markup inside a wrapper, set
+ *    once, which is the only node React keeps.
+ *  - It reads the blocks once, on load. Its SPA mode would reread them after a
+ *    page change, but that mode is off in the configuration JoinAds serves for
+ *    pcport.org, so every page change asks it to process the page again, as
+ *    that mode would, and steps aside if JoinAds ever turns it on.
+ *  - A slot keeps its div id across pages ("Content1" on both), and Ad Manager
+ *    refuses a second slot for an id in use, so a block leaving the page
+ *    destroys its slot.
  *
- * The UTM values are kept for the visit in sessionStorage and go into the
- * targeting of every page after the first. The original rewrote every link on
- * the page to carry them, which here would do nothing: links navigate by their
- * React props, not by the href in the DOM.
- *
- * Consent (lib/consent.ts): until the visitor agrees, Analytics runs in
- * consent mode without cookies, every ad is requested non-personalised and
- * the JoinAds targeting script is not loaded. The banner sits in the fixed
- * column above the bottom unit.
+ * Consent (lib/consent.ts): the defaults are set before any of this loads, in
+ * the layout. Until the visitor agrees, Analytics keeps no cookies and every
+ * ad is requested non-personalised (npa=1). The banner sits above the fixed
+ * bottom unit and never over it.
  */
 
 import Script from 'next/script'
 import { usePathname } from 'next/navigation'
-import { useEffect, useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import type { Lang } from '@/lib/db/schema'
-import {
-  CONSENT_EVENT,
-  CONSENT_OPEN,
-  googleSignals,
-  gtagBootstrap,
-  readConsent,
-  type Consent,
-} from '@/lib/consent'
+import { CONSENT_EVENT, CONSENT_OPEN, googleSignals, readConsent, type Consent } from '@/lib/consent'
 import { ConsentBanner } from './Consent'
 
-const NETWORK = '/23369082083/pcport.org'
-const GA_ID = 'G-HBTKX9NFN7'
-const JOINADS_ID = '23369082083'
-const UTM = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content'] as const
+/** The header script JoinAds issued for pcport.org on 2026-12-22. */
+const HEADER_SCRIPT = 'https://cdn.joinads.me/myad3876375245.js'
 
 /** The content units sold by the network. Each may appear once per page. */
 export type AdUnit = 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9
@@ -53,13 +46,16 @@ declare global {
   interface Window {
     googletag: Gpt
     dataLayer: unknown[]
-    dataJoinAds: unknown[]
-    kvp?: (id: string) => void
     gtag?: (...args: unknown[]) => void
+    /** The JoinAds core, once its header script has run. */
+    wrapper?: { processAds?: () => Promise<unknown>; config?: { spa?: { enabled?: boolean } } }
   }
 }
 
-let primed = false
+function gpt(): Gpt {
+  window.googletag = window.googletag || { cmd: [] }
+  return window.googletag
+}
 
 /**
  * Non-personalised ads unless the visitor agreed. setPrivacySettings, not the
@@ -67,58 +63,42 @@ let primed = false
  * `npa=1` on the ad request, which is the flag Ad Manager acts on.
  */
 function personalise(c: Consent | null) {
-  window.googletag.pubads().setPrivacySettings({ nonPersonalizedAds: !c?.ads })
+  gpt().cmd.push(() => window.googletag.pubads().setPrivacySettings({ nonPersonalizedAds: !c?.ads }))
+}
+
+function destroySlot(id: string) {
+  const g = gpt()
+  g.cmd.push(() => {
+    const gone = g.pubads().getSlots().filter((s: Gpt) => s.getSlotElementId() === id)
+    if (gone.length) g.destroySlots(gone)
+  })
 }
 
 /**
- * The command queue. The first call of a page load queues the privacy setting
- * ahead of anything else, so no slot, content or page-level, is ever requested
- * before it: content units mount before AdsRuntime does.
+ * The markup JoinAds reads. Set as HTML so React owns only the wrapper: the
+ * script swaps the inner element for its own, and React never looks inside.
  */
-function gpt(): Gpt {
-  window.googletag = window.googletag || { cmd: [] }
-  if (!primed) {
-    primed = true
-    const c = readConsent()
-    window.googletag.cmd.push(() => personalise(c))
-  }
-  return window.googletag
+function Block({ code, attrs = {} }: { code: string; attrs?: Record<string, string> }) {
+  const extra = Object.entries(attrs)
+    .map(([k, v]) => ` ${k}="${v}"`)
+    .join('')
+  return <div suppressHydrationWarning dangerouslySetInnerHTML={{ __html: `<div joinadscode="${code}"${extra}></div>` }} />
 }
 
-function utm(): Record<string, string[]> {
-  const out: Record<string, string[]> = {}
-  try {
-    const params = new URLSearchParams(window.location.search)
-    for (const k of UTM) {
-      const v = params.get(k)
-      if (v) sessionStorage.setItem(k, v)
-      const kept = v ?? sessionStorage.getItem(k)
-      if (kept) out[k] = [kept]
-    }
-  } catch {
-    // Storage blocked: the current URL is still read above.
+/** The fixed unit's box, when it is anchored at the bottom and showing. */
+function bottomAdHeight(): number {
+  let el = document.getElementById('Fixed')?.parentElement ?? null
+  while (el && el !== document.body) {
+    const s = getComputedStyle(el)
+    if (s.position === 'fixed') return s.display === 'none' || s.bottom !== '0px' ? 0 : el.offsetHeight
+    el = el.parentElement
   }
-  return out
-}
-
-function pageview(path: string) {
-  try {
-    const body = new FormData()
-    body.append('url', window.location.href)
-    body.append('domain', window.location.hostname)
-    body.append('id_post', path)
-    body.append('referrer', document.referrer)
-    navigator.sendBeacon?.('https://pageview.joinads.me/api/pages', body) ||
-      fetch('https://pageview.joinads.me/api/pages', { method: 'POST', body, keepalive: true })
-  } catch {
-    // A lost pageview is not worth an error on the page.
-  }
+  return 0
 }
 
 /**
- * Loaded once from the layout. Defines the page-level units (interstitial,
- * top anchor, fixed bottom) and keeps targeting and pageviews in step with
- * navigation.
+ * Loaded once from the layout: the header script, the fixed bottom unit, the
+ * consent banner, and the page change handling described above.
  */
 export function AdsRuntime({ lang }: { lang: Lang }) {
   const path = usePathname()
@@ -126,6 +106,12 @@ export function AdsRuntime({ lang }: { lang: Lang }) {
   const [consent, setConsent] = useState<Consent | null>(null)
   // null: closed. 'ask': no choice yet. 'edit': reopened from the footer.
   const [banner, setBanner] = useState<null | 'ask' | 'edit'>(null)
+  const [lift, setLift] = useState(0)
+  const first = useRef(true)
+
+  useEffect(() => {
+    setMobile(window.matchMedia('(max-width: 767px)').matches)
+  }, [])
 
   // The stored choice, the banner when there is none, and every later change.
   useEffect(() => {
@@ -137,7 +123,7 @@ export function AdsRuntime({ lang }: { lang: Lang }) {
       setConsent(c)
       window.gtag?.('consent', 'update', googleSignals(c))
       window.gtag?.('set', 'ads_data_redaction', !c.ads)
-      gpt().cmd.push(() => personalise(c))
+      personalise(c)
     }
     const reopen = () => setBanner('edit')
     window.addEventListener(CONSENT_EVENT, changed)
@@ -148,97 +134,45 @@ export function AdsRuntime({ lang }: { lang: Lang }) {
     }
   }, [])
 
-  // Page-level units, once per load.
+  // While the banner is up, it rides on top of the fixed unit, whose height
+  // is known only once an ad fills it (and is zero when none does).
   useEffect(() => {
-    const isMobile = window.matchMedia('(max-width: 767px)').matches
-    setMobile(isMobile)
-    const g = gpt()
-    g.cmd.push(() => {
-      // Once per load, whatever React does: a second definition of the same
-      // div is an error, and React runs effects twice in development.
-      if (g.pubads().getSlots().some((s: Gpt) => s.getSlotElementId() === 'Fixed_slot')) return
-      g.setConfig({
-        lazyLoad: { fetchMarginPercent: 20, renderMarginPercent: 10, mobileScaling: 2.0 },
-        collapseDiv: 'ON_NO_FILL',
-      })
-      const interstitial = g.defineOutOfPageSlot(
-        `${NETWORK}/Pcport_WEB_Interstitial_20261125`,
-        g.enums.OutOfPageFormat.INTERSTITIAL,
-      )
-      interstitial?.addService(g.pubads())
-      const anchor = g.defineOutOfPageSlot(
-        `${NETWORK}/Pcport_WEB_Anchor_20261125`,
-        g.enums.OutOfPageFormat.TOP_ANCHOR,
-      )
-      anchor?.addService(g.pubads())
-      const fixed = g.defineSlot(
-        isMobile ? `${NETWORK}/Pcport_MOBILE_Fixed_20261125` : `${NETWORK}/Pcport_WEB_Fixed_20261125`,
-        isMobile ? [[320, 50]] : [[728, 90]],
-        'Fixed_slot',
-      )
-      fixed?.addService(g.pubads())
-      g.enableServices()
-      if (interstitial) g.display(interstitial)
-      if (anchor) g.display(anchor)
-      if (fixed) g.display('Fixed_slot')
-    })
-  }, [])
+    if (!banner) return
+    const measure = () => setLift(bottomAdHeight())
+    measure()
+    const timer = window.setInterval(measure, 1000)
+    return () => window.clearInterval(timer)
+  }, [banner])
 
-  // Every page: its path and the visit's UTM values as targeting, and a pageview.
+  // A page change: let the new page's blocks reach the DOM, then have the
+  // script read them. The first page is the script's own load.
   useEffect(() => {
-    const g = gpt()
-    g.cmd.push(() => g.setConfig({ targeting: { id_post_wp: [path], ...utm() } }))
-    window.dataJoinAds = window.dataJoinAds || []
-    window.dataJoinAds.push(['track', 'PageView'])
-    const timer = window.setTimeout(() => pageview(path), 10_000)
-    return () => window.clearTimeout(timer)
+    if (first.current) {
+      first.current = false
+      return
+    }
+    const frame = window.requestAnimationFrame(() => {
+      const w = window.wrapper
+      if (w?.config?.spa?.enabled) return
+      w?.processAds?.().catch(() => {})
+    })
+    return () => window.cancelAnimationFrame(frame)
   }, [path])
 
   return (
     <>
-      <Script src="https://securepubads.g.doubleclick.net/tag/js/gpt.js" strategy="afterInteractive" />
-      <Script src={`https://www.googletagmanager.com/gtag/js?id=${GA_ID}`} strategy="afterInteractive" />
-      <Script id="gtag-init" strategy="afterInteractive">
-        {gtagBootstrap(GA_ID)}
-      </Script>
-      {consent?.ads ? (
-        <Script
-          src="https://script.joinads.me/kvp.js"
-          // Not lazyOnload: it waits for the window load event, which has
-          // already fired by the time this component mounts, so it never ran.
-          strategy="afterInteractive"
-          onLoad={() => window.kvp?.(JOINADS_ID)}
-        />
-      ) : null}
+      <Script src={HEADER_SCRIPT} strategy="afterInteractive" />
 
-      {/* Fixed bottom unit. The body keeps room for it so it never covers the footer. */}
-      {mobile !== null ? (
-        <>
-          <style>{`body{padding-bottom:${mobile ? 56 : 96}px}`}</style>
-          <div
-            style={{
-              position: 'fixed',
-              zIndex: 9995,
-              bottom: 0,
-              left: 0,
-              right: 0,
-              display: 'flex',
-              flexDirection: 'column',
-              alignItems: 'center',
-              pointerEvents: 'none',
-            }}
-          >
-            {banner ? (
-              <ConsentBanner
-                lang={lang}
-                current={consent}
-                detailed={banner === 'edit'}
-                onDone={() => setBanner(null)}
-              />
-            ) : null}
-            <div id="Fixed_slot" style={{ pointerEvents: 'auto', textAlign: 'center' }} />
-          </div>
-        </>
+      {/* Kept at the bottom, under the page, as before the switch: the
+          network's default would put it at the top, on the Google anchor. */}
+      <Block code="Fixed" attrs={{ 'fixed-position': 'bottom', refresh: 'true' }} />
+
+      {mobile !== null ? <style>{`body{padding-bottom:${mobile ? 56 : 96}px}`}</style> : null}
+
+      {banner ? (
+        <div style={{ position: 'fixed', zIndex: 9996, left: 0, right: 0, bottom: lift }}>
+          <ConsentBanner lang={lang} current={consent} detailed={banner === 'edit'} onDone={() => setBanner(null)} />
+        </div>
       ) : null}
     </>
   )
@@ -246,49 +180,17 @@ export function AdsRuntime({ lang }: { lang: Lang }) {
 
 /**
  * One content unit. The box keeps its height before the ad arrives: an ad
- * that pushes the text down is the largest single cause of layout shift,
- * and layout shift is a ranking input.
+ * that pushes the text down is the largest single cause of layout shift, and
+ * layout shift is a ranking input. 320px is the largest size, 336x280, with
+ * the label the script draws above and the rule below.
  */
 export function Ad({ unit, className = '' }: { unit: AdUnit; className?: string }) {
   const id = `Content${unit}`
-
-  useEffect(() => {
-    const g = gpt()
-    let slot: Gpt = null
-    g.cmd.push(() => {
-      // Already on the page (a fast remount): leave the existing one.
-      if (g.pubads().getSlots().some((s: Gpt) => s.getSlotElementId() === id)) return
-      const mapping = g
-        .sizeMapping()
-        .addSize([0, 0], ['fluid', [250, 250], [300, 250], [336, 280]])
-        .build()
-      slot = g.defineSlot(
-        `${NETWORK}/Pcport_WEB_Content${unit}_20261125`,
-        [
-          [250, 250],
-          [300, 250],
-          [336, 280],
-        ],
-        id,
-      )
-      if (!slot) return
-      slot.defineSizeMapping(mapping).addService(g.pubads())
-      g.enableServices()
-      g.display(id)
-    })
-    return () => {
-      g.cmd.push(() => {
-        if (slot) g.destroySlots([slot])
-      })
-    }
-  }, [id, unit])
+  useEffect(() => () => destroySlot(id), [id])
 
   return (
-    <div className={`mx-auto w-full max-w-[336px] ${className}`} aria-label="Publicidade">
-      <div className="mb-1 border-b border-hairline pb-px text-center text-[9px] tracking-[0.2em] uppercase text-faint">
-        Ads
-      </div>
-      <div id={id} style={{ minHeight: 280 }} />
+    <div className={`mx-auto w-full max-w-[336px] ${className}`} aria-label="Publicidade" style={{ minHeight: 320 }}>
+      <Block code={id} attrs={{ lazyload: 'true', refresh: 'true' }} />
     </div>
   )
 }
