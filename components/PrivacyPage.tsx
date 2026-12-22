@@ -163,6 +163,11 @@ export async function PrivacyPage({ lang }: { lang: Lang }) {
               ? 'O Google Analytics nos diz quais páginas são lidas e de onde vêm as visitas, para sabermos o que vale melhorar. Com a sua permissão, ele grava cookies próprios. Sem ela, funciona no modo de consentimento do Google: não grava cookies e envia apenas sinais sem identificador, que o Google usa para estimativas agregadas.'
               : 'Google Analytics tells us which pages are read and where visits come from, so we know what is worth improving. With your permission, it sets its own cookies. Without it, it runs in Google’s consent mode: it sets no cookies and sends only signals with no identifier, which Google uses for aggregate estimates.'}
           </p>
+          <p className={p}>
+            {pt
+              ? 'A Cloudflare também conta as visitas com o Cloudflare Web Analytics, que roda com ou sem a sua escolha porque não grava cookies nem guarda nada no seu aparelho, e não identifica quem visita: só registra a página, o tempo de carregamento e de onde veio a visita, em números agregados. Usamos isso por interesse legítimo (LGPD, art. 7º, IX), para saber se o site está rápido.'
+              : 'Cloudflare also counts visits with Cloudflare Web Analytics, which runs whatever you choose because it sets no cookies, stores nothing on your device and does not identify visitors: it records only the page, its load time and where the visit came from, as aggregate numbers. We use it on the basis of legitimate interest (LGPD art. 7, IX), to know whether the site is fast.'}
+          </p>
 
           <h3 className="mt-8 text-[15px] font-semibold text-ink">{pt ? 'Formulário de contribuição' : 'Contribution form'}</h3>
           <p className={p}>
@@ -205,7 +210,7 @@ export async function PrivacyPage({ lang }: { lang: Lang }) {
           <ul className={ul}>
             <li>{pt ? 'Google: anúncios (Ad Manager) e medição (Analytics).' : 'Google: ads (Ad Manager) and measurement (Analytics).'}</li>
             <li>{pt ? 'JoinAds: venda dos anúncios e contagem de visualizações.' : 'JoinAds: ad sales and view counting.'}</li>
-            <li>{pt ? 'Cloudflare: entrega e proteção do site.' : 'Cloudflare: delivery and protection of the site.'}</li>
+            <li>{pt ? 'Cloudflare: entrega e proteção do site, e contagem de visitas sem cookies.' : 'Cloudflare: delivery and protection of the site, and cookieless visit counts.'}</li>
             <li>{pt ? 'GitHub: só o conteúdo técnico dos envios do formulário, sem nome nem e-mail.' : 'GitHub: only the technical content of form submissions, without name or email.'}</li>
           </ul>
           <p className={p}>
