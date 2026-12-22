@@ -1,0 +1,70 @@
+import assert from 'node:assert/strict'
+import test from 'node:test'
+import vm from 'node:vm'
+import { CONSENT_KEY, googleSignals, gtagBootstrap, readConsent } from './consent'
+
+const DAY = 24 * 60 * 60 * 1000
+
+/** Runs the Google tag bootstrap against a stored value and returns what it queued. */
+function boot(stored: string | null) {
+  const ctx: Record<string, unknown> = {
+    localStorage: { getItem: (k: string) => (k === CONSENT_KEY ? stored : null) },
+  }
+  ctx.window = ctx
+  vm.createContext(ctx)
+  vm.runInContext(gtagBootstrap('G-TEST'), ctx)
+  // Through JSON: objects made inside the vm have another realm's prototypes.
+  return JSON.parse(JSON.stringify((ctx.dataLayer as IArguments[]).map((a) => Array.from(a)))) as unknown[][]
+}
+
+function withStorage<T>(stored: string | null, fn: () => T): T {
+  const g = globalThis as { localStorage?: unknown }
+  const before = g.localStorage
+  g.localStorage = { getItem: (k: string) => (k === CONSENT_KEY ? stored : null) }
+  try {
+    return fn()
+  } finally {
+    g.localStorage = before
+  }
+}
+
+const saved = (over: Record<string, unknown>) =>
+  JSON.stringify({ v: 1, analytics: true, ads: false, at: new Date().toISOString(), ...over })
+
+test('with no choice, consent mode starts with every signal denied, before the config', () => {
+  const q = boot(null)
+  const iDefault = q.findIndex((a) => a[0] === 'consent' && a[1] === 'default')
+  const iConfig = q.findIndex((a) => a[0] === 'config')
+  assert.ok(iDefault >= 0 && iDefault < iConfig)
+  assert.deepEqual(q[iDefault][2], googleSignals(null))
+})
+
+test('the bootstrap and readConsent read a stored choice the same way', () => {
+  for (const stored of [
+    saved({}),
+    saved({ analytics: false, ads: true }),
+    saved({ at: new Date(Date.now() - 400 * DAY).toISOString() }), // expired
+    saved({ v: 0 }), // older format
+    '{not json',
+    null,
+  ]) {
+    const fromBoot = boot(stored).find((a) => a[0] === 'consent')?.[2]
+    const fromRead = googleSignals(withStorage(stored, () => readConsent()))
+    assert.deepEqual(fromBoot, fromRead, String(stored))
+  }
+})
+
+test('each purpose maps to its own signals', () => {
+  assert.deepEqual(googleSignals({ analytics: true, ads: false }), {
+    analytics_storage: 'granted',
+    ad_storage: 'denied',
+    ad_user_data: 'denied',
+    ad_personalization: 'denied',
+  })
+})
+
+test('a choice older than a year is asked again', () => {
+  const old = saved({ at: new Date(Date.now() - 366 * DAY).toISOString() })
+  assert.equal(withStorage(old, () => readConsent()), null)
+  assert.deepEqual(withStorage(saved({}), () => readConsent()), { analytics: true, ads: false })
+})

@@ -1,6 +1,6 @@
 import type { MetadataRoute } from 'next'
 import { getEntries, getConsoles, getHubGames } from '@/lib/data'
-import { SITE, entryPath, hubPath, guidePath, guidesPath, contributePath } from '@/lib/i18n'
+import { SITE, entryPath, hubPath, guidePath, guidesPath, contributePath, privacyPath } from '@/lib/i18n'
 import { liveGuides } from '@/lib/guides'
 
 /**
@@ -86,6 +86,12 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       changeFrequency: 'monthly',
       priority: 0.3,
       alternates: { languages: pair(contributePath('pt'), contributePath('en')) },
+    })
+    out.push({
+      url: `${SITE}${privacyPath(lang)}`,
+      changeFrequency: 'yearly',
+      priority: 0.2,
+      alternates: { languages: pair(privacyPath('pt'), privacyPath('en')) },
     })
   }
 

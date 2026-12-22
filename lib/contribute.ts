@@ -19,7 +19,11 @@
 import { checkLink } from './guard'
 import type { Lang } from './db/schema'
 
-export const KINDS = ['novo', 'correcao', 'remocao', 'link'] as const
+/**
+ * `privacidade` is a request about the sender's own data (LGPD art. 18). Its
+ * text never goes to GitHub: the issue it opens says only that one arrived.
+ */
+export const KINDS = ['novo', 'correcao', 'remocao', 'link', 'privacidade'] as const
 export type Kind = (typeof KINDS)[number]
 
 export const METHODS = ['decomp', 'recomp', 'rebuild', 'emulator', 'other'] as const
@@ -132,6 +136,9 @@ export function parseSubmission(
   // What each kind cannot be reviewed without.
   if (kind === 'novo' && (!game || !project || !url)) return { ok: false, error: 'missing' }
   if (kind === 'correcao' && !notes) return { ok: false, error: 'missing' }
+  if (kind === 'privacidade' && (!notes || !one(form, 'email').trim())) {
+    return { ok: false, error: 'missing' }
+  }
   if ((kind === 'remocao' || kind === 'link') && !port && !url) {
     return { ok: false, error: 'missing' }
   }
@@ -194,12 +201,28 @@ const KIND_TITLE: Record<Kind, string> = {
   correcao: 'Correção',
   remocao: 'Remoção',
   link: 'Link quebrado',
+  privacidade: 'Privacidade',
 }
 
 /** Titles do not render code, so mentions are broken with a zero-width space. */
 const inert = (s: string) => s.replace(/@/g, '@​').replace(/\s+/g, ' ').slice(0, 110)
 
 export function issueFor(sub: Submission): { title: string; body: string; labels: string[] } {
+  // A privacy request is about a person, and the repository is public: the
+  // issue is only the notice that one arrived, so it does not go unanswered.
+  if (sub.kind === 'privacidade') {
+    return {
+      title: `[${KIND_TITLE.privacidade}] Pedido ${sub.id}`,
+      body: [
+        `Pedido de titular de dados recebido em ${sub.at} (formulário em ${sub.lang}).`,
+        '',
+        `O texto e o e-mail estão só no servidor, em \`submissions.jsonl\`, com o id \`${sub.id}\`.`,
+        'A LGPD (art. 19) dá 15 dias para a resposta completa. Responda por e-mail, nunca aqui.',
+      ].join('\n'),
+      labels: ['contribuicao', sub.kind],
+    }
+  }
+
   const subject =
     sub.kind === 'novo' ? `${sub.game} — ${sub.project}` : sub.port || sub.url || sub.game
 

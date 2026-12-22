@@ -23,6 +23,10 @@ export function hubPath(lang: Lang, game: string) {
   return `/${lang}/ports/${game}`
 }
 
+export function privacyPath(lang: Lang) {
+  return lang === 'pt' ? '/pt/privacidade' : '/en/privacy'
+}
+
 export function guidesPath(lang: Lang) {
   return lang === 'pt' ? '/pt/guias' : '/en/guides'
 }

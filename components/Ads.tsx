@@ -18,11 +18,26 @@
  * targeting of every page after the first. The original rewrote every link on
  * the page to carry them, which here would do nothing: links navigate by their
  * React props, not by the href in the DOM.
+ *
+ * Consent (lib/consent.ts): until the visitor agrees, Analytics runs in
+ * consent mode without cookies, every ad is requested non-personalised and
+ * the JoinAds targeting script is not loaded. The banner sits in the fixed
+ * column above the bottom unit.
  */
 
 import Script from 'next/script'
 import { usePathname } from 'next/navigation'
 import { useEffect, useState } from 'react'
+import type { Lang } from '@/lib/db/schema'
+import {
+  CONSENT_EVENT,
+  CONSENT_OPEN,
+  googleSignals,
+  gtagBootstrap,
+  readConsent,
+  type Consent,
+} from '@/lib/consent'
+import { ConsentBanner } from './Consent'
 
 const NETWORK = '/23369082083/pcport.org'
 const GA_ID = 'G-HBTKX9NFN7'
@@ -40,11 +55,33 @@ declare global {
     dataLayer: unknown[]
     dataJoinAds: unknown[]
     kvp?: (id: string) => void
+    gtag?: (...args: unknown[]) => void
   }
 }
 
+let primed = false
+
+/**
+ * Non-personalised ads unless the visitor agreed. setPrivacySettings, not the
+ * newer setConfig({ privacyTreatments }): on 2026-12-22 only this one put
+ * `npa=1` on the ad request, which is the flag Ad Manager acts on.
+ */
+function personalise(c: Consent | null) {
+  window.googletag.pubads().setPrivacySettings({ nonPersonalizedAds: !c?.ads })
+}
+
+/**
+ * The command queue. The first call of a page load queues the privacy setting
+ * ahead of anything else, so no slot, content or page-level, is ever requested
+ * before it: content units mount before AdsRuntime does.
+ */
 function gpt(): Gpt {
   window.googletag = window.googletag || { cmd: [] }
+  if (!primed) {
+    primed = true
+    const c = readConsent()
+    window.googletag.cmd.push(() => personalise(c))
+  }
   return window.googletag
 }
 
@@ -83,9 +120,33 @@ function pageview(path: string) {
  * top anchor, fixed bottom) and keeps targeting and pageviews in step with
  * navigation.
  */
-export function AdsRuntime() {
+export function AdsRuntime({ lang }: { lang: Lang }) {
   const path = usePathname()
   const [mobile, setMobile] = useState<boolean | null>(null)
+  const [consent, setConsent] = useState<Consent | null>(null)
+  // null: closed. 'ask': no choice yet. 'edit': reopened from the footer.
+  const [banner, setBanner] = useState<null | 'ask' | 'edit'>(null)
+
+  // The stored choice, the banner when there is none, and every later change.
+  useEffect(() => {
+    const stored = readConsent()
+    setConsent(stored)
+    if (!stored) setBanner('ask')
+    const changed = (e: Event) => {
+      const c = (e as CustomEvent<Consent>).detail
+      setConsent(c)
+      window.gtag?.('consent', 'update', googleSignals(c))
+      window.gtag?.('set', 'ads_data_redaction', !c.ads)
+      gpt().cmd.push(() => personalise(c))
+    }
+    const reopen = () => setBanner('edit')
+    window.addEventListener(CONSENT_EVENT, changed)
+    window.addEventListener(CONSENT_OPEN, reopen)
+    return () => {
+      window.removeEventListener(CONSENT_EVENT, changed)
+      window.removeEventListener(CONSENT_OPEN, reopen)
+    }
+  }, [])
 
   // Page-level units, once per load.
   useEffect(() => {
@@ -138,15 +199,17 @@ export function AdsRuntime() {
       <Script src="https://securepubads.g.doubleclick.net/tag/js/gpt.js" strategy="afterInteractive" />
       <Script src={`https://www.googletagmanager.com/gtag/js?id=${GA_ID}`} strategy="afterInteractive" />
       <Script id="gtag-init" strategy="afterInteractive">
-        {`window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','${GA_ID}');`}
+        {gtagBootstrap(GA_ID)}
       </Script>
-      <Script
-        src="https://script.joinads.me/kvp.js"
-        // Not lazyOnload: it waits for the window load event, which has
-        // already fired by the time this component mounts, so it never ran.
-        strategy="afterInteractive"
-        onLoad={() => window.kvp?.(JOINADS_ID)}
-      />
+      {consent?.ads ? (
+        <Script
+          src="https://script.joinads.me/kvp.js"
+          // Not lazyOnload: it waits for the window load event, which has
+          // already fired by the time this component mounts, so it never ran.
+          strategy="afterInteractive"
+          onLoad={() => window.kvp?.(JOINADS_ID)}
+        />
+      ) : null}
 
       {/* Fixed bottom unit. The body keeps room for it so it never covers the footer. */}
       {mobile !== null ? (
@@ -157,12 +220,23 @@ export function AdsRuntime() {
               position: 'fixed',
               zIndex: 9995,
               bottom: 0,
-              left: '50%',
-              transform: 'translate(-50%)',
-              textAlign: 'center',
+              left: 0,
+              right: 0,
+              display: 'flex',
+              flexDirection: 'column',
+              alignItems: 'center',
+              pointerEvents: 'none',
             }}
           >
-            <div id="Fixed_slot" />
+            {banner ? (
+              <ConsentBanner
+                lang={lang}
+                current={consent}
+                detailed={banner === 'edit'}
+                onDone={() => setBanner(null)}
+              />
+            ) : null}
+            <div id="Fixed_slot" style={{ pointerEvents: 'auto', textAlign: 'center' }} />
           </div>
         </>
       ) : null}

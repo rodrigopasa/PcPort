@@ -1,7 +1,8 @@
 import Link from 'next/link'
 import type { Lang } from '@/lib/db/schema'
-import { DICT, SITE_NAME, contributePath, guidesPath } from '@/lib/i18n'
+import { DICT, SITE_NAME, contributePath, guidesPath, privacyPath } from '@/lib/i18n'
 import { InstallApp } from './InstallApp'
+import { ConsentLink } from './Consent'
 
 export function SiteFooter({ lang }: { lang: Lang }) {
   const t = DICT[lang]
@@ -13,6 +14,7 @@ export function SiteFooter({ lang }: { lang: Lang }) {
     { href: `/${lang}/radar`, label: t.radar },
     { href: guidesPath(lang), label: t.guides },
     { href: contributePath(lang), label: t.contribute },
+    { href: privacyPath(lang), label: lang === 'pt' ? 'Privacidade' : 'Privacy' },
   ]
 
   return (
@@ -35,6 +37,7 @@ export function SiteFooter({ lang }: { lang: Lang }) {
           >
             {other === 'pt' ? 'Português' : 'English'}
           </Link>
+          <ConsentLink label={lang === 'pt' ? 'Preferências de cookies' : 'Cookie preferences'} />
         </nav>
 
         <div>

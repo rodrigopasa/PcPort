@@ -74,6 +74,27 @@ test('unknown option values are dropped, not stored', () => {
   assert.deepEqual(r.sub.platforms, ['Windows'])
 })
 
+test('a privacy request needs a message and an email to answer it', () => {
+  const p = { kind: 'privacidade', game: '', project: '', url: '' }
+  assert.deepEqual(parse({ ...p, notes: 'Apaguem meus dados' }), { ok: false, error: 'missing' })
+  assert.deepEqual(parse({ ...p, email: 'a@example.com' }), { ok: false, error: 'missing' })
+  assert.equal(parse({ ...p, notes: 'Apaguem meus dados', email: 'a@example.com' }).ok, true)
+})
+
+test('a privacy request never puts its text on GitHub', () => {
+  const r = parse({
+    kind: 'privacidade',
+    notes: 'Sou Beltrano, apaguem o envio que fiz',
+    name: 'Beltrano',
+    email: 'beltrano@example.com',
+  })
+  assert.equal(r.ok, true)
+  if (!r.ok) return
+  const { title, body } = issueFor(r.sub)
+  for (const s of [title, body]) assert.doesNotMatch(s, /Beltrano|beltrano@example\.com|apaguem/i)
+  assert.match(body, /abc/)
+})
+
 test('the public issue never carries the sender\'s name or email', () => {
   const r = parse({ name: 'Fulano de Tal', email: 'fulano@example.com', notes: 'oi' })
   assert.equal(r.ok, true)

@@ -33,7 +33,7 @@ const COPY = {
     rule: 'O PCPort lista só o projeto de port, que é de código aberto. Link para ROM, imagem de disco ou serviço de hospedagem de arquivos é recusado no próprio formulário.',
     privacyTitle: 'Privacidade',
     privacy:
-      'Nome e e-mail são opcionais e ficam só no nosso servidor, para podermos responder. O conteúdo técnico do envio pode virar uma issue pública no nosso GitHub, sem nome nem e-mail.',
+      'Nome e e-mail ficam só no nosso servidor, para podermos responder, e são opcionais, menos no pedido sobre os seus dados. O conteúdo técnico do envio pode virar uma issue pública no nosso GitHub, sem nome nem e-mail; um pedido sobre os seus dados nunca é publicado.',
     maintainerTitle: 'Mantém um projeto?',
     maintainer:
       'Peça correção ou remoção quando quiser — remoção pedida por quem mantém o projeto é atendida. Cada página de port também traz um selo opcional para o seu README.',
@@ -54,7 +54,7 @@ const COPY = {
     rule: 'PCPort lists only the port project, which is open source. A link to a ROM, a disc image or a file-hosting service is refused by the form itself.',
     privacyTitle: 'Privacy',
     privacy:
-      'Name and email are optional and stay on our server, so we can reply. The technical content may become a public issue on our GitHub, without name or email.',
+      'Name and email stay on our server, so we can reply, and are optional except in a request about your data. The technical content may become a public issue on our GitHub, without name or email; a request about your data is never published.',
     maintainerTitle: 'Maintain a project?',
     maintainer:
       'Ask for a correction or a removal whenever you like — a removal requested by the maintainer is honoured. Every port page also offers an optional badge for your README.',

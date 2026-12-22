@@ -28,6 +28,7 @@ const COPY = {
       correcao: ['Corrigir uma página', 'Algo está errado ou desatualizado numa página nossa.'],
       remocao: ['Pedir remoção', 'Você mantém um projeto e prefere que ele não apareça aqui.'],
       link: ['Avisar de link quebrado', 'Um link não abre, leva ao lugar errado ou parece inseguro.'],
+      privacidade: ['Pedido sobre os seus dados', 'Saber o que guardamos sobre você, corrigir ou apagar. Nada disso é publicado.'],
     } as Record<Kind, [string, string]>,
     about: 'Sobre',
     game: 'Jogo',
@@ -69,10 +70,14 @@ const COPY = {
     } as Record<string, string>,
     notes: 'Observações',
     notesCorrection: 'O que está errado?',
+    notesPrivacy: 'O que você quer pedir?',
+    notesPrivacyHint: 'Ex.: apagar um envio que fiz, saber o que vocês guardam. Fica só no nosso servidor.',
+    emailRequired: 'E-mail para a resposta',
     notesHint: 'Opcional. O conteúdo técnico do envio pode virar uma issue pública no nosso GitHub.',
     name: 'Seu nome ou apelido',
     email: 'E-mail',
     privateHint: 'Opcional. Só para respondermos. Nunca publicamos nome nem e-mail.',
+    privateHintPrivacy: 'O e-mail é obrigatório aqui: é por ele que respondemos. Nunca publicamos nome nem e-mail.',
     send: 'Enviar para revisão',
     sending: 'Enviando…',
     sent: {
@@ -81,6 +86,7 @@ const COPY = {
       remocao:
         'Pedido de remoção feito por quem mantém o projeto é atendido — vamos confirmar pelo próprio repositório.',
       link: 'Vamos conferir o link.',
+      privacidade: 'Respondemos no e-mail que você informou em até 15 dias.',
     } as Record<Kind, string>,
     another: 'Enviar outra',
     received: 'Recebido',
@@ -105,6 +111,7 @@ const COPY = {
       correcao: ['Correct a page', 'Something on one of our pages is wrong or out of date.'],
       remocao: ['Request removal', 'You maintain a project and would rather it was not listed.'],
       link: ['Report a broken link', 'A link does not open, goes somewhere wrong or looks unsafe.'],
+      privacidade: ['A request about your data', 'Find out what we keep about you, correct it or delete it. None of it is published.'],
     } as Record<Kind, [string, string]>,
     about: 'About',
     game: 'Game',
@@ -146,10 +153,14 @@ const COPY = {
     } as Record<string, string>,
     notes: 'Notes',
     notesCorrection: 'What is wrong?',
+    notesPrivacy: 'What would you like to ask?',
+    notesPrivacyHint: 'E.g. delete something I sent, tell me what you keep. It stays on our server only.',
+    emailRequired: 'Email for the reply',
     notesHint: 'Optional. The technical content may become a public issue on our GitHub.',
     name: 'Your name or handle',
     email: 'Email',
     privateHint: 'Optional. Only so we can reply. We never publish names or emails.',
+    privateHintPrivacy: 'The email is required here: it is how we reply. We never publish names or emails.',
     send: 'Send for review',
     sending: 'Sending…',
     sent: {
@@ -158,6 +169,7 @@ const COPY = {
       remocao:
         'A removal requested by the project’s maintainer is honoured — we will confirm through the repository itself.',
       link: 'We will check the link.',
+      privacidade: 'We will reply to the email you gave within 15 days.',
     } as Record<Kind, string>,
     another: 'Send another',
     received: 'Received',
@@ -295,7 +307,7 @@ export function ContributeForm({
           {(Object.keys(t.kinds) as Kind[]).map((k) => (
             <label
               key={k}
-              className="flex cursor-pointer gap-3 rounded-[2px] border border-hairline p-4 transition-colors hover:border-hairline-strong has-[:checked]:border-native/60 has-[:checked]:bg-native/5"
+              className={`flex cursor-pointer gap-3 rounded-[2px] border border-hairline p-4 transition-colors hover:border-hairline-strong has-[:checked]:border-native/60 has-[:checked]:bg-native/5 ${k === 'privacidade' ? 'sm:col-span-2' : ''}`}
             >
               <input
                 type="radio"
@@ -438,17 +450,17 @@ export function ContributeForm({
 
       <div className="mt-8">
         <label htmlFor="cf-notes" className={label}>
-          {kind === 'correcao' ? t.notesCorrection : t.notes}
+          {kind === 'correcao' ? t.notesCorrection : kind === 'privacidade' ? t.notesPrivacy : t.notes}
         </label>
         <textarea
           id="cf-notes"
           name="notes"
           rows={5}
           maxLength={2000}
-          required={live && kind === 'correcao'}
+          required={live && (kind === 'correcao' || kind === 'privacidade')}
           className={`${field} resize-y`}
         />
-        <p className={hint}>{t.notesHint}</p>
+        <p className={hint}>{kind === 'privacidade' ? t.notesPrivacyHint : t.notesHint}</p>
       </div>
 
       <div className="mt-8 grid gap-6 border-t border-hairline pt-8 sm:grid-cols-2">
@@ -457,10 +469,18 @@ export function ContributeForm({
           <input id="cf-name" name="name" maxLength={80} autoComplete="nickname" className={field} />
         </div>
         <div>
-          <label htmlFor="cf-email" className={label}>{t.email}</label>
-          <input id="cf-email" name="email" type="email" maxLength={200} autoComplete="email" className={field} />
+          <label htmlFor="cf-email" className={label}>{kind === 'privacidade' ? t.emailRequired : t.email}</label>
+          <input
+            id="cf-email"
+            name="email"
+            type="email"
+            maxLength={200}
+            autoComplete="email"
+            required={live && kind === 'privacidade'}
+            className={field}
+          />
         </div>
-        <p className={`${hint} sm:col-span-2 -mt-3`}>{t.privateHint}</p>
+        <p className={`${hint} sm:col-span-2 -mt-3`}>{kind === 'privacidade' ? t.privateHintPrivacy : t.privateHint}</p>
       </div>
 
       <button

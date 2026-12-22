@@ -83,7 +83,7 @@ export default async function LangLayout({
         </a>
         {children}
         <ServiceWorker />
-        <AdsRuntime />
+        <AdsRuntime lang={lang} />
       </body>
     </html>
   )
