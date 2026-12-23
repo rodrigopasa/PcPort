@@ -108,7 +108,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 116,
+    "stars": 117,
     "description": "Guitar Hero: Warriors of Rock (Xbox 360) recompiled to run natively on PC. Xbox 360 guitars, up to 240 FPS, ultrawide, achievements, DLC read from your own folder, and a launcher that installs the game from your own ISO.",
     "version": "v2.2.0",
     "releasedAt": "2026-12-23",
@@ -296,7 +296,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 72,
+    "stars": 73,
     "description": "Time Crisis 4 on Windows from your own System 256 arcade files. Two linked cabinets on one PC, LAN co-op, 16:9 Arcade Safe 2, 4K rendering, HD HUD, CRT shaders and dual light gun support.",
     "version": "v0.2.26",
     "releasedAt": "2026-12-23",
@@ -493,7 +493,7 @@
     "description": "Virtua Fighter 2 (Sega Model 2, 1994) for Mac, Windows and Steam Deck: the arcade's i960 program recompiled to native code, up to 6x, widescreen, smooth 120 fps. Bring your own vf2.zip.",
     "version": "v1.0.1",
     "releasedAt": "2026-12-23",
-    "sizeBytes": 15307126,
+    "sizeBytes": 15312670,
     "releaseUrl": "https://github.com/mr-finster/vf2-recomp/releases/tag/v1.0.1",
     "licenseId": "NOASSERTION",
     "licenseUrl": null,
@@ -516,7 +516,7 @@
     "description": "Virtua Fighter 3 (Sega Model 3, 1996) for Mac, Windows and Steam Deck: the arcade's PowerPC program recompiled to native code, up to 6x, widescreen, smooth 120 fps. Bring your own vf3.zip.",
     "version": "v1.0.1",
     "releasedAt": "2026-12-23",
-    "sizeBytes": 12112460,
+    "sizeBytes": 12126168,
     "releaseUrl": "https://github.com/mr-finster/vf3-recomp/releases/tag/v1.0.1",
     "licenseId": "NOASSERTION",
     "licenseUrl": null,
@@ -539,7 +539,7 @@
     "description": "Virtua Fighter (Sega Model 1, 1993) statically recompiled for Mac, Windows and Steam Deck: up to 6x, widescreen, smooth 120 fps. Bring your own vf.zip.",
     "version": "v1.10.1",
     "releasedAt": "2026-12-23",
-    "sizeBytes": 12141530,
+    "sizeBytes": 12154003,
     "releaseUrl": "https://github.com/mr-finster/vf1-recomp/releases/tag/v1.10.1",
     "licenseId": "NOASSERTION",
     "licenseUrl": null,
@@ -708,6 +708,29 @@
     "curated": true
   },
   {
+    "id": "lucas-blip-png-dkb-pc-recomp",
+    "repo": "Lucas-blip-png/dkb-pc-recomp",
+    "title": "Donkey Kong Bananza",
+    "game": "donkey-kong-bananza",
+    "author": "Lucas-blip-png",
+    "console": "Nintendo Switch 2",
+    "mechanism": "in-progress",
+    "platforms": [
+      "Windows",
+      "Linux",
+      "macOS"
+    ],
+    "stars": 1801,
+    "description": "Static recompilation of Donkey Kong Bananza (Switch 2) to native Windows and Linux with Vulkan. 0.7.0 out: ambient occlusion, FXAA, XeSS, high-res and far shadows, NVIDIA Reflex, DLSS model choice, DLSS and AMD FSR 4 frame generation on Linux, RomFS straight from .nup. Requirements: docs/requirements.md. Roadmap: #10. No game files included.",
+    "version": "v0.7.3",
+    "releasedAt": "2026-12-23",
+    "sizeBytes": 234584584,
+    "releaseUrl": "https://github.com/Lucas-blip-png/dkb-pc-recomp/releases/tag/v0.7.3",
+    "licenseId": "GPL-3.0",
+    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
+    "curated": true
+  },
+  {
     "id": "simon3sarkis-super-odyssey-pc-recomp",
     "repo": "Simon3Sarkis/super-odyssey-pc-recomp",
     "title": "Super Mario Odyssey",
@@ -831,7 +854,7 @@
       "Android",
       "iOS"
     ],
-    "stars": 343,
+    "stars": 344,
     "description": "A PC port of Downhill Domination (PS2), built on a matching decompilation. Bring your own disc.",
     "version": "v0.9.0",
     "releasedAt": "2026-12-22",
@@ -1213,7 +1236,7 @@
     "console": "PC",
     "mechanism": "native",
     "platforms": [],
-    "stars": 275,
+    "stars": 276,
     "description": "Skill for creating a bytematching decompilation of a game with Claude",
     "version": null,
     "releasedAt": "2026-12-22",
@@ -1860,6 +1883,26 @@
     "curated": true
   },
   {
+    "id": "azrapha3l-zebes",
+    "repo": "Azrapha3l/zebes",
+    "title": "Zebes",
+    "game": null,
+    "author": "Azrapha3l",
+    "console": "PC",
+    "mechanism": "native",
+    "platforms": [
+      "Windows"
+    ],
+    "stars": 40,
+    "description": "Metroid Prime Trilogy PC Port",
+    "version": "v0.2.3",
+    "releasedAt": "2026-12-21",
+    "sizeBytes": 126935884,
+    "releaseUrl": "https://github.com/Azrapha3l/zebes/releases/tag/v0.2.3",
+    "licenseId": "GPL-3.0",
+    "licenseUrl": "https://api.github.com/licenses/gpl-3.0"
+  },
+  {
     "id": "issdrecomp-issdrecomp",
     "repo": "issdrecomp/issdrecomp",
     "title": "International Superstar Soccer Deluxe",
@@ -1993,7 +2036,7 @@
     "console": "Nintendo Switch",
     "mechanism": "emulator",
     "platforms": [],
-    "stars": 434,
+    "stars": 435,
     "description": "Static ARM64 to x86 recompiler (GPLv3)",
     "version": null,
     "releasedAt": "2026-12-20",
@@ -2276,7 +2319,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 294,
+    "stars": 295,
     "description": "A desktop app where AI agents decompile the games you own into C/C++ that rebuilds them byte for byte. ",
     "version": "v1.0.11-alpha.4",
     "releasedAt": "2026-12-20",
@@ -3127,29 +3170,6 @@
     "curated": true
   },
   {
-    "id": "lucas-blip-png-dkb-pc-recomp",
-    "repo": "Lucas-blip-png/dkb-pc-recomp",
-    "title": "Donkey Kong Bananza",
-    "game": "donkey-kong-bananza",
-    "author": "Lucas-blip-png",
-    "console": "Nintendo Switch 2",
-    "mechanism": "in-progress",
-    "platforms": [
-      "Windows",
-      "Linux",
-      "macOS"
-    ],
-    "stars": 1801,
-    "description": "Static recompilation of Donkey Kong Bananza (Switch 2) to native Windows and Linux with Vulkan. 0.7.0 out: ambient occlusion, FXAA, XeSS, high-res and far shadows, NVIDIA Reflex, DLSS model choice, DLSS and AMD FSR 4 frame generation on Linux, RomFS straight from .nup. Requirements: docs/requirements.md. Roadmap: #10. No game files included.",
-    "version": "v0.7.1",
-    "releasedAt": "2026-12-17",
-    "sizeBytes": 225208824,
-    "releaseUrl": "https://github.com/Lucas-blip-png/dkb-pc-recomp/releases/tag/v0.7.1",
-    "licenseId": "GPL-3.0",
-    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
-    "curated": true
-  },
-  {
     "id": "timboat-demons-souls-recomp",
     "repo": "timboat/demons-souls-recomp",
     "title": "Demon's Souls",
@@ -3656,7 +3676,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 2670,
+    "stars": 2671,
     "description": "Native PC port of P.T. (runs from your own PS4 game files)",
     "version": "v1.1.3",
     "releasedAt": "2026-12-14",
@@ -3702,7 +3722,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 9383,
+    "stars": 9384,
     "description": "Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64, with a Vulkan renderer. Game files not included.",
     "version": "v0.5.3",
     "releasedAt": "2026-12-14",
@@ -4608,7 +4628,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 6031,
+    "stars": 6032,
     "description": "Bloodborne running natively on Windows 10/11: launcher in 13 languages, DLSS, FSR 3.1/4, unlocked FPS, cheats, mods, one-click updates.",
     "version": "windows-v1.9.9",
     "releasedAt": "2026-12-08",
@@ -4866,7 +4886,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 1378,
+    "stars": 1379,
     "description": "Native PC port (Linux/Windows) of inFAMOUS Second Son (PS4, CUSA00223) — in development, playable; runs your own game dump; no game or firmware files included. Motion sensor emulation. | Port nativo para PC de inFAMOUS Second Son (em desenvolvimento) — usa o seu próprio dump.",
     "version": "v2026.12.05-6eeab66",
     "releasedAt": "2026-12-05",
@@ -5218,7 +5238,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 110,
+    "stars": 111,
     "description": "DOAX 2 Recompilation with RexGlue",
     "version": "v1.2.4",
     "releasedAt": "2026-12-01",
@@ -6809,7 +6829,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 95,
+    "stars": 96,
     "description": "007 Agent Under Fire recomp from Xbox to PC Port.",
     "version": "v1.0.3",
     "releasedAt": "2026-11-15",
@@ -8311,7 +8331,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 4337,
+    "stars": 4338,
     "description": "Bloodborne (v1.09) running natively on Linux and Windows: the game's x86-64 code runs as is, GPU side translated to Vulkan; FSR 4 / DLSS, co-op (BBSC). Bring your own dump.",
     "version": "0.7",
     "releasedAt": "2026-10-28",
@@ -8515,7 +8535,7 @@
     "console": "Nintendo Switch",
     "mechanism": "native",
     "platforms": [],
-    "stars": 8806,
+    "stars": 8808,
     "description": "Play your own Tears of the Kingdom and Breath of the Wild natively on Apple silicon Mac, iPhone and iPad. Not an emulator: the game's ARM64 code runs directly, NVN rebuilt on Metal. Bring your own game.",
     "version": "v2026.10.25",
     "releasedAt": "2026-10-25",
@@ -10433,7 +10453,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 1692,
+    "stars": 1693,
     "description": "A free and open-source Touhou Project fangame",
     "version": "v1.4.6",
     "releasedAt": "2026-08-02",
