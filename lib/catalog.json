@@ -91,7 +91,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 471,
+    "stars": 488,
     "description": "A static recompilation of Midnight Club: Los Angeles (Complete Edition) for Windows and Linux (x86-64), built on the ReXGlue SDK.",
     "version": "v1.0.0",
     "releasedAt": "2026-12-23",
@@ -112,7 +112,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 142,
+    "stars": 143,
     "description": "Guitar Hero: Warriors of Rock (Xbox 360) recompiled to run natively on PC. Xbox 360 guitars, up to 240 FPS, ultrawide, achievements, DLC read from your own folder, and a launcher that installs the game from your own ISO.",
     "version": "v2.2.0",
     "releasedAt": "2026-12-23",
@@ -725,7 +725,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 1808,
+    "stars": 1809,
     "description": "Static recompilation of Donkey Kong Bananza (Switch 2) to native Windows and Linux with Vulkan. 0.7.0 out: ambient occlusion, FXAA, XeSS, high-res and far shadows, NVIDIA Reflex, DLSS model choice, DLSS and AMD FSR 4 frame generation on Linux, RomFS straight from .nup. Requirements: docs/requirements.md. Roadmap: #10. No game files included.",
     "version": "v0.7.3",
     "releasedAt": "2026-12-23",
@@ -749,10 +749,10 @@
     ],
     "stars": 129,
     "description": "Riders Rebuilt: Sonic Riders (GameCube) running natively on Windows, Linux / Steam Deck, Mac, Android, iPhone / iPad and Switch, plus Switch 2 and PS5 alphas. 8-player online crossplay (beta), widescreen, high FPS, HD textures, mods, custom music, new gear and time leaderboards. Bring your own disc image; no game data included.",
-    "version": "v0.15.6",
+    "version": "v0.15.7",
     "releasedAt": "2026-12-23",
-    "sizeBytes": 111994333,
-    "releaseUrl": "https://github.com/teclilla18/sonic-riders-recomp/releases/tag/v0.15.6",
+    "sizeBytes": 112258137,
+    "releaseUrl": "https://github.com/teclilla18/sonic-riders-recomp/releases/tag/v0.15.7",
     "licenseId": "MPL-2.0",
     "licenseUrl": "https://api.github.com/licenses/mpl-2.0",
     "curated": true
@@ -966,7 +966,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 9395,
+    "stars": 9396,
     "description": "Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64, with a Vulkan renderer. Game files not included.",
     "version": "v0.5.4",
     "releasedAt": "2026-12-23",
@@ -1072,7 +1072,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 1003,
+    "stars": 1005,
     "description": "A native Windows PC port of Super Mario Odyssey by static recompilation. Bring your own game: no game files included.",
     "version": "v1.6.0",
     "releasedAt": "2026-12-23",
@@ -1188,6 +1188,92 @@
     "releaseUrl": "https://github.com/soyjxck/dod3-recomp/releases",
     "licenseId": "NOASSERTION",
     "licenseUrl": null,
+    "curated": true
+  },
+  {
+    "id": "gizcesi-opentricky",
+    "repo": "GiZcesi/OpenTricky",
+    "title": "SSX Tricky",
+    "game": "ssx-tricky",
+    "author": "GiZcesi",
+    "console": "PlayStation 2",
+    "mechanism": "recompiled",
+    "platforms": [
+      "Windows"
+    ],
+    "stars": 211,
+    "description": "OpenTricky is an unofficial PC port of SSX Tricky, made by static recompilation. Bring your own disc.",
+    "version": "v0.1.10",
+    "releasedAt": "2026-12-23",
+    "sizeBytes": 42637197,
+    "releaseUrl": "https://github.com/GiZcesi/OpenTricky/releases/tag/v0.1.10",
+    "licenseId": "GPL-3.0",
+    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
+    "curated": true
+  },
+  {
+    "id": "rodoly-harvestmoonsnesdecomp",
+    "repo": "RodoLy/HarvestMoonSnesDecomp",
+    "title": "Harvest Moon",
+    "game": "harvest-moon-snes",
+    "author": "RodoLy",
+    "console": "SNES",
+    "mechanism": "native",
+    "platforms": [
+      "Windows",
+      "Linux",
+      "macOS",
+      "Android"
+    ],
+    "stars": 52,
+    "description": "Harvest Moon (SNES) decompiled to readable C, verified byte by byte, and playable natively with your USA, Europe or Japan ROM: launcher, widescreen 16:9, HM64-style pause menu, endless game, cheats, save states. ROM not included.",
+    "version": "v1.6.0",
+    "releasedAt": "2026-12-23",
+    "sizeBytes": 8167214,
+    "releaseUrl": "https://github.com/RodoLy/HarvestMoonSnesDecomp/releases/tag/v1.6.0",
+    "licenseId": "NOASSERTION",
+    "licenseUrl": null,
+    "curated": true
+  },
+  {
+    "id": "pret-pokeemerald",
+    "repo": "pret/pokeemerald",
+    "title": "Pokémon Emerald",
+    "game": "pokemon-emerald",
+    "author": "pret",
+    "console": "Game Boy Advance",
+    "mechanism": "native",
+    "platforms": [],
+    "stars": 3784,
+    "description": "Decompilation of Pokémon Emerald",
+    "version": null,
+    "releasedAt": "2026-12-23",
+    "sizeBytes": null,
+    "releaseUrl": "https://github.com/pret/pokeemerald/releases",
+    "licenseId": null,
+    "licenseUrl": null,
+    "curated": true
+  },
+  {
+    "id": "dahsidiabdallah-conkerbfdreloaded",
+    "repo": "DahSidiAbdallah/ConkerBFDReloaded",
+    "title": "Conker's Bad Fur Day",
+    "game": "conkers-bad-fur-day",
+    "author": "DahSidiAbdallah",
+    "console": "Nintendo 64",
+    "mechanism": "recompiled",
+    "platforms": [
+      "Windows",
+      "Linux"
+    ],
+    "stars": 229,
+    "description": "Conker's Bad Fur Day running natively on PC: an N64 recompilation with a Classic mode true to the N64 and a Modern mode (widescreen, smooth frame rate, free camera).",
+    "version": "v1.4.9",
+    "releasedAt": "2026-12-23",
+    "sizeBytes": 45924756,
+    "releaseUrl": "https://github.com/DahSidiAbdallah/ConkerBFDReloaded/releases/tag/v1.4.9",
+    "licenseId": "MIT",
+    "licenseUrl": "https://api.github.com/licenses/mit",
     "curated": true
   },
   {
@@ -1570,7 +1656,7 @@
     "console": "PlayStation 2",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 4002,
+    "stars": 4003,
     "description": "Playstation 2 Static Recompiler & Runtime Tool to make native PC ports",
     "version": null,
     "releasedAt": "2026-12-22",
@@ -1607,7 +1693,7 @@
     "console": "Xbox",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 76,
+    "stars": 77,
     "description": "Unofficial native PC port of Tom Clancy's Ghost Recon 2 and Ghost Recon 2: Summit Strike (Xbox), made with Xbox XBE Recomp. No game assets included.",
     "version": "v1.6",
     "releasedAt": "2026-12-22",
@@ -2562,7 +2648,7 @@
     "platforms": [
       "Linux"
     ],
-    "stars": 77,
+    "stars": 76,
     "description": "Native Windows PC recompilation of OutRun Online Arcade (Xbox 360/XBLA) using ReXGlue. Requires your own copy.",
     "version": "v0.9.3b",
     "releasedAt": "2026-12-20",
@@ -2837,27 +2923,6 @@
     "releaseUrl": "https://github.com/Petexy/Golden-Fist-Launcher/releases/tag/v0.10.2",
     "licenseId": "MIT",
     "licenseUrl": "https://api.github.com/licenses/mit",
-    "curated": true
-  },
-  {
-    "id": "gizcesi-opentricky",
-    "repo": "GiZcesi/OpenTricky",
-    "title": "SSX Tricky",
-    "game": "ssx-tricky",
-    "author": "GiZcesi",
-    "console": "PlayStation 2",
-    "mechanism": "recompiled",
-    "platforms": [
-      "Windows"
-    ],
-    "stars": 211,
-    "description": "OpenTricky is an unofficial PC port of SSX Tricky, made by static recompilation. Bring your own disc.",
-    "version": "v0.1.9",
-    "releasedAt": "2026-12-19",
-    "sizeBytes": 37598791,
-    "releaseUrl": "https://github.com/GiZcesi/OpenTricky/releases/tag/v0.1.9",
-    "licenseId": "GPL-3.0",
-    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
     "curated": true
   },
   {
@@ -3269,7 +3334,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 2753,
+    "stars": 2755,
     "description": "Static recompilation of Link's Awakening (Switch) to native macOS, Windows, Linux, iOS and Android.",
     "version": "v0.6.4",
     "releasedAt": "2026-12-18",
@@ -3423,7 +3488,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 397,
+    "stars": 398,
     "description": "GTA San Andreas (PS2) statically recompiled into a native program, with mod support. Bring your own disc.",
     "version": "v0.1.2",
     "releasedAt": "2026-12-17",
@@ -4027,7 +4092,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 556,
+    "stars": 557,
     "description": "Static recompilation of Metroid Dread (Switch, 2.1.0) for Windows, Linux and Steam Deck. Bring your own dump: no game files, keys or dumping tools included.",
     "version": "v0.7.0",
     "releasedAt": "2026-12-13",
@@ -4204,30 +4269,6 @@
     "curated": true
   },
   {
-    "id": "rodoly-harvestmoonsnesdecomp",
-    "repo": "RodoLy/HarvestMoonSnesDecomp",
-    "title": "Harvest Moon",
-    "game": "harvest-moon-snes",
-    "author": "RodoLy",
-    "console": "SNES",
-    "mechanism": "native",
-    "platforms": [
-      "Windows",
-      "Linux",
-      "macOS",
-      "Android"
-    ],
-    "stars": 52,
-    "description": "Harvest Moon (SNES) decompiled to readable C, verified byte by byte, and playable natively with your USA, Europe or Japan ROM: launcher, widescreen 16:9, HM64-style pause menu, endless game, cheats, save states. ROM not included.",
-    "version": "v1.5.2",
-    "releasedAt": "2026-12-11",
-    "sizeBytes": 8114050,
-    "releaseUrl": "https://github.com/RodoLy/HarvestMoonSnesDecomp/releases/tag/v1.5.2",
-    "licenseId": "NOASSERTION",
-    "licenseUrl": null,
-    "curated": true
-  },
-  {
     "id": "denzi-gh-crashwoc-nuworld",
     "repo": "denzi-gh/crashwoc-nuworld",
     "title": "Crash Bandicoot: The Wrath of Cortex",
@@ -4372,7 +4413,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 2061,
+    "stars": 2062,
     "description": "Zelda Wind Waker HD Recomp",
     "version": "v0.6.2",
     "releasedAt": "2026-12-10",
@@ -4856,25 +4897,6 @@
     "curated": true
   },
   {
-    "id": "pret-pokeemerald",
-    "repo": "pret/pokeemerald",
-    "title": "Pokémon Emerald",
-    "game": "pokemon-emerald",
-    "author": "pret",
-    "console": "Game Boy Advance",
-    "mechanism": "native",
-    "platforms": [],
-    "stars": 3784,
-    "description": "Decompilation of Pokémon Emerald",
-    "version": null,
-    "releasedAt": "2026-12-07",
-    "sizeBytes": null,
-    "releaseUrl": "https://github.com/pret/pokeemerald/releases",
-    "licenseId": null,
-    "licenseUrl": null,
-    "curated": true
-  },
-  {
     "id": "castlesea-infamous-second-son-pc-port",
     "repo": "Castlesea/infamous-second-son-pc-port",
     "title": "inFAMOUS Second Son",
@@ -4954,7 +4976,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 1382,
+    "stars": 1383,
     "description": "Native PC port (Linux/Windows) of inFAMOUS Second Son (PS4, CUSA00223) — in development, playable; runs your own game dump; no game or firmware files included. Motion sensor emulation. | Port nativo para PC de inFAMOUS Second Son (em desenvolvimento) — usa o seu próprio dump.",
     "version": "v2026.12.05-6eeab66",
     "releasedAt": "2026-12-05",
@@ -4973,7 +4995,7 @@
     "console": "Nintendo 3DS",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 110,
+    "stars": 111,
     "description": "Fire Emblem Fates, statically recompiled to a native Windows program. Contains no game files: you build it from your own dump.",
     "version": "v1.4.4",
     "releasedAt": "2026-12-05",
@@ -5136,28 +5158,6 @@
     "releaseUrl": "https://github.com/sonicnext-dev/MarathonRecomp/releases/tag/v1.0.1",
     "licenseId": "GPL-3.0",
     "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
-    "curated": true
-  },
-  {
-    "id": "dahsidiabdallah-conkerbfdreloaded",
-    "repo": "DahSidiAbdallah/ConkerBFDReloaded",
-    "title": "Conker's Bad Fur Day",
-    "game": "conkers-bad-fur-day",
-    "author": "DahSidiAbdallah",
-    "console": "Nintendo 64",
-    "mechanism": "recompiled",
-    "platforms": [
-      "Windows",
-      "Linux"
-    ],
-    "stars": 229,
-    "description": "Conker's Bad Fur Day running natively on PC: an N64 recompilation with a Classic mode true to the N64 and a Modern mode (widescreen, smooth frame rate, free camera).",
-    "version": "v1.4.8",
-    "releasedAt": "2026-12-03",
-    "sizeBytes": 43674796,
-    "releaseUrl": "https://github.com/DahSidiAbdallah/ConkerBFDReloaded/releases/tag/v1.4.8",
-    "licenseId": "MIT",
-    "licenseUrl": "https://api.github.com/licenses/mit",
     "curated": true
   },
   {
@@ -5921,7 +5921,7 @@
     "console": "Nintendo Switch 2",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 139,
+    "stars": 140,
     "description": "Experimental Hyrule Warriors: Age of Imprisonment recompilation for Windows, with a local NUP compiler. Non-60 FPS modes accelerate gameplay; higher resolutions are unstable.",
     "version": null,
     "releasedAt": "2026-11-25",
@@ -8021,7 +8021,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 34557,
+    "stars": 34558,
     "description": "PlayStation 4 emulator for Windows, Linux, macOS and FreeBSD written in C++",
     "version": "v.0.21.0",
     "releasedAt": "2026-10-30",
@@ -8558,7 +8558,7 @@
     "console": "Nintendo Switch",
     "mechanism": "native",
     "platforms": [],
-    "stars": 8812,
+    "stars": 8811,
     "description": "Play your own Tears of the Kingdom and Breath of the Wild natively on Apple silicon Mac, iPhone and iPad. Not an emulator: the game's ARM64 code runs directly, NVN rebuilt on Metal. Bring your own game.",
     "version": "v2026.10.25",
     "releasedAt": "2026-10-25",
@@ -9672,7 +9672,7 @@
     "console": "PlayStation 2",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 142,
+    "stars": 143,
     "description": "Dragon Ball Z: Budokai Tenkaichi 3 PC port via static recompilation (PS2Recomp fork) — bring your own disc image",
     "version": null,
     "releasedAt": "2026-10-01",
@@ -9762,7 +9762,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 617,
+    "stars": 618,
     "description": "",
     "version": "v1.0.3",
     "releasedAt": "2026-09-30",
@@ -10677,7 +10677,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 944,
+    "stars": 945,
     "description": "",
     "version": "Goldeneye1.2.4",
     "releasedAt": "2026-06-18",
