@@ -108,7 +108,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 115,
+    "stars": 116,
     "description": "Guitar Hero: Warriors of Rock (Xbox 360) recompiled to run natively on PC. Xbox 360 guitars, up to 240 FPS, ultrawide, achievements, DLC read from your own folder, and a launcher that installs the game from your own ISO.",
     "version": "v2.2.0",
     "releasedAt": "2026-12-23",
@@ -149,7 +149,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 225,
+    "stars": 226,
     "description": "Battlefield 1943 Reborn: the Xbox 360 game running natively on PC, with its online multiplayer restored. Releases and server packages.",
     "version": "v0.4.8.13",
     "releasedAt": "2026-12-23",
@@ -378,7 +378,7 @@
     "console": "PlayStation 4",
     "mechanism": "native",
     "platforms": [
-      "PC"
+      "Linux"
     ],
     "stars": 2252,
     "description": "Native Windows port of Shadow of the Colossus (PS4, CUSA08809) - bring your own game dump. Port nativo para PC.",
@@ -423,7 +423,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 979,
+    "stars": 980,
     "description": "Definitive Bloodborne PC Experience",
     "version": "v0.2.41",
     "releasedAt": "2026-12-23",
@@ -468,10 +468,10 @@
     ],
     "stars": 199,
     "description": "Unofficial native PC port of Gran Turismo 5 (PS3), made by static recompilation: not an emulator. Windows and Linux. Needs your own GT5 disc: Europe, North America or Asia, version 1.00 up to 2.17. Code and tools only: no game files, keys or firmware.",
-    "version": "v1.0.0",
+    "version": "v1.0.1",
     "releasedAt": "2026-12-23",
-    "sizeBytes": 7266485,
-    "releaseUrl": "https://github.com/MormonFTP-hub/gt5-recomp/releases/tag/v1.0.0",
+    "sizeBytes": 7273030,
+    "releaseUrl": "https://github.com/MormonFTP-hub/gt5-recomp/releases/tag/v1.0.1",
     "licenseId": "MIT",
     "licenseUrl": "https://api.github.com/licenses/mit",
     "curated": true
@@ -689,6 +689,25 @@
     "curated": true
   },
   {
+    "id": "zeldaret-botw",
+    "repo": "zeldaret/botw",
+    "title": "The Legend of Zelda: Breath of the Wild",
+    "game": "breath-of-the-wild",
+    "author": "zeldaret",
+    "console": "Nintendo Switch",
+    "mechanism": "in-progress",
+    "platforms": [],
+    "stars": 2538,
+    "description": "Decompilation of The Legend of Zelda: Breath of the Wild (Switch 1.5.0)",
+    "version": null,
+    "releasedAt": "2026-12-23",
+    "sizeBytes": null,
+    "releaseUrl": "https://github.com/zeldaret/botw/releases",
+    "licenseId": null,
+    "licenseUrl": null,
+    "curated": true
+  },
+  {
     "id": "simon3sarkis-super-odyssey-pc-recomp",
     "repo": "Simon3Sarkis/super-odyssey-pc-recomp",
     "title": "Super Mario Odyssey",
@@ -750,25 +769,6 @@
     "sizeBytes": null,
     "releaseUrl": "https://github.com/IAndrewJJ/EnchantedArmsRecomp/releases",
     "licenseId": "NOASSERTION",
-    "licenseUrl": null,
-    "curated": true
-  },
-  {
-    "id": "zeldaret-botw",
-    "repo": "zeldaret/botw",
-    "title": "The Legend of Zelda: Breath of the Wild",
-    "game": "breath-of-the-wild",
-    "author": "zeldaret",
-    "console": "Nintendo Switch",
-    "mechanism": "in-progress",
-    "platforms": [],
-    "stars": 2538,
-    "description": "Decompilation of The Legend of Zelda: Breath of the Wild (Switch 1.5.0)",
-    "version": null,
-    "releasedAt": "2026-12-22",
-    "sizeBytes": null,
-    "releaseUrl": "https://github.com/zeldaret/botw/releases",
-    "licenseId": null,
     "licenseUrl": null,
     "curated": true
   },
@@ -1025,7 +1025,7 @@
       "Linux",
       "Android"
     ],
-    "stars": 1352,
+    "stars": 1354,
     "description": "A cozy life-simulation and sandbox builder with fantastical creatures (Switch 2), recompiled to run natively on Windows, Linux and macOS. Multiplayer, all events, modding, enhancements and more.",
     "version": "v0.25.11",
     "releasedAt": "2026-12-22",
@@ -1291,7 +1291,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 86,
+    "stars": 87,
     "description": "GoldenEye007: Reloaded 2011 [Xbox360] game static recompilation project based on RexGlue-SDK",
     "version": "2.3",
     "releasedAt": "2026-12-22",
@@ -1357,7 +1357,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 406,
+    "stars": 405,
     "description": "Experimental static recompilation of Mario Kart 8 Deluxe 4.0.1 for Windows x64 and Linux amd64. Native Vulkan runtime, Mii creator, online play and Steam rooms. Bring your own game files and keys: no ROMs, assets or keys included.",
     "version": "v0.9.0",
     "releasedAt": "2026-12-22",
@@ -1993,7 +1993,7 @@
     "console": "Nintendo Switch",
     "mechanism": "emulator",
     "platforms": [],
-    "stars": 433,
+    "stars": 434,
     "description": "Static ARM64 to x86 recompiler (GPLv3)",
     "version": null,
     "releasedAt": "2026-12-20",
@@ -2564,7 +2564,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 6276,
+    "stars": 6273,
     "description": "Ship of Harkinian: a PC port of Ocarina of Time built from the decompilation, with widescreen, high framerate and mod support.",
     "version": "9.3.3",
     "releasedAt": "2026-12-19",
@@ -2982,7 +2982,7 @@
       "Android",
       "iOS"
     ],
-    "stars": 142,
+    "stars": 143,
     "description": "Unofficial static recompilation of Sonic Free Riders for Windows, Linux and Android, with controller/keyboard support, custom VRM avatars, and Kinect v1, Kinect v2 (experimental) and webcam motion controls on Windows.",
     "version": "v0.10.82",
     "releasedAt": "2026-12-18",
@@ -3895,7 +3895,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 554,
+    "stars": 555,
     "description": "Static recompilation of Metroid Dread (Switch, 2.1.0) for Windows, Linux and Steam Deck. Bring your own dump: no game files, keys or dumping tools included.",
     "version": "v0.7.0",
     "releasedAt": "2026-12-13",
@@ -4436,7 +4436,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 128,
+    "stars": 129,
     "description": "Static recompilation of Skyward Sword HD for Windows, Linux and macOS (Vulkan / Metal). Unofficial, not affiliated with Nintendo",
     "version": "v0.9.0",
     "releasedAt": "2026-12-09",
@@ -5734,7 +5734,7 @@
     "console": "Xbox 360",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 128,
+    "stars": 129,
     "description": "An unofficial PC port of Far Cry Instincts: Predator via static recompilation.",
     "version": "V2",
     "releasedAt": "2026-11-27",
@@ -6111,7 +6111,7 @@
     "console": "Xbox 360",
     "mechanism": "native",
     "platforms": [],
-    "stars": 143,
+    "stars": 144,
     "description": "",
     "version": "v1.7.0",
     "releasedAt": "2026-11-23",
@@ -7131,7 +7131,7 @@
     "console": "Xbox",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 239,
+    "stars": 240,
     "description": "An unofficial original Xbox version PC port of Red Dead Revolver via static recompilation.",
     "version": "V2",
     "releasedAt": "2026-11-11",
@@ -7978,7 +7978,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 34552,
+    "stars": 34553,
     "description": "PlayStation 4 emulator for Windows, Linux, macOS and FreeBSD written in C++",
     "version": "v.0.21.0",
     "releasedAt": "2026-10-30",
@@ -8105,7 +8105,7 @@
     "console": "Xbox 360",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 40,
+    "stars": 41,
     "description": "A native PC build of the Xbox 360 game Hydro Thunder Hurricane.",
     "version": "2.2.0",
     "releasedAt": "2026-10-30",
@@ -8515,7 +8515,7 @@
     "console": "Nintendo Switch",
     "mechanism": "native",
     "platforms": [],
-    "stars": 8805,
+    "stars": 8806,
     "description": "Play your own Tears of the Kingdom and Breath of the Wild natively on Apple silicon Mac, iPhone and iPad. Not an emulator: the game's ARM64 code runs directly, NVN rebuilt on Metal. Bring your own game.",
     "version": "v2026.10.25",
     "releasedAt": "2026-10-25",
@@ -8683,7 +8683,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 42,
+    "stars": 43,
     "description": "Stuntman: Ignition (Xbox 360) static recompilation for PC, built with ReXGlue",
     "version": "v0.3.0",
     "releasedAt": "2026-10-24",
