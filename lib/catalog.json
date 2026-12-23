@@ -51,10 +51,10 @@
     ],
     "stars": 40,
     "description": "AI-written static recompilation of Mario Party 3 (N64, USA) for PC and the web. Bring your own ROM.",
-    "version": "v0.2.125",
+    "version": "v0.2.126",
     "releasedAt": "2026-12-23",
-    "sizeBytes": 100945920,
-    "releaseUrl": "https://github.com/n64hub/mario-party-3-recomp/releases/tag/v0.2.125",
+    "sizeBytes": 101281792,
+    "releaseUrl": "https://github.com/n64hub/mario-party-3-recomp/releases/tag/v0.2.126",
     "licenseId": "GPL-3.0",
     "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
     "curated": true
@@ -108,7 +108,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 106,
+    "stars": 109,
     "description": "Guitar Hero: Warriors of Rock (Xbox 360) recompiled to run natively on PC. Xbox 360 guitars, up to 240 FPS, ultrawide, achievements, DLC read from your own folder, and a launcher that installs the game from your own ISO.",
     "version": "v2.2.0",
     "releasedAt": "2026-12-23",
@@ -210,7 +210,7 @@
     "console": "Xbox",
     "mechanism": "in-progress",
     "platforms": [],
-    "stars": 200,
+    "stars": 201,
     "description": "Halo 2 decompilation (decomp) for the original Xbox: a matching decompilation of the retail game into C/C++ source, rebuilt byte for byte, toward native PC, Linux and handheld ports. Contributors welcome. Source only; bring your own disc.",
     "version": null,
     "releasedAt": "2026-12-23",
@@ -296,7 +296,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 71,
+    "stars": 72,
     "description": "Time Crisis 4 on Windows from your own System 256 arcade files. Two linked cabinets on one PC, LAN co-op, 16:9 Arcade Safe 2, 4K rendering, HD HUD, CRT shaders and dual light gun support.",
     "version": "v0.2.26",
     "releasedAt": "2026-12-23",
@@ -348,6 +348,111 @@
     "releaseUrl": "https://github.com/nathanialf/ico-pc/releases/tag/v0.12.7",
     "licenseId": "NOASSERTION",
     "licenseUrl": null,
+    "curated": true
+  },
+  {
+    "id": "undecuple-project-helghast",
+    "repo": "undecuple/project-helghast",
+    "title": "Killzone 3",
+    "game": "killzone-3",
+    "author": "undecuple",
+    "console": "PlayStation 3",
+    "mechanism": "in-progress",
+    "platforms": [],
+    "stars": 219,
+    "description": "Killzone 3 // Unofficial PC Port (static recompilation). Work in progress, partly playable. Builds on your PC from your own game.",
+    "version": null,
+    "releasedAt": "2026-12-23",
+    "sizeBytes": null,
+    "releaseUrl": "https://github.com/undecuple/project-helghast/releases",
+    "licenseId": "MIT",
+    "licenseUrl": "https://api.github.com/licenses/mit",
+    "curated": true
+  },
+  {
+    "id": "ajncsystem-shadowofthecolossus-pc",
+    "repo": "AjncSystem/ShadowOfTheColossus-PC",
+    "title": "Shadow of the Colossus",
+    "game": "sotc-ps4",
+    "author": "AjncSystem",
+    "console": "PlayStation 4",
+    "mechanism": "native",
+    "platforms": [
+      "Linux"
+    ],
+    "stars": 2252,
+    "description": "Native Windows port of Shadow of the Colossus (PS4, CUSA08809) - bring your own game dump. Port nativo para PC.",
+    "version": "v0.81.1",
+    "releasedAt": "2026-12-23",
+    "sizeBytes": 99868221,
+    "releaseUrl": "https://github.com/AjncSystem/ShadowOfTheColossus-PC/releases/tag/v0.81.1",
+    "licenseId": "GPL-2.0",
+    "licenseUrl": "https://api.github.com/licenses/gpl-2.0",
+    "curated": true
+  },
+  {
+    "id": "thebozos-soulcaliburiii-recomp",
+    "repo": "TheBozos/SoulCaliburIII_Recomp",
+    "title": "Soulcalibur III",
+    "game": "soulcalibur-iii",
+    "author": "TheBozos",
+    "console": "PlayStation 2",
+    "mechanism": "recompiled",
+    "platforms": [
+      "Linux"
+    ],
+    "stars": 54,
+    "description": "Soulcalibur III (USA) static recompilation with PS2Recomp - configs, overrides, notes (no game data)",
+    "version": "v0.9.0",
+    "releasedAt": "2026-12-23",
+    "sizeBytes": 452280483,
+    "releaseUrl": "https://github.com/TheBozos/SoulCaliburIII_Recomp/releases/tag/v0.9.0",
+    "licenseId": "NOASSERTION",
+    "licenseUrl": null,
+    "curated": true
+  },
+  {
+    "id": "droogie-bbhost",
+    "repo": "droogie/bbhost",
+    "title": "Bloodborne",
+    "game": "bloodborne",
+    "author": "droogie",
+    "console": "PlayStation 4",
+    "mechanism": "native",
+    "platforms": [
+      "Windows",
+      "Linux"
+    ],
+    "stars": 979,
+    "description": "Definitive Bloodborne PC Experience",
+    "version": "v0.2.41",
+    "releasedAt": "2026-12-23",
+    "sizeBytes": 230113280,
+    "releaseUrl": "https://github.com/droogie/bbhost/releases/tag/v0.2.41",
+    "licenseId": "GPL-3.0",
+    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
+    "curated": true
+  },
+  {
+    "id": "saulob-odin-sphere-leifthrasir-pc",
+    "repo": "saulob/odin-sphere-leifthrasir-pc",
+    "title": "Odin Sphere Leifthrasir",
+    "game": "odin-sphere-leifthrasir",
+    "author": "saulob",
+    "console": "PlayStation 4",
+    "mechanism": "native",
+    "platforms": [
+      "Windows",
+      "Linux"
+    ],
+    "stars": 261,
+    "description": "Odin Sphere Leifthrasir native PC port for Windows, with direct PS4 PKG installation, TRG launcher and modern graphics options",
+    "version": "v0.4.0",
+    "releasedAt": "2026-12-23",
+    "sizeBytes": 36447691,
+    "releaseUrl": "https://github.com/saulob/odin-sphere-leifthrasir-pc/releases/tag/v0.4.0",
+    "licenseId": "GPL-2.0",
+    "licenseUrl": "https://api.github.com/licenses/gpl-2.0",
     "curated": true
   },
   {
@@ -856,7 +961,7 @@
     "console": "PlayStation 2",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 4000,
+    "stars": 4001,
     "description": "Playstation 2 Static Recompiler & Runtime Tool to make native PC ports",
     "version": null,
     "releasedAt": "2026-12-22",
@@ -975,7 +1080,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 87,
+    "stars": 88,
     "description": "Wet [Xbox360] game static recompilation project based on RexGlue-SDK",
     "version": "2.5",
     "releasedAt": "2026-12-22",
@@ -1019,7 +1124,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 407,
+    "stars": 406,
     "description": "Experimental static recompilation of Mario Kart 8 Deluxe 4.0.1 for Windows x64 and Linux amd64. Native Vulkan runtime, Mii creator, online play and Steam rooms. Bring your own game files and keys: no ROMs, assets or keys included.",
     "version": "v0.9.0",
     "releasedAt": "2026-12-22",
@@ -1204,25 +1309,6 @@
     "releaseUrl": "https://github.com/giacomozama/live-and-recompiled/releases/tag/v8.0.1",
     "licenseId": "GPL-3.0",
     "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
-    "curated": true
-  },
-  {
-    "id": "undecuple-project-helghast",
-    "repo": "undecuple/project-helghast",
-    "title": "Killzone 3",
-    "game": "killzone-3",
-    "author": "undecuple",
-    "console": "PlayStation 3",
-    "mechanism": "in-progress",
-    "platforms": [],
-    "stars": 219,
-    "description": "Killzone 3 // Unofficial PC Port (static recompilation). Work in progress, partly playable. Builds on your PC from your own game.",
-    "version": null,
-    "releasedAt": "2026-12-21",
-    "sizeBytes": null,
-    "releaseUrl": "https://github.com/undecuple/project-helghast/releases",
-    "licenseId": "MIT",
-    "licenseUrl": "https://api.github.com/licenses/mit",
     "curated": true
   },
   {
@@ -1631,27 +1717,6 @@
     "curated": true
   },
   {
-    "id": "ajncsystem-shadowofthecolossus-pc",
-    "repo": "AjncSystem/ShadowOfTheColossus-PC",
-    "title": "Shadow of the Colossus",
-    "game": "sotc-ps4",
-    "author": "AjncSystem",
-    "console": "PlayStation 4",
-    "mechanism": "native",
-    "platforms": [
-      "Linux"
-    ],
-    "stars": 2252,
-    "description": "Native Windows port of Shadow of the Colossus (PS4, CUSA08809) - bring your own game dump. Port nativo para PC.",
-    "version": "v0.81",
-    "releasedAt": "2026-12-21",
-    "sizeBytes": 99866196,
-    "releaseUrl": "https://github.com/AjncSystem/ShadowOfTheColossus-PC/releases/tag/v0.81",
-    "licenseId": "GPL-2.0",
-    "licenseUrl": "https://api.github.com/licenses/gpl-2.0",
-    "curated": true
-  },
-  {
     "id": "gustavomorinaga-project-vekta",
     "repo": "gustavomorinaga/project-vekta",
     "title": "Killzone HD",
@@ -1687,27 +1752,6 @@
     "releaseUrl": "https://github.com/dreamingmoths/memory-of-alessa/releases",
     "licenseId": "MIT",
     "licenseUrl": "https://api.github.com/licenses/mit",
-    "curated": true
-  },
-  {
-    "id": "thebozos-soulcaliburiii-recomp",
-    "repo": "TheBozos/SoulCaliburIII_Recomp",
-    "title": "Soulcalibur III",
-    "game": "soulcalibur-iii",
-    "author": "TheBozos",
-    "console": "PlayStation 2",
-    "mechanism": "recompiled",
-    "platforms": [
-      "Linux"
-    ],
-    "stars": 54,
-    "description": "Soulcalibur III (USA) static recompilation with PS2Recomp - configs, overrides, notes (no game data)",
-    "version": "v0.8.0",
-    "releasedAt": "2026-12-20",
-    "sizeBytes": 452280483,
-    "releaseUrl": "https://github.com/TheBozos/SoulCaliburIII_Recomp/releases/tag/v0.8.0",
-    "licenseId": "NOASSERTION",
-    "licenseUrl": null,
     "curated": true
   },
   {
@@ -2025,28 +2069,6 @@
     "releaseUrl": "https://github.com/yaz0r/Azel/releases",
     "licenseId": "MIT",
     "licenseUrl": "https://api.github.com/licenses/mit",
-    "curated": true
-  },
-  {
-    "id": "droogie-bbhost",
-    "repo": "droogie/bbhost",
-    "title": "Bloodborne",
-    "game": "bloodborne",
-    "author": "droogie",
-    "console": "PlayStation 4",
-    "mechanism": "native",
-    "platforms": [
-      "Windows",
-      "Linux"
-    ],
-    "stars": 979,
-    "description": "Definitive Bloodborne PC Experience",
-    "version": "v0.2.40",
-    "releasedAt": "2026-12-20",
-    "sizeBytes": 231063040,
-    "releaseUrl": "https://github.com/droogie/bbhost/releases/tag/v0.2.40",
-    "licenseId": "GPL-3.0",
-    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
     "curated": true
   },
   {
@@ -2549,7 +2571,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 380,
+    "stars": 381,
     "description": "CPS-2 Recomp: unofficial native PC ports of Capcom CPS-2 arcade games (Street Fighter Alpha 2, Super Puzzle Fighter II Turbo, Vampire Savior) via static recompilation, with training modes, in one launcher: macOS, Linux, Steam Deck, Windows. Requires your own ROM sets. Beta.",
     "version": "v2.7.0",
     "releasedAt": "2026-12-18",
@@ -2574,7 +2596,7 @@
       "Android",
       "iOS"
     ],
-    "stars": 6721,
+    "stars": 6722,
     "description": "Dusklight brings a classic adventure to PC and mobile platforms with a variety of fixes and improvements.",
     "version": "v2.0.4",
     "releasedAt": "2026-12-18",
@@ -3356,7 +3378,7 @@
     "console": "Xbox 360",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 168,
+    "stars": 169,
     "description": "An unofficial PC port of Saints Row (2006) via static recompilation.",
     "version": "V2",
     "releasedAt": "2026-12-16",
@@ -3619,7 +3641,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 9379,
+    "stars": 9380,
     "description": "Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64, with a Vulkan renderer. Game files not included.",
     "version": "v0.5.3",
     "releasedAt": "2026-12-14",
@@ -3683,7 +3705,7 @@
       "Linux",
       "Android"
     ],
-    "stars": 81,
+    "stars": 82,
     "description": "Tenchu Z Recomp: native Windows and Linux PC port of Tenchu Z (Xbox 360) by static recompilation. Bring your own disc; no game data included.",
     "version": "v0.5.3",
     "releasedAt": "2026-12-14",
@@ -3727,7 +3749,7 @@
       "Linux",
       "iOS"
     ],
-    "stars": 744,
+    "stars": 745,
     "description": "The Legend of Zelda: The Wind Waker Recompiled. Native for macOS, iOS, Windows, Linux, and Android.",
     "version": "v0.14.0",
     "releasedAt": "2026-12-13",
@@ -3912,7 +3934,7 @@
     "console": "Nintendo Switch",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 683,
+    "stars": 682,
     "description": "Unofficial static recompilation of Bayonetta 2 (Switch) for Windows. Builds the game on your PC from your own legally dumped copy. No game files, keys or SDK code included.",
     "version": "v0.3.5",
     "releasedAt": "2026-12-12",
@@ -4288,7 +4310,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 445,
+    "stars": 446,
     "description": "Unoficial Native Windows PC port of The Last of Us Remastered (PS4, CUSA00552). Runs the game’s own x86-64 code on a custom runtime, with PS4 system libraries reimplemented and a Vulkan renderer based on shadPS4. Includes a launcher. No game files included: you need your own copy.",
     "version": "v0.6.6",
     "releasedAt": "2026-12-10",
@@ -4525,7 +4547,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 6031,
+    "stars": 6032,
     "description": "Bloodborne running natively on Windows 10/11: launcher in 13 languages, DLSS, FSR 3.1/4, unlocked FPS, cheats, mods, one-click updates.",
     "version": "windows-v1.9.9",
     "releasedAt": "2026-12-08",
@@ -4693,7 +4715,7 @@
     "console": "Game Boy Advance",
     "mechanism": "native",
     "platforms": [],
-    "stars": 3782,
+    "stars": 3783,
     "description": "Decompilation of Pokémon Emerald",
     "version": null,
     "releasedAt": "2026-12-07",
@@ -5839,7 +5861,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 55,
+    "stars": 56,
     "description": "Static recompilation of Tony Hawk's Pro Skater 2X (Xbox, USA) to native PC code with a Vulkan renderer",
     "version": "v2.0.2",
     "releasedAt": "2026-11-25",
@@ -6241,7 +6263,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 145,
+    "stars": 144,
     "description": "Project Gotham Racing 2 recompilation for a native PC port.",
     "version": "v1.6.4",
     "releasedAt": "2026-11-21",
@@ -6396,28 +6418,6 @@
     "releaseUrl": "https://github.com/sciaschi/CBFD-Recompiled/releases/tag/V0.1.7",
     "licenseId": "MIT",
     "licenseUrl": "https://api.github.com/licenses/mit",
-    "curated": true
-  },
-  {
-    "id": "saulob-odin-sphere-leifthrasir-pc",
-    "repo": "saulob/odin-sphere-leifthrasir-pc",
-    "title": "Odin Sphere Leifthrasir",
-    "game": "odin-sphere-leifthrasir",
-    "author": "saulob",
-    "console": "PlayStation 4",
-    "mechanism": "native",
-    "platforms": [
-      "Windows",
-      "Linux"
-    ],
-    "stars": 261,
-    "description": "Odin Sphere Leifthrasir native PC port for Windows, with direct PS4 PKG installation, TRG launcher and modern graphics options",
-    "version": "v0.3.0",
-    "releasedAt": "2026-11-19",
-    "sizeBytes": 35784576,
-    "releaseUrl": "https://github.com/saulob/odin-sphere-leifthrasir-pc/releases/tag/v0.3.0",
-    "licenseId": "GPL-2.0",
-    "licenseUrl": "https://api.github.com/licenses/gpl-2.0",
     "curated": true
   },
   {
@@ -7618,7 +7618,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 836,
+    "stars": 837,
     "description": "PC port of Dragon Ball Z: Budokai Tenkaichi 3, built on the BT3-Decompiled project.",
     "version": "v0.1.39.6",
     "releasedAt": "2026-11-03",
@@ -7939,7 +7939,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 34551,
+    "stars": 34552,
     "description": "PlayStation 4 emulator for Windows, Linux, macOS and FreeBSD written in C++",
     "version": "v.0.21.0",
     "releasedAt": "2026-10-30",
@@ -8826,7 +8826,7 @@
     "console": "Game Boy Advance",
     "mechanism": "native",
     "platforms": [],
-    "stars": 1755,
+    "stars": 1756,
     "description": "Decompilation of Pokémon FireRed/LeafGreen",
     "version": null,
     "releasedAt": "2026-10-20",
