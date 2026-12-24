@@ -7,13 +7,17 @@
     "author": "Jstar269",
     "console": "PSP",
     "mechanism": "emulator",
-    "platforms": [],
+    "platforms": [
+      "Windows",
+      "Linux",
+      "Android"
+    ],
     "stars": 56,
     "description": "PSP static recompiler. A new, recompiled life for your PSP games: 60 FPS Ace mode, widescreen and higher resolution. Hot Shots Tennis: Get a Grip plays today. Windows, with Android and Linux in the works.",
-    "version": null,
+    "version": "v0.1.0",
     "releasedAt": "2026-12-24",
-    "sizeBytes": null,
-    "releaseUrl": "https://github.com/Jstar269/Nakagawa-Recomp/releases",
+    "sizeBytes": 543746930,
+    "releaseUrl": "https://github.com/Jstar269/Nakagawa-Recomp/releases/tag/v0.1.0",
     "licenseId": "GPL-3.0",
     "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
     "curated": true
@@ -46,7 +50,7 @@
     "console": "PlayStation 3",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 195,
+    "stars": 196,
     "description": "Unofficial native PC port of Killzone HD (PS3) by static recompilation. Builds on your PC from your own game.",
     "version": null,
     "releasedAt": "2026-12-24",
@@ -165,7 +169,7 @@
     "console": "Nintendo Switch",
     "mechanism": "in-progress",
     "platforms": [],
-    "stars": 2544,
+    "stars": 2545,
     "description": "Decompilation of The Legend of Zelda: Breath of the Wild (Switch 1.5.0)",
     "version": null,
     "releasedAt": "2026-12-24",
@@ -209,7 +213,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 73,
+    "stars": 74,
     "description": "Catherine: Full Body native PC port for Windows and Linux/Steam Deck, with up to 240 FPS, online multiplayer, Brazilian Portuguese translation, TRG launcher and modern graphics options",
     "version": "v0.2.0",
     "releasedAt": "2026-12-24",
@@ -231,7 +235,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 409,
+    "stars": 410,
     "description": "Experimental static recompilation of Mario Kart 8 Deluxe 4.0.1 for Windows x64 and Linux amd64. Native Vulkan runtime, Mii creator, online play and Steam rooms. Bring your own game files and keys: no ROMs, assets or keys included.",
     "version": "v0.9.1",
     "releasedAt": "2026-12-24",
@@ -1078,7 +1082,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 763,
+    "stars": 767,
     "description": "A static recompilation project for Windows, MacOS and Linux (x86-64), built on the ReXGlue SDK.",
     "version": "v1.0.2",
     "releasedAt": "2026-12-24",
@@ -1097,7 +1101,7 @@
     "console": "PC",
     "mechanism": "native",
     "platforms": [],
-    "stars": 184,
+    "stars": 187,
     "description": "Xfer Ott is a multi-band upwards and downwards compressor plugin for Windows. Supports dynamic ratio control, adjustable attack and release timing, and stereo linking.",
     "version": null,
     "releasedAt": "2026-12-24",
@@ -1105,6 +1109,53 @@
     "releaseUrl": "https://github.com/qikapoor2000/xfer-ott/releases",
     "licenseId": "NOASSERTION",
     "licenseUrl": null
+  },
+  {
+    "id": "rodoly-harvestmoonsnesdecomp",
+    "repo": "RodoLy/HarvestMoonSnesDecomp",
+    "title": "Harvest Moon",
+    "game": "harvest-moon-snes",
+    "author": "RodoLy",
+    "console": "SNES",
+    "mechanism": "native",
+    "platforms": [
+      "Windows",
+      "Linux",
+      "macOS",
+      "Android"
+    ],
+    "stars": 52,
+    "description": "Harvest Moon (SNES) decompiled to readable C, verified byte by byte, and playable natively with your USA, Europe or Japan ROM: launcher, widescreen 16:9, HM64-style pause menu, endless game, cheats, save states. ROM not included.",
+    "version": "v1.7.0",
+    "releasedAt": "2026-12-24",
+    "sizeBytes": 8241143,
+    "releaseUrl": "https://github.com/RodoLy/HarvestMoonSnesDecomp/releases/tag/v1.7.0",
+    "licenseId": "NOASSERTION",
+    "licenseUrl": null,
+    "curated": true
+  },
+  {
+    "id": "saulob-god-of-war-sons-of-sparta-pc",
+    "repo": "saulob/god-of-war-sons-of-sparta-pc",
+    "title": "God of War: Sons of Sparta",
+    "game": "gow-sons-of-sparta",
+    "author": "saulob",
+    "console": "PlayStation 4",
+    "mechanism": "recompiled",
+    "platforms": [
+      "Windows",
+      "Linux",
+      "Android"
+    ],
+    "stars": 132,
+    "description": "God of War: Sons of Sparta native PC port with exclusive online co-op, worldwide leaderboards, trophies, True Ultrawide, 4K and 240 FPS for Windows, Linux and Steam Deck",
+    "version": "v0.3.0",
+    "releasedAt": "2026-12-24",
+    "sizeBytes": 49402318,
+    "releaseUrl": "https://github.com/saulob/god-of-war-sons-of-sparta-pc/releases/tag/v0.3.0",
+    "licenseId": "GPL-2.0",
+    "licenseUrl": "https://api.github.com/licenses/gpl-2.0",
+    "curated": true
   },
   {
     "id": "yharnam-hunters-paleblood",
@@ -1136,7 +1187,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 156,
+    "stars": 157,
     "description": "Guitar Hero: Warriors of Rock (Xbox 360) recompiled to run natively on PC. Xbox 360 guitars, up to 240 FPS, ultrawide, achievements, DLC read from your own folder, and a launcher that installs the game from your own ISO.",
     "version": "v2.2.0",
     "releasedAt": "2026-12-23",
@@ -1439,7 +1490,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 1814,
+    "stars": 1813,
     "description": "Static recompilation of Donkey Kong Bananza (Switch 2) to native Windows and Linux with Vulkan. 0.7.0 out: ambient occlusion, FXAA, XeSS, high-res and far shadows, NVIDIA Reflex, DLSS model choice, DLSS and AMD FSR 4 frame generation on Linux, RomFS straight from .nup. Requirements: docs/requirements.md. Roadmap: #10. No game files included.",
     "version": "v0.7.3",
     "releasedAt": "2026-12-23",
@@ -1751,30 +1802,6 @@
     "releasedAt": "2026-12-23",
     "sizeBytes": null,
     "releaseUrl": "https://github.com/soyjxck/dod3-recomp/releases",
-    "licenseId": "NOASSERTION",
-    "licenseUrl": null,
-    "curated": true
-  },
-  {
-    "id": "rodoly-harvestmoonsnesdecomp",
-    "repo": "RodoLy/HarvestMoonSnesDecomp",
-    "title": "Harvest Moon",
-    "game": "harvest-moon-snes",
-    "author": "RodoLy",
-    "console": "SNES",
-    "mechanism": "native",
-    "platforms": [
-      "Windows",
-      "Linux",
-      "macOS",
-      "Android"
-    ],
-    "stars": 52,
-    "description": "Harvest Moon (SNES) decompiled to readable C, verified byte by byte, and playable natively with your USA, Europe or Japan ROM: launcher, widescreen 16:9, HM64-style pause menu, endless game, cheats, save states. ROM not included.",
-    "version": "v1.6.0",
-    "releasedAt": "2026-12-23",
-    "sizeBytes": 8167214,
-    "releaseUrl": "https://github.com/RodoLy/HarvestMoonSnesDecomp/releases/tag/v1.6.0",
     "licenseId": "NOASSERTION",
     "licenseUrl": null,
     "curated": true
@@ -2876,7 +2903,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 254,
+    "stars": 255,
     "description": "Forza Motorsport 4 recompilation based on ShiftGlue",
     "version": "v0.4.0",
     "releasedAt": "2026-12-20",
@@ -3863,7 +3890,7 @@
     "platforms": [
       "Linux"
     ],
-    "stars": 46,
+    "stars": 47,
     "description": "Native Linux port of the Xenosaga trilogy (PS2), built from the OpokXeno decompilations with AI assistance (Claude). One launcher and AppImage; bring your own discs. No game data included.",
     "version": "v0.1.9",
     "releasedAt": "2026-12-16",
@@ -4593,7 +4620,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 2066,
+    "stars": 2065,
     "description": "Zelda Wind Waker HD Recomp",
     "version": "v0.6.2",
     "releasedAt": "2026-12-10",
@@ -4624,28 +4651,6 @@
     "releaseUrl": "https://github.com/alondero/aerogauge-recomp/releases/tag/v0.8.0",
     "licenseId": "GPL-3.0",
     "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
-    "curated": true
-  },
-  {
-    "id": "saulob-god-of-war-sons-of-sparta-pc",
-    "repo": "saulob/god-of-war-sons-of-sparta-pc",
-    "title": "God of War: Sons of Sparta",
-    "game": "gow-sons-of-sparta",
-    "author": "saulob",
-    "console": "PlayStation 4",
-    "mechanism": "recompiled",
-    "platforms": [
-      "Windows",
-      "Linux"
-    ],
-    "stars": 132,
-    "description": "God of War: Sons of Sparta native PC port with exclusive online co-op, worldwide leaderboards, trophies, True Ultrawide, 4K and 240 FPS for Windows, Linux and Steam Deck",
-    "version": "v0.2.0",
-    "releasedAt": "2026-12-10",
-    "sizeBytes": 20952920,
-    "releaseUrl": "https://github.com/saulob/god-of-war-sons-of-sparta-pc/releases/tag/v0.2.0",
-    "licenseId": "GPL-2.0",
-    "licenseUrl": "https://api.github.com/licenses/gpl-2.0",
     "curated": true
   },
   {
@@ -4895,7 +4900,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 6054,
+    "stars": 6055,
     "description": "Bloodborne running natively on Windows 10/11: launcher in 13 languages, DLSS, FSR 3.1/4, unlocked FPS, cheats, mods, one-click updates.",
     "version": "windows-v1.9.9",
     "releasedAt": "2026-12-08",
@@ -5002,7 +5007,7 @@
     "console": "Xbox 360",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 205,
+    "stars": 204,
     "description": "Unofficial PC port of the Xbox 360 version of Army of Two (2008). Online co-op supported.",
     "version": "v1.6.2",
     "releasedAt": "2026-12-07",
@@ -5906,7 +5911,7 @@
     "console": "Nintendo 64",
     "mechanism": "in-progress",
     "platforms": [],
-    "stars": 1817,
+    "stars": 1818,
     "description": "Decompilation of The Legend of Zelda: Majora's Mask",
     "version": null,
     "releasedAt": "2026-11-27",
@@ -7000,7 +7005,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 885,
+    "stars": 886,
     "description": "A native Windows and Linux port of Grand Theft Auto: Vice City Stories (PS2, USA, SLUS-21590), made by recompiling the game's PS2 executable into C++",
     "version": "v0.3.0",
     "releasedAt": "2026-11-14",
