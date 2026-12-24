@@ -87,7 +87,7 @@
     "console": "Xbox",
     "mechanism": "in-progress",
     "platforms": [],
-    "stars": 202,
+    "stars": 204,
     "description": "Halo 2 decompilation (decomp) for the original Xbox: a matching decompilation of the retail game into C/C++ source, rebuilt byte for byte, toward native PC, Linux and handheld ports. Contributors welcome. Source only; bring your own disc.",
     "version": null,
     "releasedAt": "2026-12-24",
@@ -187,8 +187,8 @@
       "Windows",
       "Linux"
     ],
-    "stars": 229,
-    "description": "Conker's Bad Fur Day running natively on PC: an N64 recompilation with a Classic mode true to the N64 and a Modern mode (widescreen, smooth frame rate, free camera).",
+    "stars": 230,
+    "description": "Unofficial PC port of Conker's Bad Fur Day (N64). Bring your own ROM.",
     "version": "v1.4.10",
     "releasedAt": "2026-12-24",
     "sizeBytes": 46018293,
@@ -209,7 +209,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 65,
+    "stars": 66,
     "description": "Catherine: Full Body native PC port for Windows and Linux/Steam Deck, with up to 240 FPS, online multiplayer, Brazilian Portuguese translation, TRG launcher and modern graphics options",
     "version": "v0.2.0",
     "releasedAt": "2026-12-24",
@@ -217,6 +217,28 @@
     "releaseUrl": "https://github.com/saulob/catherine-full-body-pc/releases/tag/v0.2.0",
     "licenseId": "GPL-2.0",
     "licenseUrl": "https://api.github.com/licenses/gpl-2.0",
+    "curated": true
+  },
+  {
+    "id": "vnnc1-mk8-online",
+    "repo": "Vnnc1/MK8-online",
+    "title": "Mario Kart 8 Deluxe",
+    "game": "mario-kart-8-deluxe",
+    "author": "Vnnc1",
+    "console": "Nintendo Switch",
+    "mechanism": "recompiled",
+    "platforms": [
+      "Windows",
+      "Linux"
+    ],
+    "stars": 408,
+    "description": "Experimental static recompilation of Mario Kart 8 Deluxe 4.0.1 for Windows x64 and Linux amd64. Native Vulkan runtime, Mii creator, online play and Steam rooms. Bring your own game files and keys: no ROMs, assets or keys included.",
+    "version": "v0.9.1",
+    "releasedAt": "2026-12-24",
+    "sizeBytes": 68336128,
+    "releaseUrl": "https://github.com/Vnnc1/MK8-online/releases/tag/v0.9.1",
+    "licenseId": "GPL-3.0",
+    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
     "curated": true
   },
   {
@@ -273,7 +295,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 569,
+    "stars": 586,
     "description": "A static recompilation of Midnight Club: Los Angeles (Complete Edition) for Windows and Linux (x86-64), built on the ReXGlue SDK.",
     "version": "v1.0.1",
     "releasedAt": "2026-12-23",
@@ -1159,7 +1181,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 1006,
+    "stars": 1007,
     "description": "A native Windows PC port of Super Mario Odyssey by static recompilation. Bring your own game: no game files included.",
     "version": "v1.6.0",
     "releasedAt": "2026-12-23",
@@ -1528,7 +1550,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 48,
+    "stars": 49,
     "description": "Otogi: Myth of Demons natively recompiled for Windows PC. Static recompilation of the original Xbox game (no emulator) with widescreen, high frame rates and up to 4x resolution. Bring your own disc.",
     "version": "v0.15.0",
     "releasedAt": "2026-12-22",
@@ -1701,7 +1723,7 @@
     "console": "PlayStation 2",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 4004,
+    "stars": 4005,
     "description": "Playstation 2 Static Recompiler & Runtime Tool to make native PC ports",
     "version": null,
     "releasedAt": "2026-12-22",
@@ -1831,28 +1853,6 @@
     "releaseUrl": "https://github.com/nikolaygorb/PerfectDarkZeroRecomp/releases/tag/2.8",
     "licenseId": "MIT",
     "licenseUrl": "https://api.github.com/licenses/mit",
-    "curated": true
-  },
-  {
-    "id": "vnnc1-mk8-online",
-    "repo": "Vnnc1/MK8-online",
-    "title": "Mario Kart 8 Deluxe",
-    "game": "mario-kart-8-deluxe",
-    "author": "Vnnc1",
-    "console": "Nintendo Switch",
-    "mechanism": "recompiled",
-    "platforms": [
-      "Windows",
-      "Linux"
-    ],
-    "stars": 408,
-    "description": "Experimental static recompilation of Mario Kart 8 Deluxe 4.0.1 for Windows x64 and Linux amd64. Native Vulkan runtime, Mii creator, online play and Steam rooms. Bring your own game files and keys: no ROMs, assets or keys included.",
-    "version": "v0.9.0",
-    "releasedAt": "2026-12-22",
-    "sizeBytes": 68363776,
-    "releaseUrl": "https://github.com/Vnnc1/MK8-online/releases/tag/v0.9.0",
-    "licenseId": "GPL-3.0",
-    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
     "curated": true
   },
   {
@@ -2314,7 +2314,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 58,
+    "stars": 59,
     "description": "Native PC port of Xbox 360 version of Grand Theft Autio IV",
     "version": "v0.10.0",
     "releasedAt": "2026-12-21",
@@ -2737,7 +2737,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 76,
+    "stars": 77,
     "description": "Midnight Club 3: DUB Edition Remix PC port. Unofficial native Windows and Linux (Wine) port of the Xbox game, with 60 fps, true 16:9 and up to 5K resolution. Bring your own disc image: no game files included.",
     "version": "v0.4.4",
     "releasedAt": "2026-12-20",
@@ -2983,7 +2983,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 6276,
+    "stars": 6277,
     "description": "Ship of Harkinian: a PC port of Ocarina of Time built from the decompilation, with widescreen, high framerate and mod support.",
     "version": "9.3.3",
     "releasedAt": "2026-12-19",
@@ -3098,7 +3098,7 @@
       "Android",
       "iOS"
     ],
-    "stars": 6726,
+    "stars": 6727,
     "description": "Dusklight brings a classic adventure to PC and mobile platforms with a variety of fixes and improvements.",
     "version": "v2.0.4",
     "releasedAt": "2026-12-18",
@@ -3379,7 +3379,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 2755,
+    "stars": 2756,
     "description": "Static recompilation of Link's Awakening (Switch) to native macOS, Windows, Linux, iOS and Android.",
     "version": "v0.6.4",
     "releasedAt": "2026-12-18",
@@ -3490,7 +3490,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 791,
+    "stars": 792,
     "description": "",
     "version": "1.7.0",
     "releasedAt": "2026-12-17",
@@ -3533,7 +3533,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 399,
+    "stars": 401,
     "description": "GTA San Andreas (PS2) statically recompiled into a native program, with mod support. Bring your own disc.",
     "version": "v0.1.2",
     "releasedAt": "2026-12-17",
@@ -3554,7 +3554,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 2502,
+    "stars": 2503,
     "description": "Uncharted: The Nathan Drake Collection running natively on Windows - by SuperMedo",
     "version": "v0.3.17",
     "releasedAt": "2026-12-17",
@@ -3577,7 +3577,7 @@
       "Linux",
       "Android"
     ],
-    "stars": 213,
+    "stars": 214,
     "description": "Recomp of Asura's Wrath using RexGlue for PC. Supported on Windows, Linux and Android (dlc support, wip)",
     "version": "v0.4.11",
     "releasedAt": "2026-12-17",
@@ -3875,7 +3875,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 104,
+    "stars": 105,
     "description": "Spyro 1/2/3 Recompilation",
     "version": "v0.5.1",
     "releasedAt": "2026-12-15",
@@ -4158,7 +4158,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 71,
+    "stars": 72,
     "description": "Def Jam Vendetta (PS2) recompiled for PC with PS2Recomp — source only, build from your own disc",
     "version": "v0.8.2",
     "releasedAt": "2026-12-13",
@@ -4760,7 +4760,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 6040,
+    "stars": 6041,
     "description": "Bloodborne running natively on Windows 10/11: launcher in 13 languages, DLSS, FSR 3.1/4, unlocked FPS, cheats, mods, one-click updates.",
     "version": "windows-v1.9.9",
     "releasedAt": "2026-12-08",
@@ -5570,7 +5570,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 61,
+    "stars": 60,
     "description": "inFAMOUS 2 native PC port: PS3 static recompilation to Linux, Vulkan renderer, up to 4K, unlocked fps, no emulator. Bring your own disc.",
     "version": "v0.3.0",
     "releasedAt": "2026-11-29",
@@ -5738,7 +5738,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 490,
+    "stars": 491,
     "description": "GTA V (Xbox 360, TU27) static recompilation with ReXGlue",
     "version": "v0.5.0",
     "releasedAt": "2026-11-28",
@@ -6916,7 +6916,7 @@
     "console": "PlayStation 3",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 131,
+    "stars": 132,
     "description": "Unofficial native Windows port of ARMORED CORE for Answer (PS3), built from your own copy of the game. Part of Project Glintburn.",
     "version": "v0.7.6",
     "releasedAt": "2026-11-14",
@@ -7983,7 +7983,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 73,
+    "stars": 74,
     "description": "This project aims to create a Natively running Windows & Linux port of Haunting Ground (PS2) by static recompilation: it will support up to 4K resolution with HD textures i upscaled myself and 60 fps . Requires an US ISO of Haunting Ground",
     "version": "v0.2",
     "releasedAt": "2026-10-31",
@@ -8764,7 +8764,7 @@
     "console": "Xbox 360",
     "mechanism": "native",
     "platforms": [],
-    "stars": 103,
+    "stars": 104,
     "description": "FIFA 09 PC Port based on Xbox 360 Version.",
     "version": "v1.4.0",
     "releasedAt": "2026-10-23",
@@ -9155,7 +9155,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 3705,
+    "stars": 3706,
     "description": "Reviving the language that brought us the Jak & Daxter Series",
     "version": "v0.3.9",
     "releasedAt": "2026-10-15",
@@ -10356,7 +10356,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 2597,
+    "stars": 2598,
     "description": "2 Ship 2 Harkinian: a PC port of Majora's Mask built from the decompilation, with widescreen, high resolution and mod support.",
     "version": "5.0.1",
     "releasedAt": "2026-08-25",
@@ -10881,7 +10881,7 @@
     "console": "Xbox 360",
     "mechanism": "emulator",
     "platforms": [],
-    "stars": 9911,
+    "stars": 9910,
     "description": "Xbox 360 Emulator Research Project",
     "version": null,
     "releasedAt": "2026-02-18",
