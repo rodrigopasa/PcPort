@@ -87,7 +87,7 @@
     "console": "Xbox",
     "mechanism": "in-progress",
     "platforms": [],
-    "stars": 213,
+    "stars": 214,
     "description": "Halo 2 decompilation (decomp) for the original Xbox: a matching decompilation of the retail game into C/C++ source, rebuilt byte for byte, toward native PC, Linux and handheld ports. Contributors welcome. Source only; bring your own disc.",
     "version": null,
     "releasedAt": "2026-12-24",
@@ -187,7 +187,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 233,
+    "stars": 234,
     "description": "Unofficial PC port of Conker's Bad Fur Day (N64). Bring your own ROM.",
     "version": "v1.4.10",
     "releasedAt": "2026-12-24",
@@ -295,10 +295,10 @@
     ],
     "stars": 42,
     "description": "AI-written static recompilation of Mario Party 3 (N64, USA) for PC and the web. Bring your own ROM.",
-    "version": "v0.2.132",
+    "version": "v0.2.133",
     "releasedAt": "2026-12-24",
-    "sizeBytes": 102727680,
-    "releaseUrl": "https://github.com/n64hub/mario-party-3-recomp/releases/tag/v0.2.132",
+    "sizeBytes": 102719488,
+    "releaseUrl": "https://github.com/n64hub/mario-party-3-recomp/releases/tag/v0.2.133",
     "licenseId": "GPL-3.0",
     "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
     "curated": true
@@ -914,13 +914,15 @@
     "author": "MaryNCRT",
     "console": "Arcade",
     "mechanism": "in-progress",
-    "platforms": [],
+    "platforms": [
+      "Linux"
+    ],
     "stars": 95,
     "description": "Decompiled Ultimate Mortal Kombat 3 (iOS v1.2.59) with a playable native PC port featuring DirectX, Vulkan, OpenGL, widescreen support, HD textures, and multiplayer. Original game assets required.",
-    "version": "v1.0.5",
+    "version": "v0.8.5-beta",
     "releasedAt": "2026-12-24",
-    "sizeBytes": null,
-    "releaseUrl": "https://github.com/MaryNCRT/Ultimate-Mortal-Kombat-3-iOS-Decompiled/releases",
+    "sizeBytes": 156687196,
+    "releaseUrl": "https://github.com/MaryNCRT/Ultimate-Mortal-Kombat-3-iOS-Decompiled/releases/tag/v0.8.5-beta",
     "licenseId": "NOASSERTION",
     "licenseUrl": null,
     "curated": true
@@ -1016,6 +1018,49 @@
     "curated": true
   },
   {
+    "id": "n64hub-mario-party-2-recomp",
+    "repo": "n64hub/mario-party-2-recomp",
+    "title": "Mario Party 2",
+    "game": "mario-party-2",
+    "author": "n64hub",
+    "console": "Nintendo 64",
+    "mechanism": "recompiled",
+    "platforms": [
+      "Windows",
+      "Linux"
+    ],
+    "stars": 41,
+    "description": "AI-written static recompilation of Mario Party 2 (N64, USA) for PC and the web. Bring your own ROM.",
+    "version": "v0.2.111",
+    "releasedAt": "2026-12-24",
+    "sizeBytes": 98029568,
+    "releaseUrl": "https://github.com/n64hub/mario-party-2-recomp/releases/tag/v0.2.111",
+    "licenseId": "GPL-3.0",
+    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
+    "curated": true
+  },
+  {
+    "id": "iexplosiverage-dbz-burst-limit-recompiled",
+    "repo": "iExplosiveRage/DBZ-Burst-Limit-Recompiled",
+    "title": "Dragon Ball Z: Burst Limit",
+    "game": "dbz-burst-limit",
+    "author": "iExplosiveRage",
+    "console": "PlayStation 3",
+    "mechanism": "recompiled",
+    "platforms": [
+      "Linux"
+    ],
+    "stars": 145,
+    "description": "Dragon Ball Z: Burst Limit Recompiled - native PC port via ReXGlue static recompilation",
+    "version": "v0.8.6",
+    "releasedAt": "2026-12-24",
+    "sizeBytes": 75647028,
+    "releaseUrl": "https://github.com/iExplosiveRage/DBZ-Burst-Limit-Recompiled/releases/tag/v0.8.6",
+    "licenseId": null,
+    "licenseUrl": null,
+    "curated": true
+  },
+  {
     "id": "yharnam-hunters-paleblood",
     "repo": "Yharnam-Hunters/Paleblood",
     "title": "Bloodborne",
@@ -1047,7 +1092,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 748,
+    "stars": 749,
     "description": "A static recompilation project for Windows, MacOS and Linux (x86-64), built on the ReXGlue SDK.",
     "version": "v1.0.1",
     "releasedAt": "2026-12-23",
@@ -1068,7 +1113,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 154,
+    "stars": 155,
     "description": "Guitar Hero: Warriors of Rock (Xbox 360) recompiled to run natively on PC. Xbox 360 guitars, up to 240 FPS, ultrawide, achievements, DLC read from your own folder, and a launcher that installs the game from your own ISO.",
     "version": "v2.2.0",
     "releasedAt": "2026-12-23",
@@ -1140,28 +1185,6 @@
     "releaseUrl": "https://github.com/rages4calm/earthbound-companion/releases/tag/v1.0.47",
     "licenseId": "NOASSERTION",
     "licenseUrl": null,
-    "curated": true
-  },
-  {
-    "id": "n64hub-mario-party-2-recomp",
-    "repo": "n64hub/mario-party-2-recomp",
-    "title": "Mario Party 2",
-    "game": "mario-party-2",
-    "author": "n64hub",
-    "console": "Nintendo 64",
-    "mechanism": "recompiled",
-    "platforms": [
-      "Windows",
-      "Linux"
-    ],
-    "stars": 41,
-    "description": "AI-written static recompilation of Mario Party 2 (N64, USA) for PC and the web. Bring your own ROM.",
-    "version": "v0.2.110",
-    "releasedAt": "2026-12-23",
-    "sizeBytes": 97992704,
-    "releaseUrl": "https://github.com/n64hub/mario-party-2-recomp/releases/tag/v0.2.110",
-    "licenseId": "GPL-3.0",
-    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
     "curated": true
   },
   {
@@ -1283,7 +1306,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 985,
+    "stars": 986,
     "description": "Definitive Bloodborne PC Experience",
     "version": "v0.2.41",
     "releasedAt": "2026-12-23",
@@ -1986,7 +2009,7 @@
       "Linux",
       "Android"
     ],
-    "stars": 1360,
+    "stars": 1361,
     "description": "A cozy life-simulation and sandbox builder with fantastical creatures (Switch 2), recompiled to run natively on Windows, Linux and macOS. Multiplayer, all events, modding, enhancements and more.",
     "version": "v0.25.11",
     "releasedAt": "2026-12-22",
@@ -3299,7 +3322,7 @@
       "Android",
       "iOS"
     ],
-    "stars": 6733,
+    "stars": 6735,
     "description": "Dusklight brings a classic adventure to PC and mobile platforms with a variety of fixes and improvements.",
     "version": "v2.0.4",
     "releasedAt": "2026-12-18",
@@ -3566,27 +3589,6 @@
     "curated": true
   },
   {
-    "id": "iexplosiverage-dbz-burst-limit-recompiled",
-    "repo": "iExplosiveRage/DBZ-Burst-Limit-Recompiled",
-    "title": "Dragon Ball Z: Burst Limit",
-    "game": "dbz-burst-limit",
-    "author": "iExplosiveRage",
-    "console": "PlayStation 3",
-    "mechanism": "recompiled",
-    "platforms": [
-      "Linux"
-    ],
-    "stars": 145,
-    "description": "Dragon Ball Z: Burst Limit Recompiled - native PC port via ReXGlue static recompilation",
-    "version": "v0.8.5",
-    "releasedAt": "2026-12-17",
-    "sizeBytes": 75571646,
-    "releaseUrl": "https://github.com/iExplosiveRage/DBZ-Burst-Limit-Recompiled/releases/tag/v0.8.5",
-    "licenseId": null,
-    "licenseUrl": null,
-    "curated": true
-  },
-  {
     "id": "timboat-demons-souls-recomp",
     "repo": "timboat/demons-souls-recomp",
     "title": "Demon's Souls",
@@ -3838,7 +3840,7 @@
     "platforms": [
       "Linux"
     ],
-    "stars": 43,
+    "stars": 44,
     "description": "Native Linux port of the Xenosaga trilogy (PS2), built from the OpokXeno decompilations with AI assistance (Claude). One launcher and AppImage; bring your own discs. No game data included.",
     "version": "v0.1.9",
     "releasedAt": "2026-12-16",
@@ -3922,7 +3924,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 227,
+    "stars": 228,
     "description": "Killzone 2 // Unofficial PC Port (static recompilation). Work in progress, partly playable. Builds on your PC from your own game.",
     "version": "v0.1.17",
     "releasedAt": "2026-12-15",
@@ -4870,7 +4872,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 6052,
+    "stars": 6053,
     "description": "Bloodborne running natively on Windows 10/11: launcher in 13 languages, DLSS, FSR 3.1/4, unlocked FPS, cheats, mods, one-click updates.",
     "version": "windows-v1.9.9",
     "releasedAt": "2026-12-08",
@@ -4958,7 +4960,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 161,
+    "stars": 162,
     "description": "Recompilation of Dragon Quest VIII (PS2) to run natively on PC and Mac.",
     "version": "9042b5c",
     "releasedAt": "2026-12-07",
@@ -5000,7 +5002,7 @@
       "Linux",
       "Android"
     ],
-    "stars": 1052,
+    "stars": 1053,
     "description": "Xbox 360 to PC port of Dante's Inferno using ReXGlue (static recompilation)",
     "version": "v0.8.8-beta",
     "releasedAt": "2026-12-07",
@@ -6805,7 +6807,7 @@
       "Linux",
       "Android"
     ],
-    "stars": 492,
+    "stars": 493,
     "description": "A work in progress recomp of the The Simpsons Game 2007 from the Xbox 360 using the RexXGlue recomping tool to get the game running",
     "version": "v0.0.7.1",
     "releasedAt": "2026-11-15",
@@ -8394,7 +8396,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 4344,
+    "stars": 4345,
     "description": "Bloodborne (v1.09) running natively on Linux and Windows: the game's x86-64 code runs as is, GPU side translated to Vulkan; FSR 4 / DLSS, co-op (BBSC). Bring your own dump.",
     "version": "0.7",
     "releasedAt": "2026-10-28",
