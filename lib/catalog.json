@@ -68,7 +68,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 437,
+    "stars": 436,
     "description": "inFAMOUS 2 (PS3) as a native PC program for Windows and Linux: Setup recompiles YOUR copy on your PC (static recompilation, Vulkan). No game files included.",
     "version": "v0.7.2",
     "releasedAt": "2026-12-24",
@@ -87,7 +87,7 @@
     "console": "Xbox",
     "mechanism": "in-progress",
     "platforms": [],
-    "stars": 210,
+    "stars": 211,
     "description": "Halo 2 decompilation (decomp) for the original Xbox: a matching decompilation of the retail game into C/C++ source, rebuilt byte for byte, toward native PC, Linux and handheld ports. Contributors welcome. Source only; bring your own disc.",
     "version": null,
     "releasedAt": "2026-12-24",
@@ -165,7 +165,7 @@
     "console": "Nintendo Switch",
     "mechanism": "in-progress",
     "platforms": [],
-    "stars": 2542,
+    "stars": 2543,
     "description": "Decompilation of The Legend of Zelda: Breath of the Wild (Switch 1.5.0)",
     "version": null,
     "releasedAt": "2026-12-24",
@@ -320,7 +320,7 @@
     "description": "Virtua Fighter 2 (Sega Model 2, 1994) for Mac, Windows and Steam Deck: the arcade's i960 program recompiled to native code, up to 6x, widescreen, smooth 120 fps. Bring your own vf2.zip.",
     "version": "v1.0.2",
     "releasedAt": "2026-12-24",
-    "sizeBytes": 15314965,
+    "sizeBytes": 15315699,
     "releaseUrl": "https://github.com/mr-finster/vf2-recomp/releases/tag/v1.0.2",
     "licenseId": "NOASSERTION",
     "licenseUrl": null,
@@ -366,7 +366,7 @@
     "description": "Virtua Fighter (Sega Model 1, 1993) statically recompiled for Mac, Windows and Steam Deck: up to 6x, widescreen, smooth 120 fps. Bring your own vf.zip.",
     "version": "v1.10.2",
     "releasedAt": "2026-12-24",
-    "sizeBytes": 12166220,
+    "sizeBytes": 12172178,
     "releaseUrl": "https://github.com/mr-finster/vf1-recomp/releases/tag/v1.10.2",
     "licenseId": "NOASSERTION",
     "licenseUrl": null,
@@ -501,6 +501,52 @@
     "curated": true
   },
   {
+    "id": "caiuscodes-goldeneye-007-xbla-pc-recomp",
+    "repo": "CaiusCodes/GoldenEye-007-XBLA-PC-Recomp",
+    "title": "GoldenEye 007",
+    "game": "goldeneye-007",
+    "author": "CaiusCodes",
+    "console": "Xbox 360",
+    "mechanism": "recompiled",
+    "platforms": [
+      "Windows",
+      "Linux"
+    ],
+    "stars": 145,
+    "description": "Native Windows PC recompilation of the unreleased GoldenEye 007 Xbox 360/XBLA remaster using ReXGlue. Requires your own copy.",
+    "version": "v0.9.9",
+    "releasedAt": "2026-12-24",
+    "sizeBytes": 38294440,
+    "releaseUrl": "https://github.com/CaiusCodes/GoldenEye-007-XBLA-PC-Recomp/releases/tag/v0.9.9",
+    "licenseId": "NOASSERTION",
+    "licenseUrl": null,
+    "curated": true
+  },
+  {
+    "id": "dyzz-srw64-recomp",
+    "repo": "dyzz/srw64-recomp",
+    "title": "Super Robot Wars 64",
+    "game": "super-robot-wars-64",
+    "author": "dyzz",
+    "console": "Nintendo 64",
+    "mechanism": "recompiled",
+    "platforms": [
+      "Windows",
+      "Linux",
+      "macOS",
+      "Android"
+    ],
+    "stars": 62,
+    "description": "Unofficial native recompilation of Super Robot Wars 64 for Windows, macOS, Linux/Steam Deck, Android and Switch: Japanese, English, Simplified and Traditional Chinese, Korean, widescreen, optional HD art, mods and bug fixes. Requires your own ROM.",
+    "version": "v0.5.5.1",
+    "releasedAt": "2026-12-24",
+    "sizeBytes": 78503498,
+    "releaseUrl": "https://github.com/dyzz/srw64-recomp/releases/tag/v0.5.5.1",
+    "licenseId": "GPL-3.0",
+    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
+    "curated": true
+  },
+  {
     "id": "yharnam-hunters-paleblood",
     "repo": "Yharnam-Hunters/Paleblood",
     "title": "Bloodborne",
@@ -532,7 +578,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 623,
+    "stars": 642,
     "description": "A static recompilation of Midnight Club: Los Angeles (Complete Edition) for Windows and Linux (x86-64), built on the ReXGlue SDK.",
     "version": "v1.0.1",
     "releasedAt": "2026-12-23",
@@ -1201,7 +1247,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 9399,
+    "stars": 9400,
     "description": "Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64, with a Vulkan renderer. Game files not included.",
     "version": "v0.5.4",
     "releasedAt": "2026-12-23",
@@ -1459,7 +1505,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 34561,
+    "stars": 34560,
     "description": "PlayStation 4 emulator for Windows, Linux, macOS and FreeBSD written in C++",
     "version": "v.0.22.0",
     "releasedAt": "2026-12-23",
@@ -2038,7 +2084,7 @@
     "console": "Xbox",
     "mechanism": "native",
     "platforms": [],
-    "stars": 55,
+    "stars": 56,
     "description": "Unofficial native PC ports of the Xbox versions of Rainbow Six 3 and Black Arrow, built with Xbox XBE Recomp",
     "version": "v1.1",
     "releasedAt": "2026-12-22",
@@ -2640,28 +2686,6 @@
     "curated": true
   },
   {
-    "id": "caiuscodes-goldeneye-007-xbla-pc-recomp",
-    "repo": "CaiusCodes/GoldenEye-007-XBLA-PC-Recomp",
-    "title": "GoldenEye 007",
-    "game": "goldeneye-007",
-    "author": "CaiusCodes",
-    "console": "Xbox 360",
-    "mechanism": "recompiled",
-    "platforms": [
-      "Windows",
-      "Linux"
-    ],
-    "stars": 145,
-    "description": "Native Windows PC recompilation of the unreleased GoldenEye 007 Xbox 360/XBLA remaster using ReXGlue. Requires your own copy.",
-    "version": "v0.9.8e",
-    "releasedAt": "2026-12-20",
-    "sizeBytes": 38025970,
-    "releaseUrl": "https://github.com/CaiusCodes/GoldenEye-007-XBLA-PC-Recomp/releases/tag/v0.9.8e",
-    "licenseId": "NOASSERTION",
-    "licenseUrl": null,
-    "curated": true
-  },
-  {
     "id": "roz1077-true-crime-new-york-city-recomp",
     "repo": "roz1077/true-crime-new-york-city-recomp",
     "title": "True Crime: New York City",
@@ -3255,30 +3279,6 @@
     "curated": true
   },
   {
-    "id": "dyzz-srw64-recomp",
-    "repo": "dyzz/srw64-recomp",
-    "title": "Super Robot Wars 64",
-    "game": "super-robot-wars-64",
-    "author": "dyzz",
-    "console": "Nintendo 64",
-    "mechanism": "recompiled",
-    "platforms": [
-      "Windows",
-      "Linux",
-      "macOS",
-      "Android"
-    ],
-    "stars": 62,
-    "description": "Unofficial native recompilation of Super Robot Wars 64 for Windows, macOS, Linux/Steam Deck, Android and Switch: Japanese, English, Simplified and Traditional Chinese, Korean, widescreen, optional HD art, mods and bug fixes. Requires your own ROM.",
-    "version": "v0.5.5",
-    "releasedAt": "2026-12-18",
-    "sizeBytes": 78388257,
-    "releaseUrl": "https://github.com/dyzz/srw64-recomp/releases/tag/v0.5.5",
-    "licenseId": "GPL-3.0",
-    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
-    "curated": true
-  },
-  {
     "id": "theokyr-project8recomp",
     "repo": "theokyr/Project8Native",
     "title": "Tony Hawk's Project 8",
@@ -3401,7 +3401,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 2756,
+    "stars": 2757,
     "description": "Static recompilation of Link's Awakening (Switch) to native macOS, Windows, Linux, iOS and Android.",
     "version": "v0.6.4",
     "releasedAt": "2026-12-18",
@@ -4782,7 +4782,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 6045,
+    "stars": 6046,
     "description": "Bloodborne running natively on Windows 10/11: launcher in 13 languages, DLSS, FSR 3.1/4, unlocked FPS, cheats, mods, one-click updates.",
     "version": "windows-v1.9.9",
     "releasedAt": "2026-12-08",
@@ -5760,7 +5760,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 491,
+    "stars": 492,
     "description": "GTA V (Xbox 360, TU27) static recompilation with ReXGlue",
     "version": "v0.5.0",
     "releasedAt": "2026-11-28",
@@ -7616,7 +7616,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 272,
+    "stars": 273,
     "description": "Experimental native PC runtime for Kingdom Hearts 358/2 Days, developed alongside the matching Nintendo DS decompilation. No copyrighted game data included.",
     "version": "v0.1.5",
     "releasedAt": "2026-11-06",
@@ -8580,7 +8580,7 @@
     "console": "Nintendo Switch",
     "mechanism": "native",
     "platforms": [],
-    "stars": 8816,
+    "stars": 8818,
     "description": "Play your own Tears of the Kingdom and Breath of the Wild natively on Apple silicon Mac, iPhone and iPad. Not an emulator: the game's ARM64 code runs directly, NVN rebuilt on Metal. Bring your own game.",
     "version": "v2026.10.25",
     "releasedAt": "2026-10-25",
@@ -8888,7 +8888,7 @@
     "console": "Xbox 360",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 464,
+    "stars": 463,
     "description": "Call of Duty 3 (Xbox 360) static recompilation: host runtime, tools and notes",
     "version": null,
     "releasedAt": "2026-10-21",
@@ -10475,7 +10475,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 1694,
+    "stars": 1695,
     "description": "A free and open-source Touhou Project fangame",
     "version": "v1.4.6",
     "releasedAt": "2026-08-02",
@@ -10880,7 +10880,7 @@
     "console": "Xbox 360",
     "mechanism": "emulator",
     "platforms": [],
-    "stars": 9910,
+    "stars": 9909,
     "description": "Xbox 360 Emulator Research Project",
     "version": null,
     "releasedAt": "2026-02-18",
