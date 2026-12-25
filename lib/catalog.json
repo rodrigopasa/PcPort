@@ -8,8 +8,8 @@
     "console": "Xbox",
     "mechanism": "in-progress",
     "platforms": [],
-    "stars": 218,
-    "description": "Halo 2 decompilation (decomp) for the original Xbox: a matching decompilation of the retail game into C/C++ source, rebuilt byte for byte, toward native PC, Linux and handheld ports. Contributors welcome. Source only; bring your own disc.",
+    "stars": 220,
+    "description": "Halo 2 decompilation, complete: the retail original Xbox game (2004) as readable C/C++ source, all 11,326 functions matching byte for byte, with a native PC port for Windows, Mac, Linux and Android. No game files; bring your own disc.",
     "version": null,
     "releasedAt": "2026-12-25",
     "sizeBytes": null,
@@ -314,6 +314,7 @@
     "platforms": [
       "Windows",
       "Linux",
+      "macOS",
       "Android"
     ],
     "stars": 1362,
@@ -358,7 +359,7 @@
     "console": "PC",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 40,
+    "stars": 41,
     "description": "Find existing work before reversing your own: a cross-platform map of game decompilations, app reimplementations, firmware and analysis tools.",
     "version": null,
     "releasedAt": "2026-12-25",
@@ -366,6 +367,47 @@
     "releaseUrl": "https://github.com/jammyfu/reverse-engineering-atlas/releases",
     "licenseId": "CC0-1.0",
     "licenseUrl": "https://api.github.com/licenses/cc0-1.0"
+  },
+  {
+    "id": "chupathingyce-chupathingyce",
+    "repo": "ChupathingyCE/chupathingyce",
+    "title": "Halo: Combat Evolved",
+    "game": "halo-ce",
+    "author": "ChupathingyCE",
+    "console": "Xbox",
+    "mechanism": "native",
+    "platforms": [
+      "Windows",
+      "Linux",
+      "macOS"
+    ],
+    "stars": 177,
+    "description": "Halo CE: Ported for Everyone. Windows, Mac, Linux, Steam Deck, Android and FreeBSD, with online play and stats. Bring your own copy of the game.",
+    "version": "v0.9.3",
+    "releasedAt": "2026-12-25",
+    "sizeBytes": 121045077,
+    "releaseUrl": "https://github.com/ChupathingyCE/chupathingyce/releases/tag/v0.9.3",
+    "licenseId": "GPL-3.0",
+    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
+    "curated": true
+  },
+  {
+    "id": "divxplays-redline-recompiled",
+    "repo": "DivxPlays/redline-recompiled",
+    "title": "Forza Motorsport",
+    "game": null,
+    "author": "DivxPlays",
+    "console": "Xbox",
+    "mechanism": "in-progress",
+    "platforms": [],
+    "stars": 91,
+    "description": "A PC port of Forza Motorsport (Xbox, 2005) by static recompilation: up to 144 fps, 4x resolution, ultrawide, DLSS and FSR. Bring your own disc. Early version: performance may be unstable; expect bugs and crashes. MADE WITH THE HELP OF AI.",
+    "version": "v0.4.0-alpha",
+    "releasedAt": "2026-12-25",
+    "sizeBytes": 68623186,
+    "releaseUrl": "https://github.com/DivxPlays/redline-recompiled/releases/tag/v0.4.0-alpha",
+    "licenseId": "NOASSERTION",
+    "licenseUrl": null
   },
   {
     "id": "jstar269-nakagawa-recomp",
@@ -1336,7 +1378,7 @@
     "console": "PC",
     "mechanism": "native",
     "platforms": [],
-    "stars": 221,
+    "stars": 227,
     "description": "Xfer Ott is a multi-band upwards and downwards compressor plugin for Windows. Supports dynamic ratio control, adjustable attack and release timing, and stereo linking.",
     "version": null,
     "releasedAt": "2026-12-24",
@@ -1382,7 +1424,7 @@
       "Linux",
       "Android"
     ],
-    "stars": 132,
+    "stars": 133,
     "description": "God of War: Sons of Sparta native PC port with exclusive online co-op, worldwide leaderboards, trophies, True Ultrawide, 4K and 240 FPS for Windows, Linux and Steam Deck",
     "version": "v0.3.0",
     "releasedAt": "2026-12-24",
@@ -1425,7 +1467,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 158,
+    "stars": 159,
     "description": "Guitar Hero: Warriors of Rock (Xbox 360) recompiled to run natively on PC. Xbox 360 guitars, up to 240 FPS, ultrawide, achievements, DLC read from your own folder, and a launcher that installs the game from your own ISO.",
     "version": "v2.2.0",
     "releasedAt": "2026-12-23",
@@ -1575,7 +1617,7 @@
     "platforms": [
       "Linux"
     ],
-    "stars": 2257,
+    "stars": 2258,
     "description": "Native Windows port of Shadow of the Colossus (PS4, CUSA08809) - bring your own game dump. Port nativo para PC.",
     "version": "v0.81.2",
     "releasedAt": "2026-12-23",
@@ -1862,7 +1904,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 9423,
+    "stars": 9424,
     "description": "Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64, with a Vulkan renderer. Game files not included.",
     "version": "v0.5.4",
     "releasedAt": "2026-12-23",
@@ -4613,7 +4655,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 83,
+    "stars": 82,
     "description": "A recompilation of the N64 Classic: Rush 2",
     "version": "v1.0.65",
     "releasedAt": "2026-12-11",
@@ -5453,29 +5495,6 @@
     "curated": true
   },
   {
-    "id": "chupathingyce-chupathingyce",
-    "repo": "ChupathingyCE/chupathingyce",
-    "title": "Halo: Combat Evolved",
-    "game": "halo-ce",
-    "author": "ChupathingyCE",
-    "console": "Xbox",
-    "mechanism": "native",
-    "platforms": [
-      "Windows",
-      "Linux",
-      "macOS"
-    ],
-    "stars": 175,
-    "description": "Halo CE: Ported for Everyone. Windows, Mac, Linux, Steam Deck, Android and FreeBSD, with online play and stats. Bring your own copy of the game.",
-    "version": "v0.9.2c",
-    "releasedAt": "2026-12-03",
-    "sizeBytes": 105027398,
-    "releaseUrl": "https://github.com/ChupathingyCE/chupathingyce/releases/tag/v0.9.2c",
-    "licenseId": "GPL-3.0",
-    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
-    "curated": true
-  },
-  {
     "id": "masterspike52-renut",
     "repo": "masterspike52/reNut",
     "title": "Banjo-Kazooie: Nuts & Bolts",
@@ -5528,7 +5547,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 51,
+    "stars": 52,
     "description": "The complete Émigré Collection reborn on Windows PC: Koudelka, Shadow Hearts, Covenant & From the New World. Native PS1/PS2 static recompilation with Co-op & Mod Engine. Runs from your legally owned disc.iso backups.",
     "version": "v1.0.0",
     "releasedAt": "2026-12-01",
@@ -7155,7 +7174,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 46,
+    "stars": 45,
     "description": "Native port of StarCraft 64",
     "version": "v0.2.0",
     "releasedAt": "2026-11-14",
