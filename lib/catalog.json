@@ -149,10 +149,10 @@
     ],
     "stars": 213,
     "description": "Recomp of Asura's Wrath using RexGlue for PC. Supported on Windows, Linux and Android (dlc support, wip)",
-    "version": "v0.5.0",
+    "version": "v0.5.1",
     "releasedAt": "2026-12-25",
     "sizeBytes": 491542260,
-    "releaseUrl": "https://github.com/PauloUbirajara/asuras-wrath-recomp/releases/tag/v0.5.0",
+    "releaseUrl": "https://github.com/PauloUbirajara/asuras-wrath-recomp/releases/tag/v0.5.1",
     "licenseId": "MIT",
     "licenseUrl": "https://api.github.com/licenses/mit",
     "curated": true
@@ -445,10 +445,10 @@
     ],
     "stars": 211,
     "description": "Unofficial native PC port of Gran Turismo 5 (PS3), made by static recompilation: not an emulator. Windows and Linux. Needs your own GT5 disc: Europe, North America or Asia, version 1.00 up to 2.17. Code and tools only: no game files, keys or firmware.",
-    "version": "v1.2.2",
+    "version": "v1.3.0",
     "releasedAt": "2026-12-25",
-    "sizeBytes": 8426908,
-    "releaseUrl": "https://github.com/MormonFTP-hub/gt5-recomp/releases/tag/v1.2.2",
+    "sizeBytes": 8459968,
+    "releaseUrl": "https://github.com/MormonFTP-hub/gt5-recomp/releases/tag/v1.3.0",
     "licenseId": "MIT",
     "licenseUrl": "https://api.github.com/licenses/mit",
     "curated": true
@@ -684,7 +684,7 @@
     "console": "PlayStation 3",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 198,
+    "stars": 199,
     "description": "Unofficial native PC port of Killzone HD (PS3) by static recompilation. Builds on your PC from your own game.",
     "version": null,
     "releasedAt": "2026-12-25",
@@ -837,7 +837,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 451,
+    "stars": 452,
     "description": "Unoficial Native Windows PC port of The Last of Us Remastered (PS4, CUSA00552). Runs the game’s own x86-64 code on a custom runtime, with PS4 system libraries reimplemented and a Vulkan renderer based on shadPS4. Includes a launcher. No game files included: you need your own copy.",
     "version": "v0.7.0",
     "releasedAt": "2026-12-25",
@@ -859,7 +859,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 442,
+    "stars": 444,
     "description": "inFAMOUS 2 (PS3) as a native PC program for Windows and Linux: Setup recompiles YOUR copy on your PC (static recompilation, Vulkan). No game files included.",
     "version": "v0.7.3",
     "releasedAt": "2026-12-25",
@@ -924,14 +924,14 @@
       "Windows",
       "Linux"
     ],
-    "stars": 0,
-    "description": "Moved to lakshya16157/midtown-madness-3-native. This page only keeps Check for updates working in older versions.",
+    "stars": 131,
+    "description": "Play Midtown Madness 3 natively on Windows 10/11, Linux and Android: your resolution, widescreen, up to 120 fps, controller, keyboard or touch, and optional mods. Get it from Releases; you need your own copy of the Xbox game.",
     "version": "v2.9.0",
     "releasedAt": "2026-12-25",
     "sizeBytes": 86773200,
     "releaseUrl": "https://github.com/lakshya16157/midtown-madness-3-PC-Native/releases/tag/v2.9.0",
-    "licenseId": null,
-    "licenseUrl": null,
+    "licenseId": "GPL-3.0",
+    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
     "curated": true
   },
   {
@@ -951,6 +951,93 @@
     "releasedAt": "2026-12-25",
     "sizeBytes": 14385907,
     "releaseUrl": "https://github.com/leoncon99/Spyro-Recomp-Trilogy/releases/tag/v0.11.0",
+    "licenseId": "NOASSERTION",
+    "licenseUrl": null,
+    "curated": true
+  },
+  {
+    "id": "mstan-megamanxsnesrecomp",
+    "repo": "mstan/MegaManXSNESRecomp",
+    "title": "Mega Man X",
+    "game": "mega-man-x",
+    "author": "mstan",
+    "console": "SNES",
+    "mechanism": "recompiled",
+    "platforms": [
+      "Windows",
+      "Linux"
+    ],
+    "stars": 267,
+    "description": "Mega Man X recompiled for the Super Nintendo using snesrecomp · Part of the R.A.I.D. community",
+    "version": "v2.4.20",
+    "releasedAt": "2026-12-25",
+    "sizeBytes": 18892318,
+    "releaseUrl": "https://github.com/mstan/MegaManXSNESRecomp/releases/tag/v2.4.20",
+    "licenseId": "NOASSERTION",
+    "licenseUrl": null,
+    "curated": true
+  },
+  {
+    "id": "pret-pokeheartgold",
+    "repo": "pret/pokeheartgold",
+    "title": "Pokémon HeartGold",
+    "game": "pokemon-heartgold",
+    "author": "pret",
+    "console": "Nintendo DS",
+    "mechanism": "native",
+    "platforms": [],
+    "stars": 787,
+    "description": "Decompilation of Pokemon HeartGold/SoulSilver",
+    "version": null,
+    "releasedAt": "2026-12-25",
+    "sizeBytes": null,
+    "releaseUrl": "https://github.com/pret/pokeheartgold/releases",
+    "licenseId": null,
+    "licenseUrl": null,
+    "curated": true
+  },
+  {
+    "id": "matteo842-crashbandicoot-launcher",
+    "repo": "Matteo842/CrashBandicoot-Launcher",
+    "title": "Crash Bandicoot",
+    "game": "crash-bandicoot",
+    "author": "Matteo842",
+    "console": "PlayStation",
+    "mechanism": "native",
+    "platforms": [
+      "Windows",
+      "Linux",
+      "macOS",
+      "Android"
+    ],
+    "stars": 378,
+    "description": "CrashBandicoot native pc port",
+    "version": "3.0",
+    "releasedAt": "2026-12-25",
+    "sizeBytes": 117194561,
+    "releaseUrl": "https://github.com/Matteo842/CrashBandicoot-Launcher/releases/tag/3.0",
+    "licenseId": "MIT",
+    "licenseUrl": "https://api.github.com/licenses/mit",
+    "curated": true
+  },
+  {
+    "id": "mstan-megamanx6recomp",
+    "repo": "mstan/MegaManX6Recomp",
+    "title": "Mega Man X6",
+    "game": "mega-man-x6",
+    "author": "mstan",
+    "console": "PlayStation",
+    "mechanism": "recompiled",
+    "platforms": [
+      "Windows",
+      "Linux"
+    ],
+    "stars": 93,
+    "description": "Mega Man X6 (USA) recompiled for the Sony PlayStation using psxrecomp · Part of the R.A.I.D. community",
+    "version": "v1.3.13",
+    "releasedAt": "2026-12-25",
+    "sizeBytes": 71172146,
+    "releaseUrl": "https://github.com/mstan/MegaManX6Recomp/releases/tag/v1.3.13",
     "licenseId": "NOASSERTION",
     "licenseUrl": null,
     "curated": true
@@ -990,7 +1077,7 @@
       "Windows"
     ],
     "stars": 211,
-    "description": "OpenTricky is an unofficial PC port of SSX Tricky, made by static recompilation. Bring your own disc.",
+    "description": "SSX Tricky on PC, now with online play for up to 6 riders. An unofficial PC port. Bring your own disc.",
     "version": "v0.1.12",
     "releasedAt": "2026-12-24",
     "sizeBytes": 42665560,
@@ -1596,7 +1683,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 870,
+    "stars": 872,
     "description": "A static recompilation project for Windows, MacOS and Linux (x86-64), built on the ReXGlue SDK.",
     "version": "v1.0.2",
     "releasedAt": "2026-12-24",
@@ -1683,7 +1770,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 158,
+    "stars": 159,
     "description": "Mario Kart 8 Deluxe recompiled to run natively on your PC: no JIT, FSR 3.1 + frame generation, experimental DLSS, 720p to 4K output, HDR10. Bring your own game files.",
     "version": "v0.2.9",
     "releasedAt": "2026-12-24",
@@ -1833,7 +1920,7 @@
     "console": "PlayStation 3",
     "mechanism": "in-progress",
     "platforms": [],
-    "stars": 224,
+    "stars": 225,
     "description": "Killzone 3 // Unofficial PC Port (static recompilation). Work in progress, partly playable. Builds on your PC from your own game.",
     "version": null,
     "releasedAt": "2026-12-23",
@@ -2141,7 +2228,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 9435,
+    "stars": 9436,
     "description": "Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64, with a Vulkan renderer. Game files not included.",
     "version": "v0.5.4",
     "releasedAt": "2026-12-23",
@@ -2250,7 +2337,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 131,
+    "stars": 132,
     "description": "A native Windows port of Rayman 3 HD (Xbox 360) using static recompilation, with HD+ enhancements and Turkish localization.",
     "version": "v1.8.0",
     "releasedAt": "2026-12-23",
@@ -2334,7 +2421,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 34564,
+    "stars": 34567,
     "description": "PlayStation 4 emulator for Windows, Linux, macOS and FreeBSD written in C++",
     "version": "v.0.22.0",
     "releasedAt": "2026-12-23",
@@ -3147,7 +3234,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 65,
+    "stars": 66,
     "description": "Metroid Prime Trilogy PC Port",
     "version": "v0.2.3",
     "releasedAt": "2026-12-21",
@@ -3401,7 +3488,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 298,
+    "stars": 299,
     "description": "A desktop app where AI agents decompile the games you own into C/C++ that rebuilds them byte for byte. ",
     "version": "v1.0.11-alpha.4",
     "releasedAt": "2026-12-20",
@@ -3495,28 +3582,6 @@
     "releaseUrl": "https://github.com/monscriser/UFC3MONS/releases/tag/1.0.20-UFC3MONS",
     "licenseId": "MIT",
     "licenseUrl": "https://api.github.com/licenses/mit",
-    "curated": true
-  },
-  {
-    "id": "mstan-megamanxsnesrecomp",
-    "repo": "mstan/MegaManXSNESRecomp",
-    "title": "Mega Man X",
-    "game": "mega-man-x",
-    "author": "mstan",
-    "console": "SNES",
-    "mechanism": "recompiled",
-    "platforms": [
-      "Windows",
-      "Linux"
-    ],
-    "stars": 267,
-    "description": "Mega Man X recompiled for the Super Nintendo using snesrecomp · Part of the R.A.I.D. community",
-    "version": "v2.4.19",
-    "releasedAt": "2026-12-19",
-    "sizeBytes": 21590421,
-    "releaseUrl": "https://github.com/mstan/MegaManXSNESRecomp/releases/tag/v2.4.19",
-    "licenseId": "NOASSERTION",
-    "licenseUrl": null,
     "curated": true
   },
   {
@@ -3787,25 +3852,6 @@
     "curated": true
   },
   {
-    "id": "pret-pokeheartgold",
-    "repo": "pret/pokeheartgold",
-    "title": "Pokémon HeartGold",
-    "game": "pokemon-heartgold",
-    "author": "pret",
-    "console": "Nintendo DS",
-    "mechanism": "native",
-    "platforms": [],
-    "stars": 787,
-    "description": "Decompilation of Pokemon HeartGold/SoulSilver",
-    "version": null,
-    "releasedAt": "2026-12-18",
-    "sizeBytes": null,
-    "releaseUrl": "https://github.com/pret/pokeheartgold/releases",
-    "licenseId": null,
-    "licenseUrl": null,
-    "curated": true
-  },
-  {
     "id": "theokyr-project8recomp",
     "repo": "theokyr/Project8Native",
     "title": "Tony Hawk's Project 8",
@@ -3906,7 +3952,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 2767,
+    "stars": 2768,
     "description": "Static recompilation of Link's Awakening (Switch) to native macOS, Windows, Linux, iOS and Android.",
     "version": "v0.6.4",
     "releasedAt": "2026-12-18",
@@ -4039,7 +4085,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 409,
+    "stars": 410,
     "description": "GTA San Andreas (PS2) statically recompiled into a native program, with mod support. Bring your own disc.",
     "version": "v0.1.2",
     "releasedAt": "2026-12-17",
@@ -4335,7 +4381,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 105,
+    "stars": 106,
     "description": "Spyro 1/2/3 Recompilation",
     "version": "v0.5.1",
     "releasedAt": "2026-12-15",
@@ -5307,7 +5353,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 1385,
+    "stars": 1387,
     "description": "Native PC port (Linux/Windows) of inFAMOUS Second Son (PS4, CUSA00223) — in development, playable; runs your own game dump; no game or firmware files included. Motion sensor emulation. | Port nativo para PC de inFAMOUS Second Son (em desenvolvimento) — usa o seu próprio dump.",
     "version": "v2026.12.05-6eeab66",
     "releasedAt": "2026-12-05",
@@ -5326,7 +5372,7 @@
     "console": "Nintendo 3DS",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 112,
+    "stars": 113,
     "description": "Fire Emblem Fates, statically recompiled to a native Windows program. Contains no game files: you build it from your own dump.",
     "version": "v1.4.4",
     "releasedAt": "2026-12-05",
@@ -5722,30 +5768,6 @@
     "releaseUrl": "https://github.com/JackandBeans/Snap64Recomp/releases/tag/v1.1.9",
     "licenseId": "GPL-3.0",
     "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
-    "curated": true
-  },
-  {
-    "id": "matteo842-crashbandicoot-launcher",
-    "repo": "Matteo842/CrashBandicoot-Launcher",
-    "title": "Crash Bandicoot",
-    "game": "crash-bandicoot",
-    "author": "Matteo842",
-    "console": "PlayStation",
-    "mechanism": "native",
-    "platforms": [
-      "Windows",
-      "Linux",
-      "macOS",
-      "Android"
-    ],
-    "stars": 378,
-    "description": "CrashBandicoot native pc port",
-    "version": "2.9",
-    "releasedAt": "2026-11-30",
-    "sizeBytes": 118325057,
-    "releaseUrl": "https://github.com/Matteo842/CrashBandicoot-Launcher/releases/tag/2.9",
-    "licenseId": "MIT",
-    "licenseUrl": "https://api.github.com/licenses/mit",
     "curated": true
   },
   {
@@ -6775,6 +6797,24 @@
     "curated": true
   },
   {
+    "id": "robvagin-shar-psp-engine",
+    "repo": "robvagin/shar-psp-engine",
+    "title": "Shar Psp Engine",
+    "game": null,
+    "author": "robvagin",
+    "console": "PlayStation 2",
+    "mechanism": "native",
+    "platforms": [],
+    "stars": 40,
+    "description": "Native PSP engine for The Simpsons: Hit & Run (PS2), written in C with PSPSDK. Not an emulator: data is converted from your own disc, runs on a PSP-2000 with custom firmware. No game files included.",
+    "version": "build-108",
+    "releasedAt": "2026-11-17",
+    "sizeBytes": null,
+    "releaseUrl": "https://github.com/robvagin/shar-psp-engine/releases/tag/build-108",
+    "licenseId": "GPL-3.0",
+    "licenseUrl": "https://api.github.com/licenses/gpl-3.0"
+  },
+  {
     "id": "mabec-games-conker-recomped-and-reloaded",
     "repo": "Mabec-games/Conker-Recomped-and-Reloaded",
     "title": "Conker: Live & Reloaded",
@@ -6849,7 +6889,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 95,
+    "stars": 96,
     "description": "Windows x64 recompilation with up to 4K output, graphics filters, gamepad intro skip and offline menu fixes. Builds locally from your own Xbox 360 ISO. 60 FPS recommended; higher-FPS motion is not unlocked.",
     "version": "v1.6.0",
     "releasedAt": "2026-11-16",
@@ -7954,7 +7994,7 @@
     "platforms": [
       "Android"
     ],
-    "stars": 69,
+    "stars": 70,
     "description": "Naruto Storm 4 MOD (sobre o Ultimate Ninja Storm Revolution) - port nativo para Android (ARM64) e PC (sem arquivos do jogo)",
     "version": "v1.1.11",
     "releasedAt": "2026-11-03",
@@ -8001,7 +8041,7 @@
       "Android",
       "iOS"
     ],
-    "stars": 1649,
+    "stars": 1650,
     "description": "Unofficial Windows/Linux/macOS/Android/iOS Port of Animal Crossing Gamecube",
     "version": "v1.0.0",
     "releasedAt": "2026-11-02",
@@ -9712,27 +9752,6 @@
     "curated": true
   },
   {
-    "id": "mstan-megamanx6recomp",
-    "repo": "mstan/MegaManX6Recomp",
-    "title": "Mega Man X6",
-    "game": "mega-man-x6",
-    "author": "mstan",
-    "console": "PlayStation",
-    "mechanism": "recompiled",
-    "platforms": [
-      "Windows"
-    ],
-    "stars": 93,
-    "description": "Mega Man X6 (USA) recompiled for the Sony PlayStation using psxrecomp · Part of the R.A.I.D. community",
-    "version": "v1.2.0",
-    "releasedAt": "2026-10-03",
-    "sizeBytes": 57451162,
-    "releaseUrl": "https://github.com/mstan/MegaManX6Recomp/releases/tag/v1.2.0",
-    "licenseId": "NOASSERTION",
-    "licenseUrl": null,
-    "curated": true
-  },
-  {
     "id": "adonis-singh-re4",
     "repo": "adonis-singh/re4",
     "title": "Resident Evil 4",
@@ -11297,7 +11316,7 @@
     "console": "Xbox",
     "mechanism": "in-progress",
     "platforms": [],
-    "stars": 460,
+    "stars": 461,
     "description": "Halo: Combat Evolved (for original Xbox) Decompilation Research Project",
     "version": null,
     "releasedAt": "2023-10-09",
