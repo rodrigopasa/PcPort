@@ -8,7 +8,7 @@
     "console": "Xbox",
     "mechanism": "in-progress",
     "platforms": [],
-    "stars": 222,
+    "stars": 224,
     "description": "Halo 2 decompilation, complete: the retail original Xbox game (2004) as readable C/C++ source, all 11,326 functions matching byte for byte, with a native PC port for Windows, Mac, Linux and Android. No game files; bring your own disc.",
     "version": null,
     "releasedAt": "2026-12-25",
@@ -277,10 +277,10 @@
     ],
     "stars": 84,
     "description": "Unofficial Knack II (Knack 2) PC port for Windows. Experimental Vulkan alpha, launcher and local co-op; requires your own PS4 game dump.",
-    "version": "knack2-Version-0.19.0",
+    "version": "knack2-Version-0.20.0",
     "releasedAt": "2026-12-25",
-    "sizeBytes": 308066389,
-    "releaseUrl": "https://github.com/Hyant4/Knack-II-pc-port/releases/tag/knack2-Version-0.19.0",
+    "sizeBytes": 308089262,
+    "releaseUrl": "https://github.com/Hyant4/Knack-II-pc-port/releases/tag/knack2-Version-0.20.0",
     "licenseId": null,
     "licenseUrl": null,
     "curated": true
@@ -318,7 +318,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 1366,
+    "stars": 1367,
     "description": "A cozy life-simulation and sandbox builder with fantastical creatures (Switch 2), recompiled to run natively on Windows, Linux and macOS. Multiplayer, all events, modding, enhancements and more.",
     "version": "v0.26.5",
     "releasedAt": "2026-12-25",
@@ -492,10 +492,10 @@
     ],
     "stars": 42,
     "description": "AI-written static recompilation of Mario Party 2 (N64, USA) for PC and the web. Bring your own ROM.",
-    "version": "v0.2.113",
+    "version": "v0.2.114",
     "releasedAt": "2026-12-25",
-    "sizeBytes": 98037760,
-    "releaseUrl": "https://github.com/n64hub/mario-party-2-recomp/releases/tag/v0.2.113",
+    "sizeBytes": 98091008,
+    "releaseUrl": "https://github.com/n64hub/mario-party-2-recomp/releases/tag/v0.2.114",
     "licenseId": "GPL-3.0",
     "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
     "curated": true
@@ -709,10 +709,10 @@
     ],
     "stars": 135,
     "description": "Unofficial native ports of the classic Monster Hunter games for Windows, Linux and Android, via static recompilation. Freedom, Freedom 2, Freedom Unite and Portable 3rd (PSP), Dos (PS2), 4 Ultimate and 4G (3DS). No emulator. Bring your own copy.",
-    "version": "v0.22.0",
+    "version": "v0.22.1",
     "releasedAt": "2026-12-25",
-    "sizeBytes": 788437912,
-    "releaseUrl": "https://github.com/Mango77x/MHForever/releases/tag/v0.22.0",
+    "sizeBytes": 788702662,
+    "releaseUrl": "https://github.com/Mango77x/MHForever/releases/tag/v0.22.1",
     "licenseId": "GPL-3.0",
     "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
     "curated": true
@@ -848,6 +848,71 @@
     "curated": true
   },
   {
+    "id": "samienazi-infamous2-port",
+    "repo": "SamiEnazi/infamous2-port",
+    "title": "inFAMOUS 2",
+    "game": "infamous-2",
+    "author": "SamiEnazi",
+    "console": "PlayStation 3",
+    "mechanism": "recompiled",
+    "platforms": [
+      "Windows",
+      "Linux"
+    ],
+    "stars": 442,
+    "description": "inFAMOUS 2 (PS3) as a native PC program for Windows and Linux: Setup recompiles YOUR copy on your PC (static recompilation, Vulkan). No game files included.",
+    "version": "v0.7.3",
+    "releasedAt": "2026-12-25",
+    "sizeBytes": 168451538,
+    "releaseUrl": "https://github.com/SamiEnazi/infamous2-port/releases/tag/v0.7.3",
+    "licenseId": "MIT",
+    "licenseUrl": "https://api.github.com/licenses/mit",
+    "curated": true
+  },
+  {
+    "id": "mstan-zeldaalttpsnesrecomp",
+    "repo": "mstan/ZeldaAlttPSNESRecomp",
+    "title": "The Legend of Zelda: A Link to the Past",
+    "game": "link-to-the-past",
+    "author": "mstan",
+    "console": "SNES",
+    "mechanism": "recompiled",
+    "platforms": [
+      "Windows"
+    ],
+    "stars": 114,
+    "description": "The Legend of Zelda: A Link to the Past recompiled for the Super Nintendo using snesrecomp · Part of the R.A.I.D. community",
+    "version": "v0.6.10",
+    "releasedAt": "2026-12-25",
+    "sizeBytes": 19892916,
+    "releaseUrl": "https://github.com/mstan/ZeldaAlttPSNESRecomp/releases/tag/v0.6.10",
+    "licenseId": "NOASSERTION",
+    "licenseUrl": null,
+    "curated": true
+  },
+  {
+    "id": "danisandoval-kamata",
+    "repo": "danisandoval/Kamata",
+    "title": "Ridge Racer V",
+    "game": "ridge-racer-v",
+    "author": "danisandoval",
+    "console": "PlayStation 2",
+    "mechanism": "native",
+    "platforms": [
+      "Windows",
+      "macOS"
+    ],
+    "stars": 97,
+    "description": "Ridge Racer V native PC version, high framerate, high screen res",
+    "version": "v1.4.1",
+    "releasedAt": "2026-12-25",
+    "sizeBytes": 23856080,
+    "releaseUrl": "https://github.com/danisandoval/Kamata/releases/tag/v1.4.1",
+    "licenseId": "NOASSERTION",
+    "licenseUrl": null,
+    "curated": true
+  },
+  {
     "id": "jstar269-nakagawa-recomp",
     "repo": "Jstar269/Nakagawa-Recomp",
     "title": "Nakagawa Recomp",
@@ -868,28 +933,6 @@
     "releaseUrl": "https://github.com/Jstar269/Nakagawa-Recomp/releases/tag/v0.1.0",
     "licenseId": "GPL-3.0",
     "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
-    "curated": true
-  },
-  {
-    "id": "samienazi-infamous2-port",
-    "repo": "SamiEnazi/infamous2-port",
-    "title": "inFAMOUS 2",
-    "game": "infamous-2",
-    "author": "SamiEnazi",
-    "console": "PlayStation 3",
-    "mechanism": "recompiled",
-    "platforms": [
-      "Windows",
-      "Linux"
-    ],
-    "stars": 442,
-    "description": "inFAMOUS 2 (PS3) as a native PC program for Windows and Linux: Setup recompiles YOUR copy on your PC (static recompilation, Vulkan). No game files included.",
-    "version": "v0.7.2",
-    "releasedAt": "2026-12-24",
-    "sizeBytes": 165715131,
-    "releaseUrl": "https://github.com/SamiEnazi/infamous2-port/releases/tag/v0.7.2",
-    "licenseId": "MIT",
-    "licenseUrl": "https://api.github.com/licenses/mit",
     "curated": true
   },
   {
@@ -1510,7 +1553,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 860,
+    "stars": 866,
     "description": "A static recompilation project for Windows, MacOS and Linux (x86-64), built on the ReXGlue SDK.",
     "version": "v1.0.2",
     "releasedAt": "2026-12-24",
@@ -1728,7 +1771,7 @@
       "Android",
       "iOS"
     ],
-    "stars": 661,
+    "stars": 662,
     "description": "PC, Android, iOS and macOS port of the ICO (PS2) decompilation (nathanialf/ico): Windows, Linux, Steam Deck, Android, iPhone via LiveContainer and Apple-silicon Mac (contributed). Contains no game data.",
     "version": "v0.12.7",
     "releasedAt": "2026-12-23",
@@ -1898,7 +1941,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 237,
+    "stars": 238,
     "description": "New Super Mario Bros. U: Native Port / Recompilation",
     "version": "v0.17.0",
     "releasedAt": "2026-12-23",
@@ -2055,7 +2098,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 9432,
+    "stars": 9433,
     "description": "Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64, with a Vulkan renderer. Game files not included.",
     "version": "v0.5.4",
     "releasedAt": "2026-12-23",
@@ -2078,7 +2121,7 @@
       "Linux",
       "Android"
     ],
-    "stars": 126,
+    "stars": 125,
     "description": "Native Linux, Windows and Android port of Shadow of the Colossus (PS2 USA), based on Celosia/PS2Recomp; requires your own ROM.",
     "version": "v1.2.44",
     "releasedAt": "2026-12-23",
@@ -2120,7 +2163,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 1021,
+    "stars": 1022,
     "description": "A native Windows PC port of Super Mario Odyssey by static recompilation. Bring your own game: no game files included.",
     "version": "v1.6.0",
     "releasedAt": "2026-12-23",
@@ -2469,7 +2512,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 135,
+    "stars": 136,
     "description": "SMRPG Recomp: an unofficial static recompilation of Super Mario RPG (Switch, 2023) for Windows, built on LASRecomp. No game files included.",
     "version": "0.70.0-beta",
     "releasedAt": "2026-12-22",
@@ -3051,27 +3094,6 @@
     "curated": true
   },
   {
-    "id": "mstan-zeldaalttpsnesrecomp",
-    "repo": "mstan/ZeldaAlttPSNESRecomp",
-    "title": "The Legend of Zelda: A Link to the Past",
-    "game": "link-to-the-past",
-    "author": "mstan",
-    "console": "SNES",
-    "mechanism": "recompiled",
-    "platforms": [
-      "Windows"
-    ],
-    "stars": 114,
-    "description": "The Legend of Zelda: A Link to the Past recompiled for the Super Nintendo using snesrecomp · Part of the R.A.I.D. community",
-    "version": "v0.6.9",
-    "releasedAt": "2026-12-21",
-    "sizeBytes": 16308961,
-    "releaseUrl": "https://github.com/mstan/ZeldaAlttPSNESRecomp/releases/tag/v0.6.9",
-    "licenseId": "NOASSERTION",
-    "licenseUrl": null,
-    "curated": true
-  },
-  {
     "id": "azhvibes-reliberty",
     "repo": "azhvibes/reliberty",
     "title": "Grand Theft Auto IV",
@@ -3227,7 +3249,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 1122,
+    "stars": 1124,
     "description": "Experimental native PC port of Lost Odyssey using static recompilation. No game assets included.",
     "version": "v1.2.3",
     "releasedAt": "2026-12-20",
@@ -3312,7 +3334,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 183,
+    "stars": 184,
     "description": "Crackdown native PC port via static recompilation, with high frame rates, 4K rendering, ultrawide support, offline achievements, language selection, TRG launcher, and experimental Linux/Steam Deck support",
     "version": "v1.1.0",
     "releasedAt": "2026-12-20",
@@ -3816,7 +3838,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 82,
+    "stars": 83,
     "description": "GTA 2 (PC, 2004 freeware) statically recompiled for Linux, Windows and Android - Vulkan, no game data included",
     "version": "v1.4.0",
     "releasedAt": "2026-12-18",
@@ -3824,28 +3846,6 @@
     "releaseUrl": "https://github.com/almost-drowned-rat/Grand-Theft-Auto-2-Recompiled/releases/tag/v1.4.0",
     "licenseId": "MIT",
     "licenseUrl": "https://api.github.com/licenses/mit",
-    "curated": true
-  },
-  {
-    "id": "danisandoval-kamata",
-    "repo": "danisandoval/Kamata",
-    "title": "Ridge Racer V",
-    "game": "ridge-racer-v",
-    "author": "danisandoval",
-    "console": "PlayStation 2",
-    "mechanism": "native",
-    "platforms": [
-      "Windows",
-      "macOS"
-    ],
-    "stars": 97,
-    "description": "Ridge Racer V native PC version, high framerate, high screen res",
-    "version": "v1.4.0",
-    "releasedAt": "2026-12-18",
-    "sizeBytes": 23857252,
-    "releaseUrl": "https://github.com/danisandoval/Kamata/releases/tag/v1.4.0",
-    "licenseId": "NOASSERTION",
-    "licenseUrl": null,
     "curated": true
   },
   {
@@ -3929,7 +3929,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 134,
+    "stars": 135,
     "description": "Unofficial static recompilation of Splatoon Raiders (Switch 2) to native Linux/Windows x86-64 with a Vulkan renderer. No game data included: bring your own dump.",
     "version": "v0.3.1",
     "releasedAt": "2026-12-17",
@@ -4018,7 +4018,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 407,
+    "stars": 409,
     "description": "GTA San Andreas (PS2) statically recompiled into a native program, with mod support. Bring your own disc.",
     "version": "v0.1.2",
     "releasedAt": "2026-12-17",
@@ -4532,7 +4532,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 560,
+    "stars": 561,
     "description": "Static recompilation of Metroid Dread (Switch, 2.1.0) for Windows, Linux and Steam Deck. Bring your own dump: no game files, keys or dumping tools included.",
     "version": "v0.7.0",
     "releasedAt": "2026-12-13",
@@ -4653,7 +4653,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 613,
+    "stars": 615,
     "description": "The 2012 Forza Horizon, native on Windows and Linux, and online again: Horizon World, leaderboards and Rivals on a public server you can also self-host. Bring your own copy.",
     "version": "v0.5.0",
     "releasedAt": "2026-12-11",
@@ -4807,7 +4807,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 168,
+    "stars": 169,
     "description": "Burnout 3: Takedown, native on every platform",
     "version": "v1.5.2",
     "releasedAt": "2026-12-10",
@@ -4831,7 +4831,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 2066,
+    "stars": 2067,
     "description": "Zelda Wind Waker HD Recomp",
     "version": "v0.6.2",
     "releasedAt": "2026-12-10",
@@ -5068,7 +5068,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 6068,
+    "stars": 6069,
     "description": "Bloodborne running natively on Windows 10/11: launcher in 13 languages, DLSS, FSR 3.1/4, unlocked FPS, cheats, mods, one-click updates.",
     "version": "windows-v1.9.9",
     "releasedAt": "2026-12-08",
@@ -5156,7 +5156,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 162,
+    "stars": 163,
     "description": "Recompilation of Dragon Quest VIII (PS2) to run natively on PC and Mac.",
     "version": "9042b5c",
     "releasedAt": "2026-12-07",
@@ -5198,7 +5198,7 @@
       "Linux",
       "Android"
     ],
-    "stars": 1052,
+    "stars": 1053,
     "description": "Xbox 360 to PC port of Dante's Inferno using ReXGlue (static recompilation)",
     "version": "v0.8.8-beta",
     "releasedAt": "2026-12-07",
@@ -6409,7 +6409,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 416,
+    "stars": 417,
     "description": "Burnout Revenge recompilation based on RexGlue + standalone Plume render",
     "version": "v0.4.19",
     "releasedAt": "2026-11-23",
@@ -7579,7 +7579,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 357,
+    "stars": 356,
     "description": "Zelda: Tears of the Kingdom (TotK) 1.0.0 recompiled to native Windows and Vulkan. Frame cap up to 240, DLSS option, mouse and keyboard. Open source, mostly written by AI agents. You build it from your own dump; no game files included. Measured on one PC so far.",
     "version": "v0.1.10.1",
     "releasedAt": "2026-11-08",
@@ -8705,7 +8705,7 @@
     "console": "Nintendo Switch",
     "mechanism": "native",
     "platforms": [],
-    "stars": 8829,
+    "stars": 8830,
     "description": "Play your own Tears of the Kingdom and Breath of the Wild natively on Apple silicon Mac, iPhone and iPad. Not an emulator: the game's ARM64 code runs directly, NVN rebuilt on Metal. Bring your own game.",
     "version": "v2026.10.25",
     "releasedAt": "2026-10-25",
@@ -8749,7 +8749,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 100,
+    "stars": 101,
     "description": "Hard Corps: Uprising native PC port via static recompilation, the Xbox 360 XBLA Contra spin-off, with TRG launcher",
     "version": "v0.7.1",
     "releasedAt": "2026-10-25",
@@ -9017,7 +9017,7 @@
       "Linux",
       "Android"
     ],
-    "stars": 60,
+    "stars": 61,
     "description": "Pilotwings 64 as a native PC game for Windows and Linux: widescreen, 144+ FPS, gamepads, multiplayer! Bring your own ROM, no emulator.",
     "version": "v1.5.1",
     "releasedAt": "2026-10-21",
@@ -11316,7 +11316,7 @@
     "console": "SNES",
     "mechanism": "native",
     "platforms": [],
-    "stars": 5090,
+    "stars": 5091,
     "description": "",
     "version": "v0.3",
     "releasedAt": "2023-08-17",
