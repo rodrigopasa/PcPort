@@ -445,10 +445,10 @@
     ],
     "stars": 210,
     "description": "Unofficial native PC port of Gran Turismo 5 (PS3), made by static recompilation: not an emulator. Windows and Linux. Needs your own GT5 disc: Europe, North America or Asia, version 1.00 up to 2.17. Code and tools only: no game files, keys or firmware.",
-    "version": "v1.2.1",
+    "version": "v1.2.2",
     "releasedAt": "2026-12-25",
-    "sizeBytes": 8425535,
-    "releaseUrl": "https://github.com/MormonFTP-hub/gt5-recomp/releases/tag/v1.2.1",
+    "sizeBytes": 8426908,
+    "releaseUrl": "https://github.com/MormonFTP-hub/gt5-recomp/releases/tag/v1.2.2",
     "licenseId": "MIT",
     "licenseUrl": "https://api.github.com/licenses/mit",
     "curated": true
@@ -622,7 +622,7 @@
       "iOS"
     ],
     "stars": 51,
-    "description": "A native Godot 4 reimplementation of the Gen 1 and 2 Game Boy Color games. Not an emulator, bring your own ROM.",
+    "description": "Native Pokémon Gen 1, 2 and 3 port in Godot 4, with HD-2D voxel mods. Not an emulator, bring your own ROM.",
     "version": "v0.1.91",
     "releasedAt": "2026-12-25",
     "sizeBytes": 90146830,
@@ -802,6 +802,52 @@
     "curated": true
   },
   {
+    "id": "mikesemicolond-roguesquadron64recomp",
+    "repo": "MikeSemicolonD/RogueSquadron64Recomp",
+    "title": "Star Wars: Rogue Squadron",
+    "game": "rogue-squadron",
+    "author": "MikeSemicolonD",
+    "console": "Nintendo 64",
+    "mechanism": "recompiled",
+    "platforms": [
+      "Windows",
+      "Linux",
+      "macOS",
+      "Android"
+    ],
+    "stars": 145,
+    "description": "A fully playable (AI assisted) static recompilation of Star Wars: Rogue Squadron on N64 for Windows 10, Linux, MacOS & Android",
+    "version": "v1.0.6",
+    "releasedAt": "2026-12-25",
+    "sizeBytes": 26818047,
+    "releaseUrl": "https://github.com/MikeSemicolonD/RogueSquadron64Recomp/releases/tag/v1.0.6",
+    "licenseId": "GPL-3.0",
+    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
+    "curated": true
+  },
+  {
+    "id": "ravencaio-tlou-remastered-pc",
+    "repo": "ravencaio/tlou-remastered-pc",
+    "title": "The Last of Us Remastered",
+    "game": "last-of-us-remastered",
+    "author": "ravencaio",
+    "console": "PlayStation 4",
+    "mechanism": "native",
+    "platforms": [
+      "Windows",
+      "Linux"
+    ],
+    "stars": 450,
+    "description": "Unoficial Native Windows PC port of The Last of Us Remastered (PS4, CUSA00552). Runs the game’s own x86-64 code on a custom runtime, with PS4 system libraries reimplemented and a Vulkan renderer based on shadPS4. Includes a launcher. No game files included: you need your own copy.",
+    "version": "v0.7.0",
+    "releasedAt": "2026-12-25",
+    "sizeBytes": 174911931,
+    "releaseUrl": "https://github.com/ravencaio/tlou-remastered-pc/releases/tag/v0.7.0",
+    "licenseId": "GPL-2.0",
+    "licenseUrl": "https://api.github.com/licenses/gpl-2.0",
+    "curated": true
+  },
+  {
     "id": "jstar269-nakagawa-recomp",
     "repo": "Jstar269/Nakagawa-Recomp",
     "title": "Nakagawa Recomp",
@@ -836,7 +882,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 441,
+    "stars": 442,
     "description": "inFAMOUS 2 (PS3) as a native PC program for Windows and Linux: Setup recompiles YOUR copy on your PC (static recompilation, Vulkan). No game files included.",
     "version": "v0.7.2",
     "releasedAt": "2026-12-24",
@@ -879,7 +925,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 79,
+    "stars": 80,
     "description": "Catherine: Full Body native PC port for Windows and Linux/Steam Deck, with up to 240 FPS, online multiplayer, Brazilian Portuguese translation, TRG launcher and modern graphics options",
     "version": "v0.2.0",
     "releasedAt": "2026-12-24",
@@ -1007,7 +1053,7 @@
     "console": "PlayStation 2",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 118,
+    "stars": 119,
     "description": "Native port of Shadow of the Colossus (PS2) to macOS and PS Vita: static recompilation with PS2Recomp, a native Metal/OpenGL renderer, and a decompilation in progress",
     "version": "v0.3.0",
     "releasedAt": "2026-12-24",
@@ -1374,7 +1420,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 293,
+    "stars": 294,
     "description": "Native SDL3 port of Colin McRae Rally 2.0 built from the CMR2Decomp decompilation. No game data included.",
     "version": "v1.10.1",
     "releasedAt": "2026-12-24",
@@ -1464,7 +1510,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 852,
+    "stars": 857,
     "description": "A static recompilation project for Windows, MacOS and Linux (x86-64), built on the ReXGlue SDK.",
     "version": "v1.0.2",
     "releasedAt": "2026-12-24",
@@ -1572,7 +1618,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 166,
+    "stars": 167,
     "description": "Guitar Hero: Warriors of Rock (Xbox 360) recompiled to run natively on PC. Xbox 360 guitars, up to 240 FPS, ultrawide, achievements, DLC read from your own folder, and a launcher that installs the game from your own ISO.",
     "version": "v2.2.0",
     "releasedAt": "2026-12-23",
@@ -2009,7 +2055,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 9431,
+    "stars": 9432,
     "description": "Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64, with a Vulkan renderer. Game files not included.",
     "version": "v0.5.4",
     "releasedAt": "2026-12-23",
@@ -2074,7 +2120,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 1020,
+    "stars": 1021,
     "description": "A native Windows PC port of Super Mario Odyssey by static recompilation. Bring your own game: no game files included.",
     "version": "v1.6.0",
     "releasedAt": "2026-12-23",
@@ -2202,7 +2248,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 34564,
+    "stars": 34563,
     "description": "PlayStation 4 emulator for Windows, Linux, macOS and FreeBSD written in C++",
     "version": "v.0.22.0",
     "releasedAt": "2026-12-23",
@@ -2736,7 +2782,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 40,
+    "stars": 41,
     "description": "Shining Force III Recomp: experimental native PC port for Sega Saturn Scenarios 1–3 and selected translations. Windows, Linux and Apple Silicon, with widescreen, controller and save support. Bring your own disc.",
     "version": "v0.9.7",
     "releasedAt": "2026-12-21",
@@ -3428,30 +3474,6 @@
     "releaseUrl": "https://github.com/mstan/MegaManXSNESRecomp/releases/tag/v2.4.19",
     "licenseId": "NOASSERTION",
     "licenseUrl": null,
-    "curated": true
-  },
-  {
-    "id": "mikesemicolond-roguesquadron64recomp",
-    "repo": "MikeSemicolonD/RogueSquadron64Recomp",
-    "title": "Star Wars: Rogue Squadron",
-    "game": "rogue-squadron",
-    "author": "MikeSemicolonD",
-    "console": "Nintendo 64",
-    "mechanism": "recompiled",
-    "platforms": [
-      "Windows",
-      "Linux",
-      "macOS",
-      "Android"
-    ],
-    "stars": 145,
-    "description": "A fully playable (AI assisted) static recompilation of Star Wars: Rogue Squadron on N64 for Windows 10, Linux, MacOS & Android",
-    "version": "v1.0.5",
-    "releasedAt": "2026-12-19",
-    "sizeBytes": 26813519,
-    "releaseUrl": "https://github.com/MikeSemicolonD/RogueSquadron64Recomp/releases/tag/v1.0.5",
-    "licenseId": "GPL-3.0",
-    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
     "curated": true
   },
   {
@@ -4886,28 +4908,6 @@
     "curated": true
   },
   {
-    "id": "ravencaio-tlou-remastered-pc",
-    "repo": "ravencaio/tlou-remastered-pc",
-    "title": "The Last of Us Remastered",
-    "game": "last-of-us-remastered",
-    "author": "ravencaio",
-    "console": "PlayStation 4",
-    "mechanism": "native",
-    "platforms": [
-      "Windows",
-      "Linux"
-    ],
-    "stars": 449,
-    "description": "Unoficial Native Windows PC port of The Last of Us Remastered (PS4, CUSA00552). Runs the game’s own x86-64 code on a custom runtime, with PS4 system libraries reimplemented and a Vulkan renderer based on shadPS4. Includes a launcher. No game files included: you need your own copy.",
-    "version": "v0.6.6",
-    "releasedAt": "2026-12-10",
-    "sizeBytes": 173915964,
-    "releaseUrl": "https://github.com/ravencaio/tlou-remastered-pc/releases/tag/v0.6.6",
-    "licenseId": "GPL-2.0",
-    "licenseUrl": "https://api.github.com/licenses/gpl-2.0",
-    "curated": true
-  },
-  {
     "id": "mstan-starfoxsnesrecomp",
     "repo": "mstan/StarFoxSNESRecomp",
     "title": "Star Fox",
@@ -5650,7 +5650,7 @@
     "console": "Xbox",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 208,
+    "stars": 207,
     "description": "An unofficial original Xbox version PC port of 007: Nightfire via static recompilation.",
     "version": "V3",
     "releasedAt": "2026-11-30",
@@ -8501,7 +8501,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 4346,
+    "stars": 4345,
     "description": "Bloodborne (v1.09) running natively on Linux and Windows: the game's x86-64 code runs as is, GPU side translated to Vulkan; FSR 4 / DLSS, co-op (BBSC). Bring your own dump.",
     "version": "0.7",
     "releasedAt": "2026-10-28",
@@ -11316,7 +11316,7 @@
     "console": "SNES",
     "mechanism": "native",
     "platforms": [],
-    "stars": 5089,
+    "stars": 5090,
     "description": "",
     "version": "v0.3",
     "releasedAt": "2023-08-17",
