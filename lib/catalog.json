@@ -97,7 +97,7 @@
       "Linux",
       "Android"
     ],
-    "stars": 52,
+    "stars": 54,
     "description": "Breath of Fire III (PlayStation, USA) as a native game for Windows, Linux and Android: widescreen up to 32:9, sharp 3D, smooth motion, touch controls, save states, rewind, Field Guide, randomizer, Archipelago, hacks and translations. Bring your own disc.",
     "version": "v0.3.0",
     "releasedAt": "2026-12-26",
@@ -119,12 +119,12 @@
       "Linux",
       "macOS"
     ],
-    "stars": 3708,
+    "stars": 3709,
     "description": "Reviving the language that brought us the Jak & Daxter Series",
-    "version": "v0.4.0",
+    "version": "v0.4.1",
     "releasedAt": "2026-12-26",
-    "sizeBytes": 47473113,
-    "releaseUrl": "https://github.com/open-goal/jak-project/releases/tag/v0.4.0",
+    "sizeBytes": 47476342,
+    "releaseUrl": "https://github.com/open-goal/jak-project/releases/tag/v0.4.1",
     "licenseId": "ISC",
     "licenseUrl": "https://api.github.com/licenses/isc",
     "curated": true
@@ -172,6 +172,136 @@
     "curated": true
   },
   {
+    "id": "zeldaret-botw",
+    "repo": "zeldaret/botw",
+    "title": "The Legend of Zelda: Breath of the Wild",
+    "game": "breath-of-the-wild",
+    "author": "zeldaret",
+    "console": "Nintendo Switch",
+    "mechanism": "in-progress",
+    "platforms": [],
+    "stars": 2549,
+    "description": "Decompilation of The Legend of Zelda: Breath of the Wild (Switch 1.5.0)",
+    "version": null,
+    "releasedAt": "2026-12-26",
+    "sizeBytes": null,
+    "releaseUrl": "https://github.com/zeldaret/botw/releases",
+    "licenseId": null,
+    "licenseUrl": null,
+    "curated": true
+  },
+  {
+    "id": "victor-takai-rogue-galaxy-recomp",
+    "repo": "victor-takai/rogue-galaxy-recomp",
+    "title": "Rogue Galaxy",
+    "game": "rogue-galaxy",
+    "author": "victor-takai",
+    "console": "PlayStation 2",
+    "mechanism": "recompiled",
+    "platforms": [],
+    "stars": 118,
+    "description": "Rogue Galaxy (PS2) as a native game for Windows, Linux and Steam Deck: a static recompilation on PS2Recomp, built from your own disc.",
+    "version": null,
+    "releasedAt": "2026-12-26",
+    "sizeBytes": null,
+    "releaseUrl": "https://github.com/victor-takai/rogue-galaxy-recomp/releases",
+    "licenseId": "GPL-3.0",
+    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
+    "curated": true
+  },
+  {
+    "id": "hyant4-knack-ii-pc-port",
+    "repo": "Hyant4/Knack-II-pc-port",
+    "title": "Knack II",
+    "game": "knack-2",
+    "author": "Hyant4",
+    "console": "PlayStation 4",
+    "mechanism": "native",
+    "platforms": [
+      "Windows",
+      "Linux"
+    ],
+    "stars": 84,
+    "description": "Unofficial Knack II (Knack 2) PC port for Windows. Experimental Vulkan alpha, launcher and local co-op; requires your own PS4 game dump.",
+    "version": "knack2-Version-0.21.0",
+    "releasedAt": "2026-12-26",
+    "sizeBytes": 308102790,
+    "releaseUrl": "https://github.com/Hyant4/Knack-II-pc-port/releases/tag/knack2-Version-0.21.0",
+    "licenseId": null,
+    "licenseUrl": null,
+    "curated": true
+  },
+  {
+    "id": "mzzvxm-larecomp",
+    "repo": "mzzvxm/LARecomp",
+    "title": "Midnight Club: Los Angeles",
+    "game": "midnight-club-la",
+    "author": "mzzvxm",
+    "console": "Xbox 360",
+    "mechanism": "recompiled",
+    "platforms": [
+      "Windows",
+      "Linux",
+      "macOS"
+    ],
+    "stars": 887,
+    "description": "A static recompilation project for Windows, MacOS and Linux (x86-64), built on the ReXGlue SDK.",
+    "version": "v1.0.3",
+    "releasedAt": "2026-12-26",
+    "sizeBytes": 69593269,
+    "releaseUrl": "https://github.com/mzzvxm/LARecomp/releases/tag/v1.0.3",
+    "licenseId": "GPL-3.0",
+    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
+    "curated": true
+  },
+  {
+    "id": "nathanialf-ico-pc",
+    "repo": "nathanialf/ico-pc",
+    "title": "ICO",
+    "game": "ico",
+    "author": "nathanialf",
+    "console": "PlayStation 2",
+    "mechanism": "native",
+    "platforms": [
+      "Windows",
+      "Linux",
+      "macOS",
+      "Android",
+      "iOS"
+    ],
+    "stars": 663,
+    "description": "PC, Android, iOS and macOS port of the ICO (PS2) decompilation (nathanialf/ico): Windows, Linux, Steam Deck, Android, iPhone via LiveContainer and Apple-silicon Mac (contributed). Contains no game data.",
+    "version": "v0.12.8",
+    "releasedAt": "2026-12-26",
+    "sizeBytes": 46293776,
+    "releaseUrl": "https://github.com/nathanialf/ico-pc/releases/tag/v0.12.8",
+    "licenseId": "NOASSERTION",
+    "licenseUrl": null,
+    "curated": true
+  },
+  {
+    "id": "monscriser-ufc3mons",
+    "repo": "monscriser/UFC3MONS",
+    "title": "UFC Undisputed 3",
+    "game": "ufc-undisputed-3",
+    "author": "monscriser",
+    "console": "Xbox 360",
+    "mechanism": "recompiled",
+    "platforms": [
+      "Windows",
+      "Linux"
+    ],
+    "stars": 44,
+    "description": "Native PC version of UFC Undisputed 3 for Windows and Linux, built with ReXGlue static recompilation and Vulkan. Our main focus is the community Reborn mod. Career and Exhibition are playable at 60 FPS, with walkouts and other scenes at 60 FPS. You need your own copy of the game.",
+    "version": "1.0.21-UFC3MONS",
+    "releasedAt": "2026-12-26",
+    "sizeBytes": 369594726,
+    "releaseUrl": "https://github.com/monscriser/UFC3MONS/releases/tag/1.0.21-UFC3MONS",
+    "licenseId": "MIT",
+    "licenseUrl": "https://api.github.com/licenses/mit",
+    "curated": true
+  },
+  {
     "id": "pret-pokeplatinum",
     "repo": "pret/pokeplatinum",
     "title": "Pokémon Platinum",
@@ -207,25 +337,6 @@
     "releaseUrl": "https://github.com/Yharnam-Hunters/Paleblood/releases",
     "licenseId": "GPL-2.0",
     "licenseUrl": "https://api.github.com/licenses/gpl-2.0",
-    "curated": true
-  },
-  {
-    "id": "zeldaret-botw",
-    "repo": "zeldaret/botw",
-    "title": "The Legend of Zelda: Breath of the Wild",
-    "game": "breath-of-the-wild",
-    "author": "zeldaret",
-    "console": "Nintendo Switch",
-    "mechanism": "in-progress",
-    "platforms": [],
-    "stars": 2549,
-    "description": "Decompilation of The Legend of Zelda: Breath of the Wild (Switch 1.5.0)",
-    "version": null,
-    "releasedAt": "2026-12-25",
-    "sizeBytes": null,
-    "releaseUrl": "https://github.com/zeldaret/botw/releases",
-    "licenseId": null,
-    "licenseUrl": null,
     "curated": true
   },
   {
@@ -330,25 +441,6 @@
     "curated": true
   },
   {
-    "id": "victor-takai-rogue-galaxy-recomp",
-    "repo": "victor-takai/rogue-galaxy-recomp",
-    "title": "Rogue Galaxy",
-    "game": "rogue-galaxy",
-    "author": "victor-takai",
-    "console": "PlayStation 2",
-    "mechanism": "recompiled",
-    "platforms": [],
-    "stars": 118,
-    "description": "Rogue Galaxy (PS2) as a native game for Windows, Linux and Steam Deck: a static recompilation on PS2Recomp, built from your own disc.",
-    "version": null,
-    "releasedAt": "2026-12-25",
-    "sizeBytes": null,
-    "releaseUrl": "https://github.com/victor-takai/rogue-galaxy-recomp/releases",
-    "licenseId": "GPL-3.0",
-    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
-    "curated": true
-  },
-  {
     "id": "gamboozino-ngbrecomp",
     "repo": "gamboozino/ngbrecomp",
     "title": "Ninja Gaiden Black",
@@ -417,28 +509,6 @@
     "curated": true
   },
   {
-    "id": "hyant4-knack-ii-pc-port",
-    "repo": "Hyant4/Knack-II-pc-port",
-    "title": "Knack II",
-    "game": "knack-2",
-    "author": "Hyant4",
-    "console": "PlayStation 4",
-    "mechanism": "native",
-    "platforms": [
-      "Windows",
-      "Linux"
-    ],
-    "stars": 84,
-    "description": "Unofficial Knack II (Knack 2) PC port for Windows. Experimental Vulkan alpha, launcher and local co-op; requires your own PS4 game dump.",
-    "version": "knack2-Version-0.20.0",
-    "releasedAt": "2026-12-25",
-    "sizeBytes": 308089262,
-    "releaseUrl": "https://github.com/Hyant4/Knack-II-pc-port/releases/tag/knack2-Version-0.20.0",
-    "licenseId": null,
-    "licenseUrl": null,
-    "curated": true
-  },
-  {
     "id": "dreamingmoths-memory-of-alessa",
     "repo": "dreamingmoths/memory-of-alessa",
     "title": "Silent Hill 3",
@@ -471,7 +541,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 1369,
+    "stars": 1370,
     "description": "A cozy life-simulation and sandbox builder with fantastical creatures (Switch 2), recompiled to run natively on Windows, Linux and macOS. Multiplayer, all events, modding, enhancements and more.",
     "version": "v0.26.7",
     "releasedAt": "2026-12-25",
@@ -775,7 +845,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 40,
+    "stars": 41,
     "description": "Unofficial PC port of Kirby 64: The Crystal Shards with co-op for up to four players. Recompiled from your own USA ROM; the game is not included.",
     "version": "v0.3.5",
     "releasedAt": "2026-12-25",
@@ -1750,7 +1820,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 295,
+    "stars": 296,
     "description": "Native SDL3 port of Colin McRae Rally 2.0 built from the CMR2Decomp decompilation. No game data included.",
     "version": "v1.10.1",
     "releasedAt": "2026-12-24",
@@ -1828,29 +1898,6 @@
     "curated": true
   },
   {
-    "id": "mzzvxm-larecomp",
-    "repo": "mzzvxm/LARecomp",
-    "title": "Midnight Club: Los Angeles",
-    "game": "midnight-club-la",
-    "author": "mzzvxm",
-    "console": "Xbox 360",
-    "mechanism": "recompiled",
-    "platforms": [
-      "Windows",
-      "Linux",
-      "macOS"
-    ],
-    "stars": 885,
-    "description": "A static recompilation project for Windows, MacOS and Linux (x86-64), built on the ReXGlue SDK.",
-    "version": "v1.0.2",
-    "releasedAt": "2026-12-24",
-    "sizeBytes": 69540575,
-    "releaseUrl": "https://github.com/mzzvxm/LARecomp/releases/tag/v1.0.2",
-    "licenseId": "GPL-3.0",
-    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
-    "curated": true
-  },
-  {
     "id": "qikapoor2000-xfer-ott",
     "repo": "qikapoor2000/xfer-ott",
     "title": "Xfer Ott",
@@ -1859,7 +1906,7 @@
     "console": "PC",
     "mechanism": "native",
     "platforms": [],
-    "stars": 250,
+    "stars": 254,
     "description": "Xfer Ott is a multi-band upwards and downwards compressor plugin for Windows. Supports dynamic ratio control, adjustable attack and release timing, and stereo linking.",
     "version": null,
     "releasedAt": "2026-12-24",
@@ -2044,31 +2091,6 @@
     "curated": true
   },
   {
-    "id": "nathanialf-ico-pc",
-    "repo": "nathanialf/ico-pc",
-    "title": "ICO",
-    "game": "ico",
-    "author": "nathanialf",
-    "console": "PlayStation 2",
-    "mechanism": "native",
-    "platforms": [
-      "Windows",
-      "Linux",
-      "macOS",
-      "Android",
-      "iOS"
-    ],
-    "stars": 663,
-    "description": "PC, Android, iOS and macOS port of the ICO (PS2) decompilation (nathanialf/ico): Windows, Linux, Steam Deck, Android, iPhone via LiveContainer and Apple-silicon Mac (contributed). Contains no game data.",
-    "version": "v0.12.7",
-    "releasedAt": "2026-12-23",
-    "sizeBytes": 45700482,
-    "releaseUrl": "https://github.com/nathanialf/ico-pc/releases/tag/v0.12.7",
-    "licenseId": "NOASSERTION",
-    "licenseUrl": null,
-    "curated": true
-  },
-  {
     "id": "undecuple-project-helghast",
     "repo": "undecuple/project-helghast",
     "title": "Killzone 3",
@@ -2098,7 +2120,7 @@
     "platforms": [
       "Linux"
     ],
-    "stars": 2264,
+    "stars": 2265,
     "description": "Native Windows port of Shadow of the Colossus (PS4, CUSA08809) - bring your own game dump. Port nativo para PC.",
     "version": "v0.81.2",
     "releasedAt": "2026-12-23",
@@ -2364,7 +2386,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 9441,
+    "stars": 9444,
     "description": "Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64, with a Vulkan renderer. Game files not included.",
     "version": "v0.5.4",
     "releasedAt": "2026-12-23",
@@ -3134,7 +3156,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 86,
+    "stars": 88,
     "description": "An unofficial Conker: Live & Reloaded native recompilation and enhancement project.",
     "version": "v8.0.1",
     "releasedAt": "2026-12-21",
@@ -3264,7 +3286,7 @@
       "Linux",
       "Android"
     ],
-    "stars": 160,
+    "stars": 161,
     "description": "Native PC port of Earthworm Jim HD (Xbox Live Arcade) via static recompilation, with the TRG launcher",
     "version": "v2.1.0",
     "releasedAt": "2026-12-21",
@@ -3305,7 +3327,7 @@
     "console": "PlayStation",
     "mechanism": "native",
     "platforms": [],
-    "stars": 991,
+    "stars": 992,
     "description": "An in-progress decompilation of Silent Hill on the PlayStation 1.",
     "version": null,
     "releasedAt": "2026-12-21",
@@ -3471,7 +3493,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 1126,
+    "stars": 1127,
     "description": "Experimental native PC port of Lost Odyssey using static recompilation. No game assets included.",
     "version": "v1.2.3",
     "releasedAt": "2026-12-20",
@@ -3677,28 +3699,6 @@
     "curated": true
   },
   {
-    "id": "monscriser-ufc3mons",
-    "repo": "monscriser/UFC3MONS",
-    "title": "UFC Undisputed 3",
-    "game": "ufc-undisputed-3",
-    "author": "monscriser",
-    "console": "Xbox 360",
-    "mechanism": "recompiled",
-    "platforms": [
-      "Windows",
-      "Linux"
-    ],
-    "stars": 44,
-    "description": "Native PC version of UFC Undisputed 3 for Windows and Linux, built with ReXGlue static recompilation and Vulkan. Our main focus is the community Reborn mod. Career and Exhibition are playable at 60 FPS, with walkouts and other scenes at 60 FPS. You need your own copy of the game.",
-    "version": "1.0.20-UFC3MONS",
-    "releasedAt": "2026-12-19",
-    "sizeBytes": 304252080,
-    "releaseUrl": "https://github.com/monscriser/UFC3MONS/releases/tag/1.0.20-UFC3MONS",
-    "licenseId": "MIT",
-    "licenseUrl": "https://api.github.com/licenses/mit",
-    "curated": true
-  },
-  {
     "id": "slickamogus-silent-hill-decomp",
     "repo": "SlickAmogus/sh1pc",
     "title": "Silent Hill",
@@ -3892,7 +3892,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 386,
+    "stars": 387,
     "description": "CPS-2 Recomp: unofficial native PC ports of Capcom CPS-2 arcade games (Street Fighter Alpha 2, Super Puzzle Fighter II Turbo, Vampire Savior) via static recompilation, with training modes, in one launcher: macOS, Linux, Steam Deck, Windows. Requires your own ROM sets. Beta.",
     "version": "v2.7.0",
     "releasedAt": "2026-12-18",
@@ -3917,7 +3917,7 @@
       "Android",
       "iOS"
     ],
-    "stars": 6736,
+    "stars": 6737,
     "description": "Dusklight brings a classic adventure to PC and mobile platforms with a variety of fixes and improvements.",
     "version": "v2.0.4",
     "releasedAt": "2026-12-18",
@@ -4432,7 +4432,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 230,
+    "stars": 229,
     "description": "Killzone 2 // Unofficial PC Port (static recompilation). Work in progress, partly playable. Builds on your PC from your own game.",
     "version": "v0.1.17",
     "releasedAt": "2026-12-15",
@@ -4474,7 +4474,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 104,
+    "stars": 105,
     "description": "Native PC port of Resistance 2 (PS3) by static recompilation: no emulator. RPCS3-based Vulkan renderer with DLSS/FSR and Frame Generation, 60 fps and more, keyboard and mouse, controllers, optional PC remaster extras, launcher with auto-updates. Bring your own copy; Setup builds it on your PC.",
     "version": "v0.4.3-beta",
     "releasedAt": "2026-12-15",
@@ -5376,7 +5376,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 207,
+    "stars": 208,
     "description": "Native Windows port of inFAMOUS Second Son (PS4): custom runtime + Vulkan renderer derived from shadPS4. Bring your own game.",
     "version": "v0.3.1",
     "releasedAt": "2026-12-06",
@@ -5445,7 +5445,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 1387,
+    "stars": 1388,
     "description": "Native PC port (Linux/Windows) of inFAMOUS Second Son (PS4, CUSA00223) — in development, playable; runs your own game dump; no game or firmware files included. Motion sensor emulation. | Port nativo para PC de inFAMOUS Second Son (em desenvolvimento) — usa o seu próprio dump.",
     "version": "v2026.12.05-6eeab66",
     "releasedAt": "2026-12-05",
@@ -5551,7 +5551,7 @@
       "macOS",
       "iOS"
     ],
-    "stars": 787,
+    "stars": 788,
     "description": "Unofficial static recompilation of the Xbox 360 version of Need for Speed: Most Wanted (2005): a native port for Steam Deck, Steam Machine, Steam Frame, Linux and Mac (iPhone/iPad: sideload the experimental IPA or build it yourself). Bring your own disc: no game files included. Not affiliated with EA or Valve.",
     "version": "v0.2.8",
     "releasedAt": "2026-12-04",
@@ -5807,7 +5807,7 @@
     "console": "Xbox",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 562,
+    "stars": 563,
     "description": "An unofficial original Xbox version PC port of Splinter Cell: Double Agent via static recompilation.",
     "version": "V4",
     "releasedAt": "2026-11-30",
@@ -6418,7 +6418,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 499,
+    "stars": 500,
     "description": "An unofficial PC port of the Xbox version of Shadow the Hedgehog, created through the process of static recompilation. ",
     "version": "v1.0.1",
     "releasedAt": "2026-11-23",
@@ -6585,7 +6585,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 87,
+    "stars": 89,
     "description": "WWE SmackDown! Here Comes the Pain (PS2) static recompilation for PC - work in progress. Bring your own disc; no game code or files included.",
     "version": "v0.3.7",
     "releasedAt": "2026-11-21",
@@ -8179,7 +8179,7 @@
       "Linux",
       "Android"
     ],
-    "stars": 250,
+    "stars": 251,
     "description": "Native Windows port of Final Fantasy Tactics Advance with widescreen, video/audio options and a one-click installer.",
     "version": "3.1",
     "releasedAt": "2026-11-01",
@@ -8450,7 +8450,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 147,
+    "stars": 148,
     "description": "Marvel Ultimate Alliance 1, Gold Edition and 2 native PC ports via static recompilation, in one bundle with high frame rates, 4K rendering, ultrawide, HD Text, TRG launcher, and experimental Linux/Steam Deck support",
     "version": "v0.2.0",
     "releasedAt": "2026-10-29",
@@ -8838,7 +8838,7 @@
     "console": "Nintendo Switch",
     "mechanism": "native",
     "platforms": [],
-    "stars": 8831,
+    "stars": 8832,
     "description": "Play your own Tears of the Kingdom and Breath of the Wild natively on Apple silicon Mac, iPhone and iPad. Not an emulator: the game's ARM64 code runs directly, NVN rebuilt on Metal. Bring your own game.",
     "version": "v2026.10.25",
     "releasedAt": "2026-10-25",
@@ -9811,7 +9811,7 @@
     "console": "GameCube",
     "mechanism": "native",
     "platforms": [],
-    "stars": 422,
+    "stars": 423,
     "description": "Resident Evil 4 (GameCube, G4BE08 debug build) — complete byte-identical decompilation to C/C++",
     "version": null,
     "releasedAt": "2026-10-02",
