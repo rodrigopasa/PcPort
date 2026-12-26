@@ -8,7 +8,7 @@
     "console": "Xbox",
     "mechanism": "in-progress",
     "platforms": [],
-    "stars": 229,
+    "stars": 230,
     "description": "Halo 2 decompilation, complete: the retail original Xbox game (2004) as readable C/C++ source, all 11,326 functions matching byte for byte, with a native PC port for Windows, Mac, Linux and Android. No game files; bring your own disc.",
     "version": null,
     "releasedAt": "2026-12-26",
@@ -244,7 +244,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 922,
+    "stars": 927,
     "description": "A static recompilation project for Windows, MacOS and Linux (x86-64), built on the ReXGlue SDK.",
     "version": "v1.0.4",
     "releasedAt": "2026-12-26",
@@ -314,7 +314,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 80,
+    "stars": 81,
     "description": "A PC port of Twisted Metal 2 (PlayStation, 1996)",
     "version": "v1.1.33",
     "releasedAt": "2026-12-26",
@@ -399,7 +399,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 214,
+    "stars": 215,
     "description": "Super Mario World recompiled for the Super Nintendo using snesrecomp · Part of the R.A.I.D. community",
     "version": "v0.15.21",
     "releasedAt": "2026-12-26",
@@ -423,10 +423,10 @@
     ],
     "stars": 448,
     "description": "inFAMOUS 2 (PS3) as a native PC program for Windows and Linux: Setup recompiles YOUR copy on your PC (static recompilation, Vulkan). No game files included.",
-    "version": "v0.7.5",
+    "version": "v0.7.6",
     "releasedAt": "2026-12-26",
-    "sizeBytes": 171927752,
-    "releaseUrl": "https://github.com/SamiEnazi/infamous2-port/releases/tag/v0.7.5",
+    "sizeBytes": 171937307,
+    "releaseUrl": "https://github.com/SamiEnazi/infamous2-port/releases/tag/v0.7.6",
     "licenseId": "MIT",
     "licenseUrl": "https://api.github.com/licenses/mit",
     "curated": true
@@ -490,7 +490,7 @@
       "Linux",
       "Android"
     ],
-    "stars": 1371,
+    "stars": 1372,
     "description": "A cozy life-simulation and sandbox builder with fantastical creatures (Switch 2), recompiled to run natively on Windows, Linux and macOS. Multiplayer, all events, modding, enhancements and more.",
     "version": "v0.27.2",
     "releasedAt": "2026-12-26",
@@ -546,7 +546,7 @@
     "console": "PC",
     "mechanism": "native",
     "platforms": [],
-    "stars": 47,
+    "stars": 48,
     "description": "A renovation of the 2001 Chinese PC port of Breath of Fire III.",
     "version": null,
     "releasedAt": "2026-12-26",
@@ -811,7 +811,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 180,
+    "stars": 181,
     "description": "SplatPC SPLATOON 1 PORT",
     "version": "v2.0.2",
     "releasedAt": "2026-12-26",
@@ -878,6 +878,51 @@
     "releaseUrl": "https://github.com/HenryKun55/celosia/releases/tag/v0.4.0",
     "licenseId": "GPL-3.0",
     "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
+    "curated": true
+  },
+  {
+    "id": "gamboozino-ngbrecomp",
+    "repo": "gamboozino/ngbrecomp",
+    "title": "Ninja Gaiden Black",
+    "game": "ninja-gaiden-black",
+    "author": "gamboozino",
+    "console": "Xbox",
+    "mechanism": "recompiled",
+    "platforms": [
+      "Windows",
+      "Linux",
+      "Android"
+    ],
+    "stars": 469,
+    "description": "Ninja Gaiden Black (Xbox, 2005) statically recompiled into native Linux, Windows and Android, drawn by its own Vulkan renderer. A steady 60 fps, widescreen and ultrawide, keyboard and mouse, touch controls on Android, Steam Deck ready. Bring your own copy of the game.",
+    "version": "v1.2.6",
+    "releasedAt": "2026-12-26",
+    "sizeBytes": 42301944,
+    "releaseUrl": "https://github.com/gamboozino/ngbrecomp/releases/tag/v1.2.6",
+    "licenseId": "GPL-3.0",
+    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
+    "curated": true
+  },
+  {
+    "id": "divinusx-a-port-of-the-order-1886-thats-actually-alive",
+    "repo": "DivinusX/a-port-of-the-order-1886-thats-actually-alive",
+    "title": "The Order: 1886",
+    "game": "the-order-1886",
+    "author": "DivinusX",
+    "console": "PlayStation 4",
+    "mechanism": "native",
+    "platforms": [
+      "Windows",
+      "Linux"
+    ],
+    "stars": 185,
+    "description": "Unofficial native PC port of The Order: 1886 for Windows and Linux. Vulkan, native mouse, DLSS/FSR, adaptive memory and smoother warm-cache gameplay. Own game copy required.",
+    "version": "v0.2.85",
+    "releasedAt": "2026-12-26",
+    "sizeBytes": 202940085,
+    "releaseUrl": "https://github.com/DivinusX/a-port-of-the-order-1886-thats-actually-alive/releases/tag/v0.2.85",
+    "licenseId": "GPL-2.0",
+    "licenseUrl": "https://api.github.com/licenses/gpl-2.0",
     "curated": true
   },
   {
@@ -980,29 +1025,6 @@
     "curated": true
   },
   {
-    "id": "gamboozino-ngbrecomp",
-    "repo": "gamboozino/ngbrecomp",
-    "title": "Ninja Gaiden Black",
-    "game": "ninja-gaiden-black",
-    "author": "gamboozino",
-    "console": "Xbox",
-    "mechanism": "recompiled",
-    "platforms": [
-      "Windows",
-      "Linux",
-      "Android"
-    ],
-    "stars": 469,
-    "description": "Ninja Gaiden Black (Xbox, 2005) statically recompiled into native Linux, Windows and Android, drawn by its own Vulkan renderer. A steady 60 fps, widescreen and ultrawide, keyboard and mouse, touch controls on Android, Steam Deck ready. Bring your own copy of the game.",
-    "version": "v1.2.5",
-    "releasedAt": "2026-12-25",
-    "sizeBytes": 42293752,
-    "releaseUrl": "https://github.com/gamboozino/ngbrecomp/releases/tag/v1.2.5",
-    "licenseId": "GPL-3.0",
-    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
-    "curated": true
-  },
-  {
     "id": "icosisenpai-age-of-decomp",
     "repo": "iCosiSenpai/age-of-decomp",
     "title": "Hyrule Warriors: Age of Imprisonment",
@@ -1014,7 +1036,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 115,
+    "stars": 116,
     "description": "Native Windows/Linux build of your own Hyrule Warriors: Age of Imprisonment (Switch 2): static recompilation, step-by-step setup, full settings, native controllers, RecompLauncher-ready. No game files included.",
     "version": "v0.4.7",
     "releasedAt": "2026-12-25",
@@ -2235,7 +2257,7 @@
     "console": "PC",
     "mechanism": "native",
     "platforms": [],
-    "stars": 328,
+    "stars": 336,
     "description": "Xfer Ott is a multi-band upwards and downwards compressor plugin for Windows. Supports dynamic ratio control, adjustable attack and release timing, and stereo linking.",
     "version": null,
     "releasedAt": "2026-12-24",
@@ -2838,7 +2860,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 34574,
+    "stars": 34575,
     "description": "PlayStation 4 emulator for Windows, Linux, macOS and FreeBSD written in C++",
     "version": "v.0.22.0",
     "releasedAt": "2026-12-23",
@@ -2934,28 +2956,6 @@
     "releaseUrl": "https://github.com/vyanhursky/DefJamFFNY-recomp/releases/tag/v1.3.4",
     "licenseId": "NOASSERTION",
     "licenseUrl": null,
-    "curated": true
-  },
-  {
-    "id": "divinusx-a-port-of-the-order-1886-thats-actually-alive",
-    "repo": "DivinusX/a-port-of-the-order-1886-thats-actually-alive",
-    "title": "The Order: 1886",
-    "game": "the-order-1886",
-    "author": "DivinusX",
-    "console": "PlayStation 4",
-    "mechanism": "native",
-    "platforms": [
-      "Windows",
-      "Linux"
-    ],
-    "stars": 185,
-    "description": "Unofficial native PC port of The Order: 1886 for Windows and Linux. Vulkan, native mouse, DLSS/FSR, adaptive memory and smoother warm-cache gameplay. Own game copy required.",
-    "version": "v0.2.84",
-    "releasedAt": "2026-12-22",
-    "sizeBytes": 202691302,
-    "releaseUrl": "https://github.com/DivinusX/a-port-of-the-order-1886-thats-actually-alive/releases/tag/v0.2.84",
-    "licenseId": "GPL-2.0",
-    "licenseUrl": "https://api.github.com/licenses/gpl-2.0",
     "curated": true
   },
   {
@@ -3077,7 +3077,7 @@
     "console": "PlayStation 2",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 4014,
+    "stars": 4013,
     "description": "Playstation 2 Static Recompiler & Runtime Tool to make native PC ports",
     "version": null,
     "releasedAt": "2026-12-22",
@@ -3307,7 +3307,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 43,
+    "stars": 44,
     "description": "Native Windows port of Gauntlet Dark Legacy for the retail DL 2.52 ROM set | Discord: https://discord.gg/aeMXqasU5",
     "version": "v2.6",
     "releasedAt": "2026-12-21",
@@ -4346,7 +4346,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 412,
+    "stars": 413,
     "description": "GTA San Andreas (PS2) statically recompiled into a native program, with mod support. Bring your own disc.",
     "version": "v0.1.2",
     "releasedAt": "2026-12-17",
@@ -5225,7 +5225,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 283,
+    "stars": 284,
     "description": "Native PC port of Diablo III: Reaper of Souls – Ultimate Evil Edition (PS4). Local co-op for 4.",
     "version": "v0.7.9",
     "releasedAt": "2026-12-09",
@@ -5868,7 +5868,7 @@
     "console": "Xbox",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 207,
+    "stars": 208,
     "description": "An unofficial original Xbox version PC port of 007: Nightfire via static recompilation.",
     "version": "V3",
     "releasedAt": "2026-11-30",
@@ -8510,7 +8510,7 @@
     "platforms": [
       "Linux"
     ],
-    "stars": 98,
+    "stars": 99,
     "description": "Urban Reign (PS2) static recompilation: native PC port with 60 FPS, high resolution, HD textures and up to 8 players",
     "version": "v1.4.1",
     "releasedAt": "2026-10-29",
@@ -8877,7 +8877,7 @@
     "console": "Nintendo Switch",
     "mechanism": "native",
     "platforms": [],
-    "stars": 8840,
+    "stars": 8842,
     "description": "Play your own Tears of the Kingdom and Breath of the Wild natively on Apple silicon Mac, iPhone and iPad. Not an emulator: the game's ARM64 code runs directly, NVN rebuilt on Metal. Bring your own game.",
     "version": "v2026.10.25",
     "releasedAt": "2026-10-25",
@@ -10315,7 +10315,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 1005,
+    "stars": 1006,
     "description": "A PC port of Super Mario 64 with DirectX 11, OpenGL and Vulkan backends, fullscreen and controller support.",
     "version": "3.0.0",
     "releasedAt": "2026-09-07",
@@ -11406,7 +11406,7 @@
     "console": "SNES",
     "mechanism": "native",
     "platforms": [],
-    "stars": 5096,
+    "stars": 5097,
     "description": "",
     "version": "v0.3",
     "releasedAt": "2023-08-17",
