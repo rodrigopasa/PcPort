@@ -8,7 +8,7 @@
     "console": "Xbox",
     "mechanism": "in-progress",
     "platforms": [],
-    "stars": 238,
+    "stars": 240,
     "description": "Halo 2 decompilation, complete: the retail original Xbox game (2004) as readable C/C++ source, all 11,326 functions matching byte for byte, with a native PC port for Windows, Mac, Linux and Android. No game files; bring your own disc.",
     "version": null,
     "releasedAt": "2026-12-26",
@@ -99,10 +99,10 @@
     ],
     "stars": 73,
     "description": "Breath of Fire III (PlayStation: American, Japanese, French or German disc) as a native game for Windows, Linux and Android: fast loading, widescreen up to 48:9, sharp 3D, smooth motion, touch, save states, rewind, maps, warp, Field Guide, randomizer, Archipelago, hacks and translations. Bring your own disc.",
-    "version": "v0.7.1",
+    "version": "v0.7.2",
     "releasedAt": "2026-12-26",
-    "sizeBytes": 178870356,
-    "releaseUrl": "https://github.com/rages4calm/BreathOfFire3PSXRecomp/releases/tag/v0.7.1",
+    "sizeBytes": 178950395,
+    "releaseUrl": "https://github.com/rages4calm/BreathOfFire3PSXRecomp/releases/tag/v0.7.2",
     "licenseId": "NOASSERTION",
     "licenseUrl": null
   },
@@ -199,7 +199,7 @@
     "console": "PlayStation 2",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 119,
+    "stars": 120,
     "description": "Rogue Galaxy (PS2) as a native game for Windows, Linux and Steam Deck: a static recompilation on PS2Recomp, built from your own disc.",
     "version": null,
     "releasedAt": "2026-12-26",
@@ -244,7 +244,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 946,
+    "stars": 949,
     "description": "A static recompilation project for Windows, MacOS and Linux (x86-64), built on the ReXGlue SDK.",
     "version": "v1.0.6",
     "releasedAt": "2026-12-26",
@@ -336,7 +336,7 @@
       "macOS",
       "iOS"
     ],
-    "stars": 413,
+    "stars": 414,
     "description": "The iOS and MacOS port of Xenia, the Xbox 360 Emulator Research project.",
     "version": "release-v2.4.8-build-12689",
     "releasedAt": "2026-12-26",
@@ -724,10 +724,10 @@
     ],
     "stars": 131,
     "description": "Riders Rebuilt: Sonic Riders (GameCube) running natively on Windows, Linux / Steam Deck, Mac, Android, iPhone / iPad and Switch, plus Switch 2 and PS5 alphas. 8-player online crossplay (beta), widescreen, high FPS, HD textures, mods, custom music, new gear and time leaderboards. Bring your own disc image; no game data included.",
-    "version": "v0.16.1",
+    "version": "v0.16.2",
     "releasedAt": "2026-12-26",
-    "sizeBytes": 126990249,
-    "releaseUrl": "https://github.com/teclilla18/sonic-riders-recomp/releases/tag/v0.16.1",
+    "sizeBytes": 126744395,
+    "releaseUrl": "https://github.com/teclilla18/sonic-riders-recomp/releases/tag/v0.16.2",
     "licenseId": "MPL-2.0",
     "licenseUrl": "https://api.github.com/licenses/mpl-2.0",
     "curated": true
@@ -1191,15 +1191,14 @@
     "mechanism": "native",
     "platforms": [
       "Windows",
-      "Linux",
-      "macOS"
+      "Linux"
     ],
     "stars": 2680,
     "description": "Native PC port of P.T. (runs from your own PS4 game files)",
-    "version": "v1.1.4",
+    "version": "v1.1.5",
     "releasedAt": "2026-12-26",
-    "sizeBytes": 1026036282,
-    "releaseUrl": "https://github.com/LoreanXavier/pt-pc/releases/tag/v1.1.4",
+    "sizeBytes": 1026037818,
+    "releaseUrl": "https://github.com/LoreanXavier/pt-pc/releases/tag/v1.1.5",
     "licenseId": "GPL-3.0",
     "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
     "curated": true
@@ -1311,6 +1310,29 @@
     "curated": true
   },
   {
+    "id": "genissonemilio-shadowofthecolossuspc",
+    "repo": "GenissonEmilio/ShadowOfTheColossusPC",
+    "title": "Shadow of the Colossus",
+    "game": "shadow-of-the-colossus",
+    "author": "GenissonEmilio",
+    "console": "PlayStation 2",
+    "mechanism": "recompiled",
+    "platforms": [
+      "Windows",
+      "Linux",
+      "Android"
+    ],
+    "stars": 125,
+    "description": "Native Linux, Windows and Android port of Shadow of the Colossus (PS2 USA), based on Celosia/PS2Recomp; requires your own ROM.",
+    "version": "v1.2.45",
+    "releasedAt": "2026-12-26",
+    "sizeBytes": 280459190,
+    "releaseUrl": "https://github.com/GenissonEmilio/ShadowOfTheColossusPC/releases/tag/v1.2.45",
+    "licenseId": "GPL-3.0",
+    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
+    "curated": true
+  },
+  {
     "id": "yharnam-hunters-paleblood",
     "repo": "Yharnam-Hunters/Paleblood",
     "title": "Bloodborne",
@@ -1384,7 +1406,7 @@
       "Linux",
       "Android"
     ],
-    "stars": 229,
+    "stars": 228,
     "description": "Gears of War 2 native PC port: the Xbox 360 game statically recompiled to x64 (not an emulator). 1440p/4K, FSR, 4K texture packs, keyboard & mouse, Android in progress. Bring your own copy.",
     "version": "v0.4.23",
     "releasedAt": "2026-12-25",
@@ -1669,7 +1691,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 157,
+    "stars": 158,
     "description": "A fully playable (AI assisted) static recompilation of Star Wars: Rogue Squadron on N64 for Windows 10, Linux, MacOS & Android",
     "version": "v1.0.6",
     "releasedAt": "2026-12-25",
@@ -1734,7 +1756,7 @@
       "Windows",
       "macOS"
     ],
-    "stars": 98,
+    "stars": 100,
     "description": "Ridge Racer V native PC version, high framerate, high screen res",
     "version": "v1.4.1",
     "releasedAt": "2026-12-25",
@@ -1797,7 +1819,7 @@
     "console": "Nintendo DS",
     "mechanism": "native",
     "platforms": [],
-    "stars": 787,
+    "stars": 788,
     "description": "Decompilation of Pokemon HeartGold/SoulSilver",
     "version": null,
     "releasedAt": "2026-12-25",
@@ -2039,7 +2061,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 115,
+    "stars": 116,
     "description": "Virtua Fighter (Sega Model 1, 1993) statically recompiled for Mac, Windows and Steam Deck: up to 6x, widescreen, smooth 120 fps. Bring your own vf.zip.",
     "version": "v1.10.2",
     "releasedAt": "2026-12-24",
@@ -2493,7 +2515,7 @@
     "console": "PC",
     "mechanism": "native",
     "platforms": [],
-    "stars": 384,
+    "stars": 388,
     "description": "Xfer Ott is a multi-band upwards and downwards compressor plugin for Windows. Supports dynamic ratio control, adjustable attack and release timing, and stereo linking.",
     "version": null,
     "releasedAt": "2026-12-24",
@@ -2561,7 +2583,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 160,
+    "stars": 161,
     "description": "Mario Kart 8 Deluxe recompiled to run natively on your PC: no JIT, FSR 3.1 + frame generation, experimental DLSS, 720p to 4K output, HDR10. Bring your own game files.",
     "version": "v0.2.9",
     "releasedAt": "2026-12-24",
@@ -2818,7 +2840,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 1833,
+    "stars": 1834,
     "description": "Static recompilation of Donkey Kong Bananza (Switch 2) to native Windows and Linux with Vulkan. 0.7.0 out: ambient occlusion, FXAA, XeSS, high-res and far shadows, NVIDIA Reflex, DLSS model choice, DLSS and AMD FSR 4 frame generation on Linux, RomFS straight from .nup. Requirements: docs/requirements.md. Roadmap: #10. No game files included.",
     "version": "v0.7.3",
     "releasedAt": "2026-12-23",
@@ -2905,7 +2927,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 9463,
+    "stars": 9464,
     "description": "Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64, with a Vulkan renderer. Game files not included.",
     "version": "v0.5.4",
     "releasedAt": "2026-12-23",
@@ -2913,29 +2935,6 @@
     "releaseUrl": "https://github.com/valentderah/totk-pc-recomp/releases/tag/v0.5.4",
     "licenseId": "MIT",
     "licenseUrl": "https://api.github.com/licenses/mit",
-    "curated": true
-  },
-  {
-    "id": "genissonemilio-shadowofthecolossuspc",
-    "repo": "GenissonEmilio/ShadowOfTheColossusPC",
-    "title": "Shadow of the Colossus",
-    "game": "shadow-of-the-colossus",
-    "author": "GenissonEmilio",
-    "console": "PlayStation 2",
-    "mechanism": "recompiled",
-    "platforms": [
-      "Windows",
-      "Linux",
-      "Android"
-    ],
-    "stars": 125,
-    "description": "Native Linux, Windows and Android port of Shadow of the Colossus (PS2 USA), based on Celosia/PS2Recomp; requires your own ROM.",
-    "version": "v1.2.44",
-    "releasedAt": "2026-12-23",
-    "sizeBytes": 280538658,
-    "releaseUrl": "https://github.com/GenissonEmilio/ShadowOfTheColossusPC/releases/tag/v1.2.44",
-    "licenseId": "GPL-3.0",
-    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
     "curated": true
   },
   {
@@ -3075,7 +3074,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 34580,
+    "stars": 34581,
     "description": "PlayStation 4 emulator for Windows, Linux, macOS and FreeBSD written in C++",
     "version": "v.0.22.0",
     "releasedAt": "2026-12-23",
@@ -3292,7 +3291,7 @@
     "console": "PlayStation 2",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 4015,
+    "stars": 4016,
     "description": "Playstation 2 Static Recompiler & Runtime Tool to make native PC ports",
     "version": null,
     "releasedAt": "2026-12-22",
@@ -4626,7 +4625,7 @@
     "platforms": [
       "Linux"
     ],
-    "stars": 52,
+    "stars": 53,
     "description": "Native Linux port of the Xenosaga trilogy (PS2), built from the OpokXeno decompilations with AI assistance (Claude). One launcher and AppImage; bring your own discs. No game data included.",
     "version": "v0.1.9",
     "releasedAt": "2026-12-16",
@@ -5222,7 +5221,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 2074,
+    "stars": 2075,
     "description": "Zelda Wind Waker HD Recomp",
     "version": "v0.6.2",
     "releasedAt": "2026-12-10",
@@ -5543,7 +5542,7 @@
     "console": "PlayStation",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 649,
+    "stars": 650,
     "description": "PSX Static Recompiler and Runtime, Not Affiliated With Sony or PlayStation",
     "version": null,
     "releasedAt": "2026-12-07",
@@ -5972,7 +5971,7 @@
     "console": "Xbox",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 563,
+    "stars": 564,
     "description": "An unofficial original Xbox version PC port of Splinter Cell: Double Agent via static recompilation.",
     "version": "V4",
     "releasedAt": "2026-11-30",
@@ -6584,7 +6583,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 501,
+    "stars": 502,
     "description": "An unofficial PC port of the Xbox version of Shadow the Hedgehog, created through the process of static recompilation. ",
     "version": "v1.0.1",
     "releasedAt": "2026-11-23",
@@ -7062,7 +7061,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 205,
+    "stars": 206,
     "description": "Ratchet & Clank: Tools of Destruction native PC port (PS3 static recompilation) – 4K, 60 fps, DualSense, Windows",
     "version": "v1.3.0",
     "releasedAt": "2026-11-16",
@@ -7513,7 +7512,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 51,
+    "stars": 52,
     "description": "Unofficial native PC port of Hydro Thunder Hurricane (Xbox 360) for Windows & Linux — static recompilation with ReXGlue, Vulkan. FINAL BUILD available.",
     "version": "v1.3.0-finalbuild",
     "releasedAt": "2026-11-12",
@@ -8915,7 +8914,7 @@
     "console": "Nintendo Switch",
     "mechanism": "native",
     "platforms": [],
-    "stars": 8849,
+    "stars": 8850,
     "description": "Play your own Tears of the Kingdom and Breath of the Wild natively on Apple silicon Mac, iPhone and iPad. Not an emulator: the game's ARM64 code runs directly, NVN rebuilt on Metal. Bring your own game.",
     "version": "v2026.10.25",
     "releasedAt": "2026-10-25",
@@ -10669,7 +10668,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 1695,
+    "stars": 1696,
     "description": "A free and open-source Touhou Project fangame",
     "version": "v1.4.6",
     "releasedAt": "2026-08-02",
