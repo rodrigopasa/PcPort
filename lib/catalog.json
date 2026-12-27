@@ -132,7 +132,7 @@
       "Linux",
       "Android"
     ],
-    "stars": 81,
+    "stars": 82,
     "description": "Breath of Fire III (PlayStation: American, Japanese, French or German disc) as a native game for Windows, Linux and Android: fast loading, widescreen up to 48:9, sharp 3D, smooth motion, touch, save states, rewind, maps, warp, Field Guide, randomizer, Archipelago, hacks and translations. Bring your own disc.",
     "version": "v1.0.1",
     "releasedAt": "2026-12-27",
@@ -467,7 +467,7 @@
     "console": "Xbox",
     "mechanism": "in-progress",
     "platforms": [],
-    "stars": 256,
+    "stars": 257,
     "description": "Halo 2 decompilation, complete: the retail original Xbox game (2004) as readable C/C++ source, all 11,326 functions matching byte for byte, with a native PC port for Windows, Mac, Linux and Android. No game files; bring your own disc.",
     "version": null,
     "releasedAt": "2026-12-27",
@@ -491,7 +491,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 1382,
+    "stars": 1383,
     "description": "A cozy life-simulation and sandbox builder with fantastical creatures (Switch 2), recompiled to run natively on Windows, Linux and macOS. Multiplayer, all events, modding, enhancements and more.",
     "version": "v0.28.3",
     "releasedAt": "2026-12-27",
@@ -869,6 +869,52 @@
     "licenseUrl": "https://api.github.com/licenses/mit"
   },
   {
+    "id": "nikolaygorb-perfectdarkzerorecomp",
+    "repo": "nikolaygorb/PerfectDarkZeroRecomp",
+    "title": "Perfect Dark Zero",
+    "game": "perfect-dark-zero",
+    "author": "nikolaygorb",
+    "console": "Xbox 360",
+    "mechanism": "recompiled",
+    "platforms": [
+      "Windows",
+      "Linux"
+    ],
+    "stars": 117,
+    "description": "Perfect Dark Zero [Xbox360] game Cross-platform OS static recompilation project on native Vulkan render.",
+    "version": "2.9",
+    "releasedAt": "2026-12-27",
+    "sizeBytes": 176564817,
+    "releaseUrl": "https://github.com/nikolaygorb/PerfectDarkZeroRecomp/releases/tag/2.9",
+    "licenseId": "MIT",
+    "licenseUrl": "https://api.github.com/licenses/mit",
+    "curated": true
+  },
+  {
+    "id": "batinium-gta-sa-ps2-recompiled",
+    "repo": "batinium/gta-sa-ps2-recompiled",
+    "title": "Grand Theft Auto: San Andreas",
+    "game": "gta-san-andreas",
+    "author": "batinium",
+    "console": "PlayStation 2",
+    "mechanism": "recompiled",
+    "platforms": [
+      "Windows",
+      "Linux",
+      "macOS",
+      "Android"
+    ],
+    "stars": 419,
+    "description": "GTA San Andreas (PS2) statically recompiled into a native program, with mod support. Bring your own disc.",
+    "version": "v0.1.3",
+    "releasedAt": "2026-12-27",
+    "sizeBytes": 324938167,
+    "releaseUrl": "https://github.com/batinium/gta-sa-ps2-recompiled/releases/tag/v0.1.3",
+    "licenseId": "GPL-3.0",
+    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
+    "curated": true
+  },
+  {
     "id": "open-goal-jak-project",
     "repo": "open-goal/jak-project",
     "title": "Jak and Daxter",
@@ -945,7 +991,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 981,
+    "stars": 985,
     "description": "A static recompilation project for Windows, MacOS and Linux (x86-64), built on the ReXGlue SDK.",
     "version": "v1.0.6",
     "releasedAt": "2026-12-26",
@@ -1082,7 +1128,7 @@
       "Android",
       "iOS"
     ],
-    "stars": 787,
+    "stars": 788,
     "description": "Unofficial static recompilation of the Xbox 360 version of Need for Speed: Most Wanted (2005): a native port for Steam Deck, Steam Machine, Steam Frame, Linux and Mac, plus Windows and Android betas (iPhone/iPad: sideload the experimental IPA or build it yourself). Bring your own disc: no game files included. Not affiliated with EA or Valve.",
     "version": "v0.2.9",
     "releasedAt": "2026-12-26",
@@ -1233,7 +1279,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 41,
+    "stars": 42,
     "description": "Unofficial PC port of Kirby 64: The Crystal Shards with co-op for up to four players. Recompiled from your own USA ROM; the game is not included.",
     "version": "v0.3.6",
     "releasedAt": "2026-12-26",
@@ -1667,7 +1713,8 @@
     "mechanism": "native",
     "platforms": [
       "PC",
-      "Android"
+      "Android",
+      "iOS"
     ],
     "stars": 85,
     "description": "Static recompilation of WWE '12 (Xbox 360) for PC and Android. Native Vulkan / DirectX 12 / DirectX 11 renderer that still follows the Xbox 360 GPU model. Bring your own game.",
@@ -1754,7 +1801,7 @@
       "Linux",
       "Android"
     ],
-    "stars": 216,
+    "stars": 217,
     "description": "Recomp of Asura's Wrath using RexGlue for PC. Supported on Windows, Linux and Android (dlc support, wip)",
     "version": "v0.5.1",
     "releasedAt": "2026-12-25",
@@ -2560,7 +2607,7 @@
     "console": "PlayStation",
     "mechanism": "native",
     "platforms": [],
-    "stars": 466,
+    "stars": 467,
     "description": "A Crash Team Racing Decompilation Project",
     "version": null,
     "releasedAt": "2026-12-24",
@@ -3102,7 +3149,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 1838,
+    "stars": 1839,
     "description": "Static recompilation of Donkey Kong Bananza (Switch 2) to native Windows and Linux with Vulkan. 0.7.0 out: ambient occlusion, FXAA, XeSS, high-res and far shadows, NVIDIA Reflex, DLSS model choice, DLSS and AMD FSR 4 frame generation on Linux, RomFS straight from .nup. Requirements: docs/requirements.md. Roadmap: #10. No game files included.",
     "version": "v0.7.3",
     "releasedAt": "2026-12-23",
@@ -3231,7 +3278,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 1029,
+    "stars": 1031,
     "description": "A native Windows PC port of Super Mario Odyssey by static recompilation. Bring your own game: no game files included.",
     "version": "v1.6.0",
     "releasedAt": "2026-12-23",
@@ -3637,28 +3684,6 @@
     "releasedAt": "2026-12-22",
     "sizeBytes": 176647863,
     "releaseUrl": "https://github.com/nikolaygorb/WetRecomp/releases/tag/2.5",
-    "licenseId": "MIT",
-    "licenseUrl": "https://api.github.com/licenses/mit",
-    "curated": true
-  },
-  {
-    "id": "nikolaygorb-perfectdarkzerorecomp",
-    "repo": "nikolaygorb/PerfectDarkZeroRecomp",
-    "title": "Perfect Dark Zero",
-    "game": "perfect-dark-zero",
-    "author": "nikolaygorb",
-    "console": "Xbox 360",
-    "mechanism": "recompiled",
-    "platforms": [
-      "Windows",
-      "Linux"
-    ],
-    "stars": 117,
-    "description": "Perfect Dark Zero [Xbox360] game Cross-platform OS static recompilation project on native Vulkan render.",
-    "version": "2.8",
-    "releasedAt": "2026-12-22",
-    "sizeBytes": 176461274,
-    "releaseUrl": "https://github.com/nikolaygorb/PerfectDarkZeroRecomp/releases/tag/2.8",
     "licenseId": "MIT",
     "licenseUrl": "https://api.github.com/licenses/mit",
     "curated": true
@@ -4208,7 +4233,7 @@
       "Linux",
       "Android"
     ],
-    "stars": 717,
+    "stars": 718,
     "description": "Dragon's Crown Pro native PC port for Windows, with direct PS4 PKG installation, TRG launcher and modern graphics options",
     "version": "v2.2.0",
     "releasedAt": "2026-12-20",
@@ -4276,7 +4301,7 @@
       "Android",
       "iOS"
     ],
-    "stars": 989,
+    "stars": 990,
     "description": "Multiplatform and Feature-rich Port based on PSX decompilation of Silent Hill 1 made with Claude and Psycross. Still in beta and is in active development.",
     "version": "final-beta",
     "releasedAt": "2026-12-19",
@@ -4390,7 +4415,7 @@
       "Android",
       "iOS"
     ],
-    "stars": 6748,
+    "stars": 6749,
     "description": "Dusklight brings a classic adventure to PC and mobile platforms with a variety of fixes and improvements.",
     "version": "v2.0.4",
     "releasedAt": "2026-12-18",
@@ -4615,30 +4640,6 @@
     "releaseUrl": "https://github.com/pret/pmd-red/releases",
     "licenseId": null,
     "licenseUrl": null,
-    "curated": true
-  },
-  {
-    "id": "batinium-gta-sa-ps2-recompiled",
-    "repo": "batinium/gta-sa-ps2-recompiled",
-    "title": "Grand Theft Auto: San Andreas",
-    "game": "gta-san-andreas",
-    "author": "batinium",
-    "console": "PlayStation 2",
-    "mechanism": "recompiled",
-    "platforms": [
-      "Windows",
-      "Linux",
-      "macOS",
-      "Android"
-    ],
-    "stars": 417,
-    "description": "GTA San Andreas (PS2) statically recompiled into a native program, with mod support. Bring your own disc.",
-    "version": "v0.1.2",
-    "releasedAt": "2026-12-17",
-    "sizeBytes": 176204280,
-    "releaseUrl": "https://github.com/batinium/gta-sa-ps2-recompiled/releases/tag/v0.1.2",
-    "licenseId": "GPL-3.0",
-    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
     "curated": true
   },
   {
@@ -4930,7 +4931,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 191,
+    "stars": 192,
     "description": "The Oracles Project - A faithful, moddable port of Oracle of Ages and Oracle of Seasons for Windows, macOS, Linux and Android: your own ROM runs unmodified in SameBoy or mGBA, with a widescreen Enhanced mode, eleven languages, item hotkeys, Lua mods and fan games.",
     "version": "v1.6.0",
     "releasedAt": "2026-12-14",
@@ -5096,7 +5097,7 @@
     "console": "Xbox 360",
     "mechanism": "native",
     "platforms": [],
-    "stars": 468,
+    "stars": 469,
     "description": "A native PC port of The Darkness (Xbox 360) for Windows, featuring DirectX 11 graphics, mouse and keyboard controls, and customizable settings.",
     "version": null,
     "releasedAt": "2026-12-12",
@@ -6014,7 +6015,7 @@
     "console": "Xbox",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 208,
+    "stars": 209,
     "description": "An unofficial original Xbox version PC port of 007: Nightfire via static recompilation.",
     "version": "V3",
     "releasedAt": "2026-11-30",
@@ -6581,7 +6582,7 @@
     "console": "Nintendo 64",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 61,
+    "stars": 62,
     "description": "Native PC port of WWF No Mercy (N64) via static recompilation. No game assets included — bring your own ROM.",
     "version": null,
     "releasedAt": "2026-11-24",
@@ -8460,7 +8461,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 559,
+    "stars": 560,
     "description": "An unofficial PC port of the Xbox 360 version of Spider-Man: Edge of Time created through the process of static recompilation.",
     "version": "v1.1",
     "releasedAt": "2026-10-30",
@@ -8605,7 +8606,7 @@
     "console": "Xbox",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 1080,
+    "stars": 1081,
     "description": "An unofficial original Xbox version PC port of BLACK (2006) via static recompilation.",
     "version": "V3",
     "releasedAt": "2026-10-29",
@@ -8643,7 +8644,7 @@
     "console": "Xbox",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 218,
+    "stars": 219,
     "description": "An unofficial original Xbox version PC port of 007: From Russia With Love via static recompilation.",
     "version": "V2",
     "releasedAt": "2026-10-29",
@@ -9599,7 +9600,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 666,
+    "stars": 667,
     "description": "Static recompilation of a PSP game into a native executable. Vulkan and SDL3. Bring your own copy of the game.",
     "version": "v0.7.5",
     "releasedAt": "2026-10-13",
@@ -10518,7 +10519,7 @@
     "console": "Xbox 360",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 388,
+    "stars": 389,
     "description": "Silent Hill: Downpour — native Windows PC port via static recompilation of the Xbox 360 binary. v1.0 stable: 60 FPS unlocked, ROV warm-cache, standalone launcher, DualSense adaptive triggers, portable saves. Tested on USA + Europe X360 dumps.",
     "version": "v1.1.8",
     "releasedAt": "2026-09-02",
@@ -11341,7 +11342,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 1423,
+    "stars": 1424,
     "description": "HLE 3DS emulator",
     "version": "v0.9",
     "releasedAt": "2024-12-25",
