@@ -132,7 +132,7 @@
       "Linux",
       "Android"
     ],
-    "stars": 78,
+    "stars": 80,
     "description": "Breath of Fire III (PlayStation: American, Japanese, French or German disc) as a native game for Windows, Linux and Android: fast loading, widescreen up to 48:9, sharp 3D, smooth motion, touch, save states, rewind, maps, warp, Field Guide, randomizer, Archipelago, hacks and translations. Bring your own disc.",
     "version": "v1.0.0",
     "releasedAt": "2026-12-27",
@@ -467,7 +467,7 @@
     "console": "Xbox",
     "mechanism": "in-progress",
     "platforms": [],
-    "stars": 253,
+    "stars": 255,
     "description": "Halo 2 decompilation, complete: the retail original Xbox game (2004) as readable C/C++ source, all 11,326 functions matching byte for byte, with a native PC port for Windows, Mac, Linux and Android. No game files; bring your own disc.",
     "version": null,
     "releasedAt": "2026-12-27",
@@ -558,10 +558,10 @@
     ],
     "stars": 178,
     "description": "Guitar Hero: Warriors of Rock (Xbox 360) recompiled to run natively on PC. Xbox 360 guitars, up to 240 FPS, ultrawide, achievements, DLC read from your own folder, and a launcher that installs the game from your own ISO.",
-    "version": "v2.3.0",
+    "version": "v2.4.0",
     "releasedAt": "2026-12-27",
-    "sizeBytes": 109194449,
-    "releaseUrl": "https://github.com/ElGuslml/GHWoR-Ultimate-Edition/releases/tag/v2.3.0",
+    "sizeBytes": 109214181,
+    "releaseUrl": "https://github.com/ElGuslml/GHWoR-Ultimate-Edition/releases/tag/v2.4.0",
     "licenseId": "GPL-3.0",
     "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
     "curated": true
@@ -673,6 +673,49 @@
     "curated": true
   },
   {
+    "id": "elkiro1311-smrpg-recompiled",
+    "repo": "ElKiro1311/smrpg-recompiled",
+    "title": "Super Mario RPG",
+    "game": "super-mario-rpg-2023",
+    "author": "ElKiro1311",
+    "console": "Nintendo Switch",
+    "mechanism": "recompiled",
+    "platforms": [
+      "Windows",
+      "Linux"
+    ],
+    "stars": 139,
+    "description": "SMRPG Recomp: an unofficial static recompilation of Super Mario RPG (Switch, 2023) for Windows, built on LASRecomp. No game files included.",
+    "version": "0.71.2-beta",
+    "releasedAt": "2026-12-27",
+    "sizeBytes": 179230707,
+    "releaseUrl": "https://github.com/ElKiro1311/smrpg-recompiled/releases/tag/0.71.2-beta",
+    "licenseId": "MIT",
+    "licenseUrl": "https://api.github.com/licenses/mit",
+    "curated": true
+  },
+  {
+    "id": "leoncon99-spyro-recomp-trilogy",
+    "repo": "leoncon99/Spyro-Recomp-Trilogy",
+    "title": "Spyro the Dragon (trilogia)",
+    "game": null,
+    "author": "leoncon99",
+    "console": "PlayStation",
+    "mechanism": "in-progress",
+    "platforms": [
+      "Linux"
+    ],
+    "stars": 50,
+    "description": "A non-commercial fan project dedicated to recompiling all three original Spyro the Dragon games for PlayStation 1, with support for both PAL and NTSC versions.",
+    "version": "v0.13.0",
+    "releasedAt": "2026-12-27",
+    "sizeBytes": 14493442,
+    "releaseUrl": "https://github.com/leoncon99/Spyro-Recomp-Trilogy/releases/tag/v0.13.0",
+    "licenseId": "NOASSERTION",
+    "licenseUrl": null,
+    "curated": true
+  },
+  {
     "id": "open-goal-jak-project",
     "repo": "open-goal/jak-project",
     "title": "Jak and Daxter",
@@ -704,7 +747,7 @@
     "console": "PlayStation 3",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 200,
+    "stars": 201,
     "description": "Unofficial native PC port of Killzone HD (PS3) by static recompilation. Builds on your PC from your own game.",
     "version": null,
     "releasedAt": "2026-12-26",
@@ -749,7 +792,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 968,
+    "stars": 969,
     "description": "A static recompilation project for Windows, MacOS and Linux (x86-64), built on the ReXGlue SDK.",
     "version": "v1.0.6",
     "releasedAt": "2026-12-26",
@@ -957,28 +1000,6 @@
     "curated": true
   },
   {
-    "id": "elkiro1311-smrpg-recompiled",
-    "repo": "ElKiro1311/smrpg-recompiled",
-    "title": "Super Mario RPG",
-    "game": "super-mario-rpg-2023",
-    "author": "ElKiro1311",
-    "console": "Nintendo Switch",
-    "mechanism": "recompiled",
-    "platforms": [
-      "Windows",
-      "Linux"
-    ],
-    "stars": 139,
-    "description": "SMRPG Recomp: an unofficial static recompilation of Super Mario RPG (Switch, 2023) for Windows, built on LASRecomp. No game files included.",
-    "version": "0.71.1-beta",
-    "releasedAt": "2026-12-26",
-    "sizeBytes": 179230707,
-    "releaseUrl": "https://github.com/ElKiro1311/smrpg-recompiled/releases/tag/0.71.1-beta",
-    "licenseId": "MIT",
-    "licenseUrl": "https://api.github.com/licenses/mit",
-    "curated": true
-  },
-  {
     "id": "tmcleroy-cps2recomp",
     "repo": "tmcleroy/cps2recomp",
     "title": "CPS-2 Recomp",
@@ -1067,27 +1088,6 @@
     "releaseUrl": "https://github.com/JR3DFUL/HALBERD/releases/tag/v0.3.6",
     "licenseId": "GPL-3.0",
     "licenseUrl": "https://api.github.com/licenses/gpl-3.0"
-  },
-  {
-    "id": "leoncon99-spyro-recomp-trilogy",
-    "repo": "leoncon99/Spyro-Recomp-Trilogy",
-    "title": "Spyro the Dragon (trilogia)",
-    "game": null,
-    "author": "leoncon99",
-    "console": "PlayStation",
-    "mechanism": "in-progress",
-    "platforms": [
-      "Linux"
-    ],
-    "stars": 50,
-    "description": "A non-commercial fan project dedicated to recompiling all three original Spyro the Dragon games for PlayStation 1, with support for both PAL and NTSC versions.",
-    "version": "v0.12.0",
-    "releasedAt": "2026-12-26",
-    "sizeBytes": 14422592,
-    "releaseUrl": "https://github.com/leoncon99/Spyro-Recomp-Trilogy/releases/tag/v0.12.0",
-    "licenseId": "NOASSERTION",
-    "licenseUrl": null,
-    "curated": true
   },
   {
     "id": "yuutatsubasa-free-riders-recompiled",
@@ -1277,7 +1277,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 300,
+    "stars": 301,
     "description": "A desktop app where AI agents decompile the games you own into C/C++ that rebuilds them byte for byte. ",
     "version": "v1.0.12-alpha.1",
     "releasedAt": "2026-12-26",
@@ -1406,7 +1406,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 377,
+    "stars": 378,
     "description": "CrashBandicoot native pc port",
     "version": "3.1",
     "releasedAt": "2026-12-26",
@@ -1513,7 +1513,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 76,
+    "stars": 77,
     "description": "Time Crisis 4 on Windows from your own System 256 arcade files. Two linked cabinets on one PC, LAN co-op, 16:9 Arcade Safe 2, 4K rendering, HD HUD, CRT shaders and dual light gun support.",
     "version": "v0.2.28",
     "releasedAt": "2026-12-26",
@@ -1535,7 +1535,7 @@
       "PC",
       "Android"
     ],
-    "stars": 84,
+    "stars": 85,
     "description": "Static recompilation of WWE '12 (Xbox 360) for PC and Android. Native Vulkan / DirectX 12 / DirectX 11 renderer that still follows the Xbox 360 GPU model. Bring your own game.",
     "version": "v2.0.0",
     "releasedAt": "2026-12-26",
@@ -2168,7 +2168,7 @@
       "Linux",
       "Android"
     ],
-    "stars": 56,
+    "stars": 57,
     "description": "PSP static recompiler. A new, recompiled life for your PSP games: 60 FPS Ace mode, widescreen and higher resolution. Hot Shots Tennis: Get a Grip plays today. Windows, with Android and Linux in the works.",
     "version": "v0.1.0",
     "releasedAt": "2026-12-24",
@@ -2190,7 +2190,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 81,
+    "stars": 82,
     "description": "Catherine: Full Body native PC port for Windows and Linux/Steam Deck, with up to 240 FPS, online multiplayer, Brazilian Portuguese translation, TRG launcher and modern graphics options",
     "version": "v0.2.0",
     "releasedAt": "2026-12-24",
@@ -2946,7 +2946,7 @@
     "console": "PlayStation 2",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 61,
+    "stars": 62,
     "description": "God Hand Recompiled: native PC port of God Hand (PS2) via static recompilation. No game data included.",
     "version": null,
     "releasedAt": "2026-12-23",
@@ -3080,7 +3080,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 9481,
+    "stars": 9484,
     "description": "Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64, with a Vulkan renderer. Game files not included.",
     "version": "v0.5.4",
     "releasedAt": "2026-12-23",
@@ -3099,7 +3099,7 @@
     "console": "PlayStation",
     "mechanism": "native",
     "platforms": [],
-    "stars": 71,
+    "stars": 70,
     "description": "Alien Trilogy: Enhanced Version - a native Windows port of Alien Trilogy (1996) with new modes. Bring your own PS1 disc; no game files included.",
     "version": null,
     "releasedAt": "2026-12-23",
@@ -3292,7 +3292,7 @@
       "Android",
       "iOS"
     ],
-    "stars": 355,
+    "stars": 357,
     "description": "A PC port of Downhill Domination (PS2), built on a matching decompilation. Bring your own disc.",
     "version": "v0.9.0",
     "releasedAt": "2026-12-22",
@@ -3359,7 +3359,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 97,
+    "stars": 98,
     "description": "Native PC port of Forza Motorsport 2: static recompilation of the CPU code and a native D3D12 renderer",
     "version": "v0.15.2",
     "releasedAt": "2026-12-22",
@@ -4098,7 +4098,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 185,
+    "stars": 186,
     "description": "Crackdown native PC port via static recompilation, with high frame rates, 4K rendering, ultrawide support, offline achievements, language selection, TRG launcher, and experimental Linux/Steam Deck support",
     "version": "v1.1.0",
     "releasedAt": "2026-12-20",
@@ -4121,7 +4121,7 @@
       "Linux",
       "Android"
     ],
-    "stars": 714,
+    "stars": 715,
     "description": "Dragon's Crown Pro native PC port for Windows, with direct PS4 PKG installation, TRG launcher and modern graphics options",
     "version": "v2.2.0",
     "releasedAt": "2026-12-20",
@@ -4165,7 +4165,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 474,
+    "stars": 475,
     "description": "WipEout Omega Collection (PS4) native PC port for Windows and Linux: the game's own x86-64 code on the CPU, a PS4 runtime and the shadPS4 Vulkan video core. Playable, in active development. No game files included. ⭐ Star it if you like it! 💙 Donate: PayPal a.deghbouche@esi-sba.dz or ko-fi.com/abd_dbh",
     "version": "windows-v0.2.82",
     "releasedAt": "2026-12-19",
@@ -4409,7 +4409,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 83,
+    "stars": 84,
     "description": "GTA 2 (PC, 2004 freeware) statically recompiled for Linux, Windows and Android - Vulkan, no game data included",
     "version": "v1.4.0",
     "releasedAt": "2026-12-18",
@@ -4456,7 +4456,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 2771,
+    "stars": 2772,
     "description": "Static recompilation of Link's Awakening (Switch) to native macOS, Windows, Linux, iOS and Android.",
     "version": "v0.6.4",
     "releasedAt": "2026-12-18",
@@ -4479,7 +4479,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 54,
+    "stars": 55,
     "description": "Open-source native port of Super Mario Galaxy for New Nintendo 3DS, built on the Petari decompilation. No game data included.",
     "version": "v0.25.0",
     "releasedAt": "2026-12-18",
@@ -4500,7 +4500,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 139,
+    "stars": 140,
     "description": "This is a port for the 2019 MediEvil PS4 Remake for the PC & Steamdeck ( Linux / Windows ). The goal of this project is to optimize performance to the highest degree possible. The project can currently exceed 60 FPS on steam deck, and hold 60 in the heaviest areas. DLSS, custom Glyphs, Mouse input, HDR, native PC menus, and more.",
     "version": "v2.5.3",
     "releasedAt": "2026-12-17",
@@ -4611,7 +4611,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 416,
+    "stars": 417,
     "description": "GTA San Andreas (PS2) statically recompiled into a native program, with mod support. Bring your own disc.",
     "version": "v0.1.2",
     "releasedAt": "2026-12-17",
@@ -4995,7 +4995,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 144,
+    "stars": 145,
     "description": "A native PC port of SSX (2012), decoded from the Xbox 360 disc and rebuilt in Rust on Bevy.",
     "version": "v0.4.4",
     "releasedAt": "2026-12-13",
@@ -5440,7 +5440,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 6090,
+    "stars": 6094,
     "description": "Bloodborne running natively on Windows 10/11: launcher in 13 languages, DLSS, FSR 3.1/4, unlocked FPS, cheats, mods, one-click updates.",
     "version": "windows-v1.9.9",
     "releasedAt": "2026-12-08",
@@ -5463,7 +5463,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 1901,
+    "stars": 1902,
     "description": "A native recompilation of Skate 3 for Windows, Linux, and macOS.",
     "version": "v2.1.1",
     "releasedAt": "2026-12-08",
@@ -5849,7 +5849,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 256,
+    "stars": 257,
     "description": "Eternal Sonata, recompiled for PC.",
     "version": "v1.4.0",
     "releasedAt": "2026-12-03",
@@ -8358,7 +8358,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 75,
+    "stars": 76,
     "description": "This project aims to create a Natively running Windows & Linux port of Haunting Ground (PS2) by static recompilation: it will support up to 4K resolution with HD textures i upscaled myself and 60 fps . Requires an US ISO of Haunting Ground",
     "version": "v0.2",
     "releasedAt": "2026-10-31",
@@ -8933,7 +8933,7 @@
     "console": "Nintendo Switch",
     "mechanism": "native",
     "platforms": [],
-    "stars": 8856,
+    "stars": 8857,
     "description": "Play your own Tears of the Kingdom and Breath of the Wild natively on Apple silicon Mac, iPhone and iPad. Not an emulator: the game's ARM64 code runs directly, NVN rebuilt on Metal. Bring your own game.",
     "version": "v2026.10.25",
     "releasedAt": "2026-10-25",
@@ -9887,7 +9887,7 @@
     "console": "GameCube",
     "mechanism": "native",
     "platforms": [],
-    "stars": 424,
+    "stars": 423,
     "description": "Resident Evil 4 (GameCube, G4BE08 debug build) — complete byte-identical decompilation to C/C++",
     "version": null,
     "releasedAt": "2026-10-02",
