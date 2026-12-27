@@ -194,10 +194,10 @@
     ],
     "stars": 131,
     "description": "Riders Rebuilt: Sonic Riders (GameCube) running natively on Windows, Linux / Steam Deck, Mac, Android, iPhone / iPad and Switch, plus Switch 2 and PS5 alphas. 8-player online crossplay (beta), widescreen, high FPS, HD textures, mods, custom music, new gear and time leaderboards. Bring your own disc image; no game data included.",
-    "version": "v0.16.3",
+    "version": "v0.16.4",
     "releasedAt": "2026-12-27",
-    "sizeBytes": 126780063,
-    "releaseUrl": "https://github.com/teclilla18/sonic-riders-recomp/releases/tag/v0.16.3",
+    "sizeBytes": 126780756,
+    "releaseUrl": "https://github.com/teclilla18/sonic-riders-recomp/releases/tag/v0.16.4",
     "licenseId": "MPL-2.0",
     "licenseUrl": "https://api.github.com/licenses/mpl-2.0",
     "curated": true
@@ -314,7 +314,7 @@
     "platforms": [
       "Linux"
     ],
-    "stars": 53,
+    "stars": 54,
     "description": "Native Linux port of the Xenosaga trilogy (PS2), built from the OpokXeno decompilations with AI assistance (Claude). One launcher and AppImage; bring your own discs. No game data included.",
     "version": "v0.1.10",
     "releasedAt": "2026-12-27",
@@ -448,7 +448,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 48,
+    "stars": 49,
     "description": "A static recomp of Civilization Revolution.",
     "version": "v0.9.0",
     "releasedAt": "2026-12-27",
@@ -470,11 +470,79 @@
     "stars": 249,
     "description": "Halo 2 decompilation, complete: the retail original Xbox game (2004) as readable C/C++ source, all 11,326 functions matching byte for byte, with a native PC port for Windows, Mac, Linux and Android. No game files; bring your own disc.",
     "version": null,
-    "releasedAt": "2026-12-26",
+    "releasedAt": "2026-12-27",
     "sizeBytes": null,
     "releaseUrl": "https://github.com/kirklandsig/halo2-decompiled/releases",
     "licenseId": "GPL-3.0",
     "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
+    "curated": true
+  },
+  {
+    "id": "featurejosh-recompia",
+    "repo": "Dittobyte/Recompia",
+    "title": "Pokémon Pokopia",
+    "game": "pokemon-pokopia",
+    "author": "Dittobyte",
+    "console": "Nintendo Switch 2",
+    "mechanism": "recompiled",
+    "platforms": [
+      "Windows",
+      "Linux",
+      "macOS",
+      "Android"
+    ],
+    "stars": 1379,
+    "description": "A cozy life-simulation and sandbox builder with fantastical creatures (Switch 2), recompiled to run natively on Windows, Linux and macOS. Multiplayer, all events, modding, enhancements and more.",
+    "version": "v0.28.3",
+    "releasedAt": "2026-12-27",
+    "sizeBytes": 291632898,
+    "releaseUrl": "https://github.com/Dittobyte/Recompia/releases/tag/v0.28.3",
+    "licenseId": "GPL-3.0",
+    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
+    "curated": true
+  },
+  {
+    "id": "pret-pokeplatinum",
+    "repo": "pret/pokeplatinum",
+    "title": "Pokémon Platinum",
+    "game": "pokemon-platinum",
+    "author": "pret",
+    "console": "Nintendo DS",
+    "mechanism": "in-progress",
+    "platforms": [],
+    "stars": 638,
+    "description": "Decompilation of Pokémon Platinum",
+    "version": null,
+    "releasedAt": "2026-12-27",
+    "sizeBytes": null,
+    "releaseUrl": "https://github.com/pret/pokeplatinum/releases",
+    "licenseId": null,
+    "licenseUrl": null,
+    "curated": true
+  },
+  {
+    "id": "decryptu-pokerecomp",
+    "repo": "Decryptu/pokerecomp",
+    "title": "Pokémon Red, Blue, Gold e Silver",
+    "game": null,
+    "author": "Decryptu",
+    "console": "Game Boy Color",
+    "mechanism": "recompiled",
+    "platforms": [
+      "Windows",
+      "Linux",
+      "macOS",
+      "Android",
+      "iOS"
+    ],
+    "stars": 52,
+    "description": "Native Pokémon Gen 1, 2 and 3 port in Godot 4, with HD-2D voxel mods. Not an emulator, bring your own ROM.",
+    "version": "v0.1.93",
+    "releasedAt": "2026-12-27",
+    "sizeBytes": 96460150,
+    "releaseUrl": "https://github.com/Decryptu/pokerecomp/releases/tag/v0.1.93",
+    "licenseId": "MIT",
+    "licenseUrl": "https://api.github.com/licenses/mit",
     "curated": true
   },
   {
@@ -577,7 +645,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 960,
+    "stars": 961,
     "description": "A static recompilation project for Windows, MacOS and Linux (x86-64), built on the ReXGlue SDK.",
     "version": "v1.0.6",
     "releasedAt": "2026-12-26",
@@ -747,30 +815,6 @@
     "curated": true
   },
   {
-    "id": "featurejosh-recompia",
-    "repo": "Dittobyte/Recompia",
-    "title": "Pokémon Pokopia",
-    "game": "pokemon-pokopia",
-    "author": "Dittobyte",
-    "console": "Nintendo Switch 2",
-    "mechanism": "recompiled",
-    "platforms": [
-      "Windows",
-      "Linux",
-      "macOS",
-      "Android"
-    ],
-    "stars": 1379,
-    "description": "A cozy life-simulation and sandbox builder with fantastical creatures (Switch 2), recompiled to run natively on Windows, Linux and macOS. Multiplayer, all events, modding, enhancements and more.",
-    "version": "v0.28.2",
-    "releasedAt": "2026-12-26",
-    "sizeBytes": 293185996,
-    "releaseUrl": "https://github.com/Dittobyte/Recompia/releases/tag/v0.28.2",
-    "licenseId": "GPL-3.0",
-    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
-    "curated": true
-  },
-  {
     "id": "pret-pokepinballrs",
     "repo": "pret/pokepinballrs",
     "title": "Pokémon Pinball: Ruby & Sapphire",
@@ -798,7 +842,7 @@
     "console": "PC",
     "mechanism": "native",
     "platforms": [],
-    "stars": 51,
+    "stars": 53,
     "description": "A renovation of the 2001 Chinese PC port of Breath of Fire III.",
     "version": null,
     "releasedAt": "2026-12-26",
@@ -1021,7 +1065,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 181,
+    "stars": 182,
     "description": "SplatPC SPLATOON 1 PORT",
     "version": "v2.0.2",
     "releasedAt": "2026-12-26",
@@ -1061,7 +1105,7 @@
     "platforms": [
       "Linux"
     ],
-    "stars": 68,
+    "stars": 69,
     "description": "Native PC port of Valkyrie Profile 2: Silmeria (USA, SLUS-21452) by static recompilation with PS2Recomp: native renderer and audio, no GS/VU1/SPU2 emulation. No game data or keys included.",
     "version": "v0.1.17",
     "releasedAt": "2026-12-26",
@@ -1106,7 +1150,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 187,
+    "stars": 188,
     "description": "Unofficial native PC port of The Order: 1886 for Windows and Linux. Vulkan, native mouse, DLSS/FSR, adaptive memory and smoother warm-cache gameplay. Own game copy required.",
     "version": "v0.2.85",
     "releasedAt": "2026-12-26",
@@ -1236,7 +1280,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 121,
+    "stars": 122,
     "description": "Native Windows/Linux build of your own Hyrule Warriors: Age of Imprisonment (Switch 2): static recompilation, step-by-step setup, full settings, native controllers, RecompLauncher-ready. No game files included.",
     "version": "v0.4.8",
     "releasedAt": "2026-12-26",
@@ -1261,25 +1305,6 @@
     "releasedAt": "2026-12-26",
     "sizeBytes": null,
     "releaseUrl": "https://github.com/SAT-R/sa2/releases",
-    "licenseId": null,
-    "licenseUrl": null,
-    "curated": true
-  },
-  {
-    "id": "pret-pokeplatinum",
-    "repo": "pret/pokeplatinum",
-    "title": "Pokémon Platinum",
-    "game": "pokemon-platinum",
-    "author": "pret",
-    "console": "Nintendo DS",
-    "mechanism": "in-progress",
-    "platforms": [],
-    "stars": 638,
-    "description": "Decompilation of Pokémon Platinum",
-    "version": null,
-    "releasedAt": "2026-12-26",
-    "sizeBytes": null,
-    "releaseUrl": "https://github.com/pret/pokeplatinum/releases",
     "licenseId": null,
     "licenseUrl": null,
     "curated": true
@@ -1361,7 +1386,7 @@
     "console": "PlayStation 2",
     "mechanism": "in-progress",
     "platforms": [],
-    "stars": 2,
+    "stars": 3,
     "description": "HCTP PC - downloads paused until release (see README)",
     "version": "v0.3.7",
     "releasedAt": "2026-12-26",
@@ -1492,7 +1517,7 @@
     "console": "PlayStation 4",
     "mechanism": "native",
     "platforms": [],
-    "stars": 248,
+    "stars": 247,
     "description": "A decompilation of Bloodborne (CUSA03173 v1.09) with its own runtime: the game's code rewritten as readable C++, one verified function at a time. The game doesn't run on it yet; 21 functions verified. No game files included.",
     "version": null,
     "releasedAt": "2026-12-25",
@@ -1515,7 +1540,7 @@
       "Linux",
       "Android"
     ],
-    "stars": 214,
+    "stars": 215,
     "description": "Recomp of Asura's Wrath using RexGlue for PC. Supported on Windows, Linux and Android (dlc support, wip)",
     "version": "v0.5.1",
     "releasedAt": "2026-12-25",
@@ -1584,7 +1609,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 180,
+    "stars": 181,
     "description": "Halo CE: Ported for Everyone. Windows, Mac, Linux, Steam Deck, Android and FreeBSD, with online play and stats. Bring your own copy of the game.",
     "version": "v0.9.3",
     "releasedAt": "2026-12-25",
@@ -1741,31 +1766,6 @@
     "releaseUrl": "https://github.com/NoRain211/Shizzo3/releases/tag/v0.9.0",
     "licenseId": "GPL-3.0",
     "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
-    "curated": true
-  },
-  {
-    "id": "decryptu-pokerecomp",
-    "repo": "Decryptu/pokerecomp",
-    "title": "Pokémon Red, Blue, Gold e Silver",
-    "game": null,
-    "author": "Decryptu",
-    "console": "Game Boy Color",
-    "mechanism": "recompiled",
-    "platforms": [
-      "Windows",
-      "Linux",
-      "macOS",
-      "Android",
-      "iOS"
-    ],
-    "stars": 51,
-    "description": "Native Pokémon Gen 1, 2 and 3 port in Godot 4, with HD-2D voxel mods. Not an emulator, bring your own ROM.",
-    "version": "v0.1.92",
-    "releasedAt": "2026-12-25",
-    "sizeBytes": 90165394,
-    "releaseUrl": "https://github.com/Decryptu/pokerecomp/releases/tag/v0.1.92",
-    "licenseId": "MIT",
-    "licenseUrl": "https://api.github.com/licenses/mit",
     "curated": true
   },
   {
@@ -2062,7 +2062,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 563,
+    "stars": 564,
     "description": "Static recompilation of Metroid Dread (Switch, 2.1.0) for Windows, Linux and Steam Deck. Bring your own dump: no game files, keys or dumping tools included.",
     "version": "v0.8.0",
     "releasedAt": "2026-12-25",
@@ -2126,7 +2126,7 @@
     "console": "PC",
     "mechanism": "native",
     "platforms": [],
-    "stars": 644,
+    "stars": 645,
     "description": "Decompilation of 東方紅魔郷　～ the Embodiment of Scarlet Devil (1.02h)",
     "version": null,
     "releasedAt": "2026-12-24",
@@ -2647,7 +2647,7 @@
     "console": "PC",
     "mechanism": "native",
     "platforms": [],
-    "stars": 419,
+    "stars": 421,
     "description": "Xfer Ott is a multi-band upwards and downwards compressor plugin for Windows. Supports dynamic ratio control, adjustable attack and release timing, and stereo linking.",
     "version": null,
     "releasedAt": "2026-12-24",
@@ -2906,7 +2906,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 427,
+    "stars": 428,
     "description": "StarFox Remake [recompiled]: static recompilation of Star Fox (Nintendo Switch 2) into a native Windows app, built on your PC from your own copy. No game files included.",
     "version": "v1.3.2",
     "releasedAt": "2026-12-23",
@@ -2972,7 +2972,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 1835,
+    "stars": 1836,
     "description": "Static recompilation of Donkey Kong Bananza (Switch 2) to native Windows and Linux with Vulkan. 0.7.0 out: ambient occlusion, FXAA, XeSS, high-res and far shadows, NVIDIA Reflex, DLSS model choice, DLSS and AMD FSR 4 frame generation on Linux, RomFS straight from .nup. Requirements: docs/requirements.md. Roadmap: #10. No game files included.",
     "version": "v0.7.3",
     "releasedAt": "2026-12-23",
@@ -4255,7 +4255,7 @@
       "Linux",
       "Android"
     ],
-    "stars": 192,
+    "stars": 193,
     "description": "Native port of Tekken Tag Tournament 2 Wii U Edition by static recompilation with the possibility to add new characters and mod the game easily. No files included.",
     "version": "v0.10.2",
     "releasedAt": "2026-12-19",
@@ -4780,7 +4780,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 975,
+    "stars": 976,
     "description": "Recompilation of Blue Dragon",
     "version": "v1.6.0",
     "releasedAt": "2026-12-15",
@@ -5419,7 +5419,7 @@
     "console": "Xbox 360",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 65,
+    "stars": 66,
     "description": "Unofficial native PC port of Tekken 6 (Xbox 360) via static recompilation.",
     "version": "V4",
     "releasedAt": "2026-12-09",
@@ -5440,7 +5440,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 6086,
+    "stars": 6087,
     "description": "Bloodborne running natively on Windows 10/11: launcher in 13 languages, DLSS, FSR 3.1/4, unlocked FPS, cheats, mods, one-click updates.",
     "version": "windows-v1.9.9",
     "releasedAt": "2026-12-08",
@@ -5547,7 +5547,7 @@
       "Linux",
       "Android"
     ],
-    "stars": 1054,
+    "stars": 1053,
     "description": "Xbox 360 to PC port of Dante's Inferno using ReXGlue (static recompilation)",
     "version": "v0.8.8-beta",
     "releasedAt": "2026-12-07",
@@ -6040,7 +6040,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 152,
+    "stars": 153,
     "description": "Native Windows, Linux, macOS and Android (beta) port of Pokémon Snap (N64) by static recompilation. Plays like the cartridge by default; every enhancement is opt-in. Bring your own dump; no game data is included.",
     "version": "v1.1.9",
     "releasedAt": "2026-11-30",
@@ -6381,7 +6381,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 74,
+    "stars": 75,
     "description": "A recomp of Guitar Hero II (PS2) that runs natively on PC and Mac, and loads content from GH1, GH80s and the 360 port of GH2.",
     "version": "v0.9.2",
     "releasedAt": "2026-11-26",
@@ -7576,7 +7576,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 1011,
+    "stars": 1012,
     "description": "Unofficial native PC and Steam Deck port of Tears of the Kingdom 1.4.3 using static recompilation. Builds locally from the player's own extracted game dump; no game files included.",
     "version": "v0.4.0",
     "releasedAt": "2026-11-11",
@@ -7746,7 +7746,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 324,
+    "stars": 325,
     "description": "Native Windows port of Tekken Tag Tournament 2 (Xbox 360) by static recompilation. Not an emulator. Ships no game data - the installer builds the game from your own disc image and Title Update 3.",
     "version": "v0.2.0",
     "releasedAt": "2026-11-09",
@@ -7951,7 +7951,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 276,
+    "stars": 277,
     "description": "Experimental native PC runtime for Kingdom Hearts 358/2 Days, developed alongside the matching Nintendo DS decompilation. No copyrighted game data included.",
     "version": "v0.1.5",
     "releasedAt": "2026-11-06",
@@ -10353,7 +10353,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 1006,
+    "stars": 1008,
     "description": "A PC port of Super Mario 64 with DirectX 11, OpenGL and Vulkan backends, fullscreen and controller support.",
     "version": "3.0.0",
     "releasedAt": "2026-09-07",
@@ -10549,7 +10549,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 2605,
+    "stars": 2606,
     "description": "2 Ship 2 Harkinian: a PC port of Majora's Mask built from the decompilation, with widescreen, high resolution and mod support.",
     "version": "5.0.1",
     "releasedAt": "2026-08-25",
