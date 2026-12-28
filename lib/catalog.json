@@ -110,7 +110,7 @@
     "console": "Xbox",
     "mechanism": "in-progress",
     "platforms": [],
-    "stars": 266,
+    "stars": 268,
     "description": "Halo 2 decompilation, complete: the retail original Xbox game (2004) as readable C/C++ source, all 11,326 functions matching byte for byte, with a native PC port for Windows, Mac, Linux and Android. No game files; bring your own disc.",
     "version": null,
     "releasedAt": "2026-12-28",
@@ -155,14 +155,15 @@
     "platforms": [
       "Windows",
       "Linux",
+      "macOS",
       "Android"
     ],
     "stars": 1388,
     "description": "A cozy life-simulation and sandbox builder with fantastical creatures (Switch 2), recompiled to run natively on Windows, Linux and macOS. Multiplayer, all events, modding, enhancements and more.",
-    "version": "v0.28.7",
+    "version": "v0.28.8",
     "releasedAt": "2026-12-28",
-    "sizeBytes": 239350935,
-    "releaseUrl": "https://github.com/Dittobyte/Recompia/releases/tag/v0.28.7",
+    "sizeBytes": 239345530,
+    "releaseUrl": "https://github.com/Dittobyte/Recompia/releases/tag/v0.28.8",
     "licenseId": "GPL-3.0",
     "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
     "curated": true
@@ -202,7 +203,7 @@
       "Linux",
       "Android"
     ],
-    "stars": 75,
+    "stars": 76,
     "description": "Bayonetta 3 PC, Steam Deck and Android native port: static ARM-to-C++ recompiler, Horizon/NVN runtime and Vulkan backend. No emulator; bring your own 1.2.0 game files.",
     "version": "v0.5.3",
     "releasedAt": "2026-12-28",
@@ -368,7 +369,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 1006,
+    "stars": 1007,
     "description": "A static recompilation project for Windows, MacOS and Linux (x86-64), built on the ReXGlue SDK.",
     "version": "v1.0.8",
     "releasedAt": "2026-12-28",
@@ -506,6 +507,27 @@
     "releaseUrl": "https://github.com/n64hub/mario-party-3-recomp/releases/tag/v0.2.141",
     "licenseId": "GPL-3.0",
     "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
+    "curated": true
+  },
+  {
+    "id": "springah-daytona-recomp",
+    "repo": "springah/daytona_recomp",
+    "title": "Daytona USA",
+    "game": "daytona-usa",
+    "author": "springah",
+    "console": "Xbox 360",
+    "mechanism": "recompiled",
+    "platforms": [
+      "Linux"
+    ],
+    "stars": 40,
+    "description": "Daytona USA (Xbox 360/XBLA) static recompilation for PC and Steam Deck / Linux -- native D3D12/Vulkan renderer, no emulation at runtime",
+    "version": "v1.3.2",
+    "releasedAt": "2026-12-28",
+    "sizeBytes": 15555064,
+    "releaseUrl": "https://github.com/springah/daytona_recomp/releases/tag/v1.3.2",
+    "licenseId": "BSD-3-Clause",
+    "licenseUrl": "https://api.github.com/licenses/bsd-3-clause",
     "curated": true
   },
   {
@@ -872,27 +894,6 @@
     "curated": true
   },
   {
-    "id": "springah-daytona-recomp",
-    "repo": "springah/daytona_recomp",
-    "title": "Daytona USA",
-    "game": "daytona-usa",
-    "author": "springah",
-    "console": "Xbox 360",
-    "mechanism": "recompiled",
-    "platforms": [
-      "Linux"
-    ],
-    "stars": 40,
-    "description": "Daytona USA (Xbox 360/XBLA) static recompilation for PC and Steam Deck / Linux -- native D3D12/Vulkan renderer, no emulation at runtime",
-    "version": "v1.3.1",
-    "releasedAt": "2026-12-27",
-    "sizeBytes": 15452664,
-    "releaseUrl": "https://github.com/springah/daytona_recomp/releases/tag/v1.3.1",
-    "licenseId": "BSD-3-Clause",
-    "licenseUrl": "https://api.github.com/licenses/bsd-3-clause",
-    "curated": true
-  },
-  {
     "id": "mkst-sssv",
     "repo": "mkst/sssv",
     "title": "Space Station Silicon Valley",
@@ -1055,7 +1056,7 @@
       "Linux",
       "Android"
     ],
-    "stars": 194,
+    "stars": 195,
     "description": "Native port of Tekken Tag Tournament 2 Wii U Edition by static recompilation with the possibility to add new characters and mod the game easily. No files included.",
     "version": "v0.11.0",
     "releasedAt": "2026-12-27",
@@ -1690,7 +1691,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 283,
+    "stars": 284,
     "description": "God of War: Ascension PC port: an unofficial, native Windows port of the PS3 game by static recompilation, no emulator. No game files included: you build it from your own copy.",
     "version": "v0.6.2",
     "releasedAt": "2026-12-26",
@@ -2606,7 +2607,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 133,
+    "stars": 134,
     "description": "Native PC port of Crash Bandicoot: The Wrath of Cortex, built on its decompilation",
     "version": "v0.12.0",
     "releasedAt": "2026-12-25",
@@ -3190,7 +3191,7 @@
     "console": "PC",
     "mechanism": "native",
     "platforms": [],
-    "stars": 439,
+    "stars": 441,
     "description": "Xfer Ott is a multi-band upwards and downwards compressor plugin for Windows. Supports dynamic ratio control, adjustable attack and release timing, and stereo linking.",
     "version": null,
     "releasedAt": "2026-12-24",
@@ -3465,7 +3466,7 @@
     "console": "PlayStation",
     "mechanism": "native",
     "platforms": [],
-    "stars": 70,
+    "stars": 71,
     "description": "Alien Trilogy: Enhanced Version - a native Windows port of Alien Trilogy (1996) with new modes. Bring your own PS1 disc; no game files included.",
     "version": null,
     "releasedAt": "2026-12-23",
@@ -3488,7 +3489,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 1036,
+    "stars": 1038,
     "description": "A native Windows PC port of Super Mario Odyssey by static recompilation. Bring your own game: no game files included.",
     "version": "v1.6.0",
     "releasedAt": "2026-12-23",
@@ -3532,7 +3533,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 133,
+    "stars": 134,
     "description": "A native Windows port of Rayman 3 HD (Xbox 360) using static recompilation, with HD+ enhancements and Turkish localization.",
     "version": "v1.8.0",
     "releasedAt": "2026-12-23",
@@ -3570,7 +3571,7 @@
     "console": "Game Boy Advance",
     "mechanism": "native",
     "platforms": [],
-    "stars": 3793,
+    "stars": 3794,
     "description": "Decompilation of Pokémon Emerald",
     "version": null,
     "releasedAt": "2026-12-23",
@@ -4289,7 +4290,7 @@
     "console": "Sega Saturn",
     "mechanism": "in-progress",
     "platforms": [],
-    "stars": 194,
+    "stars": 195,
     "description": "Reverse engineering of Panzer Dragoon Saga",
     "version": null,
     "releasedAt": "2026-12-20",
@@ -4516,7 +4517,7 @@
       "Android",
       "iOS"
     ],
-    "stars": 6750,
+    "stars": 6751,
     "description": "Dusklight brings a classic adventure to PC and mobile platforms with a variety of fixes and improvements.",
     "version": "v2.0.4",
     "releasedAt": "2026-12-18",
@@ -4577,7 +4578,7 @@
     "console": "Game Boy Advance",
     "mechanism": "native",
     "platforms": [],
-    "stars": 168,
+    "stars": 169,
     "description": "Metroid Zero Mission Decompilation",
     "version": null,
     "releasedAt": "2026-12-18",
@@ -6307,7 +6308,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 377,
+    "stars": 378,
     "description": "GoldenEye 007 (N64, 1997) as a native PC game for Windows, Linux, Steam Deck and macOS. Built from the open decompilation, with widescreen, mouse and keyboard or controller, and split-screen. Not an emulator.",
     "version": "v0.7.0",
     "releasedAt": "2026-11-28",
@@ -6685,7 +6686,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 505,
+    "stars": 506,
     "description": "An unofficial PC port of the Xbox version of Shadow the Hedgehog, created through the process of static recompilation. ",
     "version": "v1.0.1",
     "releasedAt": "2026-11-23",
@@ -6916,7 +6917,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 301,
+    "stars": 302,
     "description": "C&C: Red Alert 2 and Yuri's Revenge (Westwood, 2000) statically recompiled to native C with pcrecomp: playable up to 4K. Bring your own copy.",
     "version": "v0.1.4",
     "releasedAt": "2026-11-21",
@@ -7654,7 +7655,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 1012,
+    "stars": 1013,
     "description": "Unofficial native PC and Steam Deck port of Tears of the Kingdom 1.4.3 using static recompilation. Builds locally from the player's own extracted game dump; no game files included.",
     "version": "v0.4.0",
     "releasedAt": "2026-11-11",
@@ -8993,7 +8994,7 @@
     "console": "Nintendo Switch",
     "mechanism": "native",
     "platforms": [],
-    "stars": 8869,
+    "stars": 8871,
     "description": "Play your own Tears of the Kingdom and Breath of the Wild natively on Apple silicon Mac, iPhone and iPad. Not an emulator: the game's ARM64 code runs directly, NVN rebuilt on Metal. Bring your own game.",
     "version": "v2026.10.25",
     "releasedAt": "2026-10-25",
@@ -10627,7 +10628,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 2607,
+    "stars": 2608,
     "description": "2 Ship 2 Harkinian: a PC port of Majora's Mask built from the decompilation, with widescreen, high resolution and mod support.",
     "version": "5.0.1",
     "releasedAt": "2026-08-25",
@@ -10770,7 +10771,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 2175,
+    "stars": 2176,
     "description": "PC Port of Banjo-Kazooie made using N64: Recompiled (Windows/Linux/Mac) ",
     "version": "v1.0.2",
     "releasedAt": "2026-07-31",
@@ -11465,7 +11466,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 2078,
+    "stars": 2079,
     "description": "A game made by the Celeste developers in a week(ish, closer to 2)",
     "version": "v1.1.1",
     "releasedAt": "2024-02-06",
