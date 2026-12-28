@@ -110,7 +110,7 @@
     "console": "Xbox",
     "mechanism": "in-progress",
     "platforms": [],
-    "stars": 270,
+    "stars": 272,
     "description": "Halo 2 decompilation, complete: the retail original Xbox game (2004) as readable C/C++ source, all 11,326 functions matching byte for byte, with a native PC port for Windows, Mac, Linux and Android. No game files; bring your own disc.",
     "version": null,
     "releasedAt": "2026-12-28",
@@ -158,7 +158,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 1394,
+    "stars": 1395,
     "description": "A cozy life-simulation and sandbox builder with fantastical creatures (Switch 2), recompiled to run natively on Windows, Linux and macOS. Multiplayer, all events, modding, enhancements and more.",
     "version": "v0.28.8",
     "releasedAt": "2026-12-28",
@@ -369,7 +369,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 1023,
+    "stars": 1027,
     "description": "A static recompilation project for Windows, MacOS and Linux (x86-64), built on the ReXGlue SDK.",
     "version": "v1.0.9",
     "releasedAt": "2026-12-28",
@@ -693,7 +693,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 185,
+    "stars": 187,
     "description": "Guitar Hero: Warriors of Rock (Xbox 360) recompiled to run natively on PC. Xbox 360 guitars, up to 240 FPS, ultrawide, achievements, DLC read from your own folder, and a launcher that installs the game from your own ISO.",
     "version": "v2.5.0",
     "releasedAt": "2026-12-28",
@@ -776,7 +776,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 285,
+    "stars": 286,
     "description": "God of War: Ascension PC port: an unofficial, native Windows port of the PS3 game by static recompilation, no emulator. No game files included: you build it from your own copy.",
     "version": "v0.7.0",
     "releasedAt": "2026-12-28",
@@ -795,7 +795,7 @@
     "console": "PC",
     "mechanism": "native",
     "platforms": [],
-    "stars": 459,
+    "stars": 461,
     "description": "Xfer Ott is a multi-band upwards and downwards compressor plugin for Windows. Supports dynamic ratio control, adjustable attack and release timing, and stereo linking.",
     "version": null,
     "releasedAt": "2026-12-28",
@@ -836,7 +836,7 @@
     "console": "PlayStation 3",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 201,
+    "stars": 202,
     "description": "Unofficial native PC port of Killzone HD (PS3) by static recompilation. Builds on your PC from your own game.",
     "version": null,
     "releasedAt": "2026-12-28",
@@ -918,7 +918,8 @@
     "mechanism": "native",
     "platforms": [
       "PC",
-      "Android"
+      "Android",
+      "iOS"
     ],
     "stars": 87,
     "description": "Static recompilation of WWE '12 (Xbox 360) for PC and Android. Native Vulkan / DirectX 12 / DirectX 11 renderer that still follows the Xbox 360 GPU model. Bring your own game.",
@@ -973,6 +974,74 @@
     "curated": true
   },
   {
+    "id": "alondero-automobililamborghini-recomp",
+    "repo": "alondero/automobililamborghini-recomp",
+    "title": "Automobili Lamborghini",
+    "game": "automobili-lamborghini",
+    "author": "alondero",
+    "console": "Nintendo 64",
+    "mechanism": "recompiled",
+    "platforms": [
+      "Windows",
+      "Linux",
+      "Android"
+    ],
+    "stars": 58,
+    "description": "Static Recompilation of Automobili Lamborghini for the N64",
+    "version": "v1.1.0",
+    "releasedAt": "2026-12-28",
+    "sizeBytes": 109869274,
+    "releaseUrl": "https://github.com/alondero/automobililamborghini-recomp/releases/tag/v1.1.0",
+    "licenseId": "GPL-3.0",
+    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
+    "curated": true
+  },
+  {
+    "id": "rages4calm-earthbound-companion",
+    "repo": "rages4calm/earthbound-companion",
+    "title": "EarthBound",
+    "game": "earthbound",
+    "author": "rages4calm",
+    "console": "SNES",
+    "mechanism": "native",
+    "platforms": [
+      "Windows",
+      "Linux",
+      "macOS"
+    ],
+    "stars": 85,
+    "description": "EarthBound Companion 1.0: native Windows port with Original and MaternalBound Redux, widescreen/4K, MSU music, controllers, Story Shuffle and 46 offline achievements. Linux, macOS and Android community previews. Bring your own clean USA ROM.",
+    "version": "v1.0.48",
+    "releasedAt": "2026-12-28",
+    "sizeBytes": 128791386,
+    "releaseUrl": "https://github.com/rages4calm/earthbound-companion/releases/tag/v1.0.48",
+    "licenseId": "NOASSERTION",
+    "licenseUrl": null,
+    "curated": true
+  },
+  {
+    "id": "papand7-battlefield-recompilation-project",
+    "repo": "papand7/Battlefield-1943-BC-Recompilation",
+    "title": "Battlefield 1943 e Bad Company",
+    "game": "battlefield-1943",
+    "author": "papand7",
+    "console": "Xbox 360",
+    "mechanism": "recompiled",
+    "platforms": [
+      "Windows",
+      "Linux"
+    ],
+    "stars": 68,
+    "description": "Native PC ports of Battlefield 1943 and Bad Company (Xbox 360) via static recompilation",
+    "version": "v0.4.6",
+    "releasedAt": "2026-12-28",
+    "sizeBytes": 154770285,
+    "releaseUrl": "https://github.com/papand7/Battlefield-1943-BC-Recompilation/releases/tag/v0.4.6",
+    "licenseId": null,
+    "licenseUrl": null,
+    "curated": true
+  },
+  {
     "id": "matiaszanolli-sega-vr-disasm",
     "repo": "matiaszanolli/sega-vr-disasm",
     "title": "Virtua Racing Deluxe",
@@ -1002,7 +1071,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 216,
+    "stars": 217,
     "description": "Unofficial native PC port of Gran Turismo 5 (PS3), made by static recompilation: not an emulator. Windows and Linux. Supports the GT5 Master Mod. Needs your own GT5 disc: Europe, North America or Asia, version 1.00 up to 2.17. Code and tools only: no game files, keys or firmware.",
     "version": "v1.4.1",
     "releasedAt": "2026-12-27",
@@ -1291,29 +1360,6 @@
     "curated": true
   },
   {
-    "id": "alondero-automobililamborghini-recomp",
-    "repo": "alondero/automobililamborghini-recomp",
-    "title": "Automobili Lamborghini",
-    "game": "automobili-lamborghini",
-    "author": "alondero",
-    "console": "Nintendo 64",
-    "mechanism": "recompiled",
-    "platforms": [
-      "Windows",
-      "Linux",
-      "Android"
-    ],
-    "stars": 58,
-    "description": "Static Recompilation of Automobili Lamborghini for the N64",
-    "version": "v1.0.1",
-    "releasedAt": "2026-12-27",
-    "sizeBytes": 97616664,
-    "releaseUrl": "https://github.com/alondero/automobililamborghini-recomp/releases/tag/v1.0.1",
-    "licenseId": "GPL-3.0",
-    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
-    "curated": true
-  },
-  {
     "id": "gamboozino-ng2recomp",
     "repo": "gamboozino/ng2recomp",
     "title": "Ninja Gaiden II",
@@ -1522,7 +1568,7 @@
       "Linux",
       "Android"
     ],
-    "stars": 147,
+    "stars": 148,
     "description": "God of War: Sons of Sparta native PC port with exclusive online co-op, worldwide leaderboards, trophies, True Ultrawide, 4K and 240 FPS for Windows, Linux and Steam Deck",
     "version": "v0.3.1",
     "releasedAt": "2026-12-27",
@@ -1544,7 +1590,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 430,
+    "stars": 431,
     "description": "StarFox Remake [recompiled]: static recompilation of Star Fox (Nintendo Switch 2) into a native Windows app, built on your PC from your own copy. No game files included.",
     "version": "v1.3.3",
     "releasedAt": "2026-12-27",
@@ -2572,7 +2618,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 162,
+    "stars": 163,
     "description": "A fully playable (AI assisted) static recompilation of Star Wars: Rogue Squadron on N64 for Windows 10, Linux, MacOS & Android",
     "version": "v1.0.6",
     "releasedAt": "2026-12-25",
@@ -3341,29 +3387,6 @@
     "curated": true
   },
   {
-    "id": "rages4calm-earthbound-companion",
-    "repo": "rages4calm/earthbound-companion",
-    "title": "EarthBound",
-    "game": "earthbound",
-    "author": "rages4calm",
-    "console": "SNES",
-    "mechanism": "native",
-    "platforms": [
-      "Windows",
-      "Linux",
-      "macOS"
-    ],
-    "stars": 85,
-    "description": "EarthBound Companion 1.0: native Windows port with Original and MaternalBound Redux, widescreen/4K, MSU music, controllers, Story Shuffle and 46 offline achievements. Linux, macOS and Android community previews. Bring your own clean USA ROM.",
-    "version": "v1.0.47",
-    "releasedAt": "2026-12-23",
-    "sizeBytes": 128788965,
-    "releaseUrl": "https://github.com/rages4calm/earthbound-companion/releases/tag/v1.0.47",
-    "licenseId": "NOASSERTION",
-    "licenseUrl": null,
-    "curated": true
-  },
-  {
     "id": "undecuple-project-helghast",
     "repo": "undecuple/project-helghast",
     "title": "Killzone 3",
@@ -3481,7 +3504,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 1847,
+    "stars": 1849,
     "description": "Static recompilation of Donkey Kong Bananza (Switch 2) to native Windows and Linux with Vulkan. 0.7.0 out: ambient occlusion, FXAA, XeSS, high-res and far shadows, NVIDIA Reflex, DLSS model choice, DLSS and AMD FSR 4 frame generation on Linux, RomFS straight from .nup. Requirements: docs/requirements.md. Roadmap: #10. No game files included.",
     "version": "v0.7.3",
     "releasedAt": "2026-12-23",
@@ -3524,7 +3547,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 9510,
+    "stars": 9511,
     "description": "Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64, with a Vulkan renderer. Game files not included.",
     "version": "v0.5.4",
     "releasedAt": "2026-12-23",
@@ -3566,7 +3589,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 1041,
+    "stars": 1042,
     "description": "A native Windows PC port of Super Mario Odyssey by static recompilation. Bring your own game: no game files included.",
     "version": "v1.6.0",
     "releasedAt": "2026-12-23",
@@ -3674,7 +3697,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 80,
+    "stars": 81,
     "description": "Heavily optimized Bloodborne (v1.09) for Windows & Linux: runs on 2 GB+ VRAM, ~1.3s respawns, near-zero stutter & unlocked FPS. Custom C++20 Vulkan 1.3 renderer with 152 native shaders, Seamless Co-op, Offline Chalice Glyphs, DLAA/DLSS/FSR/XeSS, HDR10, PCSS/SSGI, Enhanced XPBD cloth, live PC menus & God Menu. Bring your own dump.",
     "version": "v1.3.7",
     "releasedAt": "2026-12-23",
@@ -4058,7 +4081,7 @@
       "Linux",
       "Android"
     ],
-    "stars": 89,
+    "stars": 90,
     "description": "AI Driven Project to Port Monster Hunter Freedom Unite Natively on Windows and Android, Multiplayer Supports across Platform and Regions.",
     "version": "v0.5.3",
     "releasedAt": "2026-12-21",
@@ -4122,7 +4145,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 329,
+    "stars": 330,
     "description": "Native PC port of Peter Jackson's King Kong (Xbox 360) via static recompilation",
     "version": "v2.1.5",
     "releasedAt": "2026-12-21",
@@ -4247,7 +4270,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 1136,
+    "stars": 1137,
     "description": "Experimental native PC port of Lost Odyssey using static recompilation. No game assets included.",
     "version": "v1.2.3",
     "releasedAt": "2026-12-20",
@@ -4445,7 +4468,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 253,
+    "stars": 254,
     "description": "Call of Duty: Modern Warfare 2 (2009) for Xbox 360 recompiled for Windows & Linux",
     "version": "v0.10.0",
     "releasedAt": "2026-12-19",
@@ -4489,7 +4512,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 6289,
+    "stars": 6290,
     "description": "Ship of Harkinian: a PC port of Ocarina of Time built from the decompilation, with widescreen, high framerate and mod support.",
     "version": "9.3.3",
     "releasedAt": "2026-12-19",
@@ -4537,7 +4560,7 @@
       "Android",
       "iOS"
     ],
-    "stars": 6752,
+    "stars": 6753,
     "description": "Dusklight brings a classic adventure to PC and mobile platforms with a variety of fixes and improvements.",
     "version": "v2.0.4",
     "releasedAt": "2026-12-18",
@@ -4902,7 +4925,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 976,
+    "stars": 977,
     "description": "Recompilation of Blue Dragon",
     "version": "v1.6.0",
     "releasedAt": "2026-12-15",
@@ -4944,7 +4967,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 118,
+    "stars": 119,
     "description": "Native PC port of Resistance 3 (PS3) by static recompilation: no emulator. RPCS3-based Vulkan renderer with DLSS/FSR and Frame Generation, 60 fps and more, ultrawide, keyboard and mouse, controllers, optional PC remaster extras, launcher with auto-updates. Bring your own copy; Setup builds it on your PC.",
     "version": "v0.4.3-beta",
     "releasedAt": "2026-12-15",
@@ -5117,7 +5140,7 @@
       "Linux",
       "iOS"
     ],
-    "stars": 748,
+    "stars": 749,
     "description": "The Legend of Zelda: The Wind Waker Recompiled. Native for macOS, iOS, Windows, Linux, and Android.",
     "version": "v0.14.0",
     "releasedAt": "2026-12-13",
@@ -5139,7 +5162,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 146,
+    "stars": 147,
     "description": "A native PC port of SSX (2012), decoded from the Xbox 360 disc and rebuilt in Rust on Bevy.",
     "version": "v0.4.4",
     "releasedAt": "2026-12-13",
@@ -5391,7 +5414,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 2083,
+    "stars": 2085,
     "description": "Zelda Wind Waker HD Recomp",
     "version": "v0.6.2",
     "releasedAt": "2026-12-10",
@@ -5540,7 +5563,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 6118,
+    "stars": 6120,
     "description": "Bloodborne running natively on Windows 10/11: launcher in 13 languages, DLSS, FSR 3.1/4, unlocked FPS, cheats, mods, one-click updates.",
     "version": "windows-v1.9.9",
     "releasedAt": "2026-12-08",
@@ -5563,7 +5586,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 1906,
+    "stars": 1907,
     "description": "A native recompilation of Skate 3 for Windows, Linux, and macOS.",
     "version": "v2.1.1",
     "releasedAt": "2026-12-08",
@@ -5647,7 +5670,7 @@
       "Linux",
       "Android"
     ],
-    "stars": 1053,
+    "stars": 1054,
     "description": "Xbox 360 to PC port of Dante's Inferno using ReXGlue (static recompilation)",
     "version": "v0.8.8-beta",
     "releasedAt": "2026-12-07",
@@ -5756,7 +5779,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 1397,
+    "stars": 1398,
     "description": "Native PC port (Linux/Windows) of inFAMOUS Second Son (PS4, CUSA00223) — in development, playable; runs your own game dump; no game or firmware files included. Motion sensor emulation. | Port nativo para PC de inFAMOUS Second Son (em desenvolvimento) — usa o seu próprio dump.",
     "version": "v2026.12.05-6eeab66",
     "releasedAt": "2026-12-05",
@@ -5902,7 +5925,7 @@
       "Windows",
       "macOS"
     ],
-    "stars": 1077,
+    "stars": 1078,
     "description": "An unofficial PC port of the Xbox 360 version of Sonic the Hedgehog (2006) created through the process of static recompilation",
     "version": "v1.0.1",
     "releasedAt": "2026-12-03",
@@ -5910,29 +5933,6 @@
     "releaseUrl": "https://github.com/sonicnext-dev/MarathonRecomp/releases/tag/v1.0.1",
     "licenseId": "GPL-3.0",
     "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
-    "curated": true
-  },
-  {
-    "id": "papand7-battlefield-recompilation-project",
-    "repo": "papand7/Battlefield-1943-BC-Recompilation",
-    "title": "Battlefield 1943 e Bad Company",
-    "game": "battlefield-1943",
-    "author": "papand7",
-    "console": "Xbox 360",
-    "mechanism": "recompiled",
-    "platforms": [
-      "Windows",
-      "Linux",
-      "macOS"
-    ],
-    "stars": 68,
-    "description": "Native PC ports of Battlefield 1943 and Bad Company (Xbox 360) via static recompilation",
-    "version": "v0.4.5",
-    "releasedAt": "2026-12-03",
-    "sizeBytes": 154770206,
-    "releaseUrl": "https://github.com/papand7/Battlefield-1943-BC-Recompilation/releases/tag/v0.4.5",
-    "licenseId": null,
-    "licenseUrl": null,
     "curated": true
   },
   {
@@ -5949,7 +5949,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 257,
+    "stars": 258,
     "description": "Eternal Sonata, recompiled for PC.",
     "version": "v1.4.0",
     "releasedAt": "2026-12-03",
@@ -5992,7 +5992,7 @@
     "platforms": [
       "Linux"
     ],
-    "stars": 271,
+    "stars": 272,
     "description": "Banjo-Kazooie: Nuts and Bolts Recompilation with Rexglue",
     "version": "gonnatakeasmallbreak",
     "releasedAt": "2026-12-02",
@@ -6766,7 +6766,7 @@
     "console": "Xbox 360",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 301,
+    "stars": 302,
     "description": "A Recompilation of Project Gotham Racing 4",
     "version": "v2.0.2",
     "releasedAt": "2026-11-23",
@@ -6811,7 +6811,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 418,
+    "stars": 419,
     "description": "Burnout Revenge recompilation based on RexGlue + standalone Plume render",
     "version": "v0.4.19",
     "releasedAt": "2026-11-23",
@@ -6937,7 +6937,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 304,
+    "stars": 305,
     "description": "C&C: Red Alert 2 and Yuri's Revenge (Westwood, 2000) statically recompiled to native C with pcrecomp: playable up to 4K. Bring your own copy.",
     "version": "v0.1.4",
     "releasedAt": "2026-11-21",
@@ -6960,7 +6960,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 1133,
+    "stars": 1134,
     "description": "A playable preview of Forza Horizon static recompilation",
     "version": "v0.9.5",
     "releasedAt": "2026-11-20",
@@ -7163,7 +7163,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 328,
+    "stars": 329,
     "description": "A static recompilation of Condemned 2: Bloodshot done with RexGlue.",
     "version": "0.6.1",
     "releasedAt": "2026-11-16",
@@ -7184,7 +7184,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 207,
+    "stars": 208,
     "description": "Ratchet & Clank: Tools of Destruction native PC port (PS3 static recompilation) – 4K, 60 fps, DualSense, Windows",
     "version": "v1.3.0",
     "releasedAt": "2026-11-16",
@@ -7482,7 +7482,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 322,
+    "stars": 323,
     "description": "Static Recomp of PSX USA MediEvil, By BlackLabelHQ",
     "version": "v1.0.4",
     "releasedAt": "2026-11-14",
@@ -7675,7 +7675,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 1013,
+    "stars": 1014,
     "description": "Unofficial native PC and Steam Deck port of Tears of the Kingdom 1.4.3 using static recompilation. Builds locally from the player's own extracted game dump; no game files included.",
     "version": "v0.4.0",
     "releasedAt": "2026-11-11",
@@ -8156,7 +8156,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 453,
+    "stars": 454,
     "description": "Static recompilation of Castlevania: Symphony of the Night (XBLA) for Windows and Linux, built on the ReXGlue SDK.",
     "version": "v1.5.2",
     "releasedAt": "2026-11-05",
@@ -8332,7 +8332,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 278,
+    "stars": 279,
     "description": "",
     "version": "v0.4.2-beta",
     "releasedAt": "2026-11-01",
@@ -8417,7 +8417,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 201,
+    "stars": 202,
     "description": "",
     "version": "v1.51.4",
     "releasedAt": "2026-10-31",
@@ -8585,7 +8585,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 59,
+    "stars": 60,
     "description": "Jet Force Gemini on the N64 ported to PC & Steam Deck. Supports Mouse & Keyboard, 60+ FPS and HD texture support. 100% Playable.",
     "version": "v1.3.2",
     "releasedAt": "2026-10-30",
@@ -8647,7 +8647,7 @@
     "platforms": [
       "Linux"
     ],
-    "stars": 98,
+    "stars": 99,
     "description": "Urban Reign (PS2) static recompilation: native PC port with 60 FPS, high resolution, HD textures and up to 8 players",
     "version": "v1.4.1",
     "releasedAt": "2026-10-29",
@@ -8666,7 +8666,7 @@
     "console": "Xbox",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 1082,
+    "stars": 1083,
     "description": "An unofficial original Xbox version PC port of BLACK (2006) via static recompilation.",
     "version": "V3",
     "releasedAt": "2026-10-29",
@@ -8685,7 +8685,7 @@
     "console": "Xbox 360",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 257,
+    "stars": 258,
     "description": "Static recompilation of Midnight Club: Los Angeles (Xbox 360) for PC and PS5. No game data included.",
     "version": "v1.0.14",
     "releasedAt": "2026-10-29",
@@ -10116,7 +10116,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 622,
+    "stars": 623,
     "description": "",
     "version": "v1.0.3",
     "releasedAt": "2026-09-30",
@@ -10179,7 +10179,7 @@
     "platforms": [
       "Linux"
     ],
-    "stars": 108,
+    "stars": 109,
     "description": "PSX recompilation of Bloody Roar II (SLES-01722 EU / SCUS-94424 USA). Anti-copyright: bring your own disc. Dual-region builds, from-scratch widescreen + curated mods.",
     "version": "v0.7.1",
     "releasedAt": "2026-09-26",
@@ -10668,7 +10668,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 2607,
+    "stars": 2608,
     "description": "2 Ship 2 Harkinian: a PC port of Majora's Mask built from the decompilation, with widescreen, high resolution and mod support.",
     "version": "5.0.1",
     "releasedAt": "2026-08-25",
@@ -10811,7 +10811,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 2176,
+    "stars": 2177,
     "description": "PC Port of Banjo-Kazooie made using N64: Recompiled (Windows/Linux/Mac) ",
     "version": "v1.0.2",
     "releasedAt": "2026-07-31",
@@ -11134,7 +11134,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 2530,
+    "stars": 2531,
     "description": "I have spaghetti, now i just need a kart",
     "version": "1.0.0",
     "releasedAt": "2026-02-25",
@@ -11193,7 +11193,7 @@
     "console": "Xbox 360",
     "mechanism": "emulator",
     "platforms": [],
-    "stars": 9913,
+    "stars": 9914,
     "description": "Xbox 360 Emulator Research Project",
     "version": null,
     "releasedAt": "2026-02-18",
@@ -11216,7 +11216,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 347,
+    "stars": 348,
     "description": "An unofficial PC port of Mystical Ninja Starring Goemon achieved via static recompilation.",
     "version": "v0.2.0-dev",
     "releasedAt": "2026-01-31",
@@ -11337,7 +11337,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 2176,
+    "stars": 2177,
     "description": "SF64 PC Port",
     "version": "v2.0.0",
     "releasedAt": "2025-05-25",
@@ -11358,7 +11358,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 5511,
+    "stars": 5512,
     "description": "An unofficial PC port of the Xbox 360 version of Sonic Unleashed created through the process of static recompilation.",
     "version": "v1.0.3",
     "releasedAt": "2025-04-03",
@@ -11544,7 +11544,7 @@
     "console": "SNES",
     "mechanism": "native",
     "platforms": [],
-    "stars": 5100,
+    "stars": 5101,
     "description": "",
     "version": "v0.3",
     "releasedAt": "2023-08-17",
