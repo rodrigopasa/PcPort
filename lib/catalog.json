@@ -110,7 +110,7 @@
     "console": "Xbox",
     "mechanism": "in-progress",
     "platforms": [],
-    "stars": 274,
+    "stars": 275,
     "description": "Halo 2 decompilation, complete: the retail original Xbox game (2004) as readable C/C++ source, all 11,326 functions matching byte for byte, with a native PC port for Windows, Mac, Linux and Android. No game files; bring your own disc.",
     "version": null,
     "releasedAt": "2026-12-28",
@@ -477,7 +477,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 149,
+    "stars": 150,
     "description": "Native Windows PC recompilation of the unreleased GoldenEye 007 Xbox 360/XBLA remaster using ReXGlue. Requires your own copy.",
     "version": "v0.9.10",
     "releasedAt": "2026-12-28",
@@ -542,7 +542,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 189,
+    "stars": 190,
     "description": "Unofficial native PC port of The Order: 1886 for Windows and Linux. Vulkan, native mouse, DLSS/FSR, adaptive memory and smoother warm-cache gameplay. Own game copy required.",
     "version": "v0.2.86",
     "releasedAt": "2026-12-28",
@@ -945,7 +945,7 @@
       "Linux",
       "Android"
     ],
-    "stars": 144,
+    "stars": 145,
     "description": "Unofficial native ports of the classic Monster Hunter games for Windows, Linux and Android, via static recompilation. Freedom, Freedom 2, Freedom Unite and Portable 3rd (PSP), Dos (PS2), 4 Ultimate and 4G (3DS). No emulator. Bring your own copy.",
     "version": "v0.25.0",
     "releasedAt": "2026-12-28",
@@ -1029,14 +1029,16 @@
     "console": "Xbox 360",
     "mechanism": "recompiled",
     "platforms": [
-      "Linux"
+      "Windows",
+      "Linux",
+      "macOS"
     ],
     "stars": 68,
     "description": "Native PC ports of Battlefield 1943 and Bad Company (Xbox 360) via static recompilation",
-    "version": "v0.4.7",
+    "version": "v0.4.8",
     "releasedAt": "2026-12-28",
-    "sizeBytes": 154774363,
-    "releaseUrl": "https://github.com/papand7/Battlefield-1943-BC-Recompilation/releases/tag/v0.4.7",
+    "sizeBytes": 154774357,
+    "releaseUrl": "https://github.com/papand7/Battlefield-1943-BC-Recompilation/releases/tag/v0.4.8",
     "licenseId": null,
     "licenseUrl": null,
     "curated": true
@@ -1098,7 +1100,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 84,
+    "stars": 85,
     "description": "Heavily optimized Bloodborne (v1.09) for Windows & Linux: runs on 2 GB+ VRAM, ~1.3s respawns, near-zero stutter & unlocked FPS. Custom C++20 Vulkan 1.3 renderer with 152 native shaders, Seamless Co-op, Offline Chalice Glyphs, DLAA/DLSS/FSR/XeSS, HDR10, PCSS/SSGI, Enhanced XPBD cloth, live PC menus & God Menu. Bring your own dump.",
     "version": "v1.3.8",
     "releasedAt": "2026-12-28",
@@ -1198,7 +1200,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 103,
+    "stars": 112,
     "description": "Fan project that recompiles the Metal Slug games into native PC programs, with widescreen, 60fps, HDR and training tools in one launcher. No ROMs included.",
     "version": "v1.0.1",
     "releasedAt": "2026-12-28",
@@ -1206,6 +1208,28 @@
     "releaseUrl": "https://github.com/deaconblue5/GunRun/releases/tag/v1.0.1",
     "licenseId": "GPL-3.0",
     "licenseUrl": "https://api.github.com/licenses/gpl-3.0"
+  },
+  {
+    "id": "rages4calm-breathoffire3psxrecomp",
+    "repo": "rages4calm/BreathOfFire3PSXRecomp",
+    "title": "Breath Of Fire 3PSX",
+    "game": null,
+    "author": "rages4calm",
+    "console": "PlayStation",
+    "mechanism": "recompiled",
+    "platforms": [
+      "Windows",
+      "Linux",
+      "Android"
+    ],
+    "stars": 91,
+    "description": "Breath of Fire III (PlayStation: American, Japanese, French or German disc) as a native game for Windows, Linux and Android: fast loading, widescreen up to 48:9, sharp 3D, smooth motion, touch, save states, rewind, maps, warp, Field Guide, randomizer, Archipelago, hacks and translations. Bring your own disc.",
+    "version": "v1.2.0",
+    "releasedAt": "2026-12-28",
+    "sizeBytes": 201186433,
+    "releaseUrl": "https://github.com/rages4calm/BreathOfFire3PSXRecomp/releases/tag/v1.2.0",
+    "licenseId": "NOASSERTION",
+    "licenseUrl": null
   },
   {
     "id": "matiaszanolli-sega-vr-disasm",
@@ -1267,28 +1291,6 @@
     "curated": true
   },
   {
-    "id": "rages4calm-breathoffire3psxrecomp",
-    "repo": "rages4calm/BreathOfFire3PSXRecomp",
-    "title": "Breath Of Fire 3PSX",
-    "game": null,
-    "author": "rages4calm",
-    "console": "PlayStation",
-    "mechanism": "recompiled",
-    "platforms": [
-      "Windows",
-      "Linux",
-      "Android"
-    ],
-    "stars": 91,
-    "description": "Breath of Fire III (PlayStation: American, Japanese, French or German disc) as a native game for Windows, Linux and Android: fast loading, widescreen up to 48:9, sharp 3D, smooth motion, touch, save states, rewind, maps, warp, Field Guide, randomizer, Archipelago, hacks and translations. Bring your own disc.",
-    "version": "v1.1.0",
-    "releasedAt": "2026-12-27",
-    "sizeBytes": 197923778,
-    "releaseUrl": "https://github.com/rages4calm/BreathOfFire3PSXRecomp/releases/tag/v1.1.0",
-    "licenseId": "NOASSERTION",
-    "licenseUrl": null
-  },
-  {
     "id": "gothamor-gta-vcs-recomp",
     "repo": "gothamor/gta-vcs-recomp",
     "title": "Grand Theft Auto: Vice City Stories",
@@ -1301,7 +1303,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 898,
+    "stars": 899,
     "description": "A native Windows and Linux port of Grand Theft Auto: Vice City Stories (PS2, USA, SLUS-21590), made by recompiling the game's PS2 executable into C++",
     "version": "v0.3.1",
     "releasedAt": "2026-12-27",
@@ -1389,7 +1391,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 51,
+    "stars": 52,
     "description": "A static recomp of Civilization Revolution.",
     "version": "v0.9.0",
     "releasedAt": "2026-12-27",
@@ -1605,7 +1607,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 426,
+    "stars": 427,
     "description": "GTA San Andreas (PS2) statically recompiled into a native program, with mod support. Bring your own disc.",
     "version": "v0.1.3",
     "releasedAt": "2026-12-27",
@@ -1821,7 +1823,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 55,
+    "stars": 56,
     "description": "TOTK: Unbound — native PC recompilation of Zelda: Tears of the Kingdom with online co-op (beta), ray tracing, graphics suite, new inventory screens, and ZGW mod support. Bring your own game dump.",
     "version": "v2.0.0",
     "releasedAt": "2026-12-27",
@@ -3193,7 +3195,7 @@
     "platforms": [
       "Linux"
     ],
-    "stars": 77,
+    "stars": 78,
     "description": "Native Windows PC recompilation of the Perfect Dark Xbox 360/XBLA remaster using ReXGlue. Requires your own copy.",
     "version": "v0.9.3b",
     "releasedAt": "2026-12-24",
@@ -3649,7 +3651,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 9515,
+    "stars": 9516,
     "description": "Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64, with a Vulkan renderer. Game files not included.",
     "version": "v0.5.4",
     "releasedAt": "2026-12-23",
@@ -3906,7 +3908,7 @@
     "console": "PlayStation 2",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 4024,
+    "stars": 4025,
     "description": "Playstation 2 Static Recompiler & Runtime Tool to make native PC ports",
     "version": null,
     "releasedAt": "2026-12-22",
@@ -4459,7 +4461,7 @@
       "Linux",
       "Android"
     ],
-    "stars": 722,
+    "stars": 723,
     "description": "Dragon's Crown Pro native PC port for Windows, with direct PS4 PKG installation, TRG launcher and modern graphics options",
     "version": "v2.2.0",
     "releasedAt": "2026-12-20",
@@ -4549,7 +4551,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 254,
+    "stars": 255,
     "description": "Call of Duty: Modern Warfare 2 (2009) for Xbox 360 recompiled for Windows & Linux",
     "version": "v0.10.0",
     "releasedAt": "2026-12-19",
@@ -5242,7 +5244,7 @@
       "Linux",
       "iOS"
     ],
-    "stars": 750,
+    "stars": 751,
     "description": "The Legend of Zelda: The Wind Waker Recompiled. Native for macOS, iOS, Windows, Linux, and Android.",
     "version": "v0.14.0",
     "releasedAt": "2026-12-13",
@@ -5426,7 +5428,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 616,
+    "stars": 615,
     "description": "The 2012 Forza Horizon, native on Windows and Linux, and online again: Horizon World, leaderboards and Rivals on a public server you can also self-host. Bring your own copy.",
     "version": "v0.5.0",
     "releasedAt": "2026-12-11",
@@ -5642,7 +5644,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 6122,
+    "stars": 6121,
     "description": "Bloodborne running natively on Windows 10/11: launcher in 13 languages, DLSS, FSR 3.1/4, unlocked FPS, cheats, mods, one-click updates.",
     "version": "windows-v1.9.9",
     "releasedAt": "2026-12-08",
@@ -6785,7 +6787,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 506,
+    "stars": 507,
     "description": "An unofficial PC port of the Xbox version of Shadow the Hedgehog, created through the process of static recompilation. ",
     "version": "v1.0.1",
     "releasedAt": "2026-11-23",
@@ -7039,7 +7041,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 1134,
+    "stars": 1133,
     "description": "A playable preview of Forza Horizon static recompilation",
     "version": "v0.9.5",
     "releasedAt": "2026-11-20",
@@ -7284,7 +7286,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 105,
+    "stars": 106,
     "description": "Windows x64 recompilation with up to 4K output, graphics filters, gamepad intro skip and offline menu fixes. Builds locally from your own Xbox 360 ISO. 60 FPS recommended; higher-FPS motion is not unlocked.",
     "version": "v1.6.0",
     "releasedAt": "2026-11-16",
@@ -7838,7 +7840,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 65,
+    "stars": 66,
     "description": "",
     "version": "v0.1.7",
     "releasedAt": "2026-11-09",
@@ -9055,7 +9057,7 @@
     "console": "Nintendo Switch",
     "mechanism": "native",
     "platforms": [],
-    "stars": 8876,
+    "stars": 8874,
     "description": "Play your own Tears of the Kingdom and Breath of the Wild natively on Apple silicon Mac, iPhone and iPad. Not an emulator: the game's ARM64 code runs directly, NVN rebuilt on Metal. Bring your own game.",
     "version": "v2026.10.25",
     "releasedAt": "2026-10-25",
@@ -9885,7 +9887,7 @@
     "platforms": [
       "PC"
     ],
-    "stars": 138,
+    "stars": 139,
     "description": "A recompilation of the Xbox 360 release for Ridge Racer 6 on PC",
     "version": "v0.1.5",
     "releasedAt": "2026-10-09",
