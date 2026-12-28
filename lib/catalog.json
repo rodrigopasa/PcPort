@@ -224,7 +224,7 @@
     "platforms": [
       "Linux"
     ],
-    "stars": 56,
+    "stars": 57,
     "description": "Soulcalibur III (USA) static recompilation with PS2Recomp - configs, overrides, notes (no game data)",
     "version": "v0.9.3",
     "releasedAt": "2026-12-28",
@@ -328,7 +328,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 157,
+    "stars": 159,
     "description": "Native Windows port of an Xbox game, built by static recompilation with a hand-written runtime. Requires your own copy of the game.",
     "version": "v0.8.3",
     "releasedAt": "2026-12-28",
@@ -369,7 +369,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 1031,
+    "stars": 1032,
     "description": "A static recompilation project for Windows, MacOS and Linux (x86-64), built on the ReXGlue SDK.",
     "version": "v1.0.9",
     "releasedAt": "2026-12-28",
@@ -520,7 +520,7 @@
     "platforms": [
       "Linux"
     ],
-    "stars": 40,
+    "stars": 41,
     "description": "Daytona USA (Xbox 360/XBLA) static recompilation for PC and Steam Deck / Linux -- native D3D12/Vulkan renderer, no emulation at runtime",
     "version": "v1.3.2",
     "releasedAt": "2026-12-28",
@@ -796,7 +796,7 @@
     "console": "PC",
     "mechanism": "native",
     "platforms": [],
-    "stars": 470,
+    "stars": 476,
     "description": "Xfer Ott is a multi-band upwards and downwards compressor plugin for Windows. Supports dynamic ratio control, adjustable attack and release timing, and stereo linking.",
     "version": null,
     "releasedAt": "2026-12-28",
@@ -1200,12 +1200,12 @@
       "Windows",
       "Linux"
     ],
-    "stars": 112,
+    "stars": 124,
     "description": "Fan project that recompiles the Metal Slug games into native PC programs, with widescreen, 60fps, HDR and training tools in one launcher. No ROMs included.",
-    "version": "v1.0.1",
+    "version": "v1.0.2",
     "releasedAt": "2026-12-28",
-    "sizeBytes": 131521510,
-    "releaseUrl": "https://github.com/deaconblue5/GunRun/releases/tag/v1.0.1",
+    "sizeBytes": 131967174,
+    "releaseUrl": "https://github.com/deaconblue5/GunRun/releases/tag/v1.0.2",
     "licenseId": "GPL-3.0",
     "licenseUrl": "https://api.github.com/licenses/gpl-3.0"
   },
@@ -1230,6 +1230,71 @@
     "releaseUrl": "https://github.com/rages4calm/BreathOfFire3PSXRecomp/releases/tag/v1.2.0",
     "licenseId": "NOASSERTION",
     "licenseUrl": null
+  },
+  {
+    "id": "literalynn-burnoutdominatorreversed",
+    "repo": "literalynn/BurnoutDominatorReversed",
+    "title": "Burnout Dominator Reversed",
+    "game": null,
+    "author": "literalynn",
+    "console": "PlayStation 2",
+    "mechanism": "in-progress",
+    "platforms": [
+      "Windows"
+    ],
+    "stars": 43,
+    "description": "Burnout Dominator (PS2) recompiled into a native PC game. fully playable, WIP",
+    "version": "v1.7.2",
+    "releasedAt": "2026-12-28",
+    "sizeBytes": 10412688,
+    "releaseUrl": "https://github.com/literalynn/BurnoutDominatorReversed/releases/tag/v1.7.2",
+    "licenseId": "GPL-3.0",
+    "licenseUrl": "https://api.github.com/licenses/gpl-3.0"
+  },
+  {
+    "id": "santiquiroz-gears-of-war-2-pc-port",
+    "repo": "santiquiroz/gears-of-war-2-pc-port",
+    "title": "Gears of War 2",
+    "game": "gears-of-war-2",
+    "author": "santiquiroz",
+    "console": "Xbox 360",
+    "mechanism": "recompiled",
+    "platforms": [
+      "Windows",
+      "Linux",
+      "Android"
+    ],
+    "stars": 229,
+    "description": "Gears of War 2 native PC port: the Xbox 360 game statically recompiled to x64 (not an emulator). 1440p/4K, FSR, 4K texture packs, keyboard & mouse, Android in progress. Bring your own copy.",
+    "version": "v0.4.24",
+    "releasedAt": "2026-12-28",
+    "sizeBytes": 125109636,
+    "releaseUrl": "https://github.com/santiquiroz/gears-of-war-2-pc-port/releases/tag/v0.4.24",
+    "licenseId": "BSD-3-Clause",
+    "licenseUrl": "https://api.github.com/licenses/bsd-3-clause",
+    "curated": true
+  },
+  {
+    "id": "chrissotraidis-kartpad",
+    "repo": "chrissotraidis/kartpad",
+    "title": "Mario Kart Wii",
+    "game": "mario-kart-wii",
+    "author": "chrissotraidis",
+    "console": "Wii",
+    "mechanism": "recompiled",
+    "platforms": [
+      "Android",
+      "iOS"
+    ],
+    "stars": 798,
+    "description": "Mario Kart Wii and Retro Rewind, native for Android, iOS, iPadOS and macOS, with an experimental tvOS preview.",
+    "version": "v0.8.17",
+    "releasedAt": "2026-12-28",
+    "sizeBytes": 73128757,
+    "releaseUrl": "https://github.com/chrissotraidis/kartpad/releases/tag/v0.8.17",
+    "licenseId": "GPL-3.0",
+    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
+    "curated": true
   },
   {
     "id": "matiaszanolli-sega-vr-disasm",
@@ -1823,7 +1888,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 56,
+    "stars": 57,
     "description": "TOTK: Unbound — native PC recompilation of Zelda: Tears of the Kingdom with online co-op (beta), ray tracing, graphics suite, new inventory screens, and ZGW mod support. Bring your own game dump.",
     "version": "v2.0.0",
     "releasedAt": "2026-12-27",
@@ -1980,7 +2045,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 460,
+    "stars": 461,
     "description": "inFAMOUS 2 (PS3) as a native PC program for Windows and Linux: Setup recompiles YOUR copy on your PC (static recompilation, Vulkan). No game files included.",
     "version": "v0.7.7",
     "releasedAt": "2026-12-26",
@@ -2241,7 +2306,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 84,
+    "stars": 85,
     "description": "Midnight Club 3: DUB Edition Remix PC port. Unofficial native Windows and Linux (Wine) port of the Xbox game, with 60 fps, true 16:9 and up to 5K resolution. Bring your own disc image: no game files included.",
     "version": "v0.4.5",
     "releasedAt": "2026-12-26",
@@ -2495,26 +2560,6 @@
     "curated": true
   },
   {
-    "id": "literalynn-burnoutdominatorreversed",
-    "repo": "literalynn/BurnoutDominatorReversed",
-    "title": "Burnout Dominator Reversed",
-    "game": null,
-    "author": "literalynn",
-    "console": "PlayStation 2",
-    "mechanism": "in-progress",
-    "platforms": [
-      "Windows"
-    ],
-    "stars": 43,
-    "description": "Burnout Dominator (PS2) recompiled into a native PC game. fully playable, WIP",
-    "version": "v1.7.1",
-    "releasedAt": "2026-12-26",
-    "sizeBytes": 9893114,
-    "releaseUrl": "https://github.com/literalynn/BurnoutDominatorReversed/releases/tag/v1.7.1",
-    "licenseId": "GPL-3.0",
-    "licenseUrl": "https://api.github.com/licenses/gpl-3.0"
-  },
-  {
     "id": "yharnam-hunters-paleblood",
     "repo": "Yharnam-Hunters/Paleblood",
     "title": "Bloodborne",
@@ -2554,29 +2599,6 @@
     "releaseUrl": "https://github.com/PauloUbirajara/asuras-wrath-recomp/releases/tag/v0.5.1",
     "licenseId": "MIT",
     "licenseUrl": "https://api.github.com/licenses/mit",
-    "curated": true
-  },
-  {
-    "id": "santiquiroz-gears-of-war-2-pc-port",
-    "repo": "santiquiroz/gears-of-war-2-pc-port",
-    "title": "Gears of War 2",
-    "game": "gears-of-war-2",
-    "author": "santiquiroz",
-    "console": "Xbox 360",
-    "mechanism": "recompiled",
-    "platforms": [
-      "Windows",
-      "Linux",
-      "Android"
-    ],
-    "stars": 229,
-    "description": "Gears of War 2 native PC port: the Xbox 360 game statically recompiled to x64 (not an emulator). 1440p/4K, FSR, 4K texture packs, keyboard & mouse, Android in progress. Bring your own copy.",
-    "version": "v0.4.23",
-    "releasedAt": "2026-12-25",
-    "sizeBytes": 125080372,
-    "releaseUrl": "https://github.com/santiquiroz/gears-of-war-2-pc-port/releases/tag/v0.4.23",
-    "licenseId": "BSD-3-Clause",
-    "licenseUrl": "https://api.github.com/licenses/bsd-3-clause",
     "curated": true
   },
   {
@@ -2646,28 +2668,6 @@
     "curated": true
   },
   {
-    "id": "chrissotraidis-kartpad",
-    "repo": "chrissotraidis/kartpad",
-    "title": "Mario Kart Wii",
-    "game": "mario-kart-wii",
-    "author": "chrissotraidis",
-    "console": "Wii",
-    "mechanism": "recompiled",
-    "platforms": [
-      "Android",
-      "iOS"
-    ],
-    "stars": 798,
-    "description": "Mario Kart Wii and Retro Rewind, native for Android, iOS, iPadOS and macOS, with an experimental tvOS preview.",
-    "version": "v0.8.16",
-    "releasedAt": "2026-12-25",
-    "sizeBytes": 73091893,
-    "releaseUrl": "https://github.com/chrissotraidis/kartpad/releases/tag/v0.8.16",
-    "licenseId": "GPL-3.0",
-    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
-    "curated": true
-  },
-  {
     "id": "pixl27-projectrecity",
     "repo": "pixl27/ProjectReCity",
     "title": "Grand Theft Auto VI",
@@ -2719,7 +2719,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 87,
+    "stars": 88,
     "description": "Native Windows port of an Xbox game, built by static recompilation with a hand-written runtime. Requires your own copy of the game.",
     "version": "v0.9.0",
     "releasedAt": "2026-12-25",
@@ -3629,7 +3629,7 @@
     "platforms": [
       "Linux"
     ],
-    "stars": 163,
+    "stars": 164,
     "description": "Amateur Pokémon Legends: Arceus recompilation project. Requires your own game files. More optimizations and size reductions are coming in future updates!",
     "version": "v.1.2.5",
     "releasedAt": "2026-12-23",
@@ -3651,7 +3651,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 9516,
+    "stars": 9514,
     "description": "Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64, with a Vulkan renderer. Game files not included.",
     "version": "v0.5.4",
     "releasedAt": "2026-12-23",
@@ -3693,7 +3693,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 1042,
+    "stars": 1043,
     "description": "A native Windows PC port of Super Mario Odyssey by static recompilation. Bring your own game: no game files included.",
     "version": "v1.6.0",
     "releasedAt": "2026-12-23",
@@ -4773,7 +4773,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 2776,
+    "stars": 2775,
     "description": "Static recompilation of Link's Awakening (Switch) to native macOS, Windows, Linux, iOS and Android.",
     "version": "v0.6.4",
     "releasedAt": "2026-12-18",
@@ -4881,7 +4881,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 2511,
+    "stars": 2512,
     "description": "Uncharted: The Nathan Drake Collection running natively on Windows - by SuperMedo",
     "version": "v0.3.17",
     "releasedAt": "2026-12-17",
@@ -5428,7 +5428,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 615,
+    "stars": 616,
     "description": "The 2012 Forza Horizon, native on Windows and Linux, and online again: Horizon World, leaderboards and Rivals on a public server you can also self-host. Bring your own copy.",
     "version": "v0.5.0",
     "releasedAt": "2026-12-11",
@@ -5644,7 +5644,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 6121,
+    "stars": 6122,
     "description": "Bloodborne running natively on Windows 10/11: launcher in 13 languages, DLSS, FSR 3.1/4, unlocked FPS, cheats, mods, one-click updates.",
     "version": "windows-v1.9.9",
     "releasedAt": "2026-12-08",
@@ -5898,7 +5898,7 @@
     "console": "Xbox 360",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 113,
+    "stars": 114,
     "description": "A native PC port of Perfect Dark Zero featuring a native Direct X 12 renderer, optional graphics improvements and restored gameplay features. ",
     "version": "v1.0.5",
     "releasedAt": "2026-12-05",
@@ -6787,7 +6787,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 507,
+    "stars": 508,
     "description": "An unofficial PC port of the Xbox version of Shadow the Hedgehog, created through the process of static recompilation. ",
     "version": "v1.0.1",
     "releasedAt": "2026-11-23",
@@ -6953,7 +6953,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 112,
+    "stars": 113,
     "description": "Project Gotham Racing recompilation for a native PC port.",
     "version": "v1.8",
     "releasedAt": "2026-11-21",
@@ -8029,7 +8029,7 @@
     "console": "Xbox",
     "mechanism": "native",
     "platforms": [],
-    "stars": 158,
+    "stars": 159,
     "description": "Unofficial native Windows port of Star Wars: Episode III - Revenge of the Sith (Xbox). Bring your own copy.",
     "version": null,
     "releasedAt": "2026-11-07",
@@ -8564,7 +8564,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 560,
+    "stars": 561,
     "description": "An unofficial PC port of the Xbox 360 version of Spider-Man: Edge of Time created through the process of static recompilation.",
     "version": "v1.1",
     "releasedAt": "2026-10-30",
@@ -8853,7 +8853,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 4354,
+    "stars": 4353,
     "description": "Bloodborne (v1.09) running natively on Linux and Windows: the game's x86-64 code runs as is, GPU side translated to Vulkan; FSR 4 / DLSS, co-op (BBSC). Bring your own dump.",
     "version": "0.7",
     "releasedAt": "2026-10-28",
@@ -11114,7 +11114,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 317,
+    "stars": 318,
     "description": "",
     "version": "v1.0.0",
     "releasedAt": "2026-03-22",
@@ -11401,7 +11401,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 2177,
+    "stars": 2176,
     "description": "SF64 PC Port",
     "version": "v2.0.0",
     "releasedAt": "2025-05-25",
@@ -11422,7 +11422,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 5512,
+    "stars": 5513,
     "description": "An unofficial PC port of the Xbox 360 version of Sonic Unleashed created through the process of static recompilation.",
     "version": "v1.0.3",
     "releasedAt": "2025-04-03",
