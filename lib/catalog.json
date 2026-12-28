@@ -158,7 +158,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 1390,
+    "stars": 1391,
     "description": "A cozy life-simulation and sandbox builder with fantastical creatures (Switch 2), recompiled to run natively on Windows, Linux and macOS. Multiplayer, all events, modding, enhancements and more.",
     "version": "v0.28.8",
     "releasedAt": "2026-12-28",
@@ -287,7 +287,7 @@
     "console": "Nintendo Switch",
     "mechanism": "in-progress",
     "platforms": [],
-    "stars": 2553,
+    "stars": 2554,
     "description": "Decompilation of The Legend of Zelda: Breath of the Wild (Switch 1.5.0)",
     "version": null,
     "releasedAt": "2026-12-28",
@@ -369,7 +369,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 1009,
+    "stars": 1010,
     "description": "A static recompilation project for Windows, MacOS and Linux (x86-64), built on the ReXGlue SDK.",
     "version": "v1.0.9",
     "releasedAt": "2026-12-28",
@@ -433,7 +433,7 @@
     "console": "Xbox 360",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 130,
+    "stars": 131,
     "description": "An unofficial PC port of Far Cry Instincts: Predator via static recompilation.",
     "version": "V3",
     "releasedAt": "2026-12-28",
@@ -553,6 +553,73 @@
     "curated": true
   },
   {
+    "id": "mathewdouglas-project-tourline-5",
+    "repo": "mathewdouglas/Project-Tourline-5",
+    "title": "Tourline 5",
+    "game": null,
+    "author": "mathewdouglas",
+    "console": "PlayStation 3",
+    "mechanism": "recompiled",
+    "platforms": [
+      "Windows"
+    ],
+    "stars": 102,
+    "description": "Gran Turismo 5: unofficial playable PC port (static recompilation), with 60 FPS, DLSS/FSR 3.1, and hardware DXR ray tracing",
+    "version": "v0.8.9",
+    "releasedAt": "2026-12-28",
+    "sizeBytes": 237678359,
+    "releaseUrl": "https://github.com/mathewdouglas/Project-Tourline-5/releases/tag/v0.8.9",
+    "licenseId": "MIT",
+    "licenseUrl": "https://api.github.com/licenses/mit"
+  },
+  {
+    "id": "decryptu-pokerecomp",
+    "repo": "Decryptu/pokerecomp",
+    "title": "Pokémon Red, Blue, Gold e Silver",
+    "game": null,
+    "author": "Decryptu",
+    "console": "Game Boy Color",
+    "mechanism": "recompiled",
+    "platforms": [
+      "Windows",
+      "Linux",
+      "macOS",
+      "Android",
+      "iOS"
+    ],
+    "stars": 52,
+    "description": "Native Pokémon Gen 1, 2, 3 and 4 port (Gen 5 WIP) in Godot 4, with HD-2D voxel mods. Not an emulator, bring your own ROM.",
+    "version": "v0.1.98",
+    "releasedAt": "2026-12-28",
+    "sizeBytes": 100490346,
+    "releaseUrl": "https://github.com/Decryptu/pokerecomp/releases/tag/v0.1.98",
+    "licenseId": "MIT",
+    "licenseUrl": "https://api.github.com/licenses/mit",
+    "curated": true
+  },
+  {
+    "id": "elkiro1311-smrpg-recompiled",
+    "repo": "ElKiro1311/smrpg-recompiled",
+    "title": "Super Mario RPG",
+    "game": "super-mario-rpg-2023",
+    "author": "ElKiro1311",
+    "console": "Nintendo Switch",
+    "mechanism": "recompiled",
+    "platforms": [
+      "Windows",
+      "Linux"
+    ],
+    "stars": 140,
+    "description": "SMRPG Recomp: an unofficial static recompilation of Super Mario RPG (Switch, 2023) for Windows, built on LASRecomp. No game files included.",
+    "version": "0.71.3-beta",
+    "releasedAt": "2026-12-28",
+    "sizeBytes": 179230707,
+    "releaseUrl": "https://github.com/ElKiro1311/smrpg-recompiled/releases/tag/0.71.3-beta",
+    "licenseId": "MIT",
+    "licenseUrl": "https://api.github.com/licenses/mit",
+    "curated": true
+  },
+  {
     "id": "matiaszanolli-sega-vr-disasm",
     "repo": "matiaszanolli/sega-vr-disasm",
     "title": "Virtua Racing Deluxe",
@@ -655,26 +722,6 @@
     "releaseUrl": "https://github.com/rages4calm/BreathOfFire3PSXRecomp/releases/tag/v1.1.0",
     "licenseId": "NOASSERTION",
     "licenseUrl": null
-  },
-  {
-    "id": "mathewdouglas-project-tourline-5",
-    "repo": "mathewdouglas/Project-Tourline-5",
-    "title": "Tourline 5",
-    "game": null,
-    "author": "mathewdouglas",
-    "console": "PlayStation 3",
-    "mechanism": "recompiled",
-    "platforms": [
-      "Windows"
-    ],
-    "stars": 102,
-    "description": "Gran Turismo 5: unofficial playable PC port (static recompilation), with 60 FPS, DLSS/FSR 3.1, and hardware DXR ray tracing",
-    "version": "v0.8.8",
-    "releasedAt": "2026-12-27",
-    "sizeBytes": 240142861,
-    "releaseUrl": "https://github.com/mathewdouglas/Project-Tourline-5/releases/tag/v0.8.8",
-    "licenseId": "MIT",
-    "licenseUrl": "https://api.github.com/licenses/mit"
   },
   {
     "id": "teclilla18-sonic-riders-recomp",
@@ -870,31 +917,6 @@
     "curated": true
   },
   {
-    "id": "decryptu-pokerecomp",
-    "repo": "Decryptu/pokerecomp",
-    "title": "Pokémon Red, Blue, Gold e Silver",
-    "game": null,
-    "author": "Decryptu",
-    "console": "Game Boy Color",
-    "mechanism": "recompiled",
-    "platforms": [
-      "Windows",
-      "Linux",
-      "macOS",
-      "Android",
-      "iOS"
-    ],
-    "stars": 52,
-    "description": "Native Pokémon Gen 1, 2, 3 and 4 port (Gen 5 WIP) in Godot 4, with HD-2D voxel mods. Not an emulator, bring your own ROM.",
-    "version": "v0.1.97",
-    "releasedAt": "2026-12-27",
-    "sizeBytes": 97081356,
-    "releaseUrl": "https://github.com/Decryptu/pokerecomp/releases/tag/v0.1.97",
-    "licenseId": "MIT",
-    "licenseUrl": "https://api.github.com/licenses/mit",
-    "curated": true
-  },
-  {
     "id": "elguslml-ghworrecomp",
     "repo": "ElGuslml/GHWoR-Ultimate-Edition",
     "title": "Guitar Hero: Warriors of Rock",
@@ -905,7 +927,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 183,
+    "stars": 184,
     "description": "Guitar Hero: Warriors of Rock (Xbox 360) recompiled to run natively on PC. Xbox 360 guitars, up to 240 FPS, ultrawide, achievements, DLC read from your own folder, and a launcher that installs the game from your own ISO.",
     "version": "v2.4.0",
     "releasedAt": "2026-12-27",
@@ -946,7 +968,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 989,
+    "stars": 990,
     "description": "Definitive Bloodborne PC Experience",
     "version": "v0.3.1",
     "releasedAt": "2026-12-27",
@@ -998,28 +1020,6 @@
     "releaseUrl": "https://github.com/TheBozos/VP2S_Recomp/releases/tag/v0.1.19",
     "licenseId": "NOASSERTION",
     "licenseUrl": null,
-    "curated": true
-  },
-  {
-    "id": "elkiro1311-smrpg-recompiled",
-    "repo": "ElKiro1311/smrpg-recompiled",
-    "title": "Super Mario RPG",
-    "game": "super-mario-rpg-2023",
-    "author": "ElKiro1311",
-    "console": "Nintendo Switch",
-    "mechanism": "recompiled",
-    "platforms": [
-      "Windows",
-      "Linux"
-    ],
-    "stars": 140,
-    "description": "SMRPG Recomp: an unofficial static recompilation of Super Mario RPG (Switch, 2023) for Windows, built on LASRecomp. No game files included.",
-    "version": "0.71.2-beta",
-    "releasedAt": "2026-12-27",
-    "sizeBytes": 179230707,
-    "releaseUrl": "https://github.com/ElKiro1311/smrpg-recompiled/releases/tag/0.71.2-beta",
-    "licenseId": "MIT",
-    "licenseUrl": "https://api.github.com/licenses/mit",
     "curated": true
   },
   {
@@ -1213,7 +1213,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 423,
+    "stars": 424,
     "description": "GTA San Andreas (PS2) statically recompiled into a native program, with mod support. Bring your own disc.",
     "version": "v0.1.3",
     "releasedAt": "2026-12-27",
@@ -1276,7 +1276,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 72,
+    "stars": 73,
     "description": "Metroid Prime Trilogy PC Port",
     "version": "v0.4.0",
     "releasedAt": "2026-12-27",
@@ -1430,7 +1430,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 3714,
+    "stars": 3715,
     "description": "Reviving the language that brought us the Jak & Daxter Series",
     "version": "v0.4.3",
     "releasedAt": "2026-12-26",
@@ -2499,7 +2499,7 @@
       "Windows",
       "macOS"
     ],
-    "stars": 101,
+    "stars": 102,
     "description": "Ridge Racer V native PC version, high framerate, high screen res",
     "version": "v1.4.1",
     "releasedAt": "2026-12-25",
@@ -2630,7 +2630,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 147,
+    "stars": 148,
     "description": "Virtua Fighter 3 (Sega Model 3, 1996) for Mac, Windows and Steam Deck: the arcade's PowerPC program recompiled to native code, up to 6x, widescreen, smooth 120 fps. Bring your own vf3.zip.",
     "version": "v1.0.3",
     "releasedAt": "2026-12-25",
@@ -3191,7 +3191,7 @@
     "console": "PC",
     "mechanism": "native",
     "platforms": [],
-    "stars": 444,
+    "stars": 446,
     "description": "Xfer Ott is a multi-band upwards and downwards compressor plugin for Windows. Supports dynamic ratio control, adjustable attack and release timing, and stereo linking.",
     "version": null,
     "releasedAt": "2026-12-24",
@@ -3404,7 +3404,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 1843,
+    "stars": 1844,
     "description": "Static recompilation of Donkey Kong Bananza (Switch 2) to native Windows and Linux with Vulkan. 0.7.0 out: ambient occlusion, FXAA, XeSS, high-res and far shadows, NVIDIA Reflex, DLSS model choice, DLSS and AMD FSR 4 frame generation on Linux, RomFS straight from .nup. Requirements: docs/requirements.md. Roadmap: #10. No game files included.",
     "version": "v0.7.3",
     "releasedAt": "2026-12-23",
@@ -3447,7 +3447,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 9503,
+    "stars": 9502,
     "description": "Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64, with a Vulkan renderer. Game files not included.",
     "version": "v0.5.4",
     "releasedAt": "2026-12-23",
@@ -3489,7 +3489,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 1038,
+    "stars": 1039,
     "description": "A native Windows PC port of Super Mario Odyssey by static recompilation. Bring your own game: no game files included.",
     "version": "v1.6.0",
     "releasedAt": "2026-12-23",
@@ -4647,7 +4647,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 2769,
+    "stars": 2768,
     "description": "Static recompilation of Link's Awakening (Switch) to native macOS, Windows, Linux, iOS and Android.",
     "version": "v0.6.4",
     "releasedAt": "2026-12-18",
@@ -5259,7 +5259,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 211,
+    "stars": 212,
     "description": "Fan mod of Dino Crisis (PS1). It brings a modern Resident evil Remakes like over-the-shoulder camera, updated controls, visual/gameplay improvements, and plenty of Quality of Life settings to customize the experience to your liking.",
     "version": "v1.08",
     "releasedAt": "2026-12-12",
@@ -5520,7 +5520,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 6107,
+    "stars": 6110,
     "description": "Bloodborne running natively on Windows 10/11: launcher in 13 languages, DLSS, FSR 3.1/4, unlocked FPS, cheats, mods, one-click updates.",
     "version": "windows-v1.9.9",
     "releasedAt": "2026-12-08",
@@ -5736,7 +5736,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 1395,
+    "stars": 1396,
     "description": "Native PC port (Linux/Windows) of inFAMOUS Second Son (PS4, CUSA00223) — in development, playable; runs your own game dump; no game or firmware files included. Motion sensor emulation. | Port nativo para PC de inFAMOUS Second Son (em desenvolvimento) — usa o seu próprio dump.",
     "version": "v2026.12.05-6eeab66",
     "releasedAt": "2026-12-05",
@@ -5797,7 +5797,7 @@
       "Android",
       "iOS"
     ],
-    "stars": 133,
+    "stars": 134,
     "description": "Resident Evil 4 port for Android, iPhone, iPad & PC — Nightjar: native GameCube port built from the game's decompilation. No emulator, no JIT. Touch, controller, keyboard and mouse. Bring your own disc.",
     "version": "nightly-20261204-2",
     "releasedAt": "2026-12-04",
@@ -6074,7 +6074,7 @@
     "console": "Xbox",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 209,
+    "stars": 210,
     "description": "An unofficial original Xbox version PC port of 007: Nightfire via static recompilation.",
     "version": "V3",
     "releasedAt": "2026-11-30",
@@ -6093,7 +6093,7 @@
     "console": "Xbox",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 563,
+    "stars": 564,
     "description": "An unofficial original Xbox version PC port of Splinter Cell: Double Agent via static recompilation.",
     "version": "V4",
     "releasedAt": "2026-11-30",
@@ -6353,7 +6353,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 500,
+    "stars": 501,
     "description": "GTA V (Xbox 360, TU27) static recompilation with ReXGlue",
     "version": "v0.5.0",
     "releasedAt": "2026-11-28",
@@ -8646,7 +8646,7 @@
     "console": "Xbox",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 1081,
+    "stars": 1082,
     "description": "An unofficial original Xbox version PC port of BLACK (2006) via static recompilation.",
     "version": "V3",
     "releasedAt": "2026-10-29",
@@ -8994,7 +8994,7 @@
     "console": "Nintendo Switch",
     "mechanism": "native",
     "platforms": [],
-    "stars": 8873,
+    "stars": 8874,
     "description": "Play your own Tears of the Kingdom and Breath of the Wild natively on Apple silicon Mac, iPhone and iPad. Not an emulator: the game's ARM64 code runs directly, NVN rebuilt on Metal. Bring your own game.",
     "version": "v2026.10.25",
     "releasedAt": "2026-10-25",
