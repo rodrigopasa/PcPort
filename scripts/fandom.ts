@@ -161,6 +161,8 @@ const WIKI: Record<string, string[]> = {
  * file anyway and the list stops mattering.
  */
 const REJECTED: Record<string, string> = {
+  // Judged by eye on 2026-12-28.
+  'rainbow-six-3': 'Fandom served the box of Black Arrow, the sequel, not Rainbow Six 3',
   // Judged by eye on 2026-12-22.
   'ninja-blade': 'Fandom served the Steam store logo, not the box',
   'outrun-online-arcade': 'Fandom served the PC Engine OutRun box, a different game',

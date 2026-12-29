@@ -49,6 +49,23 @@ export type Candidate = {
  * catches nothing.
  */
 const DENIED: Record<string, string> = {
+  // Judged on 2026-12-28.
+  "VibePorter/Lazarus":
+    "runs on the Nintendo Switch, not on a PC; Mass Effect 2 also came out on the PC itself",
+  "Im-Monee/galaxyctr-beta":
+    "runs on the Nintendo 3DS, not on a PC",
+  "robvagin/shar-psp-engine":
+    "runs on the PSP, not on a PC",
+  "montotech/PORTAL":
+    "not a game port: an Android launcher and library of ports",
+  "jammyfu/reverse-engineering-atlas":
+    "not a game port: a list of decompilation and reverse-engineering projects",
+  "decompteam/decompdecomp":
+    "not a game port: a decompilation tool",
+  "Byrgenwerth-Labs/Game-Decompilation-Skill-For-Claude":
+    "not a game port: instructions for an AI decompilation assistant",
+  "qikapoor2000/xfer-ott":
+    "not a game: an audio plugin",
   // Judged on 2026-12-22.
   "IvanBarbosaFilho/Yakuza-Pc-Port":
     "the repository holds files from the game disc (SLUS_213.48, MAIN.BIN, OGRE4.CVM)",

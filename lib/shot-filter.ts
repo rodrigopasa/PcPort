@@ -202,6 +202,22 @@ const REJECTED: string[] = [
   "https://raw.githubusercontent.com/TekRantGaming/simpsons-wrestling-recompiled/master/docs/images/launcher-game.jpg",
   "https://raw.githubusercontent.com/TekRantGaming/simpsons-wrestling-recompiled/master/docs/images/launcher-display.jpg",
   "https://raw.githubusercontent.com/TekRantGaming/simpsons-wrestling-recompiled/master/docs/images/launcher-graphics.jpg",
+  // Reviewed on contact sheets on 2026-12-28: settings screens, a save menu,
+  // weapon icons, frames with phone touch controls, an Android launcher, and a
+  // mod that puts another game's character in Skyward Sword.
+  "https://raw.githubusercontent.com/EmperorRK/TOTK-Unbound/main/docs/images/focus/find-setting.png",
+  "https://raw.githubusercontent.com/EmperorRK/TOTK-Unbound/main/docs/images/focus/first-person.png",
+  "https://raw.githubusercontent.com/EmperorRK/TOTK-Unbound/main/docs/images/focus/dualsense.png",
+  "https://raw.githubusercontent.com/SamiEnazi/infamous2-port/main/docs/feat-saves.jpg",
+  "https://raw.githubusercontent.com/SamiEnazi/infamous2-port/main/docs/feat-guns.jpg",
+  "https://github.com/user-attachments/assets/f5ccb999-289d-44d9-845a-18ecae26ee9c",
+  "https://raw.githubusercontent.com/yozander2009-stack/Metroid-Dread-Recomp/main/docs/images/ingame-menu-graphics.png",
+  "https://raw.githubusercontent.com/Ramasanjaya22/SkywardRecomp/main/docs/media/mod-2b.png",
+  "https://raw.githubusercontent.com/Angle-Brackets/UprisingRecompiled/main/docs/screenshots/pc_settings_graphics.png",
+  "https://raw.githubusercontent.com/emptystill/gta-lcs-recomp/main/docs/images/launcher-display.jpg",
+  "https://raw.githubusercontent.com/emptystill/gta-lcs-recomp/main/docs/images/launcher-enhancements.jpg",
+  "https://raw.githubusercontent.com/GenryTheFox0/Project-2099/main/assets/android/beta2/launcher.png",
+  "https://raw.githubusercontent.com/GenryTheFox0/Project-2099/main/assets/android/beta2/gameplay.png",
   // Reviewed on contact sheets on 2026-12-22: launchers, settings and game menus,
   // side-by-side comparisons, charts, montages, logos and banners, a texture
   // sheet, a modding tool and a frame with touch controls.

@@ -954,6 +954,24 @@ const CURATED: Record<string, Curation> = {
   "Guuzzeji/otogi-xunchain": { game: "otogi", title: "Otogi: Myth of Demons", console: "Xbox", mechanism: "recompiled" },
   "efm-games/scarface-recomp": { game: "scarface-twiy", title: "Scarface: The World Is Yours", console: "Xbox", mechanism: "recompiled" },
 
+  // Twenty-first batch, 28 December. GunRun gathers the Metal Slug series and Ultimate
+  // No Mercy is a mod, so neither takes a game record; Zebes boots no game yet.
+  "JR3DFUL/HALBERD": { game: "kirby-64", title: "Kirby 64: The Crystal Shards", console: "Nintendo 64", mechanism: "recompiled" },
+  "mathewdouglas/Project-Tourline-5": { game: "gran-turismo-5", title: "Gran Turismo 5", console: "PlayStation 3", mechanism: "recompiled" },
+  "lapothecary/bloodborne-pc-vulkan": { game: "bloodborne", title: "Bloodborne", console: "PlayStation 4", mechanism: "native" },
+  "deaconblue5/GunRun": { title: "Metal Slug (do 1 ao 6 e XX)", console: "Arcade", mechanism: "recompiled" },
+  "rages4calm/BreathOfFire3PSXRecomp": { game: "breath-of-fire-3", title: "Breath of Fire III", console: "PlayStation", mechanism: "recompiled" },
+  "literalynn/BurnoutDominatorReversed": { game: "burnout-dominator", title: "Burnout Dominator", console: "PlayStation 2", mechanism: "recompiled" },
+  "Azrapha3l/zebes": { game: "metroid-prime-trilogy", title: "Metroid Prime Trilogy", console: "Wii", mechanism: "in-progress" },
+  "EmperorRK/TOTK-Unbound": { game: "tears-of-the-kingdom", title: "The Legend of Zelda: Tears of the Kingdom", console: "Nintendo Switch", mechanism: "recompiled" },
+  "SickSartori/mc3port": { game: "midnight-club-3-remix", title: "Midnight Club 3: DUB Edition Remix", console: "Xbox", mechanism: "recompiled" },
+  "DivxPlays/redline-recompiled": { game: "forza-motorsport", title: "Forza Motorsport", console: "Xbox", mechanism: "recompiled" },
+  "shadynightinteractive/ultimate-no-mercy": { title: "Ultimate No Mercy (mod de WWF No Mercy)", console: "Nintendo 64", mechanism: "recompiled" },
+  "PepperBelly01/RS3-XBERecomp": { game: "rainbow-six-3", title: "Tom Clancy's Rainbow Six 3 e Black Arrow", console: "Xbox", mechanism: "recompiled" },
+  "emptystill/gta-lcs-recomp": { game: "gta-liberty-city-stories", title: "Grand Theft Auto: Liberty City Stories", console: "PlayStation 2", mechanism: "recompiled" },
+  "Peterson047/BLACK-XBEMultiplayer": { game: "black", title: "BLACK (cooperativo e multijogador)", console: "Xbox", mechanism: "recompiled" },
+  "riotashley81-jpg/vagrantstory_recomp": { game: "vagrant-story", title: "Vagrant Story", console: "PlayStation", mechanism: "recompiled" },
+  "Lordingard/SacredStonesRecomp": { game: "fire-emblem-sacred-stones", title: "Fire Emblem: The Sacred Stones", console: "Game Boy Advance", mechanism: "recompiled" },
   // Twentieth batch, 22 December. Gauntlet: Dark Legacy and the Budokai Tenkaichi 4
   // mod go without a game record: the arcade release has no known day, and a fan
   // mod is not the game it was made from.

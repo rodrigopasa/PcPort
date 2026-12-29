@@ -194,9 +194,9 @@
     "id": "jr3dful-halberd",
     "repo": "JR3DFUL/HALBERD",
     "title": "Kirby 64: The Crystal Shards",
-    "game": null,
+    "game": "kirby-64",
     "author": "JR3DFUL",
-    "console": "PC",
+    "console": "Nintendo 64",
     "mechanism": "recompiled",
     "platforms": [
       "Windows",
@@ -210,7 +210,8 @@
     "sizeBytes": 21581532,
     "releaseUrl": "https://github.com/JR3DFUL/HALBERD/releases/tag/v0.3.7",
     "licenseId": "GPL-3.0",
-    "licenseUrl": "https://api.github.com/licenses/gpl-3.0"
+    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
+    "curated": true
   },
   {
     "id": "aoxzh-bayo3-recomp",
@@ -359,24 +360,6 @@
     "licenseId": "GPL-3.0",
     "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
     "curated": true
-  },
-  {
-    "id": "jammyfu-reverse-engineering-atlas",
-    "repo": "jammyfu/reverse-engineering-atlas",
-    "title": "Reverse Engineering Atlas",
-    "game": null,
-    "author": "jammyfu",
-    "console": "PC",
-    "mechanism": "recompiled",
-    "platforms": [],
-    "stars": 43,
-    "description": "Find existing work before reversing your own: a cross-platform map of game decompilations, app reimplementations, firmware and analysis tools.",
-    "version": null,
-    "releasedAt": "2026-12-28",
-    "sizeBytes": null,
-    "releaseUrl": "https://github.com/jammyfu/reverse-engineering-atlas/releases",
-    "licenseId": "CC0-1.0",
-    "licenseUrl": "https://api.github.com/licenses/cc0-1.0"
   },
   {
     "id": "mzzvxm-larecomp",
@@ -555,8 +538,8 @@
   {
     "id": "mathewdouglas-project-tourline-5",
     "repo": "mathewdouglas/Project-Tourline-5",
-    "title": "Tourline 5",
-    "game": null,
+    "title": "Gran Turismo 5",
+    "game": "gran-turismo-5",
     "author": "mathewdouglas",
     "console": "PlayStation 3",
     "mechanism": "recompiled",
@@ -570,7 +553,8 @@
     "sizeBytes": 237678359,
     "releaseUrl": "https://github.com/mathewdouglas/Project-Tourline-5/releases/tag/v0.8.9",
     "licenseId": "MIT",
-    "licenseUrl": "https://api.github.com/licenses/mit"
+    "licenseUrl": "https://api.github.com/licenses/mit",
+    "curated": true
   },
   {
     "id": "decryptu-pokerecomp",
@@ -786,24 +770,6 @@
     "licenseId": "NOASSERTION",
     "licenseUrl": null,
     "curated": true
-  },
-  {
-    "id": "qikapoor2000-xfer-ott",
-    "repo": "qikapoor2000/xfer-ott",
-    "title": "Xfer Ott",
-    "game": null,
-    "author": "qikapoor2000",
-    "console": "PC",
-    "mechanism": "native",
-    "platforms": [],
-    "stars": 480,
-    "description": "Xfer Ott is a multi-band upwards and downwards compressor plugin for Windows. Supports dynamic ratio control, adjustable attack and release timing, and stereo linking.",
-    "version": null,
-    "releasedAt": "2026-12-28",
-    "sizeBytes": null,
-    "releaseUrl": "https://github.com/qikapoor2000/xfer-ott/releases",
-    "licenseId": "NOASSERTION",
-    "licenseUrl": null
   },
   {
     "id": "loreanxavier-pt-pc",
@@ -1091,11 +1057,11 @@
   {
     "id": "lapothecary-bloodborne-pc-vulkan",
     "repo": "lapothecary/bloodborne-pc-vulkan",
-    "title": "Bloodborne Vulkan",
-    "game": null,
+    "title": "Bloodborne",
+    "game": "bloodborne",
     "author": "lapothecary",
     "console": "PlayStation 4",
-    "mechanism": "recompiled",
+    "mechanism": "native",
     "platforms": [
       "Windows",
       "Linux"
@@ -1107,7 +1073,8 @@
     "sizeBytes": 160845012,
     "releaseUrl": "https://github.com/lapothecary/bloodborne-pc-vulkan/releases/tag/v1.3.8",
     "licenseId": "NOASSERTION",
-    "licenseUrl": null
+    "licenseUrl": null,
+    "curated": true
   },
   {
     "id": "alondero-aerogauge-recomp",
@@ -1152,24 +1119,6 @@
     "curated": true
   },
   {
-    "id": "vibeporter-lazarus",
-    "repo": "VibePorter/Lazarus",
-    "title": "Lazarus",
-    "game": null,
-    "author": "VibePorter",
-    "console": "Xbox 360",
-    "mechanism": "recompiled",
-    "platforms": [],
-    "stars": 41,
-    "description": " Mass Effect 2 (Xbox 360, Title Update 2) statically recompiled for the PC & Nintendo Switch, with a native deko3d renderer. Bring your own game files.",
-    "version": null,
-    "releasedAt": "2026-12-28",
-    "sizeBytes": null,
-    "releaseUrl": "https://github.com/VibePorter/Lazarus/releases",
-    "licenseId": "GPL-3.0",
-    "licenseUrl": "https://api.github.com/licenses/gpl-3.0"
-  },
-  {
     "id": "waffle565-god-of-war-native-port",
     "repo": "Waffle565/God-Of-War-Native-Port",
     "title": "God of War",
@@ -1191,10 +1140,10 @@
   {
     "id": "deaconblue5-gunrun",
     "repo": "deaconblue5/GunRun",
-    "title": "Gun Run",
+    "title": "Metal Slug (do 1 ao 6 e XX)",
     "game": null,
     "author": "deaconblue5",
-    "console": "PC",
+    "console": "Arcade",
     "mechanism": "recompiled",
     "platforms": [
       "Windows",
@@ -1207,13 +1156,14 @@
     "sizeBytes": 131967174,
     "releaseUrl": "https://github.com/deaconblue5/GunRun/releases/tag/v1.0.2",
     "licenseId": "GPL-3.0",
-    "licenseUrl": "https://api.github.com/licenses/gpl-3.0"
+    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
+    "curated": true
   },
   {
     "id": "rages4calm-breathoffire3psxrecomp",
     "repo": "rages4calm/BreathOfFire3PSXRecomp",
-    "title": "Breath Of Fire 3PSX",
-    "game": null,
+    "title": "Breath of Fire III",
+    "game": "breath-of-fire-3",
     "author": "rages4calm",
     "console": "PlayStation",
     "mechanism": "recompiled",
@@ -1229,16 +1179,17 @@
     "sizeBytes": 201186433,
     "releaseUrl": "https://github.com/rages4calm/BreathOfFire3PSXRecomp/releases/tag/v1.2.0",
     "licenseId": "NOASSERTION",
-    "licenseUrl": null
+    "licenseUrl": null,
+    "curated": true
   },
   {
     "id": "literalynn-burnoutdominatorreversed",
     "repo": "literalynn/BurnoutDominatorReversed",
-    "title": "Burnout Dominator Reversed",
-    "game": null,
+    "title": "Burnout Dominator",
+    "game": "burnout-dominator",
     "author": "literalynn",
     "console": "PlayStation 2",
-    "mechanism": "in-progress",
+    "mechanism": "recompiled",
     "platforms": [
       "Windows"
     ],
@@ -1249,7 +1200,8 @@
     "sizeBytes": 10412688,
     "releaseUrl": "https://github.com/literalynn/BurnoutDominatorReversed/releases/tag/v1.7.2",
     "licenseId": "GPL-3.0",
-    "licenseUrl": "https://api.github.com/licenses/gpl-3.0"
+    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
+    "curated": true
   },
   {
     "id": "santiquiroz-gears-of-war-2-pc-port",
@@ -1679,28 +1631,6 @@
     "curated": true
   },
   {
-    "id": "im-monee-galaxyctr-beta",
-    "repo": "Im-Monee/galaxyctr-beta",
-    "title": "Super Mario Galaxy for New Nintendo 3DS",
-    "game": null,
-    "author": "Im-Monee",
-    "console": "PC",
-    "mechanism": "native",
-    "platforms": [
-      "Windows",
-      "Linux",
-      "macOS"
-    ],
-    "stars": 59,
-    "description": "Open-source native port of Super Mario Galaxy for New Nintendo 3DS, built on the Petari decompilation. No game data included.",
-    "version": "v0.26.0",
-    "releasedAt": "2026-12-27",
-    "sizeBytes": 155795840,
-    "releaseUrl": "https://github.com/Im-Monee/galaxyctr-beta/releases/tag/v0.26.0",
-    "licenseId": "MIT",
-    "licenseUrl": "https://api.github.com/licenses/mit"
-  },
-  {
     "id": "nikolaygorb-perfectdarkzerorecomp",
     "repo": "nikolaygorb/PerfectDarkZeroRecomp",
     "title": "Perfect Dark Zero",
@@ -1791,11 +1721,11 @@
   {
     "id": "azrapha3l-zebes",
     "repo": "Azrapha3l/zebes",
-    "title": "Zebes",
-    "game": null,
+    "title": "Metroid Prime Trilogy",
+    "game": "metroid-prime-trilogy",
     "author": "Azrapha3l",
-    "console": "PC",
-    "mechanism": "native",
+    "console": "Wii",
+    "mechanism": "in-progress",
     "platforms": [
       "Windows"
     ],
@@ -1806,7 +1736,8 @@
     "sizeBytes": 127042489,
     "releaseUrl": "https://github.com/Azrapha3l/zebes/releases/tag/v0.4.0",
     "licenseId": "GPL-3.0",
-    "licenseUrl": "https://api.github.com/licenses/gpl-3.0"
+    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
+    "curated": true
   },
   {
     "id": "nikolaygorb-perfectdarkremasterrecomp",
@@ -1943,10 +1874,10 @@
   {
     "id": "emperorrk-totk-unbound",
     "repo": "EmperorRK/TOTK-Unbound",
-    "title": "Zelda: Tears of the Kingdom",
-    "game": null,
+    "title": "The Legend of Zelda: Tears of the Kingdom",
+    "game": "tears-of-the-kingdom",
     "author": "EmperorRK",
-    "console": "PC",
+    "console": "Nintendo Switch",
     "mechanism": "recompiled",
     "platforms": [
       "Windows",
@@ -1959,7 +1890,8 @@
     "sizeBytes": 295426552,
     "releaseUrl": "https://github.com/EmperorRK/TOTK-Unbound/releases/tag/v2.0.0",
     "licenseId": "MIT",
-    "licenseUrl": "https://api.github.com/licenses/mit"
+    "licenseUrl": "https://api.github.com/licenses/mit",
+    "curated": true
   },
   {
     "id": "open-goal-jak-project",
@@ -2361,8 +2293,8 @@
   {
     "id": "sicksartori-mc3port",
     "repo": "SickSartori/mc3port",
-    "title": "Mc 3port",
-    "game": null,
+    "title": "Midnight Club 3: DUB Edition Remix",
+    "game": "midnight-club-3-remix",
     "author": "SickSartori",
     "console": "Xbox",
     "mechanism": "recompiled",
@@ -2377,29 +2309,8 @@
     "sizeBytes": 16038048,
     "releaseUrl": "https://github.com/SickSartori/mc3port/releases/tag/v0.4.5",
     "licenseId": "MIT",
-    "licenseUrl": "https://api.github.com/licenses/mit"
-  },
-  {
-    "id": "decompteam-decompdecomp",
-    "repo": "decompteam/decompdecomp",
-    "title": "Decompdecomp",
-    "game": null,
-    "author": "decompteam",
-    "console": "PC",
-    "mechanism": "native",
-    "platforms": [
-      "Windows",
-      "Linux",
-      "macOS"
-    ],
-    "stars": 303,
-    "description": "A desktop app where AI agents decompile the games you own into C/C++ that rebuilds them byte for byte. ",
-    "version": "v1.0.12-alpha.1",
-    "releasedAt": "2026-12-26",
-    "sizeBytes": 71312994,
-    "releaseUrl": "https://github.com/decompteam/decompdecomp/releases/tag/v1.0.12-alpha.1",
-    "licenseId": "AGPL-3.0",
-    "licenseUrl": "https://api.github.com/licenses/agpl-3.0"
+    "licenseUrl": "https://api.github.com/licenses/mit",
+    "curated": true
   },
   {
     "id": "ivanbarbosafilho-yakuza-kenzan-recomp",
@@ -2669,10 +2580,10 @@
     "id": "divxplays-redline-recompiled",
     "repo": "DivxPlays/redline-recompiled",
     "title": "Forza Motorsport",
-    "game": null,
+    "game": "forza-motorsport",
     "author": "DivxPlays",
     "console": "Xbox",
-    "mechanism": "in-progress",
+    "mechanism": "recompiled",
     "platforms": [],
     "stars": 93,
     "description": "A PC port of Forza Motorsport (Xbox, 2005) by static recompilation: up to 144 fps, 4x resolution, ultrawide, DLSS and FSR. Bring your own disc. Early version: performance may be unstable; expect bugs and crashes. MADE WITH THE HELP OF AI.",
@@ -2681,7 +2592,8 @@
     "sizeBytes": 68623186,
     "releaseUrl": "https://github.com/DivxPlays/redline-recompiled/releases/tag/v0.4.0-alpha",
     "licenseId": "NOASSERTION",
-    "licenseUrl": null
+    "licenseUrl": null,
+    "curated": true
   },
   {
     "id": "yuutatsubasa-chaotixrecompiled",
@@ -3034,11 +2946,11 @@
   {
     "id": "shadynightinteractive-ultimate-no-mercy",
     "repo": "shadynightinteractive/ultimate-no-mercy",
-    "title": "Ultimate No Mercy",
+    "title": "Ultimate No Mercy (mod de WWF No Mercy)",
     "game": null,
     "author": "shadynightinteractive",
-    "console": "PC",
-    "mechanism": "native",
+    "console": "Nintendo 64",
+    "mechanism": "recompiled",
     "platforms": [],
     "stars": 42,
     "description": "No Mercy non-matching decompilation and recompliation modified to fit up to 32 wrestlers on the screen at the same time, support for all WM2000 and Revenge wrestlers (plus arenas), commentary, and more.",
@@ -3047,7 +2959,8 @@
     "sizeBytes": 19354980,
     "releaseUrl": "https://github.com/shadynightinteractive/ultimate-no-mercy/releases/tag/v0.88.1",
     "licenseId": "GPL-3.0",
-    "licenseUrl": "https://api.github.com/licenses/gpl-3.0"
+    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
+    "curated": true
   },
   {
     "id": "jstar269-nakagawa-recomp",
@@ -3941,24 +3854,6 @@
     "curated": true
   },
   {
-    "id": "byrgenwerth-labs-game-decompilation-skill-for-claude",
-    "repo": "Byrgenwerth-Labs/Game-Decompilation-Skill-For-Claude",
-    "title": "Game Skill For Claude",
-    "game": null,
-    "author": "Byrgenwerth-Labs",
-    "console": "PC",
-    "mechanism": "native",
-    "platforms": [],
-    "stars": 277,
-    "description": "Skill for creating a bytematching decompilation of a game with Claude",
-    "version": null,
-    "releasedAt": "2026-12-22",
-    "sizeBytes": null,
-    "releaseUrl": "https://github.com/Byrgenwerth-Labs/Game-Decompilation-Skill-For-Claude/releases",
-    "licenseId": "CC-BY-4.0",
-    "licenseUrl": "https://api.github.com/licenses/cc-by-4.0"
-  },
-  {
     "id": "pepperbelly01-gr2-xberecomp",
     "repo": "PepperBelly01/GR2-XBERecomp",
     "title": "Tom Clancy's Ghost Recon 2 e Summit Strike",
@@ -4043,11 +3938,11 @@
   {
     "id": "pepperbelly01-rs3-xberecomp",
     "repo": "PepperBelly01/RS3-XBERecomp",
-    "title": "RS3 XBE",
-    "game": null,
+    "title": "Tom Clancy's Rainbow Six 3 e Black Arrow",
+    "game": "rainbow-six-3",
     "author": "PepperBelly01",
     "console": "Xbox",
-    "mechanism": "native",
+    "mechanism": "recompiled",
     "platforms": [],
     "stars": 60,
     "description": "Unofficial native PC ports of the Xbox versions of Rainbow Six 3 and Black Arrow, built with Xbox XBE Recomp",
@@ -4056,7 +3951,8 @@
     "sizeBytes": 76438764,
     "releaseUrl": "https://github.com/PepperBelly01/RS3-XBERecomp/releases/tag/v1.1",
     "licenseId": "MIT",
-    "licenseUrl": "https://api.github.com/licenses/mit"
+    "licenseUrl": "https://api.github.com/licenses/mit",
+    "curated": true
   },
   {
     "id": "mattkuhnqaai-sfiii-native",
@@ -5214,7 +5110,7 @@
     "id": "emptystill-gta-lcs-recomp",
     "repo": "emptystill/gta-lcs-recomp",
     "title": "Grand Theft Auto: Liberty City Stories",
-    "game": null,
+    "game": "gta-liberty-city-stories",
     "author": "emptystill",
     "console": "PlayStation 2",
     "mechanism": "recompiled",
@@ -5230,7 +5126,8 @@
     "sizeBytes": 86153047,
     "releaseUrl": "https://github.com/emptystill/gta-lcs-recomp/releases/tag/v0.1.7",
     "licenseId": "GPL-3.0",
-    "licenseUrl": "https://api.github.com/licenses/gpl-3.0"
+    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
+    "curated": true
   },
   {
     "id": "zer0ducksgiven-pgr4-regpu",
@@ -6069,8 +5966,8 @@
   {
     "id": "peterson047-black-xbemultiplayer",
     "repo": "Peterson047/BLACK-XBEMultiplayer",
-    "title": "BLACK XBEMultiplayer",
-    "game": null,
+    "title": "BLACK (cooperativo e multijogador)",
+    "game": "black",
     "author": "Peterson047",
     "console": "Xbox",
     "mechanism": "recompiled",
@@ -6082,7 +5979,8 @@
     "sizeBytes": null,
     "releaseUrl": "https://github.com/Peterson047/BLACK-XBEMultiplayer/releases/tag/v0.6.1",
     "licenseId": "MIT",
-    "licenseUrl": "https://api.github.com/licenses/mit"
+    "licenseUrl": "https://api.github.com/licenses/mit",
+    "curated": true
   },
   {
     "id": "masterspike52-renut",
@@ -6293,26 +6191,6 @@
     "licenseId": "MPL-2.0",
     "licenseUrl": "https://api.github.com/licenses/mpl-2.0",
     "curated": true
-  },
-  {
-    "id": "montotech-portal",
-    "repo": "montotech/PORTAL",
-    "title": "PORTAL",
-    "game": null,
-    "author": "montotech",
-    "console": "PC",
-    "mechanism": "recompiled",
-    "platforms": [
-      "Android"
-    ],
-    "stars": 42,
-    "description": "PORTAL is an all-in-one Android ports launcher and library for native game ports. Browse 800+ games with detailed install guides & compatibility reports.",
-    "version": "v0.1.0",
-    "releasedAt": "2026-11-30",
-    "sizeBytes": 2914389,
-    "releaseUrl": "https://github.com/montotech/PORTAL/releases/tag/v0.1.0",
-    "licenseId": "GPL-3.0",
-    "licenseUrl": "https://api.github.com/licenses/gpl-3.0"
   },
   {
     "id": "thiagofraga761-infamous2-pc",
@@ -7214,24 +7092,6 @@
     "licenseId": "GPL-3.0",
     "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
     "curated": true
-  },
-  {
-    "id": "robvagin-shar-psp-engine",
-    "repo": "robvagin/shar-psp-engine",
-    "title": "Shar Psp Engine",
-    "game": null,
-    "author": "robvagin",
-    "console": "PlayStation 2",
-    "mechanism": "native",
-    "platforms": [],
-    "stars": 41,
-    "description": "Native PSP engine for The Simpsons: Hit & Run (PS2), written in C with PSPSDK. Not an emulator: data is converted from your own disc, runs on a PSP-2000 with custom firmware. No game files included.",
-    "version": "build-108",
-    "releasedAt": "2026-11-17",
-    "sizeBytes": null,
-    "releaseUrl": "https://github.com/robvagin/shar-psp-engine/releases/tag/build-108",
-    "licenseId": "GPL-3.0",
-    "licenseUrl": "https://api.github.com/licenses/gpl-3.0"
   },
   {
     "id": "mabec-games-conker-recomped-and-reloaded",
@@ -9158,8 +9018,8 @@
   {
     "id": "riotashley81-jpg-vagrantstory-recomp",
     "repo": "riotashley81-jpg/vagrantstory_recomp",
-    "title": "Vagrantstory",
-    "game": null,
+    "title": "Vagrant Story",
+    "game": "vagrant-story",
     "author": "riotashley81-jpg",
     "console": "PlayStation",
     "mechanism": "recompiled",
@@ -9173,7 +9033,8 @@
     "sizeBytes": 45121891,
     "releaseUrl": "https://github.com/riotashley81-jpg/vagrantstory_recomp/releases/tag/v0.1.11",
     "licenseId": null,
-    "licenseUrl": null
+    "licenseUrl": null,
+    "curated": true
   },
   {
     "id": "parkerallan-doa3-recomp",
@@ -9628,7 +9489,7 @@
     "id": "lordingard-sacredstonesrecomp",
     "repo": "Lordingard/SacredStonesRecomp",
     "title": "Fire Emblem: The Sacred Stones",
-    "game": null,
+    "game": "fire-emblem-sacred-stones",
     "author": "Lordingard",
     "console": "Game Boy Advance",
     "mechanism": "recompiled",
@@ -9643,7 +9504,8 @@
     "sizeBytes": 34451861,
     "releaseUrl": "https://github.com/Lordingard/SacredStonesRecomp/releases/tag/v0.1.20",
     "licenseId": null,
-    "licenseUrl": null
+    "licenseUrl": null,
+    "curated": true
   },
   {
     "id": "alexbeav-fm4-recomp",

@@ -3661,13 +3661,13 @@ export const GAMES: Record<string, GameMeta> = {
     },
   },
   'breath-of-fire-3': {
-    releasedAt: '2001-05-24',
+    releasedAt: '1997-09-11',
     developer: 'Capcom',
-    publisher: 'Ubi Soft',
+    publisher: 'Capcom',
     genres: ['RPG'],
     summary: {
-      pt: "Ryu, um jovem que se transforma em dragão, cresce ao longo de uma jornada contra uma ordem que caçou sua espécie; versão de PC lançada na China.",
-      en: "Ryu, a boy who turns into a dragon, grows up on a journey against an order that hunted his kind; this is the PC version released in China.",
+      pt: "Ryu, um jovem que se transforma em dragão, cresce ao longo de uma jornada contra uma ordem que caçou sua espécie.",
+      en: "Ryu, a boy who turns into a dragon, grows up on a journey against an order that hunted his kind.",
     },
   },
   'mario-party-2': {
@@ -3758,6 +3758,86 @@ export const GAMES: Record<string, GameMeta> = {
     summary: {
       pt: "Afro busca vingança pela morte do pai, com cortes que fatiam os inimigos e o estilo do anime.",
       en: "Afro seeks revenge for his father's death, with sword cuts that slice enemies apart and the anime's style.",
+    },
+  },
+  'burnout-dominator': {
+    releasedAt: '2007-03-06',
+    developer: 'EA UK',
+    publisher: 'Electronic Arts',
+    genres: ['Corrida'],
+    summary: {
+      pt: "A série volta a focar na corrida: o turbo enche com direção arriscada e pode ser encadeado, e o Crash Mode dos anteriores sai.",
+      en: "The series goes back to racing: boost fills with risky driving and can be chained, and the Crash Mode of earlier games is gone.",
+    },
+  },
+  'metroid-prime-trilogy': {
+    releasedAt: '2009-08-24',
+    developer: 'Retro Studios',
+    publisher: 'Nintendo',
+    genres: ['Ação e aventura', 'Tiro em primeira pessoa'],
+    summary: {
+      pt: "Os três Metroid Prime numa coleção para o Wii, todos com a mira pelo Wii Remote que estreou em Metroid Prime 3.",
+      en: "The three Metroid Prime games in one Wii collection, all with the Wii Remote aiming introduced in Metroid Prime 3.",
+    },
+  },
+  'midnight-club-3-remix': {
+    releasedAt: '2006-03-13',
+    developer: 'Rockstar San Diego',
+    publisher: 'Rockstar Games',
+    genres: ['Corrida', 'Mundo aberto'],
+    summary: {
+      pt: "Corridas de rua em cidades abertas, com carros e motos licenciados e personalização no estilo da revista DUB; a Remix soma Tóquio e mais veículos.",
+      en: "Street racing across open cities, with licensed cars and bikes and customisation in the style of DUB magazine; Remix adds Tokyo and more vehicles.",
+    },
+  },
+  'forza-motorsport': {
+    releasedAt: '2005-05-03',
+    developer: 'Turn 10 Studios',
+    publisher: 'Microsoft Game Studios',
+    genres: ['Corrida', 'Simulação'],
+    summary: {
+      pt: "O primeiro Forza: simulação de corrida com centenas de carros licenciados, danos visíveis e corridas online pelo Xbox Live.",
+      en: "The first Forza: a racing simulation with hundreds of licensed cars, visible damage and online races over Xbox Live.",
+    },
+  },
+  'rainbow-six-3': {
+    releasedAt: '2003-10-28',
+    developer: 'Ubisoft Montreal',
+    publisher: 'Ubisoft',
+    genres: ['Tiro em primeira pessoa', 'Estratégia'],
+    summary: {
+      pt: "A equipe antiterrorismo Rainbow em missões táticas, na versão própria do Xbox, com ordens dadas por voz pelo headset.",
+      en: "The Rainbow counter-terrorism team on tactical missions, in the Xbox's own version, with orders given by voice through the headset.",
+    },
+  },
+  'gta-liberty-city-stories': {
+    releasedAt: '2005-10-25',
+    developer: 'Rockstar Leeds',
+    publisher: 'Rockstar Games',
+    genres: ['Ação e aventura', 'Mundo aberto'],
+    summary: {
+      pt: "Toni Cipriani sobe na máfia de Liberty City em 1998, três anos antes de GTA III e na mesma cidade.",
+      en: "Toni Cipriani rises through Liberty City's Mafia in 1998, three years before GTA III and in the same city.",
+    },
+  },
+  'vagrant-story': {
+    releasedAt: '2000-02-10',
+    developer: 'Square',
+    publisher: 'Square',
+    genres: ['RPG de ação'],
+    summary: {
+      pt: "Ashley Riot persegue um líder de seita pela cidade amaldiçoada de Leá Monde, num combate que mira cada parte do corpo do inimigo.",
+      en: "Ashley Riot pursues a cult leader through the cursed city of Leá Monde, in combat that targets each part of an enemy's body.",
+    },
+  },
+  'fire-emblem-sacred-stones': {
+    releasedAt: '2004-10-07',
+    developer: 'Intelligent Systems',
+    publisher: 'Nintendo',
+    genres: ['RPG tático'],
+    summary: {
+      pt: "Os gêmeos Eirika e Ephraim enfrentam um império que caiu sob a influência de pedras antigas, com mapa-múndi e classes que se ramificam.",
+      en: "The twins Eirika and Ephraim face an empire that has fallen under the sway of ancient stones, with a world map and branching classes.",
     },
   },
   wet: {
