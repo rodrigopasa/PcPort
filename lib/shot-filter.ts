@@ -202,6 +202,10 @@ const REJECTED: string[] = [
   "https://raw.githubusercontent.com/TekRantGaming/simpsons-wrestling-recompiled/master/docs/images/launcher-game.jpg",
   "https://raw.githubusercontent.com/TekRantGaming/simpsons-wrestling-recompiled/master/docs/images/launcher-display.jpg",
   "https://raw.githubusercontent.com/TekRantGaming/simpsons-wrestling-recompiled/master/docs/images/launcher-graphics.jpg",
+  // Reviewed on contact sheets on 2026-12-29: a before-and-after pair and settings screens.
+  "https://raw.githubusercontent.com/rages4calm/BreathOfFire4PSXRecomp/main/docs/images/original-and-enhanced.jpg",
+  "https://raw.githubusercontent.com/EmperorRK/TOTK-Unbound/main/docs/images/tabs/cheats.png",
+  "https://raw.githubusercontent.com/EmperorRK/TOTK-Unbound/main/docs/images/tabs/general.png",
   // Reviewed on contact sheets on 2026-12-28: settings screens, a save menu,
   // weapon icons, frames with phone touch controls, an Android launcher, and a
   // mod that puts another game's character in Skyward Sword.

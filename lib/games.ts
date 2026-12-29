@@ -3840,6 +3840,16 @@ export const GAMES: Record<string, GameMeta> = {
       en: "The twins Eirika and Ephraim face an empire that has fallen under the sway of ancient stones, with a world map and branching classes.",
     },
   },
+  'breath-of-fire-4': {
+    releasedAt: '2000-04-27',
+    developer: 'Capcom',
+    publisher: 'Capcom',
+    genres: ['RPG'],
+    summary: {
+      pt: "Ryu e a princesa Nina procuram a irmã dela, enquanto Fou-lu, um imperador de séculos atrás, desperta para retomar o trono.",
+      en: "Ryu and Princess Nina search for her sister, while Fou-lu, an emperor from centuries past, awakens to reclaim his throne.",
+    },
+  },
   wet: {
     releasedAt: '2009-09-15',
     developer: 'Artificial Mind and Movement',

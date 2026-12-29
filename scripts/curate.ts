@@ -954,6 +954,8 @@ const CURATED: Record<string, Curation> = {
   "Guuzzeji/otogi-xunchain": { game: "otogi", title: "Otogi: Myth of Demons", console: "Xbox", mechanism: "recompiled" },
   "efm-games/scarface-recomp": { game: "scarface-twiy", title: "Scarface: The World Is Yours", console: "Xbox", mechanism: "recompiled" },
 
+  // Twenty-second batch, 29 December.
+  "rages4calm/BreathOfFire4PSXRecomp": { game: "breath-of-fire-4", title: "Breath of Fire IV", console: "PlayStation", mechanism: "recompiled" },
   // Twenty-first batch, 28 December. GunRun gathers the Metal Slug series and Ultimate
   // No Mercy is a mod, so neither takes a game record; Zebes boots no game yet.
   "JR3DFUL/HALBERD": { game: "kirby-64", title: "Kirby 64: The Crystal Shards", console: "Nintendo 64", mechanism: "recompiled" },
