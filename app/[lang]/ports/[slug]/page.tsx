@@ -369,7 +369,7 @@ export default async function HubPage({ params }: { params: Params }) {
           <p className="mt-4 text-[12px] text-faint">{t.ownCopy}</p>
         </section>
 
-        <Ad unit={1} className="mt-12" />
+        <Ad className="mt-12" />
 
         {game ? (
           <section className="mt-14 max-w-[68ch]">
@@ -381,7 +381,7 @@ export default async function HubPage({ params }: { params: Params }) {
           </section>
         ) : null}
 
-        <Ad unit={2} className="mt-12" />
+        <Ad className="mt-12" />
       </main>
 
       <SiteFooter lang={lang} />

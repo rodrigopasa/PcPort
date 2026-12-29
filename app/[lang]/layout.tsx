@@ -3,8 +3,9 @@ import { notFound } from 'next/navigation'
 import { Archivo, Spline_Sans_Mono } from 'next/font/google'
 import { isLang, SITE, SITE_NAME, DICT } from '@/lib/i18n'
 import { ServiceWorker } from '@/components/ServiceWorker'
-import Script from 'next/script'
 import { AdsRuntime } from '@/components/Ads'
+import Script from 'next/script'
+import { AD_CLIENT } from '@/lib/ads'
 import { consentBootstrap } from '@/lib/consent'
 import '../globals.css'
 
@@ -50,6 +51,9 @@ export async function generateMetadata({
     appleWebApp: { capable: true, title: SITE_NAME, statusBarStyle: 'black-translucent' },
     icons: { icon: '/icon.svg', apple: '/icon.svg' },
     robots: { index: true, follow: true, 'max-image-preview': 'large', 'max-snippet': -1 },
+    // How AdSense confirms the site is this account's: the script itself is
+    // loaded after hydration (components/Ads.tsx), so it is not in the HTML.
+    other: { 'google-adsense-account': AD_CLIENT },
   }
 }
 
@@ -85,8 +89,8 @@ export default async function LangLayout({
         </a>
         {children}
         <ServiceWorker />
-        {/* Before any Google code: the JoinAds script loads Analytics and Ad
-            Manager itself, and both read their consent defaults from here. */}
+        {/* Before anything of Google's: AdSense reads its consent defaults
+            from here, and AdsRuntime loads it only after hydration. */}
         <Script id="consent-defaults" strategy="beforeInteractive">
           {consentBootstrap()}
         </Script>

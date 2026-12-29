@@ -191,9 +191,9 @@ export default async function Home({ params }: { params: Promise<{ lang: string 
 
       <main id="conteudo">
         <h2 className="sr-only">{lang === 'pt' ? 'Todos os ports' : 'Every port'}</h2>
-        <Ad unit={1} className="my-8" />
+        <Ad className="my-8" />
         <Matrix entries={toMatrixRows(entries)} lang={lang} />
-        <Ad unit={8} className="my-10" />
+        <Ad className="my-10" />
       </main>
       <SiteFooter lang={lang} />
     </>

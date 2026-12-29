@@ -13,7 +13,7 @@ import { ConsentLink } from './Consent'
  * public/sw.js. Change one of those and this page changes with it.
  */
 
-const UPDATED = { pt: '22 de dezembro de 2026', en: '22 December 2026' }
+const UPDATED = { pt: '28 de dezembro de 2026', en: '28 December 2026' }
 
 const META = {
   pt: {
@@ -51,17 +51,13 @@ type Row = [string, string, string, string]
 const STORAGE: Record<Lang, Row[]> = {
   pt: [
     ['pcport-consent', 'PCPort, no seu aparelho', 'Guarda a sua escolha de cookies', '12 meses'],
-    ['navegation, _idpg', 'JoinAds', 'Quantas páginas você viu hoje e qual é a atual, para o preço dos anúncios', 'navegation: 24 horas'],
     ['Cache do app', 'PCPort, no seu aparelho', 'Abrir páginas já vistas sem internet', 'Até limpar o navegador'],
-    ['_ga, _ga_*', 'Google Analytics', 'Medição de audiência (só com permissão)', 'Até 2 anos'],
-    ['Cookies de anúncio', 'Google', 'Entregar, limitar repetição e medir anúncios', 'Definido pelo Google'],
+    ['Cookies de anúncio', 'Google AdSense', 'Entregar, limitar repetição e medir anúncios; personalizar, só com permissão', 'Definido pelo Google'],
   ],
   en: [
     ['pcport-consent', 'PCPort, on your device', 'Keeps your cookie choice', '12 months'],
-    ['navegation, _idpg', 'JoinAds', 'How many pages you saw today and which one is current, to price the ads', 'navegation: 24 hours'],
     ['App cache', 'PCPort, on your device', 'Open pages already seen without a connection', 'Until you clear the browser'],
-    ['_ga, _ga_*', 'Google Analytics', 'Audience measurement (only with permission)', 'Up to 2 years'],
-    ['Ad cookies', 'Google', 'Serve ads, cap repetition and measure them', 'Set by Google'],
+    ['Ad cookies', 'Google AdSense', 'Serve ads, cap repetition and measure them; personalise, only with permission', 'Set by Google'],
   ],
 }
 
@@ -103,8 +99,8 @@ export async function PrivacyPage({ lang }: { lang: Lang }) {
           <h2 className={h2}>{pt ? 'Sua escolha de cookies' : 'Your cookie choice'}</h2>
           <p className={p}>
             {pt
-              ? 'Na primeira visita, uma faixa no pé da página pergunta se você aceita dois usos, cada um com a sua opção: a medição de audiência e os anúncios personalizados. Recusar tem o mesmo peso que aceitar, e o site funciona igual nos dois casos. Enquanto você não escolhe, os dois ficam desligados.'
-              : 'On your first visit, a bar at the foot of the page asks whether you accept two uses, each with its own option: audience measurement and personalised ads. Declining weighs the same as accepting, and the site works the same either way. Until you choose, both stay off.'}
+              ? 'Na primeira visita, uma faixa no pé da página pergunta se você aceita anúncios personalizados. Recusar tem o mesmo peso que aceitar, e o site funciona igual nos dois casos. Enquanto você não escolhe, a personalização fica desligada.'
+              : 'On your first visit, a bar at the foot of the page asks whether you accept personalised ads. Declining weighs the same as accepting, and the site works the same either way. Until you choose, personalisation stays off.'}
           </p>
           <p className={p}>
             {pt
@@ -129,8 +125,8 @@ export async function PrivacyPage({ lang }: { lang: Lang }) {
           <h3 className="mt-8 text-[15px] font-semibold text-ink">{pt ? 'Anúncios' : 'Ads'}</h3>
           <p className={p}>
             {pt
-              ? 'Os anúncios mantêm o site grátis. São vendidos pela JoinAds, cujo script carrega o Google Ad Manager e o Google Analytics, e aparecem com ou sem a sua permissão:'
-              : 'Ads keep the site free. They are sold by JoinAds, whose script loads Google Ad Manager and Google Analytics, and they appear with or without your permission:'}
+              ? 'Os anúncios mantêm o site grátis. Vêm do Google AdSense e aparecem com ou sem a sua permissão:'
+              : 'Ads keep the site free. They come from Google AdSense and appear with or without your permission:'}
           </p>
           <ul className={ul}>
             <li>
@@ -142,11 +138,6 @@ export async function PrivacyPage({ lang }: { lang: Lang }) {
               {pt
                 ? 'Com permissão (LGPD, art. 7º, I), o Google pode escolher o anúncio pelo seu histórico de navegação.'
                 : 'With permission (LGPD art. 7, I), Google may choose the ad from your browsing history.'}
-            </li>
-            <li>
-              {pt
-                ? 'O script da JoinAds registra, em toda página, o endereço dela, de onde você veio, o país e como cada anúncio foi exibido, e guarda no navegador quantas páginas você viu no dia. É a contagem que a rede usa para precificar e pagar os anúncios, por interesse legítimo, e não leva nome nem e-mail.'
-                : 'On every page, the JoinAds script records its address, where you came from, the country and how each ad was shown, and keeps in the browser how many pages you saw that day. That is the count the network uses to price and pay for the ads, on the basis of legitimate interest, and it carries no name or email.'}
             </li>
           </ul>
           <p className={p}>
@@ -160,13 +151,8 @@ export async function PrivacyPage({ lang }: { lang: Lang }) {
           <h3 className="mt-8 text-[15px] font-semibold text-ink">{pt ? 'Medição de audiência' : 'Audience measurement'}</h3>
           <p className={p}>
             {pt
-              ? 'O Google Analytics nos diz quais páginas são lidas e de onde vêm as visitas, para sabermos o que vale melhorar. Com a sua permissão, ele grava cookies próprios. Sem ela, funciona no modo de consentimento do Google: não grava cookies e envia apenas sinais sem identificador, que o Google usa para estimativas agregadas.'
-              : 'Google Analytics tells us which pages are read and where visits come from, so we know what is worth improving. With your permission, it sets its own cookies. Without it, it runs in Google’s consent mode: it sets no cookies and sends only signals with no identifier, which Google uses for aggregate estimates.'}
-          </p>
-          <p className={p}>
-            {pt
-              ? 'A Cloudflare também conta as visitas com o Cloudflare Web Analytics, que roda com ou sem a sua escolha porque não grava cookies nem guarda nada no seu aparelho, e não identifica quem visita: só registra a página, o tempo de carregamento e de onde veio a visita, em números agregados. Usamos isso por interesse legítimo (LGPD, art. 7º, IX), para saber se o site está rápido.'
-              : 'Cloudflare also counts visits with Cloudflare Web Analytics, which runs whatever you choose because it sets no cookies, stores nothing on your device and does not identify visitors: it records only the page, its load time and where the visit came from, as aggregate numbers. We use it on the basis of legitimate interest (LGPD art. 7, IX), to know whether the site is fast.'}
+              ? 'Contamos as visitas só com o Cloudflare Web Analytics, que roda com ou sem a sua escolha porque não grava cookies nem guarda nada no seu aparelho, e não identifica quem visita: só registra a página, o tempo de carregamento e de onde veio a visita, em números agregados. Usamos isso por interesse legítimo (LGPD, art. 7º, IX), para saber se o site está rápido.'
+              : 'Visits are counted only with Cloudflare Web Analytics, which runs whatever you choose because it sets no cookies, stores nothing on your device and does not identify visitors: it records only the page, its load time and where the visit came from, as aggregate numbers. We use it on the basis of legitimate interest (LGPD art. 7, IX), to know whether the site is fast.'}
           </p>
 
           <h3 className="mt-8 text-[15px] font-semibold text-ink">{pt ? 'Formulário de contribuição' : 'Contribution form'}</h3>
@@ -208,8 +194,7 @@ export async function PrivacyPage({ lang }: { lang: Lang }) {
 
           <h2 className={h2}>{pt ? 'Com quem os dados são compartilhados' : 'Who the data is shared with'}</h2>
           <ul className={ul}>
-            <li>{pt ? 'Google: anúncios (Ad Manager) e medição (Analytics).' : 'Google: ads (Ad Manager) and measurement (Analytics).'}</li>
-            <li>{pt ? 'JoinAds: venda e exibição dos anúncios, e contagem de visualizações.' : 'JoinAds: ad sales and serving, and view counting.'}</li>
+            <li>{pt ? 'Google: anúncios (AdSense).' : 'Google: ads (AdSense).'}</li>
             <li>{pt ? 'Cloudflare: entrega e proteção do site, e contagem de visitas sem cookies.' : 'Cloudflare: delivery and protection of the site, and cookieless visit counts.'}</li>
             <li>{pt ? 'GitHub: só o conteúdo técnico dos envios do formulário, sem nome nem e-mail.' : 'GitHub: only the technical content of form submissions, without name or email.'}</li>
           </ul>
@@ -240,8 +225,8 @@ export async function PrivacyPage({ lang }: { lang: Lang }) {
           </p>
           <p className={p}>
             {pt
-              ? 'Os dados de anúncios e de medição guardados pelo Google não chegam até nós ligados a você: para eles, use também as ferramentas do próprio Google, como '
-              : 'The ad and measurement data Google keeps does not reach us tied to you: for it, also use Google’s own tools, such as '}
+              ? 'Os dados de anúncios guardados pelo Google não chegam até nós ligados a você: para eles, use também as ferramentas do próprio Google, como '
+              : 'The ad data Google keeps does not reach us tied to you: for it, also use Google’s own tools, such as '}
             <a className={a} href="https://myadcenter.google.com/" rel="noopener">
               {pt ? 'Minha Central de Anúncios' : 'My Ad Center'}
             </a>
