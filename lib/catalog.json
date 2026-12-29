@@ -289,7 +289,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 2694,
+    "stars": 2695,
     "description": "Native PC port of P.T. (runs from your own PS4 game files)",
     "version": "v1.1.8",
     "releasedAt": "2026-12-29",
@@ -371,7 +371,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 259,
+    "stars": 263,
     "description": "Fan project that recompiles the Metal Slug games into native PC programs, with widescreen, 60fps, HDR and training tools in one launcher. No ROMs included.",
     "version": "v1.0.3",
     "releasedAt": "2026-12-29",
@@ -417,10 +417,10 @@
     ],
     "stars": 132,
     "description": "Riders Rebuilt: Sonic Riders (GameCube) running natively on Windows, Linux / Steam Deck, Mac, Android, iPhone / iPad and Switch, plus Switch 2 and PS5 alphas. 8-player online crossplay (beta), widescreen, high FPS, HD textures, mods, custom music, new gear and time leaderboards. Bring your own disc image; no game data included.",
-    "version": "v0.16.6",
+    "version": "v0.16.7",
     "releasedAt": "2026-12-29",
-    "sizeBytes": 141657987,
-    "releaseUrl": "https://github.com/teclilla18/sonic-riders-recomp/releases/tag/v0.16.6",
+    "sizeBytes": 143181699,
+    "releaseUrl": "https://github.com/teclilla18/sonic-riders-recomp/releases/tag/v0.16.7",
     "licenseId": "MPL-2.0",
     "licenseUrl": "https://api.github.com/licenses/mpl-2.0",
     "curated": true
@@ -583,10 +583,10 @@
     ],
     "stars": 54,
     "description": "Native Linux port of the Xenosaga trilogy (PS2), built from the OpokXeno decompilations with AI assistance (Claude). One launcher and AppImage; bring your own discs. No game data included.",
-    "version": "v0.1.11",
+    "version": "v0.1.12",
     "releasedAt": "2026-12-29",
-    "sizeBytes": 101759480,
-    "releaseUrl": "https://github.com/xenosagaport/xenosaga-trilogy-port/releases/tag/v0.1.11",
+    "sizeBytes": 101763576,
+    "releaseUrl": "https://github.com/xenosagaport/xenosaga-trilogy-port/releases/tag/v0.1.12",
     "licenseId": "GPL-3.0",
     "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
     "curated": true
@@ -650,7 +650,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 123,
+    "stars": 124,
     "description": "Army of Two (Army of 2) 2008 [Xbox360] game Cross-platform OS static recompilation project on native Vulkan render.",
     "version": "2.2",
     "releasedAt": "2026-12-29",
@@ -1121,7 +1121,7 @@
       "macOS",
       "iOS"
     ],
-    "stars": 94,
+    "stars": 93,
     "description": "Unofficial static recompilation of the Xbox 360 version of Need for Speed: Carbon (2006): a native port for Steam Deck, Steam Machine, Steam Frame, Linux and Mac, plus a Windows beta (iPhone/iPad: sideload the experimental IPA or build it yourself). Bring your own disc: no game files included. Not affiliated with EA or Valve.",
     "version": "v0.1.5",
     "releasedAt": "2026-12-29",
@@ -1191,6 +1191,29 @@
     "sizeBytes": 315806923,
     "releaseUrl": "https://github.com/ChunchunQ/fifa09-recomp/releases/tag/v2026.12.29.2011",
     "licenseId": "NOASSERTION",
+    "licenseUrl": null,
+    "curated": true
+  },
+  {
+    "id": "florinp93-hells-gate-recomp",
+    "repo": "florinp93/hells-gate-recomp",
+    "title": "Dante's Inferno",
+    "game": "dantes-inferno",
+    "author": "florinp93",
+    "console": "Xbox 360",
+    "mechanism": "recompiled",
+    "platforms": [
+      "Windows",
+      "Linux",
+      "Android"
+    ],
+    "stars": 1056,
+    "description": "Xbox 360 to PC port of Dante's Inferno using ReXGlue (static recompilation)",
+    "version": "v0.8.9-beta",
+    "releasedAt": "2026-12-29",
+    "sizeBytes": 34172715,
+    "releaseUrl": "https://github.com/florinp93/hells-gate-recomp/releases/tag/v0.8.9-beta",
+    "licenseId": null,
     "licenseUrl": null,
     "curated": true
   },
@@ -1334,7 +1357,7 @@
       "macOS"
     ],
     "stars": 162,
-    "description": "Native Windows port of an Xbox game, built by static recompilation with a hand-written runtime. Requires your own copy of the game.",
+    "description": "Native Windows, macOS, Linux and Steam Deck port of an Xbox fighting game, built by static recompilation with a hand-written runtime and rollback netcode. Requires your own copy of the game.",
     "version": "v0.8.3",
     "releasedAt": "2026-12-28",
     "sizeBytes": 220158679,
@@ -1356,7 +1379,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 1058,
+    "stars": 1061,
     "description": "A static recompilation project for Windows, MacOS and Linux (x86-64), built on the ReXGlue SDK.",
     "version": "v1.0.9",
     "releasedAt": "2026-12-28",
@@ -1613,7 +1636,7 @@
       "Android",
       "iOS"
     ],
-    "stars": 86,
+    "stars": 87,
     "description": "Static recompilation of WWE '12 (Xbox 360) for PC and Android. Native Vulkan / DirectX 12 / DirectX 11 renderer that still follows the Xbox 360 GPU model. Bring your own game.",
     "version": "v2.1.0",
     "releasedAt": "2026-12-28",
@@ -1751,7 +1774,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 101,
+    "stars": 103,
     "description": "Heavily optimized Bloodborne (v1.09) for Windows & Linux: runs on 2 GB+ VRAM, ~1.3s respawns, near-zero stutter & unlocked FPS. Custom C++20 Vulkan 1.3 renderer with 152 native shaders, Seamless Co-op, Offline Chalice Glyphs, DLAA/DLSS/FSR/XeSS, HDR10, PCSS/SSGI, Enhanced XPBD cloth, live PC menus & God Menu. Bring your own dump.",
     "version": "v1.3.8",
     "releasedAt": "2026-12-28",
@@ -2361,7 +2384,7 @@
       "Android",
       "iOS"
     ],
-    "stars": 672,
+    "stars": 671,
     "description": "PC, Android, iOS and macOS port of the ICO (PS2) decompilation (nathanialf/ico): Windows, Linux, Steam Deck, Android, iPhone via LiveContainer and Apple-silicon Mac (contributed). Contains no game data.",
     "version": "v0.12.8",
     "releasedAt": "2026-12-26",
@@ -3081,7 +3104,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 271,
+    "stars": 272,
     "description": "Mega Man X recompiled for the Super Nintendo using snesrecomp · Part of the R.A.I.D. community",
     "version": "v2.5.0",
     "releasedAt": "2026-12-25",
@@ -3190,7 +3213,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 595,
+    "stars": 598,
     "description": "Static recompilation of Metroid Dread (Switch, 2.1.0) for Windows, Linux and Steam Deck. Bring your own dump: no game files, keys or dumping tools included.",
     "version": "v0.8.0",
     "releasedAt": "2026-12-25",
@@ -3209,7 +3232,7 @@
     "console": "Nintendo 64",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 44,
+    "stars": 45,
     "description": "No Mercy non-matching decompilation and recompliation modified to fit up to 32 wrestlers on the screen at the same time, support for all WM2000 and Revenge wrestlers (plus arenas), commentary, and more.",
     "version": "v0.88.1",
     "releasedAt": "2026-12-25",
@@ -3760,7 +3783,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 1853,
+    "stars": 1854,
     "description": "Static recompilation of Donkey Kong Bananza (Switch 2) to native Windows and Linux with Vulkan. 0.7.0 out: ambient occlusion, FXAA, XeSS, high-res and far shadows, NVIDIA Reflex, DLSS model choice, DLSS and AMD FSR 4 frame generation on Linux, RomFS straight from .nup. Requirements: docs/requirements.md. Roadmap: #10. No game files included.",
     "version": "v0.7.3",
     "releasedAt": "2026-12-23",
@@ -3931,7 +3954,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 34596,
+    "stars": 34595,
     "description": "PlayStation 4 emulator for Windows, Linux, macOS and FreeBSD written in C++",
     "version": "v.0.22.0",
     "releasedAt": "2026-12-23",
@@ -3975,7 +3998,7 @@
       "Android",
       "iOS"
     ],
-    "stars": 361,
+    "stars": 362,
     "description": "A PC port of Downhill Domination (PS2), built on a matching decompilation. Bring your own disc.",
     "version": "v0.9.0",
     "releasedAt": "2026-12-22",
@@ -4230,7 +4253,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 50,
+    "stars": 51,
     "description": "metal-gear-solid: source for the standalone setup release candidate",
     "version": "v0.1.5",
     "releasedAt": "2026-12-21",
@@ -4461,7 +4484,7 @@
     "console": "Nintendo Switch",
     "mechanism": "emulator",
     "platforms": [],
-    "stars": 442,
+    "stars": 443,
     "description": "Static ARM64 to x86 recompiler (GPLv3)",
     "version": null,
     "releasedAt": "2026-12-20",
@@ -4529,7 +4552,7 @@
     "platforms": [
       "Linux"
     ],
-    "stars": 113,
+    "stars": 114,
     "description": "Beta Windows/Linux recompilation port of True Crime: New York City (Xbox US & PAL)",
     "version": "v1.0.5",
     "releasedAt": "2026-12-20",
@@ -4661,7 +4684,7 @@
       "Android",
       "iOS"
     ],
-    "stars": 993,
+    "stars": 992,
     "description": "Multiplatform and Feature-rich Port based on PSX decompilation of Silent Hill 1 made with Claude and Psycross. Still in beta and is in active development.",
     "version": "final-beta",
     "releasedAt": "2026-12-19",
@@ -4775,7 +4798,7 @@
       "Android",
       "iOS"
     ],
-    "stars": 6758,
+    "stars": 6759,
     "description": "Dusklight brings a classic adventure to PC and mobile platforms with a variety of fixes and improvements.",
     "version": "v2.0.4",
     "releasedAt": "2026-12-18",
@@ -4973,7 +4996,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 812,
+    "stars": 813,
     "description": "",
     "version": "1.7.0",
     "releasedAt": "2026-12-17",
@@ -5539,7 +5562,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 213,
+    "stars": 212,
     "description": "Fan mod of Dino Crisis (PS1). It brings a modern Resident evil Remakes like over-the-shoulder camera, updated controls, visual/gameplay improvements, and plenty of Quality of Life settings to customize the experience to your liking.",
     "version": "v1.08",
     "releasedAt": "2026-12-12",
@@ -5732,7 +5755,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 6131,
+    "stars": 6130,
     "description": "Bloodborne running natively on Windows 10/11: launcher in 13 languages, DLSS, FSR 3.1/4, unlocked FPS, cheats, mods, one-click updates.",
     "version": "windows-v1.9.9",
     "releasedAt": "2026-12-08",
@@ -5801,29 +5824,6 @@
     "releaseUrl": "https://github.com/OpenPortroid/ArmyOfTwoRecompilation/releases/tag/v1.6.2",
     "licenseId": "MIT",
     "licenseUrl": "https://api.github.com/licenses/mit",
-    "curated": true
-  },
-  {
-    "id": "florinp93-hells-gate-recomp",
-    "repo": "florinp93/hells-gate-recomp",
-    "title": "Dante's Inferno",
-    "game": "dantes-inferno",
-    "author": "florinp93",
-    "console": "Xbox 360",
-    "mechanism": "recompiled",
-    "platforms": [
-      "Windows",
-      "Linux",
-      "Android"
-    ],
-    "stars": 1056,
-    "description": "Xbox 360 to PC port of Dante's Inferno using ReXGlue (static recompilation)",
-    "version": "v0.8.8-beta",
-    "releasedAt": "2026-12-07",
-    "sizeBytes": 34347580,
-    "releaseUrl": "https://github.com/florinp93/hells-gate-recomp/releases/tag/v0.8.8-beta",
-    "licenseId": null,
-    "licenseUrl": null,
     "curated": true
   },
   {
@@ -6477,7 +6477,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 507,
+    "stars": 508,
     "description": "GTA V (Xbox 360, TU27) static recompilation with ReXGlue",
     "version": "v0.5.0",
     "releasedAt": "2026-11-28",
@@ -7291,7 +7291,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 108,
+    "stars": 109,
     "description": "Windows x64 recompilation with up to 4K output, graphics filters, gamepad intro skip and offline menu fixes. Builds locally from your own Xbox 360 ISO. 60 FPS recommended; higher-FPS motion is not unlocked.",
     "version": "v1.6.0",
     "releasedAt": "2026-11-16",
@@ -8248,7 +8248,7 @@
     "platforms": [
       "Android"
     ],
-    "stars": 78,
+    "stars": 77,
     "description": "Naruto Shippuden: Ultimate Ninja Storm 2 - port nativo para Android (ARM64) e PC (documentação; sem arquivos do jogo)",
     "version": "v0.5.43",
     "releasedAt": "2026-11-03",
@@ -8269,7 +8269,7 @@
     "platforms": [
       "Android"
     ],
-    "stars": 123,
+    "stars": 122,
     "description": "Naruto Shippuden: Ultimate Ninja Storm 3 Full Burst (Xbox 360) rodando nativamente no Android e no PC: recompilação estática, sem emulador de CPU.",
     "version": "v0.6.16",
     "releasedAt": "2026-11-03",
@@ -8290,7 +8290,7 @@
     "platforms": [
       "Android"
     ],
-    "stars": 127,
+    "stars": 126,
     "description": "Naruto Shippuden: Ultimate Ninja Storm Generations (Xbox 360) rodando nativamente no Android e no PC: recompilação estática, sem emulador de CPU.",
     "version": "v0.4.16",
     "releasedAt": "2026-11-03",
@@ -8311,7 +8311,7 @@
     "platforms": [
       "Android"
     ],
-    "stars": 71,
+    "stars": 70,
     "description": "Naruto Storm 4 MOD (sobre o Ultimate Ninja Storm Revolution) - port nativo para Android (ARM64) e PC (sem arquivos do jogo)",
     "version": "v1.1.11",
     "releasedAt": "2026-11-03",
@@ -8380,7 +8380,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 279,
+    "stars": 278,
     "description": "",
     "version": "v0.4.2-beta",
     "releasedAt": "2026-11-01",
@@ -8839,7 +8839,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 4361,
+    "stars": 4362,
     "description": "Bloodborne (v1.09) running natively on Linux and Windows: the game's x86-64 code runs as is, GPU side translated to Vulkan; FSR 4 / DLSS, co-op (BBSC). Bring your own dump.",
     "version": "0.7",
     "releasedAt": "2026-10-28",
@@ -9315,7 +9315,7 @@
     "console": "Xbox 360",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 463,
+    "stars": 464,
     "description": "Call of Duty 3 (Xbox 360) static recompilation: host runtime, tools and notes",
     "version": null,
     "releasedAt": "2026-10-21",
