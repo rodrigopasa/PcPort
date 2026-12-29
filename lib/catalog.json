@@ -51,14 +51,15 @@
     "platforms": [
       "Windows",
       "Linux",
+      "macOS",
       "Android"
     ],
     "stars": 1405,
     "description": "A cozy life-simulation and sandbox builder with fantastical creatures (Switch 2), recompiled to run natively on Windows, Linux and macOS. Multiplayer, all events, modding, enhancements and more.",
-    "version": "v0.28.9",
+    "version": "v0.28.10",
     "releasedAt": "2026-12-29",
-    "sizeBytes": 239389123,
-    "releaseUrl": "https://github.com/Dittobyte/Recompia/releases/tag/v0.28.9",
+    "sizeBytes": 239451526,
+    "releaseUrl": "https://github.com/Dittobyte/Recompia/releases/tag/v0.28.10",
     "licenseId": "GPL-3.0",
     "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
     "curated": true
@@ -76,7 +77,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 43,
+    "stars": 44,
     "description": "Unofficial PC port of Kirby 64: The Crystal Shards with co-op for up to four players. Recompiled from your own USA ROM; the game is not included.",
     "version": "v0.3.9",
     "releasedAt": "2026-12-29",
@@ -243,7 +244,7 @@
     "console": "Xbox",
     "mechanism": "in-progress",
     "platforms": [],
-    "stars": 277,
+    "stars": 278,
     "description": "Halo 2 decompilation, complete: the retail original Xbox game (2004) as readable C/C++ source, all 11,326 functions matching byte for byte, with a native PC port for Windows, Mac, Linux and Android. No game files; bring your own disc.",
     "version": null,
     "releasedAt": "2026-12-29",
@@ -367,7 +368,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 244,
+    "stars": 245,
     "description": "Fan project that recompiles the Metal Slug games into native PC programs, with widescreen, 60fps, HDR and training tools in one launcher. No ROMs included.",
     "version": "v1.0.3",
     "releasedAt": "2026-12-29",
@@ -556,7 +557,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 171,
+    "stars": 172,
     "description": "Recompilation of Dragon Quest VIII (PS2) to run natively on PC and Mac.",
     "version": "496e32b",
     "releasedAt": "2026-12-29",
@@ -1062,6 +1063,72 @@
     "curated": true
   },
   {
+    "id": "nlwstein-skullburglar",
+    "repo": "nlwstein/skullburglar",
+    "title": "50 Cent: Blood on the Sand",
+    "game": "50-cent-blood-on-the-sand",
+    "author": "nlwstein",
+    "console": "Xbox 360",
+    "mechanism": "recompiled",
+    "platforms": [],
+    "stars": 87,
+    "description": "Native PC, Mac and Steam Deck port of 50 Cent: Blood on the Sand (Xbox 360), statically recompiled with ReXGlue. Download: https://skullburglar.stz.sh",
+    "version": null,
+    "releasedAt": "2026-12-29",
+    "sizeBytes": null,
+    "releaseUrl": "https://github.com/nlwstein/skullburglar/releases",
+    "licenseId": "NOASSERTION",
+    "licenseUrl": null,
+    "curated": true
+  },
+  {
+    "id": "zeldawwhdrecomp-zeldawwhdrecomp",
+    "repo": "ZeldaWWHDRecomp/ZeldaWWHDRecomp",
+    "title": "The Legend of Zelda: The Wind Waker HD",
+    "game": "wind-waker-hd",
+    "author": "ZeldaWWHDRecomp",
+    "console": "Wii U",
+    "mechanism": "native",
+    "platforms": [
+      "Windows",
+      "Linux",
+      "macOS",
+      "Android"
+    ],
+    "stars": 2093,
+    "description": "Zelda Wind Waker HD Recomp",
+    "version": "v0.6.3",
+    "releasedAt": "2026-12-29",
+    "sizeBytes": 459425139,
+    "releaseUrl": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/tag/v0.6.3",
+    "licenseId": "MPL-2.0",
+    "licenseUrl": "https://api.github.com/licenses/mpl-2.0",
+    "curated": true
+  },
+  {
+    "id": "speedbreakerproject-speedbreaker-carbon",
+    "repo": "SpeedBreakerProject/speedbreaker-carbon",
+    "title": "Need for Speed: Carbon",
+    "game": "nfs-carbon",
+    "author": "SpeedBreakerProject",
+    "console": "Xbox 360",
+    "mechanism": "recompiled",
+    "platforms": [
+      "Linux",
+      "macOS",
+      "iOS"
+    ],
+    "stars": 94,
+    "description": "Unofficial static recompilation of the Xbox 360 version of Need for Speed: Carbon (2006): a native port for Steam Deck, Steam Machine, Steam Frame, Linux and Mac, plus a Windows beta (iPhone/iPad: sideload the experimental IPA or build it yourself). Bring your own disc: no game files included. Not affiliated with EA or Valve.",
+    "version": "v0.1.5",
+    "releasedAt": "2026-12-29",
+    "sizeBytes": 213558068,
+    "releaseUrl": "https://github.com/SpeedBreakerProject/speedbreaker-carbon/releases/tag/v0.1.5",
+    "licenseId": "GPL-3.0",
+    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
+    "curated": true
+  },
+  {
     "id": "henrykun55-celosia",
     "repo": "HenryKun55/celosia",
     "title": "Shadow of the Colossus",
@@ -1223,7 +1290,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 1053,
+    "stars": 1054,
     "description": "A static recompilation project for Windows, MacOS and Linux (x86-64), built on the ReXGlue SDK.",
     "version": "v1.0.9",
     "releasedAt": "2026-12-28",
@@ -1245,7 +1312,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 429,
+    "stars": 430,
     "description": "Experimental static recompilation of Mario Kart 8 Deluxe 4.0.1 for Windows x64 and Linux amd64. Native Vulkan runtime, Mii creator, online play and Steam rooms. Bring your own game files and keys: no ROMs, assets or keys included.",
     "version": "v0.9.3",
     "releasedAt": "2026-12-28",
@@ -1268,7 +1335,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 330,
+    "stars": 331,
     "description": "Def Jam: Fight for NY statically recompiled from Xbox for Windows, macOS, Linux and Steam Deck, with modern controls, widescreen and mod support. Bring your own USA Xbox dump.",
     "version": "v1.4.0",
     "releasedAt": "2026-12-28",
@@ -1414,7 +1481,7 @@
     "console": "PlayStation 2",
     "mechanism": "native",
     "platforms": [],
-    "stars": 49,
+    "stars": 50,
     "description": "Unofficial PC port of Rogue Galaxy (PS2), built from your own disc. Beta.",
     "version": null,
     "releasedAt": "2026-12-28",
@@ -1514,25 +1581,6 @@
     "curated": true
   },
   {
-    "id": "nlwstein-skullburglar",
-    "repo": "nlwstein/skullburglar",
-    "title": "50 Cent: Blood on the Sand",
-    "game": "50-cent-blood-on-the-sand",
-    "author": "nlwstein",
-    "console": "Xbox 360",
-    "mechanism": "recompiled",
-    "platforms": [],
-    "stars": 87,
-    "description": "Native PC, Mac and Steam Deck port of 50 Cent: Blood on the Sand (Xbox 360), statically recompiled with ReXGlue. Download: https://skullburglar.stz.sh",
-    "version": null,
-    "releasedAt": "2026-12-28",
-    "sizeBytes": null,
-    "releaseUrl": "https://github.com/nlwstein/skullburglar/releases",
-    "licenseId": "NOASSERTION",
-    "licenseUrl": null,
-    "curated": true
-  },
-  {
     "id": "alondero-automobililamborghini-recomp",
     "repo": "alondero/automobililamborghini-recomp",
     "title": "Automobili Lamborghini",
@@ -1615,7 +1663,7 @@
       "Android",
       "iOS"
     ],
-    "stars": 790,
+    "stars": 791,
     "description": "Unofficial static recompilation of the Xbox 360 version of Need for Speed: Most Wanted (2005): a native port for Steam Deck, Steam Machine, Steam Frame, Linux and Mac, plus Windows and Android betas (iPhone/iPad: sideload the experimental IPA or build it yourself). Bring your own disc: no game files included. Not affiliated with EA or Valve.",
     "version": "v0.2.10",
     "releasedAt": "2026-12-28",
@@ -1637,7 +1685,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 99,
+    "stars": 100,
     "description": "Heavily optimized Bloodborne (v1.09) for Windows & Linux: runs on 2 GB+ VRAM, ~1.3s respawns, near-zero stutter & unlocked FPS. Custom C++20 Vulkan 1.3 renderer with 152 native shaders, Seamless Co-op, Offline Chalice Glyphs, DLAA/DLSS/FSR/XeSS, HDR10, PCSS/SSGI, Enhanced XPBD cloth, live PC menus & God Menu. Bring your own dump.",
     "version": "v1.3.8",
     "releasedAt": "2026-12-28",
@@ -1850,7 +1898,7 @@
     "console": "Xbox 360",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 73,
+    "stars": 74,
     "description": "Ninja Blade (Xbox 360) running natively on Windows: modern graphics, high frame rates, keyboard and mouse. Work in progress, testers welcome. Needs your own disc image.",
     "version": "v2.1.4",
     "releasedAt": "2026-12-27",
@@ -2028,7 +2076,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 435,
+    "stars": 436,
     "description": "GTA San Andreas (PS2) statically recompiled into a native program, with mod support. Bring your own disc.",
     "version": "v0.1.3",
     "releasedAt": "2026-12-27",
@@ -2158,7 +2206,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 435,
+    "stars": 436,
     "description": "StarFox Remake [recompiled]: static recompilation of Star Fox (Nintendo Switch 2) into a native Windows app, built on your PC from your own copy. No game files included.",
     "version": "v1.3.3",
     "releasedAt": "2026-12-27",
@@ -2179,7 +2227,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 90,
+    "stars": 91,
     "description": "Native Windows port of Shinobi (PS2, USA). Bring your own disc image. Launcher included.",
     "version": "v0.8.2",
     "releasedAt": "2026-12-27",
@@ -2553,7 +2601,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 102,
+    "stars": 103,
     "description": "Unofficial native PC port of Ryu ga Gotoku Kenzan! (PS3, BLJM60064) for Linux and Windows. Statically recompiled with ps3recomp and rendered with Vulkan, with the English fan translation, 30/60/120 FPS options and a launcher that installs from your own copy of the game. No game files included.",
     "version": "V1.2.2",
     "releasedAt": "2026-12-26",
@@ -2599,7 +2647,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 128,
+    "stars": 129,
     "description": "Native Windows/Linux build of your own Hyrule Warriors: Age of Imprisonment (Switch 2): static recompilation, step-by-step setup, full settings, native controllers, RecompLauncher-ready. No game files included.",
     "version": "v0.4.8",
     "releasedAt": "2026-12-26",
@@ -2686,7 +2734,7 @@
     "console": "PlayStation 2",
     "mechanism": "in-progress",
     "platforms": [],
-    "stars": 7,
+    "stars": 8,
     "description": "HCTP PC - downloads paused until release (see README)",
     "version": "v0.3.7",
     "releasedAt": "2026-12-26",
@@ -2881,7 +2929,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 165,
+    "stars": 166,
     "description": "A fully playable (AI assisted) static recompilation of Star Wars: Rogue Squadron on N64 for Windows 10, Linux, MacOS & Android",
     "version": "v1.0.6",
     "releasedAt": "2026-12-25",
@@ -2903,7 +2951,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 461,
+    "stars": 462,
     "description": "Unoficial Native Windows PC port of The Last of Us Remastered (PS4, CUSA00552). Runs the game’s own x86-64 code on a custom runtime, with PS4 system libraries reimplemented and a Vulkan renderer based on shadPS4. Includes a launcher. No game files included: you need your own copy.",
     "version": "v0.7.0",
     "releasedAt": "2026-12-25",
@@ -3099,7 +3147,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 583,
+    "stars": 587,
     "description": "Static recompilation of Metroid Dread (Switch, 2.1.0) for Windows, Linux and Steam Deck. Bring your own dump: no game files, keys or dumping tools included.",
     "version": "v0.8.0",
     "releasedAt": "2026-12-25",
@@ -3474,7 +3522,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 301,
+    "stars": 302,
     "description": "Native SDL3 port of Colin McRae Rally 2.0 built from the CMR2Decomp decompilation. No game data included.",
     "version": "v1.10.1",
     "releasedAt": "2026-12-24",
@@ -3712,7 +3760,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 9526,
+    "stars": 9527,
     "description": "Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64, with a Vulkan renderer. Game files not included.",
     "version": "v0.5.4",
     "releasedAt": "2026-12-23",
@@ -3969,7 +4017,7 @@
     "console": "PlayStation 2",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 4028,
+    "stars": 4029,
     "description": "Playstation 2 Static Recompiler & Runtime Tool to make native PC ports",
     "version": null,
     "releasedAt": "2026-12-22",
@@ -4268,7 +4316,7 @@
     "console": "PlayStation",
     "mechanism": "native",
     "platforms": [],
-    "stars": 993,
+    "stars": 992,
     "description": "An in-progress decompilation of Silent Hill on the PlayStation 1.",
     "version": null,
     "releasedAt": "2026-12-21",
@@ -4684,7 +4732,7 @@
       "Android",
       "iOS"
     ],
-    "stars": 6757,
+    "stars": 6758,
     "description": "Dusklight brings a classic adventure to PC and mobile platforms with a variety of fixes and improvements.",
     "version": "v2.0.4",
     "releasedAt": "2026-12-18",
@@ -4860,7 +4908,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 334,
+    "stars": 335,
     "description": "Native Windows port of Demon's Souls (PS3, BLUS-30443) via ps3recomp static recompilation. Bring your own disc image; no game files included.",
     "version": "v2026.12.17",
     "releasedAt": "2026-12-17",
@@ -4945,7 +4993,7 @@
       "Linux",
       "Android"
     ],
-    "stars": 78,
+    "stars": 79,
     "description": "Native recompilation of Final Fantasy Tactics Advance with shaders, post-processing, haptics/rumble, and native Android support",
     "version": "v2.4.1",
     "releasedAt": "2026-12-16",
@@ -5547,30 +5595,6 @@
     "curated": true
   },
   {
-    "id": "zeldawwhdrecomp-zeldawwhdrecomp",
-    "repo": "ZeldaWWHDRecomp/ZeldaWWHDRecomp",
-    "title": "The Legend of Zelda: The Wind Waker HD",
-    "game": "wind-waker-hd",
-    "author": "ZeldaWWHDRecomp",
-    "console": "Wii U",
-    "mechanism": "native",
-    "platforms": [
-      "Windows",
-      "Linux",
-      "macOS",
-      "Android"
-    ],
-    "stars": 2093,
-    "description": "Zelda Wind Waker HD Recomp",
-    "version": "v0.6.2",
-    "releasedAt": "2026-12-10",
-    "sizeBytes": 445001674,
-    "releaseUrl": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/tag/v0.6.2",
-    "licenseId": "MPL-2.0",
-    "licenseUrl": "https://api.github.com/licenses/mpl-2.0",
-    "curated": true
-  },
-  {
     "id": "madebyjordan-halo-3-reloaded",
     "repo": "madebyjordan/halo-3-reloaded",
     "title": "Halo 3",
@@ -5747,7 +5771,7 @@
     "console": "Xbox 360",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 213,
+    "stars": 214,
     "description": "Unofficial PC port of the Xbox 360 version of Army of Two (2008). Online co-op supported.",
     "version": "v1.6.2",
     "releasedAt": "2026-12-07",
@@ -5842,29 +5866,6 @@
     "releaseUrl": "https://github.com/OpenRAC/OpenRAC/releases/tag/launcher-v1.2.0",
     "licenseId": "NOASSERTION",
     "licenseUrl": null,
-    "curated": true
-  },
-  {
-    "id": "speedbreakerproject-speedbreaker-carbon",
-    "repo": "SpeedBreakerProject/speedbreaker-carbon",
-    "title": "Need for Speed: Carbon",
-    "game": "nfs-carbon",
-    "author": "SpeedBreakerProject",
-    "console": "Xbox 360",
-    "mechanism": "recompiled",
-    "platforms": [
-      "Linux",
-      "macOS",
-      "iOS"
-    ],
-    "stars": 94,
-    "description": "Unofficial static recompilation of the Xbox 360 version of Need for Speed: Carbon (2006): a native port for Steam Deck, Steam Machine, Steam Frame, Linux and Mac, plus a Windows beta (iPhone/iPad: sideload the experimental IPA or build it yourself). Bring your own disc: no game files included. Not affiliated with EA or Valve.",
-    "version": "v0.1.4",
-    "releasedAt": "2026-12-05",
-    "sizeBytes": 213558072,
-    "releaseUrl": "https://github.com/SpeedBreakerProject/speedbreaker-carbon/releases/tag/v0.1.4",
-    "licenseId": "GPL-3.0",
-    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
     "curated": true
   },
   {
@@ -7226,7 +7227,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 329,
+    "stars": 328,
     "description": "A static recompilation of Condemned 2: Bloodshot done with RexGlue.",
     "version": "0.6.1",
     "releasedAt": "2026-11-16",
@@ -7331,7 +7332,7 @@
       "Linux",
       "Android"
     ],
-    "stars": 497,
+    "stars": 499,
     "description": "A work in progress recomp of the The Simpsons Game 2007 from the Xbox 360 using the RexXGlue recomping tool to get the game running",
     "version": "v0.0.7.1",
     "releasedAt": "2026-11-15",
@@ -8380,7 +8381,7 @@
       "Linux",
       "Android"
     ],
-    "stars": 254,
+    "stars": 255,
     "description": "Native Windows port of Final Fantasy Tactics Advance with widescreen, video/audio options and a one-click installer.",
     "version": "3.1",
     "releasedAt": "2026-11-01",
@@ -8651,7 +8652,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 152,
+    "stars": 153,
     "description": "Marvel Ultimate Alliance 1, Gold Edition and 2 native PC ports via static recompilation, in one bundle with high frame rates, 4K rendering, ultrawide, HD Text, TRG launcher, and experimental Linux/Steam Deck support",
     "version": "v0.2.0",
     "releasedAt": "2026-10-29",
@@ -9935,7 +9936,7 @@
     "console": "Nintendo 64",
     "mechanism": "native",
     "platforms": [],
-    "stars": 113,
+    "stars": 114,
     "description": "",
     "version": null,
     "releasedAt": "2026-10-05",
@@ -11453,7 +11454,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 2143,
+    "stars": 2142,
     "description": "work in progress port of n64decomp/perfect_dark to modern platforms",
     "version": "ci-dev-build",
     "releasedAt": "2024-05-14",
