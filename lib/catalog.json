@@ -13,10 +13,10 @@
     ],
     "stars": 43,
     "description": "AI-written static recompilation of Mario Party 3 (N64, USA) for PC and the web. Bring your own ROM.",
-    "version": "v0.2.146",
+    "version": "v0.2.147",
     "releasedAt": "2026-12-29",
-    "sizeBytes": 108695552,
-    "releaseUrl": "https://github.com/n64hub/mario-party-3-recomp/releases/tag/v0.2.146",
+    "sizeBytes": 108716032,
+    "releaseUrl": "https://github.com/n64hub/mario-party-3-recomp/releases/tag/v0.2.147",
     "licenseId": "GPL-3.0",
     "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
     "curated": true
@@ -345,7 +345,7 @@
     "console": "Xbox 360",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 114,
+    "stars": 113,
     "description": "Project Gotham Racing 4 recompiled for PC (Windows)",
     "version": "v2.0",
     "releasedAt": "2026-12-29",
@@ -367,7 +367,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 190,
+    "stars": 196,
     "description": "Fan project that recompiles the Metal Slug games into native PC programs, with widescreen, 60fps, HDR and training tools in one launcher. No ROMs included.",
     "version": "v1.0.3",
     "releasedAt": "2026-12-29",
@@ -470,7 +470,7 @@
     "console": "Xbox 360",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 176,
+    "stars": 177,
     "description": "Estacado: a native PC recompilation of The Darkness (Xbox 360). Unofficial fan port; bring your own copy of the game.",
     "version": null,
     "releasedAt": "2026-12-29",
@@ -497,6 +497,73 @@
     "releaseUrl": "https://github.com/TGP482/BLACK-XBERecomp/releases/tag/V4",
     "licenseId": "MIT",
     "licenseUrl": "https://api.github.com/licenses/mit",
+    "curated": true
+  },
+  {
+    "id": "aoxzh-bayo3-recomp",
+    "repo": "aoxzh/bayo3-recomp",
+    "title": "Bayonetta 3",
+    "game": "bayonetta-3",
+    "author": "aoxzh",
+    "console": "Nintendo Switch",
+    "mechanism": "recompiled",
+    "platforms": [
+      "Windows",
+      "Linux",
+      "Android"
+    ],
+    "stars": 76,
+    "description": "Bayonetta 3 PC, Steam Deck and Android native port: static ARM-to-C++ recompiler, Horizon/NVN runtime and Vulkan backend. No emulator; bring your own 1.2.0 game files.",
+    "version": "v0.5.4",
+    "releasedAt": "2026-12-29",
+    "sizeBytes": 271376389,
+    "releaseUrl": "https://github.com/aoxzh/bayo3-recomp/releases/tag/v0.5.4",
+    "licenseId": "GPL-3.0",
+    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
+    "curated": true
+  },
+  {
+    "id": "pixl27-projectrecity",
+    "repo": "pixl27/ProjectReCity",
+    "title": "Grand Theft Auto VI",
+    "game": "gta-vi",
+    "author": "pixl27",
+    "console": "Xbox Series X|S",
+    "mechanism": "in-progress",
+    "platforms": [
+      "Windows"
+    ],
+    "stars": 332,
+    "description": "Project ReCity: GTA VI (Xbox Series) static recompilation for Windows, built on your PC from your own copy. No game files included.",
+    "version": "recity-2026.12.29",
+    "releasedAt": "2026-12-29",
+    "sizeBytes": 282625446,
+    "releaseUrl": "https://github.com/pixl27/ProjectReCity/releases/tag/recity-2026.12.29",
+    "licenseId": "GPL-3.0",
+    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
+    "curated": true
+  },
+  {
+    "id": "sinan-karakaya-dq8-recompiled",
+    "repo": "Sinan-Karakaya/DQ8-Recompiled",
+    "title": "Dragon Quest VIII: Journey of the Cursed King",
+    "game": "dragon-quest-viii",
+    "author": "Sinan-Karakaya",
+    "console": "PlayStation 2",
+    "mechanism": "recompiled",
+    "platforms": [
+      "Windows",
+      "Linux",
+      "macOS"
+    ],
+    "stars": 164,
+    "description": "Recompilation of Dragon Quest VIII (PS2) to run natively on PC and Mac.",
+    "version": "496e32b",
+    "releasedAt": "2026-12-29",
+    "sizeBytes": 73829893,
+    "releaseUrl": "https://github.com/Sinan-Karakaya/DQ8-Recompiled/releases/tag/496e32b",
+    "licenseId": "GPL-3.0",
+    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
     "curated": true
   },
   {
@@ -585,29 +652,6 @@
     "releaseUrl": "https://github.com/RodoLy/HarvestMoonSnesDecomp/releases/tag/v1.7.1",
     "licenseId": "NOASSERTION",
     "licenseUrl": null,
-    "curated": true
-  },
-  {
-    "id": "aoxzh-bayo3-recomp",
-    "repo": "aoxzh/bayo3-recomp",
-    "title": "Bayonetta 3",
-    "game": "bayonetta-3",
-    "author": "aoxzh",
-    "console": "Nintendo Switch",
-    "mechanism": "recompiled",
-    "platforms": [
-      "Windows",
-      "Linux",
-      "Android"
-    ],
-    "stars": 76,
-    "description": "Bayonetta 3 PC, Steam Deck and Android native port: static ARM-to-C++ recompiler, Horizon/NVN runtime and Vulkan backend. No emulator; bring your own 1.2.0 game files.",
-    "version": "v0.5.3",
-    "releasedAt": "2026-12-28",
-    "sizeBytes": 271346882,
-    "releaseUrl": "https://github.com/aoxzh/bayo3-recomp/releases/tag/v0.5.3",
-    "licenseId": "GPL-3.0",
-    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
     "curated": true
   },
   {
@@ -748,7 +792,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 1041,
+    "stars": 1043,
     "description": "A static recompilation project for Windows, MacOS and Linux (x86-64), built on the ReXGlue SDK.",
     "version": "v1.0.9",
     "releasedAt": "2026-12-28",
@@ -1313,7 +1357,7 @@
       "Linux",
       "Android"
     ],
-    "stars": 93,
+    "stars": 92,
     "description": "Breath of Fire III (PlayStation: American, Japanese, French or German disc) as a native game for Windows, Linux and Android: fast loading, widescreen up to 48:9, sharp 3D, smooth motion, touch, save states, rewind, maps, warp, Field Guide, randomizer, Archipelago, hacks and translations. Bring your own disc.",
     "version": "v1.2.0",
     "releasedAt": "2026-12-28",
@@ -1357,7 +1401,7 @@
       "Linux",
       "Android"
     ],
-    "stars": 230,
+    "stars": 231,
     "description": "Gears of War 2 native PC port: the Xbox 360 game statically recompiled to x64 (not an emulator). 1440p/4K, FSR, 4K texture packs, keyboard & mouse, Android in progress. Bring your own copy.",
     "version": "v0.4.24",
     "releasedAt": "2026-12-28",
@@ -1529,7 +1573,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 899,
+    "stars": 900,
     "description": "A native Windows and Linux port of Grand Theft Auto: Vice City Stories (PS2, USA, SLUS-21590), made by recompiling the game's PS2 executable into C++",
     "version": "v0.3.1",
     "releasedAt": "2026-12-27",
@@ -1699,7 +1743,7 @@
       "Linux",
       "Android"
     ],
-    "stars": 195,
+    "stars": 196,
     "description": "Native port of Tekken Tag Tournament 2 Wii U Edition by static recompilation with the possibility to add new characters and mod the game easily. No files included.",
     "version": "v0.11.0",
     "releasedAt": "2026-12-27",
@@ -1743,7 +1787,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 118,
+    "stars": 119,
     "description": "Perfect Dark Zero [Xbox360] game Cross-platform OS static recompilation project on native Vulkan render.",
     "version": "2.9",
     "releasedAt": "2026-12-27",
@@ -1852,7 +1896,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 71,
+    "stars": 72,
     "description": "Perfect Dark Remaster 2010 [Xbox360] game Cross-platform OS static recompilation project on native Vulkan render.",
     "version": "2.2",
     "releasedAt": "2026-12-27",
@@ -1897,7 +1941,7 @@
       "Linux",
       "Android"
     ],
-    "stars": 149,
+    "stars": 150,
     "description": "God of War: Sons of Sparta native PC port with exclusive online co-op, worldwide leaderboards, trophies, True Ultrawide, 4K and 240 FPS for Windows, Linux and Steam Deck",
     "version": "v0.3.1",
     "releasedAt": "2026-12-27",
@@ -2097,7 +2141,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 217,
+    "stars": 216,
     "description": "Super Mario World recompiled for the Super Nintendo using snesrecomp · Part of the R.A.I.D. community",
     "version": "v0.15.21",
     "releasedAt": "2026-12-26",
@@ -2429,7 +2473,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 127,
+    "stars": 128,
     "description": "Native Windows/Linux build of your own Hyrule Warriors: Age of Imprisonment (Switch 2): static recompilation, step-by-step setup, full settings, native controllers, RecompLauncher-ready. No game files included.",
     "version": "v0.4.8",
     "releasedAt": "2026-12-26",
@@ -2677,27 +2721,6 @@
     "releaseUrl": "https://github.com/YuutaTsubasa/ChaotixRecompiled/releases/tag/v0.22.0",
     "licenseId": "MIT",
     "licenseUrl": "https://api.github.com/licenses/mit",
-    "curated": true
-  },
-  {
-    "id": "pixl27-projectrecity",
-    "repo": "pixl27/ProjectReCity",
-    "title": "Grand Theft Auto VI",
-    "game": "gta-vi",
-    "author": "pixl27",
-    "console": "Xbox Series X|S",
-    "mechanism": "in-progress",
-    "platforms": [
-      "Windows"
-    ],
-    "stars": 332,
-    "description": "Project ReCity: GTA VI (Xbox Series) static recompilation for Windows, built on your PC from your own copy. No game files included.",
-    "version": "recity-2026.12.25.2",
-    "releasedAt": "2026-12-25",
-    "sizeBytes": 281418399,
-    "releaseUrl": "https://github.com/pixl27/ProjectReCity/releases/tag/recity-2026.12.25.2",
-    "licenseId": "GPL-3.0",
-    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
     "curated": true
   },
   {
@@ -2992,7 +3015,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 566,
+    "stars": 567,
     "description": "Static recompilation of Metroid Dread (Switch, 2.1.0) for Windows, Linux and Steam Deck. Bring your own dump: no game files, keys or dumping tools included.",
     "version": "v0.8.0",
     "releasedAt": "2026-12-25",
@@ -3189,7 +3212,7 @@
     "platforms": [
       "Linux"
     ],
-    "stars": 79,
+    "stars": 80,
     "description": "Native Windows PC recompilation of the Perfect Dark Xbox 360/XBLA remaster using ReXGlue. Requires your own copy.",
     "version": "v0.9.3b",
     "releasedAt": "2026-12-24",
@@ -3210,7 +3233,7 @@
     "platforms": [
       "Linux"
     ],
-    "stars": 79,
+    "stars": 80,
     "description": "Native Windows PC recompilation of OutRun Online Arcade (Xbox 360/XBLA) using ReXGlue. Requires your own copy.",
     "version": "v0.9.4",
     "releasedAt": "2026-12-24",
@@ -3409,7 +3432,7 @@
     "platforms": [
       "Linux"
     ],
-    "stars": 145,
+    "stars": 146,
     "description": "Dragon Ball Z: Burst Limit Recompiled - native PC port via ReXGlue static recompilation",
     "version": "v0.8.6",
     "releasedAt": "2026-12-24",
@@ -3432,7 +3455,7 @@
       "Linux",
       "Android"
     ],
-    "stars": 116,
+    "stars": 117,
     "description": "Native C++ recompilation of The Binding of Isaac (Flash) — 60 fps, 1080p, Windows/Linux/Switch. Requires the original game from Steam",
     "version": "v1.9.0",
     "releasedAt": "2026-12-24",
@@ -3560,7 +3583,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 244,
+    "stars": 245,
     "description": "New Super Mario Bros. U: Native Port / Recompilation",
     "version": "v0.17.0",
     "releasedAt": "2026-12-23",
@@ -3583,7 +3606,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 1852,
+    "stars": 1851,
     "description": "Static recompilation of Donkey Kong Bananza (Switch 2) to native Windows and Linux with Vulkan. 0.7.0 out: ambient occlusion, FXAA, XeSS, high-res and far shadows, NVIDIA Reflex, DLSS model choice, DLSS and AMD FSR 4 frame generation on Linux, RomFS straight from .nup. Requirements: docs/requirements.md. Roadmap: #10. No game files included.",
     "version": "v0.7.3",
     "releasedAt": "2026-12-23",
@@ -3754,7 +3777,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 34589,
+    "stars": 34590,
     "description": "PlayStation 4 emulator for Windows, Linux, macOS and FreeBSD written in C++",
     "version": "v.0.22.0",
     "releasedAt": "2026-12-23",
@@ -4483,7 +4506,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 478,
+    "stars": 479,
     "description": "WipEout Omega Collection (PS4) native PC port for Windows and Linux: the game's own x86-64 code on the CPU, a PS4 runtime and the shadPS4 Vulkan video core. Playable, in active development. No game files included. ⭐ Star it if you like it! 💙 Donate: PayPal a.deghbouche@esi-sba.dz or ko-fi.com/abd_dbh",
     "version": "windows-v0.2.82",
     "releasedAt": "2026-12-19",
@@ -4751,7 +4774,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 2775,
+    "stars": 2774,
     "description": "Static recompilation of Link's Awakening (Switch) to native macOS, Windows, Linux, iOS and Android.",
     "version": "v0.6.4",
     "releasedAt": "2026-12-18",
@@ -5007,7 +5030,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 979,
+    "stars": 980,
     "description": "Recompilation of Blue Dragon",
     "version": "v1.6.0",
     "releasedAt": "2026-12-15",
@@ -5179,7 +5202,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 43,
+    "stars": 44,
     "description": "A native Windows, Linux and macOS port of Grand Theft Auto: Liberty City Stories (PS2, USA), made by recompiling the game's PS2 executable into C++. Bring your own disc.",
     "version": "v0.1.7",
     "releasedAt": "2026-12-14",
@@ -5364,7 +5387,7 @@
     "console": "Nintendo Switch",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 691,
+    "stars": 690,
     "description": "Unofficial static recompilation of Bayonetta 2 (Switch) for Windows. Builds the game on your PC from your own legally dumped copy. No game files, keys or SDK code included.",
     "version": "v0.3.5",
     "releasedAt": "2026-12-12",
@@ -5676,29 +5699,6 @@
     "curated": true
   },
   {
-    "id": "sinan-karakaya-dq8-recompiled",
-    "repo": "Sinan-Karakaya/DQ8-Recompiled",
-    "title": "Dragon Quest VIII: Journey of the Cursed King",
-    "game": "dragon-quest-viii",
-    "author": "Sinan-Karakaya",
-    "console": "PlayStation 2",
-    "mechanism": "recompiled",
-    "platforms": [
-      "Windows",
-      "Linux",
-      "macOS"
-    ],
-    "stars": 164,
-    "description": "Recompilation of Dragon Quest VIII (PS2) to run natively on PC and Mac.",
-    "version": "9042b5c",
-    "releasedAt": "2026-12-07",
-    "sizeBytes": 73632331,
-    "releaseUrl": "https://github.com/Sinan-Karakaya/DQ8-Recompiled/releases/tag/9042b5c",
-    "licenseId": "GPL-3.0",
-    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
-    "curated": true
-  },
-  {
     "id": "openportroid-armyoftworecompilation",
     "repo": "OpenPortroid/ArmyOfTwoRecompilation",
     "title": "Army of Two",
@@ -5707,7 +5707,7 @@
     "console": "Xbox 360",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 212,
+    "stars": 213,
     "description": "Unofficial PC port of the Xbox 360 version of Army of Two (2008). Online co-op supported.",
     "version": "v1.6.2",
     "releasedAt": "2026-12-07",
@@ -5839,7 +5839,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 1401,
+    "stars": 1402,
     "description": "Native PC port (Linux/Windows) of inFAMOUS Second Son (PS4, CUSA00223) — in development, playable; runs your own game dump; no game or firmware files included. Motion sensor emulation. | Port nativo para PC de inFAMOUS Second Son (em desenvolvimento) — usa o seu próprio dump.",
     "version": "v2026.12.05-6eeab66",
     "releasedAt": "2026-12-05",
@@ -5877,7 +5877,7 @@
     "console": "Xbox 360",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 114,
+    "stars": 115,
     "description": "A native PC port of Perfect Dark Zero featuring a native Direct X 12 renderer, optional graphics improvements and restored gameplay features. ",
     "version": "v1.0.5",
     "releasedAt": "2026-12-05",
@@ -6414,7 +6414,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 506,
+    "stars": 507,
     "description": "GTA V (Xbox 360, TU27) static recompilation with ReXGlue",
     "version": "v0.5.0",
     "releasedAt": "2026-11-28",
@@ -7423,7 +7423,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 313,
+    "stars": 314,
     "description": "Native Windows PC port of God of War (PS2), built by statically recompiling MIPS R5900 code to C++ with PS2Recomp. Includes an installer launcher, one-click build, fan-translation support and a 60 fps target. No game files included: you need your own copy.",
     "version": "v0.6.1",
     "releasedAt": "2026-11-14",
@@ -8424,7 +8424,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 76,
+    "stars": 77,
     "description": "This project aims to create a Natively running Windows & Linux port of Haunting Ground (PS2) by static recompilation: it will support up to 4K resolution with HD textures i upscaled myself and 60 fps . Requires an US ISO of Haunting Ground",
     "version": "v0.2",
     "releasedAt": "2026-10-31",
@@ -8483,7 +8483,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 94,
+    "stars": 95,
     "description": "Gears of War 3 (Xbox 360) statically recompiled to native Windows x64 with the ReXGlue SDK. Bring your own copy of the game; no game files are included.",
     "version": "v0.3.1",
     "releasedAt": "2026-10-30",
@@ -8776,7 +8776,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 4358,
+    "stars": 4359,
     "description": "Bloodborne (v1.09) running natively on Linux and Windows: the game's x86-64 code runs as is, GPU side translated to Vulkan; FSR 4 / DLSS, co-op (BBSC). Bring your own dump.",
     "version": "0.7",
     "releasedAt": "2026-10-28",
@@ -8980,7 +8980,7 @@
     "console": "Nintendo Switch",
     "mechanism": "native",
     "platforms": [],
-    "stars": 8883,
+    "stars": 8882,
     "description": "Play your own Tears of the Kingdom and Breath of the Wild natively on Apple silicon Mac, iPhone and iPad. Not an emulator: the game's ARM64 code runs directly, NVN rebuilt on Metal. Bring your own game.",
     "version": "v2026.10.25",
     "releasedAt": "2026-10-25",
@@ -9791,7 +9791,7 @@
     "platforms": [
       "PC"
     ],
-    "stars": 145,
+    "stars": 146,
     "description": "Gears of War Judgement Native on Windows",
     "version": "v0.2.1",
     "releasedAt": "2026-10-11",
