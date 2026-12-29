@@ -53,7 +53,7 @@
       "Linux",
       "Android"
     ],
-    "stars": 1400,
+    "stars": 1401,
     "description": "A cozy life-simulation and sandbox builder with fantastical creatures (Switch 2), recompiled to run natively on Windows, Linux and macOS. Multiplayer, all events, modding, enhancements and more.",
     "version": "v0.28.9",
     "releasedAt": "2026-12-29",
@@ -73,7 +73,8 @@
     "mechanism": "recompiled",
     "platforms": [
       "Windows",
-      "Linux"
+      "Linux",
+      "macOS"
     ],
     "stars": 43,
     "description": "Unofficial PC port of Kirby 64: The Crystal Shards with co-op for up to four players. Recompiled from your own USA ROM; the game is not included.",
@@ -184,10 +185,10 @@
     ],
     "stars": 42,
     "description": "AI-written static recompilation of Mario Party 2 (N64, USA) for PC and the web. Bring your own ROM.",
-    "version": "v0.2.122",
+    "version": "v0.2.123",
     "releasedAt": "2026-12-29",
     "sizeBytes": 99721216,
-    "releaseUrl": "https://github.com/n64hub/mario-party-2-recomp/releases/tag/v0.2.122",
+    "releaseUrl": "https://github.com/n64hub/mario-party-2-recomp/releases/tag/v0.2.123",
     "licenseId": "GPL-3.0",
     "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
     "curated": true
@@ -284,7 +285,8 @@
     "mechanism": "native",
     "platforms": [
       "Windows",
-      "Linux"
+      "Linux",
+      "macOS"
     ],
     "stars": 2692,
     "description": "Native PC port of P.T. (runs from your own PS4 game files)",
@@ -351,6 +353,50 @@
     "releaseUrl": "https://github.com/tazzkiller/PGR4_2026/releases/tag/v2.0",
     "licenseId": null,
     "licenseUrl": null,
+    "curated": true
+  },
+  {
+    "id": "deaconblue5-gunrun",
+    "repo": "deaconblue5/GunRun",
+    "title": "Metal Slug (do 1 ao 6 e XX)",
+    "game": null,
+    "author": "deaconblue5",
+    "console": "Arcade",
+    "mechanism": "recompiled",
+    "platforms": [
+      "Windows",
+      "Linux"
+    ],
+    "stars": 163,
+    "description": "Fan project that recompiles the Metal Slug games into native PC programs, with widescreen, 60fps, HDR and training tools in one launcher. No ROMs included.",
+    "version": "v1.0.3",
+    "releasedAt": "2026-12-29",
+    "sizeBytes": 132010445,
+    "releaseUrl": "https://github.com/deaconblue5/GunRun/releases/tag/v1.0.3",
+    "licenseId": "GPL-3.0",
+    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
+    "curated": true
+  },
+  {
+    "id": "emperorrk-totk-unbound",
+    "repo": "EmperorRK/TOTK-Unbound",
+    "title": "The Legend of Zelda: Tears of the Kingdom",
+    "game": "tears-of-the-kingdom",
+    "author": "EmperorRK",
+    "console": "Nintendo Switch",
+    "mechanism": "recompiled",
+    "platforms": [
+      "Windows",
+      "Linux"
+    ],
+    "stars": 58,
+    "description": "TOTK: Unbound — native PC recompilation of Zelda: Tears of the Kingdom with online co-op (beta), ray tracing, graphics suite, new inventory screens, and ZGW mod support. Bring your own game dump.",
+    "version": "v2.0.1",
+    "releasedAt": "2026-12-29",
+    "sizeBytes": 296458744,
+    "releaseUrl": "https://github.com/EmperorRK/TOTK-Unbound/releases/tag/v2.0.1",
+    "licenseId": "MIT",
+    "licenseUrl": "https://api.github.com/licenses/mit",
     "curated": true
   },
   {
@@ -1164,11 +1210,11 @@
       "Windows",
       "Linux"
     ],
-    "stars": 90,
+    "stars": 91,
     "description": "Heavily optimized Bloodborne (v1.09) for Windows & Linux: runs on 2 GB+ VRAM, ~1.3s respawns, near-zero stutter & unlocked FPS. Custom C++20 Vulkan 1.3 renderer with 152 native shaders, Seamless Co-op, Offline Chalice Glyphs, DLAA/DLSS/FSR/XeSS, HDR10, PCSS/SSGI, Enhanced XPBD cloth, live PC menus & God Menu. Bring your own dump.",
     "version": "v1.3.8",
     "releasedAt": "2026-12-28",
-    "sizeBytes": 160845012,
+    "sizeBytes": 160895754,
     "releaseUrl": "https://github.com/lapothecary/bloodborne-pc-vulkan/releases/tag/v1.3.8",
     "licenseId": "NOASSERTION",
     "licenseUrl": null,
@@ -1236,28 +1282,6 @@
     "curated": true
   },
   {
-    "id": "deaconblue5-gunrun",
-    "repo": "deaconblue5/GunRun",
-    "title": "Metal Slug (do 1 ao 6 e XX)",
-    "game": null,
-    "author": "deaconblue5",
-    "console": "Arcade",
-    "mechanism": "recompiled",
-    "platforms": [
-      "Windows",
-      "Linux"
-    ],
-    "stars": 159,
-    "description": "Fan project that recompiles the Metal Slug games into native PC programs, with widescreen, 60fps, HDR and training tools in one launcher. No ROMs included.",
-    "version": "v1.0.2",
-    "releasedAt": "2026-12-28",
-    "sizeBytes": 131967174,
-    "releaseUrl": "https://github.com/deaconblue5/GunRun/releases/tag/v1.0.2",
-    "licenseId": "GPL-3.0",
-    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
-    "curated": true
-  },
-  {
     "id": "rages4calm-breathoffire3psxrecomp",
     "repo": "rages4calm/BreathOfFire3PSXRecomp",
     "title": "Breath of Fire III",
@@ -1291,7 +1315,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 43,
+    "stars": 44,
     "description": "Burnout Dominator (PS2) recompiled into a native PC game. fully playable, WIP",
     "version": "v1.7.2",
     "releasedAt": "2026-12-28",
@@ -1611,7 +1635,7 @@
     "platforms": [
       "Linux"
     ],
-    "stars": 50,
+    "stars": 51,
     "description": "A non-commercial fan project dedicated to recompiling all three original Spyro the Dragon games for PlayStation 1, with support for both PAL and NTSC versions.",
     "version": "v0.13.0",
     "releasedAt": "2026-12-27",
@@ -1724,7 +1748,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 428,
+    "stars": 429,
     "description": "GTA San Andreas (PS2) statically recompiled into a native program, with mod support. Bring your own disc.",
     "version": "v0.1.3",
     "releasedAt": "2026-12-27",
@@ -1930,28 +1954,6 @@
     "curated": true
   },
   {
-    "id": "emperorrk-totk-unbound",
-    "repo": "EmperorRK/TOTK-Unbound",
-    "title": "The Legend of Zelda: Tears of the Kingdom",
-    "game": "tears-of-the-kingdom",
-    "author": "EmperorRK",
-    "console": "Nintendo Switch",
-    "mechanism": "recompiled",
-    "platforms": [
-      "Windows",
-      "Linux"
-    ],
-    "stars": 58,
-    "description": "TOTK: Unbound — native PC recompilation of Zelda: Tears of the Kingdom with online co-op (beta), ray tracing, graphics suite, new inventory screens, and ZGW mod support. Bring your own game dump.",
-    "version": "v2.0.0",
-    "releasedAt": "2026-12-27",
-    "sizeBytes": 295426552,
-    "releaseUrl": "https://github.com/EmperorRK/TOTK-Unbound/releases/tag/v2.0.0",
-    "licenseId": "MIT",
-    "licenseUrl": "https://api.github.com/licenses/mit",
-    "curated": true
-  },
-  {
     "id": "sholdee-conker-decomp",
     "repo": "sholdee/conker-decomp",
     "title": "Conker",
@@ -1985,7 +1987,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 3714,
+    "stars": 3715,
     "description": "Reviving the language that brought us the Jak & Daxter Series",
     "version": "v0.4.3",
     "releasedAt": "2026-12-26",
@@ -2408,7 +2410,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 125,
+    "stars": 126,
     "description": "Native Windows/Linux build of your own Hyrule Warriors: Age of Imprisonment (Switch 2): static recompilation, step-by-step setup, full settings, native controllers, RecompLauncher-ready. No game files included.",
     "version": "v0.4.8",
     "releasedAt": "2026-12-26",
@@ -3279,7 +3281,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 199,
+    "stars": 200,
     "description": "Kid Icarus: Uprising Recompiled — Native self-bootstrapping AOT & Vulkan port for Windows, macOS (Apple Silicon), Linux/Steam Deck & Nintendo Switch. Compiles from your own decrypted USA/EU/JP ROM.",
     "version": "v0.4.3",
     "releasedAt": "2026-12-24",
@@ -3474,7 +3476,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 242,
+    "stars": 243,
     "description": "Battlefield 1943 Reborn: the Xbox 360 game running natively on PC, with its online multiplayer restored. Releases and server packages.",
     "version": "v0.4.8.14",
     "releasedAt": "2026-12-23",
@@ -3496,7 +3498,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 264,
+    "stars": 265,
     "description": "Odin Sphere Leifthrasir native PC port for Windows, with direct PS4 PKG installation, TRG launcher and modern graphics options",
     "version": "v0.4.0",
     "releasedAt": "2026-12-23",
@@ -3605,7 +3607,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 9517,
+    "stars": 9518,
     "description": "Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64, with a Vulkan renderer. Game files not included.",
     "version": "v0.5.4",
     "releasedAt": "2026-12-23",
@@ -4398,7 +4400,7 @@
       "Linux",
       "Android"
     ],
-    "stars": 725,
+    "stars": 726,
     "description": "Dragon's Crown Pro native PC port for Windows, with direct PS4 PKG installation, TRG launcher and modern graphics options",
     "version": "v2.2.0",
     "releasedAt": "2026-12-20",
@@ -4466,7 +4468,7 @@
       "Android",
       "iOS"
     ],
-    "stars": 989,
+    "stars": 988,
     "description": "Multiplatform and Feature-rich Port based on PSX decompilation of Silent Hill 1 made with Claude and Psycross. Still in beta and is in active development.",
     "version": "final-beta",
     "releasedAt": "2026-12-19",
@@ -5521,7 +5523,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 287,
+    "stars": 288,
     "description": "Native PC port of Diablo III: Reaper of Souls – Ultimate Evil Edition (PS4). Local co-op for 4.",
     "version": "v0.7.9",
     "releasedAt": "2026-12-09",
@@ -5561,7 +5563,7 @@
     "console": "Xbox 360",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 68,
+    "stars": 69,
     "description": "Unofficial native PC port of Tekken 6 (Xbox 360) via static recompilation.",
     "version": "V4",
     "releasedAt": "2026-12-09",
@@ -5582,7 +5584,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 6125,
+    "stars": 6127,
     "description": "Bloodborne running natively on Windows 10/11: launcher in 13 languages, DLSS, FSR 3.1/4, unlocked FPS, cheats, mods, one-click updates.",
     "version": "windows-v1.9.9",
     "releasedAt": "2026-12-08",
@@ -5689,7 +5691,7 @@
       "Linux",
       "Android"
     ],
-    "stars": 1053,
+    "stars": 1054,
     "description": "Xbox 360 to PC port of Dante's Inferno using ReXGlue (static recompilation)",
     "version": "v0.8.8-beta",
     "releasedAt": "2026-12-07",
@@ -6201,7 +6203,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 62,
+    "stars": 63,
     "description": "An open-source reimplementation of StarLancer's engine, in Zig on SDL3. Needs your own copy of the game.",
     "version": "v1.0.2",
     "releasedAt": "2026-11-30",
@@ -6937,7 +6939,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 306,
+    "stars": 307,
     "description": "C&C: Red Alert 2 and Yuri's Revenge (Westwood, 2000) statically recompiled to native C with pcrecomp: playable up to 4K. Bring your own copy.",
     "version": "v0.1.4",
     "releasedAt": "2026-11-21",
@@ -7124,7 +7126,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 214,
+    "stars": 215,
     "description": "Conker: Live & Reloaded (Xbox) on Windows & Linux: a native recompilation with a launcher that builds it from your own disc, widescreen up to 240 FPS, enhancements, and online play with room codes.",
     "version": "v1.4.3",
     "releasedAt": "2026-11-16",
@@ -7992,7 +7994,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 51,
+    "stars": 52,
     "description": "Chaves Kart (El Chavo Kart) for Xbox 360, statically recompiled as a native PC port for Windows and Linux, with online multiplayer, modern graphics options and Steam Deck support",
     "version": "v0.1.0",
     "releasedAt": "2026-11-07",
@@ -8529,7 +8531,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 60,
+    "stars": 59,
     "description": "Jet Force Gemini on the N64 ported to PC & Steam Deck. Supports Mouse & Keyboard, 60+ FPS and HD texture support. 100% Playable.",
     "version": "v1.3.2",
     "releasedAt": "2026-10-30",
@@ -8958,7 +8960,7 @@
     "console": "Nintendo Switch",
     "mechanism": "native",
     "platforms": [],
-    "stars": 8880,
+    "stars": 8881,
     "description": "Play your own Tears of the Kingdom and Breath of the Wild natively on Apple silicon Mac, iPhone and iPad. Not an emulator: the game's ARM64 code runs directly, NVN rebuilt on Metal. Bring your own game.",
     "version": "v2026.10.25",
     "releasedAt": "2026-10-25",
@@ -9088,7 +9090,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 200,
+    "stars": 201,
     "description": "Native PC port (Linux/Windows) of Gravity Rush 2 (PS4, CUSA03694) — runs your own game dump; no game or firmware files included. Bilingual launcher (English/Portuguese). | Port nativo para PC de Gravity Rush 2 — usa o seu próprio dump.",
     "version": "v2026.10.24-a2e69a1",
     "releasedAt": "2026-10-24",
