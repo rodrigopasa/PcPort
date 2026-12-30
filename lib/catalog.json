@@ -31,7 +31,7 @@
       "Linux",
       "Android"
     ],
-    "stars": 161,
+    "stars": 162,
     "description": "Unofficial native ports of the classic Monster Hunter games for Windows, Linux and Android, via static recompilation. Freedom, Freedom 2, Freedom Unite and Portable 3rd (PSP), Dos (PS2), 4 Ultimate and 4G (3DS). No emulator. Bring your own copy.",
     "version": "v0.26.0",
     "releasedAt": "2026-12-30",
@@ -534,7 +534,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 303,
+    "stars": 307,
     "description": "Fan project that recompiles the Metal Slug games into native PC programs, with widescreen, 60fps, HDR and training tools in one launcher. No ROMs included.",
     "version": "v1.0.4",
     "releasedAt": "2026-12-30",
@@ -665,11 +665,33 @@
     "stars": 121,
     "description": "Rogue Galaxy (PS2) as a native game for Windows, Linux and Steam Deck: a static recompilation on PS2Recomp, built from your own disc.",
     "version": null,
-    "releasedAt": "2026-12-29",
+    "releasedAt": "2026-12-30",
     "sizeBytes": null,
     "releaseUrl": "https://github.com/victor-takai/rogue-galaxy-recomp/releases",
     "licenseId": "GPL-3.0",
     "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
+    "curated": true
+  },
+  {
+    "id": "nikolaygorb-wetrecomp",
+    "repo": "nikolaygorb/WetRecomp",
+    "title": "WET",
+    "game": "wet",
+    "author": "nikolaygorb",
+    "console": "Xbox 360",
+    "mechanism": "recompiled",
+    "platforms": [
+      "Windows",
+      "Linux"
+    ],
+    "stars": 91,
+    "description": "Wet [Xbox360] game Cross-platform OS static recompilation project on native Vulkan render.",
+    "version": "2.8",
+    "releasedAt": "2026-12-30",
+    "sizeBytes": 176979058,
+    "releaseUrl": "https://github.com/nikolaygorb/WetRecomp/releases/tag/2.8",
+    "licenseId": "MIT",
+    "licenseUrl": "https://api.github.com/licenses/mit",
     "curated": true
   },
   {
@@ -790,7 +812,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 143,
+    "stars": 144,
     "description": "SMRPG Recomp: an unofficial static recompilation of Super Mario RPG (Switch, 2023) for Windows, built on LASRecomp. No game files included.",
     "version": "0.71.6-beta",
     "releasedAt": "2026-12-29",
@@ -895,7 +917,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 61,
+    "stars": 62,
     "description": "TOTK: Unbound — native PC recompilation of Zelda: Tears of the Kingdom with online co-op (beta), ray tracing, graphics suite, new inventory screens, and ZGW mod support. Bring your own game dump.",
     "version": "v2.0.1",
     "releasedAt": "2026-12-29",
@@ -1186,28 +1208,6 @@
     "curated": true
   },
   {
-    "id": "nikolaygorb-wetrecomp",
-    "repo": "nikolaygorb/WetRecomp",
-    "title": "WET",
-    "game": "wet",
-    "author": "nikolaygorb",
-    "console": "Xbox 360",
-    "mechanism": "recompiled",
-    "platforms": [
-      "Windows",
-      "Linux"
-    ],
-    "stars": 91,
-    "description": "Wet [Xbox360] game Cross-platform OS static recompilation project on native Vulkan render.",
-    "version": "2.7",
-    "releasedAt": "2026-12-29",
-    "sizeBytes": 176939237,
-    "releaseUrl": "https://github.com/nikolaygorb/WetRecomp/releases/tag/2.7",
-    "licenseId": "MIT",
-    "licenseUrl": "https://api.github.com/licenses/mit",
-    "curated": true
-  },
-  {
     "id": "caiuscodes-goldeneye-007-xbla-pc-recomp",
     "repo": "CaiusCodes/GoldenEye-007-XBLA-PC-Recomp",
     "title": "GoldenEye 007",
@@ -1284,7 +1284,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 167,
+    "stars": 169,
     "description": "Gears of War Judgement Native on Windows",
     "version": "v0.3.0",
     "releasedAt": "2026-12-29",
@@ -1475,7 +1475,7 @@
     "platforms": [
       "Android"
     ],
-    "stars": 84,
+    "stars": 85,
     "description": "Call of Duty: Modern Warfare 3 natively on Android (ARM64) and PC, statically recompiled from your own Xbox 360 disc. No game files included.",
     "version": "v0.1.23",
     "releasedAt": "2026-12-29",
@@ -1517,7 +1517,7 @@
     "console": "Xbox 360",
     "mechanism": "native",
     "platforms": [],
-    "stars": 103,
+    "stars": 104,
     "description": "FIFA 09 PC Port based on Xbox 360 Version.",
     "version": "v2026.12.29.2011",
     "releasedAt": "2026-12-29",
@@ -1588,7 +1588,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 49,
+    "stars": 50,
     "description": "A free 3DS emulator for Windows, Linux, Andorid, and Mac that can recompile your own games into native PC code, with widescreen, smoother motion and custom themes.",
     "version": "0.2.0",
     "releasedAt": "2026-12-29",
@@ -1909,7 +1909,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 75,
+    "stars": 76,
     "description": "Native PC port of SSX (2012) via Xbox 360 static recompilation. Bring your own ISO.",
     "version": "v2.2.6",
     "releasedAt": "2026-12-28",
@@ -2047,7 +2047,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 109,
+    "stars": 110,
     "description": "Heavily optimized Bloodborne (v1.09) for Windows & Linux: runs on 2 GB+ VRAM, ~1.3s respawns, near-zero stutter & unlocked FPS. Custom C++20 Vulkan 1.3 renderer with 152 native shaders, Seamless Co-op, Offline Chalice Glyphs, DLAA/DLSS/FSR/XeSS, HDR10, PCSS/SSGI, Enhanced XPBD cloth, live PC menus & God Menu. Bring your own dump.",
     "version": "v1.3.8",
     "releasedAt": "2026-12-28",
@@ -2436,7 +2436,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 94,
+    "stars": 96,
     "description": "The Need for Speed SE (1996) on a new open-source engine, written from scratch in C: not an emulator, not a recompiled executable. Race it as it shipped, or with night, weather, new layouts and mods. macOS, Windows, Linux. Bring your own CD.",
     "version": "v0.21.0",
     "releasedAt": "2026-12-27",
@@ -2697,7 +2697,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 465,
+    "stars": 466,
     "description": "inFAMOUS 2 (PS3) as a native PC program for Windows and Linux: Setup recompiles YOUR copy on your PC (static recompilation, Vulkan). No game files included.",
     "version": "v0.7.7",
     "releasedAt": "2026-12-26",
@@ -3086,7 +3086,7 @@
     "console": "PlayStation 4",
     "mechanism": "native",
     "platforms": [],
-    "stars": 250,
+    "stars": 251,
     "description": "A decompilation of Bloodborne (CUSA03173 v1.09) with its own runtime: the game's code rewritten as readable C++, one verified function at a time. The game doesn't run on it yet; 21 functions verified. No game files included.",
     "version": null,
     "releasedAt": "2026-12-25",
@@ -3981,7 +3981,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 9543,
+    "stars": 9545,
     "description": "Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64, with a Vulkan renderer. Game files not included.",
     "version": "v0.5.4",
     "releasedAt": "2026-12-23",
@@ -4064,7 +4064,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 34594,
+    "stars": 34595,
     "description": "PlayStation 4 emulator for Windows, Linux, macOS and FreeBSD written in C++",
     "version": "v.0.22.0",
     "releasedAt": "2026-12-23",
@@ -4193,7 +4193,7 @@
     "console": "PlayStation 2",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 4033,
+    "stars": 4034,
     "description": "Playstation 2 Static Recompiler & Runtime Tool to make native PC ports",
     "version": null,
     "releasedAt": "2026-12-22",
@@ -4553,7 +4553,7 @@
     "console": "Game Boy Advance",
     "mechanism": "in-progress",
     "platforms": [],
-    "stars": 165,
+    "stars": 166,
     "description": "WIP Decompilation of Kirby & The Amazing Mirror (USA)",
     "version": null,
     "releasedAt": "2026-12-20",
@@ -5016,7 +5016,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 141,
+    "stars": 142,
     "description": "This is a port for the 2019 MediEvil PS4 Remake for the PC & Steamdeck ( Linux / Windows ). The goal of this project is to optimize performance to the highest degree possible. The project can currently exceed 60 FPS on steam deck, and hold 60 in the heaviest areas. DLSS, custom Glyphs, Mouse input, HDR, native PC menus, and more.",
     "version": "v2.5.3",
     "releasedAt": "2026-12-17",
@@ -5529,7 +5529,7 @@
     "console": "PSP",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 255,
+    "stars": 256,
     "description": "Unofficial native PC ports of God of War: Chains of Olympus and Ghost of Sparta (PSP) by static recompilation. Bring your own disc.",
     "version": "v1.7.0",
     "releasedAt": "2026-12-13",
@@ -5607,7 +5607,7 @@
     "console": "Nintendo Switch",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 690,
+    "stars": 691,
     "description": "Unofficial static recompilation of Bayonetta 2 (Switch) for Windows. Builds the game on your PC from your own legally dumped copy. No game files, keys or SDK code included.",
     "version": "v0.3.5",
     "releasedAt": "2026-12-12",
@@ -7656,7 +7656,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 563,
+    "stars": 564,
     "description": "ReStreet: FIFA Street (2012) recompiled for Windows PC, with online play, a launcher with friends, chat and rooms. Bring your own game.",
     "version": "v2.1.5-online-beta",
     "releasedAt": "2026-11-14",
@@ -8614,7 +8614,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 567,
+    "stars": 568,
     "description": "An unofficial PC port of the Xbox 360 version of Spider-Man: Edge of Time created through the process of static recompilation.",
     "version": "v1.1",
     "releasedAt": "2026-10-30",
@@ -9175,7 +9175,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 41,
+    "stars": 42,
     "description": "A recompilation of PS1 game Vagrant Story using PSXRecomp",
     "version": "v0.1.11",
     "releasedAt": "2026-10-25",
@@ -10529,7 +10529,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 1007,
+    "stars": 1008,
     "description": "A PC port of Super Mario 64 with DirectX 11, OpenGL and Vulkan backends, fullscreen and controller support.",
     "version": "3.0.0",
     "releasedAt": "2026-09-07",
