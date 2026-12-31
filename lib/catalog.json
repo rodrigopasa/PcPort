@@ -112,7 +112,7 @@
     "console": "Xbox 360",
     "mechanism": "native",
     "platforms": [],
-    "stars": 469,
+    "stars": 468,
     "description": "A native PC port of The Darkness (Xbox 360) for Windows, featuring DirectX 11 graphics, mouse and keyboard controls, and customizable settings.",
     "version": null,
     "releasedAt": "2026-12-31",
@@ -382,7 +382,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 255,
+    "stars": 257,
     "description": "Battlefield 1943 Reborn: the Xbox 360 game running natively on PC, with its online multiplayer restored. Releases and server packages.",
     "version": "v0.4.9.1",
     "releasedAt": "2026-12-31",
@@ -404,7 +404,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 439,
+    "stars": 440,
     "description": "Experimental static recompilation of Mario Kart 8 Deluxe 4.0.1 for Windows x64 and Linux amd64. Native Vulkan runtime, Mii creator, online play and Steam rooms. Bring your own game files and keys: no ROMs, assets or keys included.",
     "version": "v0.10.0",
     "releasedAt": "2026-12-31",
@@ -472,7 +472,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 485,
+    "stars": 486,
     "description": "inFAMOUS 2 (PS3) as a native PC program for Windows and Linux: Setup recompiles YOUR copy on your PC (static recompilation, Vulkan). No game files included.",
     "version": "v0.7.8",
     "releasedAt": "2026-12-31",
@@ -535,13 +535,14 @@
     "console": "Xbox 360",
     "mechanism": "recompiled",
     "platforms": [
-      "Linux"
+      "Linux",
+      "macOS"
     ],
     "stars": 42,
     "description": "Daytona USA (Xbox 360/XBLA) static recompilation for PC and Steam Deck / Linux -- native D3D12/Vulkan renderer, no emulation at runtime",
     "version": "v1.3.4",
     "releasedAt": "2026-12-31",
-    "sizeBytes": 14088696,
+    "sizeBytes": 14229574,
     "releaseUrl": "https://github.com/springah/daytona_recomp/releases/tag/v1.3.4",
     "licenseId": "BSD-3-Clause",
     "licenseUrl": "https://api.github.com/licenses/bsd-3-clause",
@@ -671,6 +672,122 @@
     "releaseUrl": "https://github.com/ILFforever/YW4Recomp/releases/tag/launcher-v1.8.0",
     "licenseId": "NOASSERTION",
     "licenseUrl": null,
+    "curated": true
+  },
+  {
+    "id": "mormonftp-hub-gt5-recomp",
+    "repo": "MormonFTP-hub/gt5-recomp",
+    "title": "Gran Turismo 5",
+    "game": "gran-turismo-5",
+    "author": "MormonFTP-hub",
+    "console": "PlayStation 3",
+    "mechanism": "recompiled",
+    "platforms": [
+      "Windows"
+    ],
+    "stars": 226,
+    "description": "Unofficial native PC port of Gran Turismo 5 (PS3), made by static recompilation: not an emulator. Windows and Linux. Supports the GT5 Master Mod. Needs your own GT5 disc: Europe, North America or Asia, version 1.00 up to 2.17. Code and tools only: no game files, keys or firmware.",
+    "version": "v1.6.1",
+    "releasedAt": "2026-12-31",
+    "sizeBytes": 21573842,
+    "releaseUrl": "https://github.com/MormonFTP-hub/gt5-recomp/releases/tag/v1.6.1",
+    "licenseId": "MIT",
+    "licenseUrl": "https://api.github.com/licenses/mit",
+    "curated": true
+  },
+  {
+    "id": "deaconblue5-gunrun",
+    "repo": "deaconblue5/GunRun",
+    "title": "Metal Slug (do 1 ao 6 e XX)",
+    "game": null,
+    "author": "deaconblue5",
+    "console": "Arcade",
+    "mechanism": "recompiled",
+    "platforms": [
+      "Windows",
+      "Linux"
+    ],
+    "stars": 367,
+    "description": "Fan project that recompiles the Metal Slug games into native PC programs, with widescreen, 60fps, HDR and training tools in one launcher. No ROMs included.",
+    "version": "v1.0.5",
+    "releasedAt": "2026-12-31",
+    "sizeBytes": 134571537,
+    "releaseUrl": "https://github.com/deaconblue5/GunRun/releases/tag/v1.0.5",
+    "licenseId": "GPL-3.0",
+    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
+    "curated": true
+  },
+  {
+    "id": "featurejosh-recompia",
+    "repo": "Dittobyte/Recompia",
+    "title": "Pokémon Pokopia",
+    "game": "pokemon-pokopia",
+    "author": "Dittobyte",
+    "console": "Nintendo Switch 2",
+    "mechanism": "recompiled",
+    "platforms": [
+      "Windows",
+      "Linux",
+      "macOS",
+      "Android"
+    ],
+    "stars": 1421,
+    "description": "A cozy life-simulation and sandbox builder with fantastical creatures (Switch 2), recompiled to run natively on Windows, Linux and macOS. Multiplayer, all events, modding, enhancements and more.",
+    "version": "v0.28.11",
+    "releasedAt": "2026-12-31",
+    "sizeBytes": 225801367,
+    "releaseUrl": "https://github.com/Dittobyte/Recompia/releases/tag/v0.28.11",
+    "licenseId": "GPL-3.0",
+    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
+    "curated": true
+  },
+  {
+    "id": "decryptu-pokerecomp",
+    "repo": "Decryptu/pokerecomp",
+    "title": "Pokémon Red, Blue, Gold e Silver",
+    "game": null,
+    "author": "Decryptu",
+    "console": "Game Boy Color",
+    "mechanism": "recompiled",
+    "platforms": [
+      "Windows",
+      "Linux",
+      "macOS",
+      "Android",
+      "iOS"
+    ],
+    "stars": 56,
+    "description": "Native Pokémon Gen 1, 2, 3 and 4 port (Gen 5 WIP) in Godot 4, with HD-2D voxel mods. Not an emulator, bring your own ROM.",
+    "version": "v0.1.99",
+    "releasedAt": "2026-12-31",
+    "sizeBytes": 100491742,
+    "releaseUrl": "https://github.com/Decryptu/pokerecomp/releases/tag/v0.1.99",
+    "licenseId": "MIT",
+    "licenseUrl": "https://api.github.com/licenses/mit",
+    "curated": true
+  },
+  {
+    "id": "dyzz-srw64-recomp",
+    "repo": "dyzz/srw64-recomp",
+    "title": "Super Robot Wars 64",
+    "game": "super-robot-wars-64",
+    "author": "dyzz",
+    "console": "Nintendo 64",
+    "mechanism": "recompiled",
+    "platforms": [
+      "Windows",
+      "Linux",
+      "macOS",
+      "Android"
+    ],
+    "stars": 63,
+    "description": "Unofficial native recompilation of Super Robot Wars 64 for Windows, macOS, Linux/Steam Deck, Android and Switch: Japanese, English, Simplified and Traditional Chinese, Korean, widescreen, optional HD art, mods and bug fixes. Requires your own ROM.",
+    "version": "v0.5.6",
+    "releasedAt": "2026-12-31",
+    "sizeBytes": 80722818,
+    "releaseUrl": "https://github.com/dyzz/srw64-recomp/releases/tag/v0.5.6",
+    "licenseId": "GPL-3.0",
+    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
     "curated": true
   },
   {
@@ -941,27 +1058,6 @@
     "curated": true
   },
   {
-    "id": "mormonftp-hub-gt5-recomp",
-    "repo": "MormonFTP-hub/gt5-recomp",
-    "title": "Gran Turismo 5",
-    "game": "gran-turismo-5",
-    "author": "MormonFTP-hub",
-    "console": "PlayStation 3",
-    "mechanism": "recompiled",
-    "platforms": [
-      "Windows"
-    ],
-    "stars": 226,
-    "description": "Unofficial native PC port of Gran Turismo 5 (PS3), made by static recompilation: not an emulator. Windows and Linux. Supports the GT5 Master Mod. Needs your own GT5 disc: Europe, North America or Asia, version 1.00 up to 2.17. Code and tools only: no game files, keys or firmware.",
-    "version": "v1.6.0",
-    "releasedAt": "2026-12-30",
-    "sizeBytes": 21556961,
-    "releaseUrl": "https://github.com/MormonFTP-hub/gt5-recomp/releases/tag/v1.6.0",
-    "licenseId": "MIT",
-    "licenseUrl": "https://api.github.com/licenses/mit",
-    "curated": true
-  },
-  {
     "id": "mathewdouglas-project-tourline-5",
     "repo": "mathewdouglas/Project-Tourline-5",
     "title": "Gran Turismo 5",
@@ -980,28 +1076,6 @@
     "releaseUrl": "https://github.com/mathewdouglas/Project-Tourline-5/releases/tag/v0.8.13",
     "licenseId": "MIT",
     "licenseUrl": "https://api.github.com/licenses/mit",
-    "curated": true
-  },
-  {
-    "id": "deaconblue5-gunrun",
-    "repo": "deaconblue5/GunRun",
-    "title": "Metal Slug (do 1 ao 6 e XX)",
-    "game": null,
-    "author": "deaconblue5",
-    "console": "Arcade",
-    "mechanism": "recompiled",
-    "platforms": [
-      "Windows",
-      "Linux"
-    ],
-    "stars": 366,
-    "description": "Fan project that recompiles the Metal Slug games into native PC programs, with widescreen, 60fps, HDR and training tools in one launcher. No ROMs included.",
-    "version": "v1.0.4",
-    "releasedAt": "2026-12-30",
-    "sizeBytes": 132865340,
-    "releaseUrl": "https://github.com/deaconblue5/GunRun/releases/tag/v1.0.4",
-    "licenseId": "GPL-3.0",
-    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
     "curated": true
   },
   {
@@ -1219,7 +1293,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 34604,
+    "stars": 34606,
     "description": "PlayStation 4 emulator for Windows, Linux, macOS and FreeBSD written in C++",
     "version": "v.0.22.5",
     "releasedAt": "2026-12-30",
@@ -1635,30 +1709,6 @@
     "releaseUrl": "https://github.com/Dimi-Sama/OrbitalsPCRecomp/releases/tag/v0.2.3",
     "licenseId": "AGPL-3.0",
     "licenseUrl": "https://api.github.com/licenses/agpl-3.0"
-  },
-  {
-    "id": "featurejosh-recompia",
-    "repo": "Dittobyte/Recompia",
-    "title": "Pokémon Pokopia",
-    "game": "pokemon-pokopia",
-    "author": "Dittobyte",
-    "console": "Nintendo Switch 2",
-    "mechanism": "recompiled",
-    "platforms": [
-      "Windows",
-      "Linux",
-      "macOS",
-      "Android"
-    ],
-    "stars": 1419,
-    "description": "A cozy life-simulation and sandbox builder with fantastical creatures (Switch 2), recompiled to run natively on Windows, Linux and macOS. Multiplayer, all events, modding, enhancements and more.",
-    "version": "v0.28.10",
-    "releasedAt": "2026-12-29",
-    "sizeBytes": 239451526,
-    "releaseUrl": "https://github.com/Dittobyte/Recompia/releases/tag/v0.28.10",
-    "licenseId": "GPL-3.0",
-    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
-    "curated": true
   },
   {
     "id": "gensokyoclub-th06",
@@ -2164,7 +2214,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 2115,
+    "stars": 2116,
     "description": "Zelda Wind Waker HD Recomp",
     "version": "v0.6.3",
     "releasedAt": "2026-12-29",
@@ -2274,7 +2324,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 185,
+    "stars": 186,
     "description": "Halo CE: Ported for Everyone. Windows, Mac, Linux, Steam Deck, Android and FreeBSD, with online play and stats. Bring your own copy of the game.",
     "version": "v0.9.3a",
     "releasedAt": "2026-12-29",
@@ -2363,7 +2413,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 333,
+    "stars": 334,
     "description": "Def Jam: Fight for NY statically recompiled from Xbox for Windows, macOS, Linux and Steam Deck, with modern controls, widescreen and mod support. Bring your own USA Xbox dump.",
     "version": "v1.4.0",
     "releasedAt": "2026-12-28",
@@ -2388,31 +2438,6 @@
     "releasedAt": "2026-12-28",
     "sizeBytes": 124332380,
     "releaseUrl": "https://github.com/TGP482/FCIP-XEXRecomp/releases/tag/V3",
-    "licenseId": "MIT",
-    "licenseUrl": "https://api.github.com/licenses/mit",
-    "curated": true
-  },
-  {
-    "id": "decryptu-pokerecomp",
-    "repo": "Decryptu/pokerecomp",
-    "title": "Pokémon Red, Blue, Gold e Silver",
-    "game": null,
-    "author": "Decryptu",
-    "console": "Game Boy Color",
-    "mechanism": "recompiled",
-    "platforms": [
-      "Windows",
-      "Linux",
-      "macOS",
-      "Android",
-      "iOS"
-    ],
-    "stars": 56,
-    "description": "Native Pokémon Gen 1, 2, 3 and 4 port (Gen 5 WIP) in Godot 4, with HD-2D voxel mods. Not an emulator, bring your own ROM.",
-    "version": "v0.1.98",
-    "releasedAt": "2026-12-28",
-    "sizeBytes": 100490346,
-    "releaseUrl": "https://github.com/Decryptu/pokerecomp/releases/tag/v0.1.98",
     "licenseId": "MIT",
     "licenseUrl": "https://api.github.com/licenses/mit",
     "curated": true
@@ -2910,7 +2935,7 @@
       "Linux",
       "Android"
     ],
-    "stars": 156,
+    "stars": 157,
     "description": "God of War: Sons of Sparta native PC port with exclusive online co-op, worldwide leaderboards, trophies, True Ultrawide, 4K and 240 FPS for Windows, Linux and Steam Deck",
     "version": "v0.3.1",
     "releasedAt": "2026-12-27",
@@ -3711,7 +3736,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 617,
+    "stars": 618,
     "description": "Static recompilation of Metroid Dread (Switch, 2.1.0) for Windows, Linux and Steam Deck. Bring your own dump: no game files, keys or dumping tools included.",
     "version": "v0.8.0",
     "releasedAt": "2026-12-25",
@@ -3892,30 +3917,6 @@
     "releasedAt": "2026-12-24",
     "sizeBytes": 18846360,
     "releaseUrl": "https://github.com/HarvestMoon64Recomp/HarvestMoon64Recomp/releases/tag/v1.2.3",
-    "licenseId": "GPL-3.0",
-    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
-    "curated": true
-  },
-  {
-    "id": "dyzz-srw64-recomp",
-    "repo": "dyzz/srw64-recomp",
-    "title": "Super Robot Wars 64",
-    "game": "super-robot-wars-64",
-    "author": "dyzz",
-    "console": "Nintendo 64",
-    "mechanism": "recompiled",
-    "platforms": [
-      "Windows",
-      "Linux",
-      "macOS",
-      "Android"
-    ],
-    "stars": 63,
-    "description": "Unofficial native recompilation of Super Robot Wars 64 for Windows, macOS, Linux/Steam Deck, Android and Switch: Japanese, English, Simplified and Traditional Chinese, Korean, widescreen, optional HD art, mods and bug fixes. Requires your own ROM.",
-    "version": "v0.5.5.1",
-    "releasedAt": "2026-12-24",
-    "sizeBytes": 78503498,
-    "releaseUrl": "https://github.com/dyzz/srw64-recomp/releases/tag/v0.5.5.1",
     "licenseId": "GPL-3.0",
     "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
     "curated": true
@@ -4214,7 +4215,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 1864,
+    "stars": 1865,
     "description": "Static recompilation of Donkey Kong Bananza (Switch 2) to native Windows and Linux with Vulkan. 0.7.0 out: ambient occlusion, FXAA, XeSS, high-res and far shadows, NVIDIA Reflex, DLSS model choice, DLSS and AMD FSR 4 frame generation on Linux, RomFS straight from .nup. Requirements: docs/requirements.md. Roadmap: #10. No game files included.",
     "version": "v0.7.3",
     "releasedAt": "2026-12-23",
@@ -4257,7 +4258,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 9570,
+    "stars": 9572,
     "description": "Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64, with a Vulkan renderer. Game files not included.",
     "version": "v0.5.4",
     "releasedAt": "2026-12-23",
@@ -4451,7 +4452,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 46,
+    "stars": 47,
     "description": "Unofficial static recompilation of Afro Samurai (Xbox 360) to native Windows x64 with ReXGlue. Source only: bring your own disc.",
     "version": "v0.4.2",
     "releasedAt": "2026-12-22",
@@ -5247,7 +5248,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 244,
+    "stars": 245,
     "description": "Eternal Darkness: Sanity's Requiem static recompilation (DolRecomp + GXRuntime) for Mac, Windows and Linux / Steam Deck. Bring your own disc.",
     "version": "v0.10.0",
     "releasedAt": "2026-12-18",
@@ -7276,7 +7277,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 1142,
+    "stars": 1143,
     "description": "A playable preview of Forza Horizon static recompilation",
     "version": "v0.9.5",
     "releasedAt": "2026-11-20",
@@ -11375,7 +11376,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 418,
+    "stars": 419,
     "description": "Starfox 64 for PC (Windows/Linux/MacOS)",
     "version": "1.0.3",
     "releasedAt": "2025-12-30",
@@ -11604,7 +11605,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 2081,
+    "stars": 2082,
     "description": "A game made by the Celeste developers in a week(ish, closer to 2)",
     "version": "v1.1.1",
     "releasedAt": "2024-02-06",
