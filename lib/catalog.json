@@ -50,7 +50,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 1084,
+    "stars": 1086,
     "description": "A static recompilation project for Windows, MacOS and Linux (x86-64), built on the ReXGlue SDK.",
     "version": "v1.0.12",
     "releasedAt": "2026-12-31",
@@ -93,7 +93,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 73,
+    "stars": 74,
     "description": "Unofficial Windows version of WWE All Stars (Xbox 360), recompiled with ReXGlue. Bring your own disc image.",
     "version": "v2.1.1",
     "releasedAt": "2026-12-31",
@@ -278,10 +278,10 @@
     ],
     "stars": 42,
     "description": "AI-written static recompilation of Mario Party 2 (N64, USA) for PC and the web. Bring your own ROM.",
-    "version": "v0.2.132",
+    "version": "v0.2.133",
     "releasedAt": "2026-12-31",
-    "sizeBytes": 100331520,
-    "releaseUrl": "https://github.com/n64hub/mario-party-2-recomp/releases/tag/v0.2.132",
+    "sizeBytes": 100601856,
+    "releaseUrl": "https://github.com/n64hub/mario-party-2-recomp/releases/tag/v0.2.133",
     "licenseId": "GPL-3.0",
     "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
     "curated": true
@@ -340,10 +340,10 @@
     ],
     "stars": 131,
     "description": "Riders Rebuilt: Sonic Riders (GameCube) running natively on Windows, Linux / Steam Deck, Mac, Android, iPhone / iPad and Switch, plus Switch 2 and PS5 alphas. 8-player online crossplay (beta), widescreen, high FPS, HD textures, mods, custom music, new gear and time leaderboards. Bring your own disc image; no game data included.",
-    "version": "v0.16.8",
+    "version": "v0.16.9",
     "releasedAt": "2026-12-31",
     "sizeBytes": 150947775,
-    "releaseUrl": "https://github.com/teclilla18/sonic-riders-recomp/releases/tag/v0.16.8",
+    "releaseUrl": "https://github.com/teclilla18/sonic-riders-recomp/releases/tag/v0.16.9",
     "licenseId": "MPL-2.0",
     "licenseUrl": "https://api.github.com/licenses/mpl-2.0",
     "curated": true
@@ -360,7 +360,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 149,
+    "stars": 150,
     "description": "Super Street Fighter II Turbo HD Remix native PC port via static recompilation, with TRG launcher, local achievements and experimental Linux support",
     "version": "v0.5.0",
     "releasedAt": "2026-12-31",
@@ -548,6 +548,69 @@
     "curated": true
   },
   {
+    "id": "n64hub-mario-party-3-recomp",
+    "repo": "n64hub/mario-party-3-recomp",
+    "title": "Mario Party 3",
+    "game": "mario-party-3",
+    "author": "n64hub",
+    "console": "Nintendo 64",
+    "mechanism": "recompiled",
+    "platforms": [
+      "Windows",
+      "Linux"
+    ],
+    "stars": 43,
+    "description": "AI-written static recompilation of Mario Party 3 (N64, USA) for PC and the web. Bring your own ROM.",
+    "version": "v0.2.166",
+    "releasedAt": "2026-12-31",
+    "sizeBytes": 109277184,
+    "releaseUrl": "https://github.com/n64hub/mario-party-3-recomp/releases/tag/v0.2.166",
+    "licenseId": "GPL-3.0",
+    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
+    "curated": true
+  },
+  {
+    "id": "musicmonstermod-duke-nukem-time-to-kill-recomp",
+    "repo": "MusicMonsterMod/duke-nukem-time-to-kill-recomp",
+    "title": "Duke Nukem Time To Kill",
+    "game": null,
+    "author": "MusicMonsterMod",
+    "console": "PC",
+    "mechanism": "recompiled",
+    "platforms": [],
+    "stars": 43,
+    "description": "Duke Nukem: Time to Kill, rebuilt as a modern PC shooter. First and third person, mouse aim and full gamepad support, widescreen, up to 240 fps, dynamic lighting, fluid mantling, and a Duke 3D-style jetpack and automap. A native recompilation, not an emulator. Bring your own disc.",
+    "version": null,
+    "releasedAt": "2026-12-31",
+    "sizeBytes": null,
+    "releaseUrl": "https://github.com/MusicMonsterMod/duke-nukem-time-to-kill-recomp/releases",
+    "licenseId": "MIT",
+    "licenseUrl": "https://api.github.com/licenses/mit"
+  },
+  {
+    "id": "bytesnrust-spirited-drive",
+    "repo": "BytesNRust/spirited-drive",
+    "title": "The Need for Speed: Special Edition",
+    "game": "nfs-se",
+    "author": "BytesNRust",
+    "console": "PC",
+    "mechanism": "native",
+    "platforms": [
+      "Windows",
+      "Linux",
+      "macOS"
+    ],
+    "stars": 98,
+    "description": "The Need for Speed SE (1996) on a new open-source engine, written from scratch in C: not an emulator, not a recompiled executable. Race it as it shipped, or with night, weather, new layouts and mods. macOS, Windows, Linux. Bring your own CD.",
+    "version": "v0.22.0",
+    "releasedAt": "2026-12-31",
+    "sizeBytes": 40266567,
+    "releaseUrl": "https://github.com/BytesNRust/spirited-drive/releases/tag/v0.22.0",
+    "licenseId": "GPL-3.0",
+    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
+    "curated": true
+  },
+  {
     "id": "mango77x-mhforever",
     "repo": "Mango77x/MHForever",
     "title": "Monster Hunter Freedom Unite",
@@ -566,28 +629,6 @@
     "releasedAt": "2026-12-30",
     "sizeBytes": 972524999,
     "releaseUrl": "https://github.com/Mango77x/MHForever/releases/tag/v0.26.1",
-    "licenseId": "GPL-3.0",
-    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
-    "curated": true
-  },
-  {
-    "id": "n64hub-mario-party-3-recomp",
-    "repo": "n64hub/mario-party-3-recomp",
-    "title": "Mario Party 3",
-    "game": "mario-party-3",
-    "author": "n64hub",
-    "console": "Nintendo 64",
-    "mechanism": "recompiled",
-    "platforms": [
-      "Windows",
-      "Linux"
-    ],
-    "stars": 43,
-    "description": "AI-written static recompilation of Mario Party 3 (N64, USA) for PC and the web. Bring your own ROM.",
-    "version": "v0.2.165",
-    "releasedAt": "2026-12-30",
-    "sizeBytes": 108888064,
-    "releaseUrl": "https://github.com/n64hub/mario-party-3-recomp/releases/tag/v0.2.165",
     "licenseId": "GPL-3.0",
     "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
     "curated": true
@@ -890,7 +931,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 360,
+    "stars": 362,
     "description": "Fan project that recompiles the Metal Slug games into native PC programs, with widescreen, 60fps, HDR and training tools in one launcher. No ROMs included.",
     "version": "v1.0.4",
     "releasedAt": "2026-12-30",
@@ -899,24 +940,6 @@
     "licenseId": "GPL-3.0",
     "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
     "curated": true
-  },
-  {
-    "id": "musicmonstermod-duke-nukem-time-to-kill-recomp",
-    "repo": "MusicMonsterMod/duke-nukem-time-to-kill-recomp",
-    "title": "Duke Nukem Time To Kill",
-    "game": null,
-    "author": "MusicMonsterMod",
-    "console": "PC",
-    "mechanism": "recompiled",
-    "platforms": [],
-    "stars": 43,
-    "description": "Duke Nukem: Time to Kill, rebuilt as a modern PC shooter. First and third person, mouse aim and full gamepad support, widescreen, up to 240 fps, dynamic lighting, fluid mantling, and a Duke 3D-style jetpack and automap. A native recompilation, not an emulator. Bring your own disc.",
-    "version": null,
-    "releasedAt": "2026-12-30",
-    "sizeBytes": null,
-    "releaseUrl": "https://github.com/MusicMonsterMod/duke-nukem-time-to-kill-recomp/releases",
-    "licenseId": "MIT",
-    "licenseUrl": "https://api.github.com/licenses/mit"
   },
   {
     "id": "ramasanjaya22-skywardrecomp",
@@ -1217,7 +1240,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 115,
+    "stars": 116,
     "description": "Windows x64 recompilation with up to 4K output, graphics filters, gamepad intro skip and offline menu fixes. Builds locally from your own Xbox 360 ISO. 60 FPS recommended; higher-FPS motion is not unlocked.",
     "version": "v2.0.0",
     "releasedAt": "2026-12-30",
@@ -1364,7 +1387,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 66,
+    "stars": 69,
     "description": "A free 3DS emulator for Windows, Linux, Andorid, and Mac that can recompile your own games into native PC code, with widescreen, smoother motion and custom themes.",
     "version": "0.3.0",
     "releasedAt": "2026-12-30",
@@ -1386,7 +1409,7 @@
       "Linux",
       "Android"
     ],
-    "stars": 93,
+    "stars": 94,
     "description": "Breath of Fire III (PlayStation: American, Japanese, French or German disc) as a native game for Windows, Linux and Android: fast loading, widescreen up to 48:9, sharp 3D, smooth motion, touch, save states, rewind, maps, warp, Field Guide, randomizer, Archipelago, hacks and translations. Bring your own disc.",
     "version": "v1.3.2",
     "releasedAt": "2026-12-30",
@@ -1519,7 +1542,7 @@
       "Linux",
       "Android"
     ],
-    "stars": 47,
+    "stars": 48,
     "description": "Breath of Fire IV (PlayStation, American disc) as a native game for Windows, Linux and Android: fast loading, widescreen up to 48:9, sharp 3D, smooth motion, free camera, save states, rewind, map, guide, HD pictures, randomizer, Archipelago, hacks and translations. Everything optional. Bring your own disc.",
     "version": "v0.3.1",
     "releasedAt": "2026-12-30",
@@ -1547,6 +1570,27 @@
     "licenseId": null,
     "licenseUrl": null,
     "curated": true
+  },
+  {
+    "id": "dimi-sama-orbitalspcrecomp",
+    "repo": "Dimi-Sama/OrbitalsPCRecomp",
+    "title": "Orbitals",
+    "game": null,
+    "author": "Dimi-Sama",
+    "console": "PC",
+    "mechanism": "recompiled",
+    "platforms": [
+      "Windows",
+      "Linux"
+    ],
+    "stars": 297,
+    "description": "Liftoff — an unofficial native PC port of Orbitals (Windows, Linux, Steam Deck) by static recompilation, built on SwitchRecomp by MZ Labs. Bring your own copy.",
+    "version": "v0.2.3",
+    "releasedAt": "2026-12-30",
+    "sizeBytes": 84052472,
+    "releaseUrl": "https://github.com/Dimi-Sama/OrbitalsPCRecomp/releases/tag/v0.2.3",
+    "licenseId": "AGPL-3.0",
+    "licenseUrl": "https://api.github.com/licenses/agpl-3.0"
   },
   {
     "id": "featurejosh-recompia",
@@ -2095,7 +2139,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 2112,
+    "stars": 2113,
     "description": "Zelda Wind Waker HD Recomp",
     "version": "v0.6.3",
     "releasedAt": "2026-12-29",
@@ -2401,7 +2445,7 @@
       "Android",
       "iOS"
     ],
-    "stars": 87,
+    "stars": 88,
     "description": "Static recompilation of WWE '12 (Xbox 360) for PC and Android. Native Vulkan / DirectX 12 / DirectX 11 renderer that still follows the Xbox 360 GPU model. Bring your own game.",
     "version": "v2.1.0",
     "releasedAt": "2026-12-28",
@@ -2623,7 +2667,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 905,
+    "stars": 906,
     "description": "A native Windows and Linux port of Grand Theft Auto: Vice City Stories (PS2, USA, SLUS-21590), made by recompiling the game's PS2 executable into C++",
     "version": "v0.3.1",
     "releasedAt": "2026-12-27",
@@ -2786,29 +2830,6 @@
     "curated": true
   },
   {
-    "id": "bytesnrust-spirited-drive",
-    "repo": "BytesNRust/spirited-drive",
-    "title": "The Need for Speed: Special Edition",
-    "game": "nfs-se",
-    "author": "BytesNRust",
-    "console": "PC",
-    "mechanism": "native",
-    "platforms": [
-      "Windows",
-      "Linux",
-      "macOS"
-    ],
-    "stars": 98,
-    "description": "The Need for Speed SE (1996) on a new open-source engine, written from scratch in C: not an emulator, not a recompiled executable. Race it as it shipped, or with night, weather, new layouts and mods. macOS, Windows, Linux. Bring your own CD.",
-    "version": "v0.21.0",
-    "releasedAt": "2026-12-27",
-    "sizeBytes": 39376602,
-    "releaseUrl": "https://github.com/BytesNRust/spirited-drive/releases/tag/v0.21.0",
-    "licenseId": "GPL-3.0",
-    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
-    "curated": true
-  },
-  {
     "id": "azrapha3l-zebes",
     "repo": "Azrapha3l/zebes",
     "title": "Metroid Prime Trilogy",
@@ -2864,7 +2885,7 @@
       "Linux",
       "Android"
     ],
-    "stars": 155,
+    "stars": 156,
     "description": "God of War: Sons of Sparta native PC port with exclusive online co-op, worldwide leaderboards, trophies, True Ultrawide, 4K and 240 FPS for Windows, Linux and Steam Deck",
     "version": "v0.3.1",
     "releasedAt": "2026-12-27",
@@ -3596,7 +3617,7 @@
     "console": "Nintendo DS",
     "mechanism": "native",
     "platforms": [],
-    "stars": 791,
+    "stars": 792,
     "description": "Decompilation of Pokemon HeartGold/SoulSilver",
     "version": null,
     "releasedAt": "2026-12-25",
@@ -3665,7 +3686,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 616,
+    "stars": 617,
     "description": "Static recompilation of Metroid Dread (Switch, 2.1.0) for Windows, Linux and Steam Deck. Bring your own dump: no game files, keys or dumping tools included.",
     "version": "v0.8.0",
     "releasedAt": "2026-12-25",
@@ -4168,7 +4189,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 1862,
+    "stars": 1863,
     "description": "Static recompilation of Donkey Kong Bananza (Switch 2) to native Windows and Linux with Vulkan. 0.7.0 out: ambient occlusion, FXAA, XeSS, high-res and far shadows, NVIDIA Reflex, DLSS model choice, DLSS and AMD FSR 4 frame generation on Linux, RomFS straight from .nup. Requirements: docs/requirements.md. Roadmap: #10. No game files included.",
     "version": "v0.7.3",
     "releasedAt": "2026-12-23",
@@ -4935,7 +4956,7 @@
       "Linux",
       "Android"
     ],
-    "stars": 730,
+    "stars": 731,
     "description": "Dragon's Crown Pro native PC port for Windows, with direct PS4 PKG installation, TRG launcher and modern graphics options",
     "version": "v2.2.0",
     "releasedAt": "2026-12-20",
@@ -5434,7 +5455,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 229,
+    "stars": 230,
     "description": "Killzone 3 // Unofficial PC Port (static recompilation). Work in progress, partly playable. Builds on your PC from your own game.",
     "version": "v0.1.13",
     "releasedAt": "2026-12-15",
@@ -6286,7 +6307,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 259,
+    "stars": 260,
     "description": "Eternal Sonata, recompiled for PC.",
     "version": "v1.4.0",
     "releasedAt": "2026-12-03",
@@ -6687,7 +6708,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 510,
+    "stars": 511,
     "description": "GTA V (Xbox 360, TU27) static recompilation with ReXGlue",
     "version": "v0.5.0",
     "releasedAt": "2026-11-28",
@@ -7251,7 +7272,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 310,
+    "stars": 311,
     "description": "C&C: Red Alert 2 and Yuri's Revenge (Westwood, 2000) statically recompiled to native C with pcrecomp: playable up to 4K. Bring your own copy.",
     "version": "v0.1.4",
     "releasedAt": "2026-11-21",
@@ -9898,7 +9919,7 @@
     "console": "Nintendo DS",
     "mechanism": "in-progress",
     "platforms": [],
-    "stars": 563,
+    "stars": 564,
     "description": "Decompilation of Pokémon Diamond/Pearl",
     "version": null,
     "releasedAt": "2026-10-11",
