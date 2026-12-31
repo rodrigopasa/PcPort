@@ -27,7 +27,7 @@
     "console": "Xbox",
     "mechanism": "in-progress",
     "platforms": [],
-    "stars": 286,
+    "stars": 287,
     "description": "Halo 2 decompilation, complete: the retail original Xbox game (2004) as readable C/C++ source, all 11,326 functions matching byte for byte, with a native PC port for Windows, Mac, Linux and Android. No game files; bring your own disc.",
     "version": null,
     "releasedAt": "2026-12-31",
@@ -50,7 +50,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 1086,
+    "stars": 1087,
     "description": "A static recompilation project for Windows, MacOS and Linux (x86-64), built on the ReXGlue SDK.",
     "version": "v1.0.12",
     "releasedAt": "2026-12-31",
@@ -300,10 +300,10 @@
     ],
     "stars": 59,
     "description": "AI-written static recompilation of Mario Party (N64, USA) for PC and the web. Bring your own ROM.",
-    "version": "v0.2.137",
+    "version": "v0.2.138",
     "releasedAt": "2026-12-31",
-    "sizeBytes": 97701888,
-    "releaseUrl": "https://github.com/n64hub/mario-party-recomp/releases/tag/v0.2.137",
+    "sizeBytes": 97964032,
+    "releaseUrl": "https://github.com/n64hub/mario-party-recomp/releases/tag/v0.2.138",
     "licenseId": "GPL-3.0",
     "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
     "curated": true
@@ -382,7 +382,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 253,
+    "stars": 255,
     "description": "Battlefield 1943 Reborn: the Xbox 360 game running natively on PC, with its online multiplayer restored. Releases and server packages.",
     "version": "v0.4.9.1",
     "releasedAt": "2026-12-31",
@@ -472,7 +472,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 481,
+    "stars": 482,
     "description": "inFAMOUS 2 (PS3) as a native PC program for Windows and Linux: Setup recompiles YOUR copy on your PC (static recompilation, Vulkan). No game files included.",
     "version": "v0.7.8",
     "releasedAt": "2026-12-31",
@@ -611,6 +611,28 @@
     "curated": true
   },
   {
+    "id": "fh1-reimagined-forzahorizon1-reimagined",
+    "repo": "FH1-ReImagined/ForzaHorizon1-ReImagined",
+    "title": "Forza Horizon",
+    "game": "forza-horizon",
+    "author": "FH1-ReImagined",
+    "console": "Xbox 360",
+    "mechanism": "recompiled",
+    "platforms": [
+      "Windows",
+      "Linux"
+    ],
+    "stars": 621,
+    "description": "The 2012 Forza Horizon, native on Windows and Linux, and online again: Horizon World, leaderboards and Rivals on a public server you can also self-host. Bring your own copy.",
+    "version": "v0.6.0",
+    "releasedAt": "2026-12-31",
+    "sizeBytes": 204485671,
+    "releaseUrl": "https://github.com/FH1-ReImagined/ForzaHorizon1-ReImagined/releases/tag/v0.6.0",
+    "licenseId": "GPL-3.0",
+    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
+    "curated": true
+  },
+  {
     "id": "mango77x-mhforever",
     "repo": "Mango77x/MHForever",
     "title": "Monster Hunter Freedom Unite",
@@ -623,7 +645,7 @@
       "Linux",
       "Android"
     ],
-    "stars": 195,
+    "stars": 197,
     "description": "Unofficial native ports of the classic Monster Hunter games for Windows, Linux and Android, via static recompilation. Freedom, Freedom 2, Freedom Unite and Portable 3rd (PSP), Dos (PS2), 4 Ultimate and 4G (3DS). No emulator. Bring your own copy.",
     "version": "v0.26.1",
     "releasedAt": "2026-12-30",
@@ -757,7 +779,7 @@
     "platforms": [
       "Linux"
     ],
-    "stars": 2279,
+    "stars": 2280,
     "description": "Native Windows port of Shadow of the Colossus (PS4, CUSA08809) - bring your own game dump. Port nativo para PC.",
     "version": "v0.81.6",
     "releasedAt": "2026-12-30",
@@ -822,7 +844,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 1061,
+    "stars": 1062,
     "description": "A native Windows PC port of Super Mario Odyssey by static recompilation. Bring your own game: no game files included.",
     "version": "v1.7.0",
     "releasedAt": "2026-12-30",
@@ -931,7 +953,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 362,
+    "stars": 365,
     "description": "Fan project that recompiles the Metal Slug games into native PC programs, with widescreen, 60fps, HDR and training tools in one launcher. No ROMs included.",
     "version": "v1.0.4",
     "releasedAt": "2026-12-30",
@@ -1133,7 +1155,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 194,
+    "stars": 195,
     "description": "Unofficial native PC port of The Order: 1886 for Windows and Linux. Vulkan, native mouse, DLSS/FSR, adaptive memory and smoother warm-cache gameplay. Own game copy required.",
     "version": "v0.2.87",
     "releasedAt": "2026-12-30",
@@ -1141,25 +1163,6 @@
     "releaseUrl": "https://github.com/DivinusX/a-port-of-the-order-1886-thats-actually-alive/releases/tag/v0.2.87",
     "licenseId": "GPL-2.0",
     "licenseUrl": "https://api.github.com/licenses/gpl-2.0",
-    "curated": true
-  },
-  {
-    "id": "originalswayze-ninja-blade-enhanced-edition-recomp",
-    "repo": "OriginalSwayze/ninja-blade-enhanced-edition-recomp",
-    "title": "Ninja Blade",
-    "game": "ninja-blade",
-    "author": "OriginalSwayze",
-    "console": "Xbox 360",
-    "mechanism": "recompiled",
-    "platforms": [],
-    "stars": 76,
-    "description": "Ninja Blade (Xbox 360) running natively on Windows: modern graphics, high frame rates, keyboard and mouse. Work in progress, testers welcome. Needs your own disc image.",
-    "version": "v2.1.6",
-    "releasedAt": "2026-12-30",
-    "sizeBytes": 235016827,
-    "releaseUrl": "https://github.com/OriginalSwayze/ninja-blade-enhanced-edition-recomp/releases/tag/v2.1.6",
-    "licenseId": null,
-    "licenseUrl": null,
     "curated": true
   },
   {
@@ -1175,7 +1178,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 34602,
+    "stars": 34603,
     "description": "PlayStation 4 emulator for Windows, Linux, macOS and FreeBSD written in C++",
     "version": "v.0.22.5",
     "releasedAt": "2026-12-30",
@@ -1796,7 +1799,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 65,
+    "stars": 66,
     "description": "TOTK: Unbound — native PC recompilation of Zelda: Tears of the Kingdom with online co-op (beta), ray tracing, graphics suite, new inventory screens, and ZGW mod support. Bring your own game dump.",
     "version": "v2.0.1",
     "releasedAt": "2026-12-29",
@@ -2139,7 +2142,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 2113,
+    "stars": 2114,
     "description": "Zelda Wind Waker HD Recomp",
     "version": "v0.6.3",
     "releasedAt": "2026-12-29",
@@ -2249,7 +2252,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 184,
+    "stars": 185,
     "description": "Halo CE: Ported for Everyone. Windows, Mac, Linux, Steam Deck, Android and FreeBSD, with online play and stats. Bring your own copy of the game.",
     "version": "v0.9.3a",
     "releasedAt": "2026-12-29",
@@ -2422,7 +2425,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 201,
+    "stars": 202,
     "description": "Guitar Hero: Warriors of Rock (Xbox 360) recompiled to run natively on PC. Xbox 360 guitars, up to 240 FPS, ultrawide, achievements, DLC read from your own folder, and a launcher that installs the game from your own ISO.",
     "version": "v2.5.0",
     "releasedAt": "2026-12-28",
@@ -2800,7 +2803,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 440,
+    "stars": 441,
     "description": "GTA San Andreas (PS2) statically recompiled into a native program, with mod support. Bring your own disc.",
     "version": "v0.1.3",
     "releasedAt": "2026-12-27",
@@ -4232,7 +4235,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 9567,
+    "stars": 9569,
     "description": "Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64, with a Vulkan renderer. Game files not included.",
     "version": "v0.5.4",
     "releasedAt": "2026-12-23",
@@ -4892,7 +4895,7 @@
     "platforms": [
       "Linux"
     ],
-    "stars": 116,
+    "stars": 117,
     "description": "Beta Windows/Linux recompilation port of True Crime: New York City (Xbox US & PAL)",
     "version": "v1.0.5",
     "releasedAt": "2026-12-20",
@@ -5290,7 +5293,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 821,
+    "stars": 822,
     "description": "",
     "version": "1.7.0",
     "releasedAt": "2026-12-17",
@@ -5694,7 +5697,7 @@
       "Linux",
       "iOS"
     ],
-    "stars": 751,
+    "stars": 752,
     "description": "The Legend of Zelda: The Wind Waker Recompiled. Native for macOS, iOS, Windows, Linux, and Android.",
     "version": "v0.14.0",
     "releasedAt": "2026-12-13",
@@ -5823,28 +5826,6 @@
     "releaseUrl": "https://github.com/Rotmill/Dino-Crisis-Modern-Edition/releases/tag/v1.08",
     "licenseId": "NOASSERTION",
     "licenseUrl": null,
-    "curated": true
-  },
-  {
-    "id": "fh1-reimagined-forzahorizon1-reimagined",
-    "repo": "FH1-ReImagined/ForzaHorizon1-ReImagined",
-    "title": "Forza Horizon",
-    "game": "forza-horizon",
-    "author": "FH1-ReImagined",
-    "console": "Xbox 360",
-    "mechanism": "recompiled",
-    "platforms": [
-      "Windows",
-      "Linux"
-    ],
-    "stars": 621,
-    "description": "The 2012 Forza Horizon, native on Windows and Linux, and online again: Horizon World, leaderboards and Rivals on a public server you can also self-host. Bring your own copy.",
-    "version": "v0.5.0",
-    "releasedAt": "2026-12-11",
-    "sizeBytes": 205873074,
-    "releaseUrl": "https://github.com/FH1-ReImagined/ForzaHorizon1-ReImagined/releases/tag/v0.5.0",
-    "licenseId": "GPL-3.0",
-    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
     "curated": true
   },
   {
@@ -7333,7 +7314,7 @@
     "console": "GameCube",
     "mechanism": "native",
     "platforms": [],
-    "stars": 44,
+    "stars": 45,
     "description": "Animal Crossing for macOS, iOS, and iPadOS.",
     "version": "v0.2.5",
     "releasedAt": "2026-11-20",
@@ -8463,7 +8444,7 @@
       "Android",
       "iOS"
     ],
-    "stars": 1656,
+    "stars": 1657,
     "description": "Unofficial Windows/Linux/macOS/Android/iOS Port of Animal Crossing Gamecube",
     "version": "v1.0.0",
     "releasedAt": "2026-11-02",
@@ -9148,7 +9129,7 @@
     "console": "Nintendo Switch",
     "mechanism": "native",
     "platforms": [],
-    "stars": 8890,
+    "stars": 8891,
     "description": "Play your own Tears of the Kingdom and Breath of the Wild natively on Apple silicon Mac, iPhone and iPad. Not an emulator: the game's ARM64 code runs directly, NVN rebuilt on Metal. Bring your own game.",
     "version": "v2026.10.25",
     "releasedAt": "2026-10-25",
@@ -9420,7 +9401,7 @@
     "console": "Xbox 360",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 464,
+    "stars": 465,
     "description": "Call of Duty 3 (Xbox 360) static recompilation: host runtime, tools and notes",
     "version": null,
     "releasedAt": "2026-10-21",
@@ -11661,7 +11642,7 @@
     "console": "SNES",
     "mechanism": "native",
     "platforms": [],
-    "stars": 5110,
+    "stars": 5111,
     "description": "",
     "version": "v0.3",
     "releasedAt": "2023-08-17",
