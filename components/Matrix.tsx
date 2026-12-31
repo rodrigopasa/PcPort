@@ -8,17 +8,12 @@ import { formatDate } from '@/lib/format'
 import { DICT, contributePath, entryPath } from '@/lib/i18n'
 import { ArrowRight } from './Icon'
 import { StatusChip } from './StatusChip'
-import { Ad } from './Ads'
+import { Ad, type AdUnit } from './Ads'
 
 type Sort = 'recent' | 'alpha' | 'stars'
 
-/**
- * One ad every this many rows, at most three in the table: the page puts one
- * above it and one below, and a long list with an ad every screen reads as a
- * page made for the ads.
- */
+/** One content unit every this many rows, units 2 to 7: the page holds 1 and 8. */
 const AD_EVERY = 40
-const MAX_TABLE_ADS = 3
 
 const CELL = 'px-3 py-2.5 align-middle'
 
@@ -257,10 +252,10 @@ export function Matrix({ entries, lang }: { entries: MatrixRow[]; lang: Lang }) 
                     </td>
                   </tr>
                 ) : null}
-                {adAfter >= 2 && adAfter <= MAX_TABLE_ADS + 1 ? (
+                {adAfter >= 2 && adAfter <= 7 ? (
                   <tr aria-hidden>
                     <td colSpan={7} className="border-t border-hairline px-3 py-6">
-                      <Ad />
+                      <Ad unit={adAfter as AdUnit} />
                     </td>
                   </tr>
                 ) : null}

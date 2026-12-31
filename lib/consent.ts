@@ -2,14 +2,11 @@
  * The visitor's consent for cookies that are not needed to show the site
  * (LGPD art. 7 I and 8; ANPD cookie guidance, 2022).
  *
- * One purpose is asked: ad personalisation (Google AdSense). Until the
- * visitor agrees it is off, and ads are requested non-personalised, through
- * Google's consent mode and AdSense's own flag. Ads appear either way; the
- * choice is only whether they may draw on the visitor's history.
- *
- * The stored record keeps an `analytics` field, always false since Google
- * Analytics left the site on 2026-12-28, so that a choice made before then
- * still reads as valid and nobody is asked twice.
+ * Two purposes, chosen separately: audience measurement (Google Analytics)
+ * and ad personalisation (Google Ad Manager through JoinAds). Until a choice
+ * is made both are off: Analytics runs in Google's consent mode without
+ * cookies, and ads are requested non-personalised. Ads appear either way;
+ * the choice is only whether they may draw on the visitor's history.
  *
  * The choice lives in localStorage on the visitor's device and nowhere else,
  * and it is asked again after a year.
@@ -63,10 +60,11 @@ export function googleSignals(c: Consent | null) {
 }
 
 /**
- * Consent defaults for Google, set before the AdSense script loads. It reads
- * the stored choice itself, with the same rules as readConsent, because it
- * runs ahead of React, as the page is parsed: consent mode needs its default
- * before the first ad request, and so does AdSense's non-personalised flag.
+ * Consent defaults for Google, set before any Google code loads. It reads the
+ * stored choice itself, with the same rules as readConsent, because it runs
+ * ahead of React: the JoinAds script loads Analytics and Ad Manager on its
+ * own, and consent mode needs its default before the tag's first command,
+ * and Ad Manager its privacy setting before the first slot.
  */
 export function consentBootstrap() {
   return [
@@ -76,6 +74,7 @@ export function consentBootstrap() {
     "var a=ok&&c.analytics===true?'granted':'denied',d=ok&&c.ads===true?'granted':'denied';",
     "gtag('consent','default',{analytics_storage:a,ad_storage:d,ad_user_data:d,ad_personalization:d});",
     "gtag('set','ads_data_redaction',d==='denied');",
-    "(window.adsbygoogle=window.adsbygoogle||[]).requestNonPersonalizedAds=d==='granted'?0:1;",
+    'window.googletag=window.googletag||{cmd:[]};',
+    "googletag.cmd.push(function(){googletag.pubads().setPrivacySettings({nonPersonalizedAds:d!=='granted'})});",
   ].join('')
 }

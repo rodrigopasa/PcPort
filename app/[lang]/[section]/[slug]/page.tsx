@@ -290,7 +290,7 @@ export default async function EntryPage({ params }: { params: Params }) {
               </Link>
             ) : null}
 
-            <Ad className="mt-10" />
+            <Ad unit={1} className="mt-10" />
           </aside>
 
           {/* 3 — the long tail */}
@@ -332,7 +332,7 @@ export default async function EntryPage({ params }: { params: Params }) {
               {entry.repoDescription}
             </p>
 
-            <Ad className="mt-12" />
+            <Ad unit={2} className="mt-12" />
 
             <h2 className={`mt-12 ${h2}`}>{t.howToInstall}</h2>
             <ol className="mt-4 border-t border-hairline">
@@ -350,7 +350,7 @@ export default async function EntryPage({ params }: { params: Params }) {
             </ol>
             <p className="mt-4 text-[12px] text-faint">{t.ownCopy}</p>
 
-            <Ad className="mt-12" />
+            <Ad unit={3} className="mt-12" />
 
             <h2 className={`mt-12 ${h2}`}>{t.faq}</h2>
             <div className="mt-4 border-t border-hairline">
@@ -371,7 +371,7 @@ export default async function EntryPage({ params }: { params: Params }) {
           </div>
         </article>
 
-        <Ad className="mb-12" />
+        <Ad unit={4} className="mb-12" />
 
         {related.length ? (
           <section className="border-t border-hairline pt-8">

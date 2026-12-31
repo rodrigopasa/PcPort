@@ -131,13 +131,13 @@ export async function GuidePage({ lang, slug }: { lang: Lang; slug: string }) {
       </section>
 
       <main id="conteudo">
-        <Ad className="my-8" />
+        <Ad unit={1} className="my-8" />
         {guide.kind === 'list' ? (
           <Matrix entries={toMatrixRows(entries)} lang={lang} />
         ) : (
           <DecompArticle lang={lang} all={all} />
         )}
-        <Ad className="my-10" />
+        <Ad unit={8} className="my-10" />
 
         {others.length ? (
           <section className="mx-auto max-w-[1400px] border-t border-hairline px-5 py-10">
@@ -229,7 +229,7 @@ export async function GuidesIndex({ lang }: { lang: Lang }) {
             </Link>
           </li>
         </ul>
-        <Ad className="mt-12" />
+        <Ad unit={1} className="mt-12" />
       </main>
       <SiteFooter lang={lang} />
     </>

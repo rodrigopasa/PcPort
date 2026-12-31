@@ -98,7 +98,7 @@ export default async function ConsolesPage({ params }: { params: Params }) {
             </li>
           ))}
         </ul>
-        <Ad className="mt-12" />
+        <Ad unit={1} className="mt-12" />
       </main>
       <SiteFooter lang={lang} />
     </>

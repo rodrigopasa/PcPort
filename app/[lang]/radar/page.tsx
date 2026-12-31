@@ -86,9 +86,9 @@ export default async function RadarPage({ params }: { params: Params }) {
         </div>
       </section>
       <main>
-        <Ad className="my-8" />
+        <Ad unit={1} className="my-8" />
         <Matrix entries={toMatrixRows(entries)} lang={lang} />
-        <Ad className="my-10" />
+        <Ad unit={8} className="my-10" />
       </main>
       <SiteFooter lang={lang} />
     </>

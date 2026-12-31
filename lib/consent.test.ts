@@ -5,7 +5,7 @@ import { CONSENT_KEY, consentBootstrap, googleSignals, readConsent } from './con
 
 const DAY = 24 * 60 * 60 * 1000
 
-/** Runs the consent bootstrap against a stored value: what it queued for gtag, and AdSense's flag. */
+/** Runs the consent bootstrap against a stored value: what it queued for gtag and for GPT. */
 function run(stored: string | null) {
   const ctx: Record<string, unknown> = {
     localStorage: { getItem: (k: string) => (k === CONSENT_KEY ? stored : null) },
@@ -15,8 +15,12 @@ function run(stored: string | null) {
   vm.runInContext(consentBootstrap(), ctx)
   // Through JSON: objects made inside the vm have another realm's prototypes.
   const gtag = JSON.parse(JSON.stringify((ctx.dataLayer as IArguments[]).map((a) => Array.from(a)))) as unknown[][]
-  const npa = (ctx.adsbygoogle as { requestNonPersonalizedAds?: number }).requestNonPersonalizedAds
-  return { gtag, npa }
+  // Run GPT's queue against a stub that records the privacy setting.
+  let privacy: unknown = null
+  const g = ctx.googletag as { cmd: (() => void)[] }
+  ;(ctx.googletag as Record<string, unknown>).pubads = () => ({ setPrivacySettings: (p: unknown) => (privacy = p) })
+  g.cmd.forEach((f) => f())
+  return { gtag, privacy: JSON.parse(JSON.stringify(privacy)) as { nonPersonalizedAds: boolean } }
 }
 
 function boot(stored: string | null) {
@@ -38,20 +42,20 @@ const saved = (over: Record<string, unknown>) =>
   JSON.stringify({ v: 1, analytics: true, ads: false, at: new Date().toISOString(), ...over })
 
 test('with no choice, every consent signal starts denied and ads non-personalised', () => {
-  const { gtag, npa } = run(null)
+  const { gtag, privacy } = run(null)
   const d = gtag.find((a) => a[0] === 'consent' && a[1] === 'default')
   assert.deepEqual(d?.[2], googleSignals(null))
-  assert.equal(npa, 1)
-  // No Analytics on the site: nothing is configured, only consent is set.
+  assert.deepEqual(privacy, { nonPersonalizedAds: true })
+  // Analytics itself is configured by the JoinAds script, never twice.
   assert.equal(
-    gtag.some((a) => a[0] === 'config' || a[0] === 'js'),
+    gtag.some((a) => a[0] === 'config'),
     false,
   )
 })
 
 test('agreeing to ads lifts the non-personalised flag, and only that does', () => {
-  assert.equal(run(saved({ ads: true })).npa, 0)
-  assert.equal(run(saved({ ads: false })).npa, 1)
+  assert.deepEqual(run(saved({ ads: true })).privacy, { nonPersonalizedAds: false })
+  assert.deepEqual(run(saved({ ads: false })).privacy, { nonPersonalizedAds: true })
 })
 
 test('the bootstrap and readConsent read a stored choice the same way', () => {
