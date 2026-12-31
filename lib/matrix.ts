@@ -24,6 +24,9 @@ export type MatrixRow = Pick<
 /** The opened row shows this many install steps. */
 const STEPS = 4
 
+/** Rows between two content units in the table (see components/Matrix.tsx). */
+export const AD_EVERY = 40
+
 export function toMatrixRows(entries: Entry[]): MatrixRow[] {
   return entries.map((e) => ({
     id: e.id,

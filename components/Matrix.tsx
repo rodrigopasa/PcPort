@@ -9,11 +9,17 @@ import { DICT, contributePath, entryPath } from '@/lib/i18n'
 import { ArrowRight } from './Icon'
 import { StatusChip } from './StatusChip'
 import { Ad, type AdUnit } from './Ads'
+import { AD_EVERY } from '@/lib/matrix'
 
 type Sort = 'recent' | 'alpha' | 'stars'
 
-/** One content unit every this many rows, units 2 to 7: the page holds 1 and 8. */
-const AD_EVERY = 40
+/**
+ * In the table, one content unit every AD_EVERY rows, at most two of them (2, 3);
+ * the page holds 1 above the table. Deeper units were cut on 2026-12-31: over
+ * the week before, units 4 to 7 filled 10 to 20% of requests and were seldom
+ * in view, since few visitors scroll past the first hundred rows.
+ */
+const TABLE_ADS = 2
 
 const CELL = 'px-3 py-2.5 align-middle'
 
@@ -252,7 +258,7 @@ export function Matrix({ entries, lang }: { entries: MatrixRow[]; lang: Lang }) 
                     </td>
                   </tr>
                 ) : null}
-                {adAfter >= 2 && adAfter <= 7 ? (
+                {adAfter >= 2 && adAfter <= TABLE_ADS + 1 ? (
                   <tr aria-hidden>
                     <td colSpan={7} className="border-t border-hairline px-3 py-6">
                       <Ad unit={adAfter as AdUnit} />

@@ -9,7 +9,7 @@ import type { Lang, Mechanism } from '@/lib/db/schema'
 import { SiteHeader } from './SiteHeader'
 import { SiteFooter } from './SiteFooter'
 import { Matrix } from './Matrix'
-import { toMatrixRows } from '@/lib/matrix'
+import { AD_EVERY, toMatrixRows } from '@/lib/matrix'
 import { ArrowRight } from './Icon'
 
 const h2 = 'text-[11px] tracking-[0.16em] uppercase text-faint'
@@ -137,7 +137,8 @@ export async function GuidePage({ lang, slug }: { lang: Lang; slug: string }) {
         ) : (
           <DecompArticle lang={lang} all={all} />
         )}
-        <Ad unit={8} className="my-10" />
+        {/* Below a long table nobody reaches it: only short lists, and articles, close with one. */}
+        {guide.kind !== 'list' || entries.length <= AD_EVERY ? <Ad unit={8} className="my-10" /> : null}
 
         {others.length ? (
           <section className="mx-auto max-w-[1400px] border-t border-hairline px-5 py-10">

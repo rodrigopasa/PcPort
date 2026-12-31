@@ -6,7 +6,7 @@ import { isLang, SITE, SITE_NAME, DICT, entryPath } from '@/lib/i18n'
 import { SiteHeader } from '@/components/SiteHeader'
 import { SiteFooter } from '@/components/SiteFooter'
 import { Matrix } from '@/components/Matrix'
-import { toMatrixRows } from '@/lib/matrix'
+import { AD_EVERY, toMatrixRows } from '@/lib/matrix'
 
 export const revalidate = 300
 
@@ -88,7 +88,8 @@ export default async function RadarPage({ params }: { params: Params }) {
       <main>
         <Ad unit={1} className="my-8" />
         <Matrix entries={toMatrixRows(entries)} lang={lang} />
-        <Ad unit={8} className="my-10" />
+        {/* Below a long table nobody reaches it: only short lists close with one. */}
+        {entries.length <= AD_EVERY ? <Ad unit={8} className="my-10" /> : null}
       </main>
       <SiteFooter lang={lang} />
     </>
