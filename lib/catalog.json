@@ -27,7 +27,7 @@
     "console": "Xbox",
     "mechanism": "in-progress",
     "platforms": [],
-    "stars": 285,
+    "stars": 286,
     "description": "Halo 2 decompilation, complete: the retail original Xbox game (2004) as readable C/C++ source, all 11,326 functions matching byte for byte, with a native PC port for Windows, Mac, Linux and Android. No game files; bring your own disc.",
     "version": null,
     "releasedAt": "2026-12-31",
@@ -505,6 +505,49 @@
     "curated": true
   },
   {
+    "id": "rigaz29-ascension-r",
+    "repo": "rigaz29/Ascension-R",
+    "title": "God of War: Ascension",
+    "game": "god-of-war-ascension",
+    "author": "rigaz29",
+    "console": "PlayStation 3",
+    "mechanism": "recompiled",
+    "platforms": [
+      "Windows",
+      "Linux"
+    ],
+    "stars": 295,
+    "description": "God of War: Ascension PC port: an unofficial, native Windows port of the PS3 game by static recompilation, no emulator. No game files included: you build it from your own copy.",
+    "version": "v0.7.6",
+    "releasedAt": "2026-12-31",
+    "sizeBytes": 157657926,
+    "releaseUrl": "https://github.com/rigaz29/Ascension-R/releases/tag/v0.7.6",
+    "licenseId": "NOASSERTION",
+    "licenseUrl": null,
+    "curated": true
+  },
+  {
+    "id": "springah-daytona-recomp",
+    "repo": "springah/daytona_recomp",
+    "title": "Daytona USA",
+    "game": "daytona-usa",
+    "author": "springah",
+    "console": "Xbox 360",
+    "mechanism": "recompiled",
+    "platforms": [
+      "Linux"
+    ],
+    "stars": 42,
+    "description": "Daytona USA (Xbox 360/XBLA) static recompilation for PC and Steam Deck / Linux -- native D3D12/Vulkan renderer, no emulation at runtime",
+    "version": "v1.3.4",
+    "releasedAt": "2026-12-31",
+    "sizeBytes": 14088696,
+    "releaseUrl": "https://github.com/springah/daytona_recomp/releases/tag/v1.3.4",
+    "licenseId": "BSD-3-Clause",
+    "licenseUrl": "https://api.github.com/licenses/bsd-3-clause",
+    "curated": true
+  },
+  {
     "id": "mango77x-mhforever",
     "repo": "Mango77x/MHForever",
     "title": "Monster Hunter Freedom Unite",
@@ -517,7 +560,7 @@
       "Linux",
       "Android"
     ],
-    "stars": 193,
+    "stars": 195,
     "description": "Unofficial native ports of the classic Monster Hunter games for Windows, Linux and Android, via static recompilation. Freedom, Freedom 2, Freedom Unite and Portable 3rd (PSP), Dos (PS2), 4 Ultimate and 4G (3DS). No emulator. Bring your own copy.",
     "version": "v0.26.1",
     "releasedAt": "2026-12-30",
@@ -570,28 +613,6 @@
     "releaseUrl": "https://github.com/JR3DFUL/HALBERD/releases/tag/v0.3.10",
     "licenseId": "GPL-3.0",
     "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
-    "curated": true
-  },
-  {
-    "id": "rigaz29-ascension-r",
-    "repo": "rigaz29/Ascension-R",
-    "title": "God of War: Ascension",
-    "game": "god-of-war-ascension",
-    "author": "rigaz29",
-    "console": "PlayStation 3",
-    "mechanism": "recompiled",
-    "platforms": [
-      "Windows",
-      "Linux"
-    ],
-    "stars": 294,
-    "description": "God of War: Ascension PC port: an unofficial, native Windows port of the PS3 game by static recompilation, no emulator. No game files included: you build it from your own copy.",
-    "version": "v0.7.5",
-    "releasedAt": "2026-12-30",
-    "sizeBytes": 157567226,
-    "releaseUrl": "https://github.com/rigaz29/Ascension-R/releases/tag/v0.7.5",
-    "licenseId": "NOASSERTION",
-    "licenseUrl": null,
     "curated": true
   },
   {
@@ -748,27 +769,6 @@
     "curated": true
   },
   {
-    "id": "springah-daytona-recomp",
-    "repo": "springah/daytona_recomp",
-    "title": "Daytona USA",
-    "game": "daytona-usa",
-    "author": "springah",
-    "console": "Xbox 360",
-    "mechanism": "recompiled",
-    "platforms": [
-      "Linux"
-    ],
-    "stars": 42,
-    "description": "Daytona USA (Xbox 360/XBLA) static recompilation for PC and Steam Deck / Linux -- native D3D12/Vulkan renderer, no emulation at runtime",
-    "version": "v1.3.3",
-    "releasedAt": "2026-12-30",
-    "sizeBytes": 15559160,
-    "releaseUrl": "https://github.com/springah/daytona_recomp/releases/tag/v1.3.3",
-    "licenseId": "BSD-3-Clause",
-    "licenseUrl": "https://api.github.com/licenses/bsd-3-clause",
-    "curated": true
-  },
-  {
     "id": "simon3sarkis-super-odyssey-pc-recomp",
     "repo": "Simon3Sarkis/super-odyssey-pc-recomp",
     "title": "Super Mario Odyssey",
@@ -847,7 +847,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 225,
+    "stars": 226,
     "description": "Unofficial native PC port of Gran Turismo 5 (PS3), made by static recompilation: not an emulator. Windows and Linux. Supports the GT5 Master Mod. Needs your own GT5 disc: Europe, North America or Asia, version 1.00 up to 2.17. Code and tools only: no game files, keys or firmware.",
     "version": "v1.6.0",
     "releasedAt": "2026-12-30",
@@ -890,7 +890,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 354,
+    "stars": 360,
     "description": "Fan project that recompiles the Metal Slug games into native PC programs, with widescreen, 60fps, HDR and training tools in one launcher. No ROMs included.",
     "version": "v1.0.4",
     "releasedAt": "2026-12-30",
@@ -931,7 +931,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 150,
+    "stars": 149,
     "description": "Static recompilation of Skyward Sword HD for Windows, Linux and macOS (Vulkan / Metal). Unofficial, not affiliated with Nintendo",
     "version": "v0.9.3",
     "releasedAt": "2026-12-30",
@@ -1152,7 +1152,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 34601,
+    "stars": 34602,
     "description": "PlayStation 4 emulator for Windows, Linux, macOS and FreeBSD written in C++",
     "version": "v.0.22.5",
     "releasedAt": "2026-12-30",
@@ -1364,7 +1364,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 64,
+    "stars": 66,
     "description": "A free 3DS emulator for Windows, Linux, Andorid, and Mac that can recompile your own games into native PC code, with widescreen, smoother motion and custom themes.",
     "version": "0.3.0",
     "releasedAt": "2026-12-30",
@@ -1562,7 +1562,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 1417,
+    "stars": 1418,
     "description": "A cozy life-simulation and sandbox builder with fantastical creatures (Switch 2), recompiled to run natively on Windows, Linux and macOS. Multiplayer, all events, modding, enhancements and more.",
     "version": "v0.28.10",
     "releasedAt": "2026-12-29",
@@ -1666,7 +1666,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 144,
+    "stars": 145,
     "description": "SMRPG Recomp: an unofficial static recompilation of Super Mario RPG (Switch, 2023) for Windows, built on LASRecomp. No game files included.",
     "version": "0.71.6-beta",
     "releasedAt": "2026-12-29",
@@ -2012,7 +2012,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 175,
+    "stars": 176,
     "description": "Gears of War Judgement Native on Windows",
     "version": "v0.3.0",
     "releasedAt": "2026-12-29",
@@ -2886,7 +2886,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 439,
+    "stars": 441,
     "description": "StarFox Remake [recompiled]: static recompilation of Star Fox (Nintendo Switch 2) into a native Windows app, built on your PC from your own copy. No game files included.",
     "version": "v1.3.3",
     "releasedAt": "2026-12-27",
@@ -3186,7 +3186,7 @@
       "Linux",
       "Android"
     ],
-    "stars": 478,
+    "stars": 479,
     "description": "Ninja Gaiden Black (Xbox, 2005) statically recompiled into native Linux, Windows and Android, drawn by its own Vulkan renderer. A steady 60 fps, widescreen and ultrawide, keyboard and mouse, touch controls on Android, Steam Deck ready. Bring your own copy of the game.",
     "version": "v1.2.6",
     "releasedAt": "2026-12-26",
@@ -3300,7 +3300,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 159,
+    "stars": 160,
     "description": "Mega Man X4 (USA, SLUS-00561) statically recompiled to a native PC executable with PSXRecomp",
     "version": "v1.0.39",
     "releasedAt": "2026-12-26",
@@ -3665,7 +3665,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 615,
+    "stars": 616,
     "description": "Static recompilation of Metroid Dread (Switch, 2.1.0) for Windows, Linux and Steam Deck. Bring your own dump: no game files, keys or dumping tools included.",
     "version": "v0.8.0",
     "releasedAt": "2026-12-25",
@@ -3684,7 +3684,7 @@
     "console": "Nintendo 64",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 45,
+    "stars": 46,
     "description": "No Mercy non-matching decompilation and recompliation modified to fit up to 32 wrestlers on the screen at the same time, support for all WM2000 and Revenge wrestlers (plus arenas), commentary, and more.",
     "version": "v0.88.1",
     "releasedAt": "2026-12-25",
@@ -3729,7 +3729,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 85,
+    "stars": 86,
     "description": "Catherine: Full Body native PC port for Windows and Linux/Steam Deck, with up to 240 FPS, online multiplayer, Brazilian Portuguese translation, TRG launcher and modern graphics options",
     "version": "v0.2.0",
     "releasedAt": "2026-12-24",
@@ -4211,7 +4211,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 9565,
+    "stars": 9567,
     "description": "Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64, with a Vulkan renderer. Game files not included.",
     "version": "v0.5.4",
     "releasedAt": "2026-12-23",
@@ -4296,7 +4296,7 @@
       "Android",
       "iOS"
     ],
-    "stars": 247,
+    "stars": 248,
     "description": "Native PC port of Pokemon Black and White, built on aletheia",
     "version": "v0.3.0",
     "releasedAt": "2026-12-23",
@@ -4443,7 +4443,7 @@
     "console": "Xbox",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 87,
+    "stars": 88,
     "description": "Unofficial native PC port of Tom Clancy's Ghost Recon 2 and Ghost Recon 2: Summit Strike (Xbox), made with Xbox XBE Recomp. No game assets included.",
     "version": "v1.6",
     "releasedAt": "2026-12-22",
@@ -5003,7 +5003,7 @@
       "Android",
       "iOS"
     ],
-    "stars": 994,
+    "stars": 996,
     "description": "Multiplatform and Feature-rich Port based on PSX decompilation of Silent Hill 1 made with Claude and Psycross. Still in beta and is in active development.",
     "version": "final-beta",
     "releasedAt": "2026-12-19",
@@ -5225,7 +5225,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 2782,
+    "stars": 2781,
     "description": "Static recompilation of Link's Awakening (Switch) to native macOS, Windows, Linux, iOS and Android.",
     "version": "v0.6.4",
     "releasedAt": "2026-12-18",
@@ -6217,7 +6217,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 156,
+    "stars": 157,
     "description": "Crash Twinsanity (PS2, PAL and North American v2.00) running natively on Windows and Linux, played through to the credits: a port of HAB3X's Mac port of Smartkin's C++ decompilation. No game data included: bring your own disc image.",
     "version": "v1.4.1",
     "releasedAt": "2026-12-04",
@@ -9399,7 +9399,7 @@
     "console": "Xbox 360",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 463,
+    "stars": 464,
     "description": "Call of Duty 3 (Xbox 360) static recompilation: host runtime, tools and notes",
     "version": null,
     "releasedAt": "2026-10-21",
