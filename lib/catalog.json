@@ -97,7 +97,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 103,
+    "stars": 104,
     "description": "Hard Corps: Uprising native PC port via static recompilation, the Xbox 360 XBLA Contra spin-off, with TRG launcher",
     "version": "v1.0.0",
     "releasedAt": "2027-01-02",
@@ -140,10 +140,10 @@
     ],
     "stars": 43,
     "description": "AI-written static recompilation of Mario Party 3 (N64, USA) for PC and the web. Bring your own ROM.",
-    "version": "v0.2.175",
+    "version": "v0.2.176",
     "releasedAt": "2027-01-02",
-    "sizeBytes": 109182976,
-    "releaseUrl": "https://github.com/n64hub/mario-party-3-recomp/releases/tag/v0.2.175",
+    "sizeBytes": 109187072,
+    "releaseUrl": "https://github.com/n64hub/mario-party-3-recomp/releases/tag/v0.2.176",
     "licenseId": "GPL-3.0",
     "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
     "curated": true
@@ -209,6 +209,109 @@
     "releaseUrl": "https://github.com/springah/daytona_recomp/releases/tag/v1.3.5",
     "licenseId": "BSD-3-Clause",
     "licenseUrl": "https://api.github.com/licenses/bsd-3-clause",
+    "curated": true
+  },
+  {
+    "id": "portingpete-the-darkness-recomp",
+    "repo": "portingpete/The-Darkness-Recomp",
+    "title": "The Darkness",
+    "game": "the-darkness",
+    "author": "portingpete",
+    "console": "Xbox 360",
+    "mechanism": "native",
+    "platforms": [],
+    "stars": 469,
+    "description": "A native PC port of The Darkness (Xbox 360) for Windows, featuring DirectX 11 graphics, mouse and keyboard controls, and customizable settings.",
+    "version": null,
+    "releasedAt": "2027-01-02",
+    "sizeBytes": null,
+    "releaseUrl": "https://github.com/portingpete/The-Darkness-Recomp/releases",
+    "licenseId": "GPL-3.0",
+    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
+    "curated": true
+  },
+  {
+    "id": "zeldaret-botw",
+    "repo": "zeldaret/botw",
+    "title": "The Legend of Zelda: Breath of the Wild",
+    "game": "breath-of-the-wild",
+    "author": "zeldaret",
+    "console": "Nintendo Switch",
+    "mechanism": "in-progress",
+    "platforms": [],
+    "stars": 2561,
+    "description": "Decompilation of The Legend of Zelda: Breath of the Wild (Switch 1.5.0)",
+    "version": null,
+    "releasedAt": "2027-01-02",
+    "sizeBytes": null,
+    "releaseUrl": "https://github.com/zeldaret/botw/releases",
+    "licenseId": null,
+    "licenseUrl": null,
+    "curated": true
+  },
+  {
+    "id": "noahbaxter-ghclassic",
+    "repo": "noahbaxter/GHClassic",
+    "title": "Guitar Hero II",
+    "game": "guitar-hero-ii",
+    "author": "noahbaxter",
+    "console": "PlayStation 2",
+    "mechanism": "recompiled",
+    "platforms": [
+      "Windows",
+      "Linux",
+      "macOS"
+    ],
+    "stars": 80,
+    "description": "A recomp of Guitar Hero II (PS2) that runs natively on PC and Mac, and loads content from GH1, GH80s and the 360 port of GH2.",
+    "version": "v0.10.1",
+    "releasedAt": "2027-01-02",
+    "sizeBytes": 48972583,
+    "releaseUrl": "https://github.com/noahbaxter/GHClassic/releases/tag/v0.10.1",
+    "licenseId": "GPL-3.0",
+    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
+    "curated": true
+  },
+  {
+    "id": "simon3sarkis-resistance-fall-of-man-pc-recomp",
+    "repo": "Simon3Sarkis/resistance-fall-of-man-pc-recomp",
+    "title": "Resistance Fall Of Man",
+    "game": null,
+    "author": "Simon3Sarkis",
+    "console": "PlayStation 3",
+    "mechanism": "recompiled",
+    "platforms": [
+      "Windows",
+      "Linux"
+    ],
+    "stars": 114,
+    "description": "Resistance: Fall of Man (2006, PS3) native PC port by static recompilation, for Windows and Steam Deck. Bring your own copy of the game: no game files included. Discord: https://discord.gg/Sg44WznyF8",
+    "version": "v1.0.7",
+    "releasedAt": "2027-01-02",
+    "sizeBytes": 103363927,
+    "releaseUrl": "https://github.com/Simon3Sarkis/resistance-fall-of-man-pc-recomp/releases/tag/v1.0.7",
+    "licenseId": "GPL-3.0",
+    "licenseUrl": "https://api.github.com/licenses/gpl-3.0"
+  },
+  {
+    "id": "caiuscodes-outrun-online-arcade-xbla-pc-recomp",
+    "repo": "CaiusCodes/Outrun-Online-Arcade-XBLA-PC-Recomp",
+    "title": "OutRun Online Arcade",
+    "game": "outrun-online-arcade",
+    "author": "CaiusCodes",
+    "console": "Xbox 360",
+    "mechanism": "recompiled",
+    "platforms": [
+      "Linux"
+    ],
+    "stars": 84,
+    "description": "Native Windows PC recompilation of OutRun Online Arcade (Xbox 360/XBLA) using ReXGlue. Requires your own copy.",
+    "version": "v0.9.6",
+    "releasedAt": "2027-01-02",
+    "sizeBytes": 32358240,
+    "releaseUrl": "https://github.com/CaiusCodes/Outrun-Online-Arcade-XBLA-PC-Recomp/releases/tag/v0.9.6",
+    "licenseId": "NOASSERTION",
+    "licenseUrl": null,
     "curated": true
   },
   {
@@ -636,25 +739,6 @@
     "curated": true
   },
   {
-    "id": "portingpete-the-darkness-recomp",
-    "repo": "portingpete/The-Darkness-Recomp",
-    "title": "The Darkness",
-    "game": "the-darkness",
-    "author": "portingpete",
-    "console": "Xbox 360",
-    "mechanism": "native",
-    "platforms": [],
-    "stars": 469,
-    "description": "A native PC port of The Darkness (Xbox 360) for Windows, featuring DirectX 11 graphics, mouse and keyboard controls, and customizable settings.",
-    "version": null,
-    "releasedAt": "2027-01-01",
-    "sizeBytes": null,
-    "releaseUrl": "https://github.com/portingpete/The-Darkness-Recomp/releases",
-    "licenseId": "GPL-3.0",
-    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
-    "curated": true
-  },
-  {
     "id": "pdzrestored-perfectdarkzerorestored",
     "repo": "PDZRestored/PerfectDarkZeroRestored",
     "title": "Perfect Dark Zero",
@@ -730,7 +814,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 425,
+    "stars": 432,
     "description": "Fan project that recompiles the Metal Slug games into native PC programs, with widescreen, 60fps, HDR and training tools in one launcher. No ROMs included.",
     "version": "v1.0.7",
     "releasedAt": "2027-01-01",
@@ -838,7 +922,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 158,
+    "stars": 159,
     "description": "Native Windows PC recompilation of the unreleased GoldenEye 007 Xbox 360/XBLA remaster using ReXGlue. Requires your own copy.",
     "version": "v1.0.0",
     "releasedAt": "2027-01-01",
@@ -880,7 +964,7 @@
     "platforms": [
       "Windows"
     ],
-    "stars": 69,
+    "stars": 70,
     "description": "Unofficial PC port of Shadow of Rome (PS2), statically recompiled with PS2Recomp. Played by hand to the end on the European and American discs. Up to 8x, 60 FPS, 16:9 and 21:9, free camera with mouse and controller, sharper HUD, settings inside the game. European (5 languages), Russian and American discs.",
     "version": "v2.9.6",
     "releasedAt": "2027-01-01",
@@ -925,7 +1009,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 221,
+    "stars": 222,
     "description": "Unofficial native ports of the classic Monster Hunter games for Windows, Linux and Android, via static recompilation. Freedom, Freedom 2, Freedom Unite and Portable 3rd (PSP), Dos (PS2), 4 Ultimate and 4G (3DS). No emulator. Bring your own copy.",
     "version": "v0.28.0",
     "releasedAt": "2027-01-01",
@@ -953,25 +1037,6 @@
     "releasedAt": "2027-01-01",
     "sizeBytes": 85587415,
     "releaseUrl": "https://github.com/issdrecomp/issdrecomp/releases/tag/v0.3.4",
-    "licenseId": null,
-    "licenseUrl": null,
-    "curated": true
-  },
-  {
-    "id": "zeldaret-botw",
-    "repo": "zeldaret/botw",
-    "title": "The Legend of Zelda: Breath of the Wild",
-    "game": "breath-of-the-wild",
-    "author": "zeldaret",
-    "console": "Nintendo Switch",
-    "mechanism": "in-progress",
-    "platforms": [],
-    "stars": 2561,
-    "description": "Decompilation of The Legend of Zelda: Breath of the Wild (Switch 1.5.0)",
-    "version": null,
-    "releasedAt": "2027-01-01",
-    "sizeBytes": null,
-    "releaseUrl": "https://github.com/zeldaret/botw/releases",
     "licenseId": null,
     "licenseUrl": null,
     "curated": true
@@ -1095,7 +1160,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 188,
+    "stars": 189,
     "description": "13 Sentinels: Aegis Rim native PC port for Windows and Linux, with direct PS4 PKG installation, TRG launcher and modern graphics options",
     "version": "v0.2.0",
     "releasedAt": "2027-01-01",
@@ -1548,7 +1613,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 158,
+    "stars": 159,
     "description": "Super Street Fighter II Turbo HD Remix native PC port via static recompilation, with TRG launcher, local achievements and experimental Linux support",
     "version": "v0.5.0",
     "releasedAt": "2026-12-31",
@@ -1638,7 +1703,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 512,
+    "stars": 513,
     "description": "inFAMOUS 2 (PS3) as a native PC program for Windows and Linux: Setup recompiles YOUR copy on your PC (static recompilation, Vulkan). No game files included.",
     "version": "v0.7.8",
     "releasedAt": "2026-12-31",
@@ -1843,7 +1908,7 @@
       "Windows",
       "Linux"
     ],
-    "stars": 9630,
+    "stars": 9632,
     "description": "Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64, with a Vulkan renderer. Game files not included.",
     "version": "v0.6.0",
     "releasedAt": "2026-12-31",
@@ -1916,29 +1981,6 @@
     "releaseUrl": "https://github.com/Rotmill/Dino-Crisis-Modern-Edition/releases/tag/v1.09",
     "licenseId": "NOASSERTION",
     "licenseUrl": null,
-    "curated": true
-  },
-  {
-    "id": "noahbaxter-ghclassic",
-    "repo": "noahbaxter/GHClassic",
-    "title": "Guitar Hero II",
-    "game": "guitar-hero-ii",
-    "author": "noahbaxter",
-    "console": "PlayStation 2",
-    "mechanism": "recompiled",
-    "platforms": [
-      "Windows",
-      "Linux",
-      "macOS"
-    ],
-    "stars": 80,
-    "description": "A recomp of Guitar Hero II (PS2) that runs natively on PC and Mac, and loads content from GH1, GH80s and the 360 port of GH2.",
-    "version": "v0.10",
-    "releasedAt": "2026-12-31",
-    "sizeBytes": 48955375,
-    "releaseUrl": "https://github.com/noahbaxter/GHClassic/releases/tag/v0.10",
-    "licenseId": "GPL-3.0",
-    "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
     "curated": true
   },
   {
@@ -2129,7 +2171,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 1073,
+    "stars": 1076,
     "description": "A native Windows PC port of Super Mario Odyssey by static recompilation. Bring your own game: no game files included.",
     "version": "v1.8.0",
     "releasedAt": "2026-12-31",
@@ -2742,27 +2784,6 @@
     "licenseUrl": "https://api.github.com/licenses/agpl-3.0"
   },
   {
-    "id": "simon3sarkis-resistance-fall-of-man-pc-recomp",
-    "repo": "Simon3Sarkis/resistance-fall-of-man-pc-recomp",
-    "title": "Resistance Fall Of Man",
-    "game": null,
-    "author": "Simon3Sarkis",
-    "console": "PlayStation 3",
-    "mechanism": "recompiled",
-    "platforms": [
-      "Windows",
-      "Linux"
-    ],
-    "stars": 113,
-    "description": "Resistance: Fall of Man (2006, PS3) native PC port by static recompilation, for Windows and Steam Deck. Bring your own copy of the game: no game files included. Discord: https://discord.gg/Sg44WznyF8",
-    "version": "v1.0.6",
-    "releasedAt": "2026-12-30",
-    "sizeBytes": 103194295,
-    "releaseUrl": "https://github.com/Simon3Sarkis/resistance-fall-of-man-pc-recomp/releases/tag/v1.0.6",
-    "licenseId": "GPL-3.0",
-    "licenseUrl": "https://api.github.com/licenses/gpl-3.0"
-  },
-  {
     "id": "monscriser-ufc3mons",
     "repo": "monscriser/UFC3MONS",
     "title": "UFC Undisputed 3",
@@ -2879,7 +2900,7 @@
     "console": "Xbox",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 1098,
+    "stars": 1099,
     "description": "An unofficial original Xbox version PC port of BLACK (2006) via static recompilation.",
     "version": "V4",
     "releasedAt": "2026-12-29",
@@ -3017,27 +3038,6 @@
     "releaseUrl": "https://github.com/OverkillLabs3/gears-judgement-recomp/releases/tag/v0.3.0",
     "licenseId": "BSD-3-Clause",
     "licenseUrl": "https://api.github.com/licenses/bsd-3-clause",
-    "curated": true
-  },
-  {
-    "id": "caiuscodes-outrun-online-arcade-xbla-pc-recomp",
-    "repo": "CaiusCodes/Outrun-Online-Arcade-XBLA-PC-Recomp",
-    "title": "OutRun Online Arcade",
-    "game": "outrun-online-arcade",
-    "author": "CaiusCodes",
-    "console": "Xbox 360",
-    "mechanism": "recompiled",
-    "platforms": [
-      "Linux"
-    ],
-    "stars": 84,
-    "description": "Native Windows PC recompilation of OutRun Online Arcade (Xbox 360/XBLA) using ReXGlue. Requires your own copy.",
-    "version": "v0.9.5",
-    "releasedAt": "2026-12-29",
-    "sizeBytes": 31764731,
-    "releaseUrl": "https://github.com/CaiusCodes/Outrun-Online-Arcade-XBLA-PC-Recomp/releases/tag/v0.9.5",
-    "licenseId": "NOASSERTION",
-    "licenseUrl": null,
     "curated": true
   },
   {
@@ -3597,7 +3597,7 @@
     "console": "Nintendo 64",
     "mechanism": "in-progress",
     "platforms": [],
-    "stars": 73,
+    "stars": 72,
     "description": "Space Station Silicon Valley N64 Decomp",
     "version": null,
     "releasedAt": "2026-12-27",
@@ -4966,7 +4966,7 @@
     "console": "PlayStation 2",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 4036,
+    "stars": 4037,
     "description": "Playstation 2 Static Recompiler & Runtime Tool to make native PC ports",
     "version": null,
     "releasedAt": "2026-12-22",
@@ -5430,7 +5430,7 @@
       "Linux",
       "Android"
     ],
-    "stars": 731,
+    "stars": 732,
     "description": "Dragon's Crown Pro native PC port for Windows, with direct PS4 PKG installation, TRG launcher and modern graphics options",
     "version": "v2.2.0",
     "releasedAt": "2026-12-20",
@@ -5542,7 +5542,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 6302,
+    "stars": 6303,
     "description": "Ship of Harkinian: a PC port of Ocarina of Time built from the decompilation, with widescreen, high framerate and mod support.",
     "version": "9.3.3",
     "releasedAt": "2026-12-19",
@@ -5720,7 +5720,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 2785,
+    "stars": 2786,
     "description": "Static recompilation of Link's Awakening (Switch) to native macOS, Windows, Linux, iOS and Android.",
     "version": "v0.6.4",
     "releasedAt": "2026-12-18",
@@ -6247,7 +6247,7 @@
     "console": "Nintendo Switch",
     "mechanism": "recompiled",
     "platforms": [],
-    "stars": 690,
+    "stars": 691,
     "description": "Unofficial static recompilation of Bayonetta 2 (Switch) for Windows. Builds the game on your PC from your own legally dumped copy. No game files, keys or SDK code included.",
     "version": "v0.3.5",
     "releasedAt": "2026-12-12",
@@ -7406,7 +7406,7 @@
       "macOS",
       "Android"
     ],
-    "stars": 425,
+    "stars": 426,
     "description": "Burnout Revenge recompilation based on RexGlue + standalone Plume render",
     "version": "v0.4.19",
     "releasedAt": "2026-11-23",
@@ -11035,7 +11035,7 @@
       "Linux",
       "macOS"
     ],
-    "stars": 1698,
+    "stars": 1699,
     "description": "A free and open-source Touhou Project fangame",
     "version": "v1.4.6",
     "releasedAt": "2026-08-02",
